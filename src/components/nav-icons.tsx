@@ -46,7 +46,7 @@ const ICONS: Record<string, ReactNode> = {
     </>
   ),
   farming: <path d="M16 3v6m0 14v6M3 16h6m14 0h6M16 9a7 7 0 1 0 0 14 7 7 0 0 0 0-14zm0 5a2 2 0 1 0 0 4 2 2 0 0 0 0-4z" />,
-  weapons: <path d="M5 27 21 11m0 0 2-6 4-1-1 4-6 2M9 19l4 4M4 24l4 4" />,
+  items: <path d="M4 8h10v18H4zM18 8h10v18H18zM14 17h4M7 13h4M21 13h4M7 18h4M21 18h4" />,
 };
 
 /** Line icon for a navigation entry (keys of `NAV`). */

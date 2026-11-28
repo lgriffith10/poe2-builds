@@ -39,9 +39,9 @@ export const NAV_GROUPS: NavGroup[] = [
   {
     key: "tools",
     items: [
+      { href: "/items", key: "items" },
       { href: "/planner", key: "planner" },
       { href: "/craft", key: "craft" },
-      { href: "/weapons", key: "weapons" },
       { href: "/loot-value", key: "lootValue" },
       { href: "/character", key: "character" },
     ],

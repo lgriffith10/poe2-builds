@@ -178,6 +178,39 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
 
       {/* Tools */}
       <Section title={t.home.toolsTitle} sub={t.home.toolsSub}>
+        <Link
+          href={path("/items")}
+          className="group mb-4 grid items-center gap-5 rounded-2xl border border-gold-soft/60 bg-gradient-to-br from-gold/10 via-surface to-surface p-5 transition hover:border-gold sm:grid-cols-[1fr_minmax(0,18rem)] sm:p-6"
+        >
+          <span className="min-w-0">
+            <span className="inline-block rounded-full bg-gold/15 px-2 py-0.5 text-xs font-semibold text-gold">{t.home.itemsFeature.tag}</span>
+            <span className="mt-2 block font-display text-2xl font-semibold group-hover:text-gold">{t.home.itemsFeature.title}</span>
+            <span className="mt-1 block text-sm text-muted">{t.home.itemsFeature.text}</span>
+            <span className="mt-3 inline-block rounded-lg border border-gold-soft px-3 py-1.5 text-sm text-gold group-hover:bg-gold/10">
+              {t.home.itemsFeature.cta} →
+            </span>
+          </span>
+          <span aria-hidden className="block rounded-xl border border-line bg-surface-2/60 p-4">
+            <span className="flex justify-between text-xs">
+              <span className="text-[#6fb6f0]">A</span>
+              <span className="text-[#e8a85a]">B</span>
+            </span>
+            <span className="mt-1 flex h-6 overflow-hidden rounded-md text-[11px] font-semibold text-bg">
+              <span className="flex w-[42%] items-center justify-center bg-[#6fb6f0]">42 %</span>
+              <span className="flex w-[58%] items-center justify-center bg-[#e8a85a]">58 %</span>
+            </span>
+            {[
+              [70, 30],
+              [35, 65],
+              [55, 45],
+            ].map(([a, b], i) => (
+              <span key={i} className="mt-2 flex h-1.5 overflow-hidden rounded-full bg-line">
+                <span className="bg-[#6fb6f0]" style={{ width: `${a}%` }} />
+                <span className="bg-[#e8a85a]" style={{ width: `${b}%` }} />
+              </span>
+            ))}
+          </span>
+        </Link>
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {NAV.map((n) => (
             <Link
