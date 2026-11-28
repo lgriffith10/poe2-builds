@@ -502,7 +502,7 @@ export default async function BuildPage({ params }: PageProps<"/[lang]/builds/[s
 
           <section id="gear" data-panel="gear" className="mt-14 scroll-mt-32">
             <SectionTitle sub={tr.build.gearSub}>{tr.common.gear}</SectionTitle>
-            <Link href={path("/items")} className="-mt-3 mb-4 inline-block text-sm text-gold-soft hover:text-gold">
+            <Link href={path(`/items?build=${build.slug}`)} className="-mt-3 mb-4 inline-block text-sm text-gold-soft hover:text-gold">
               {tr.build.compareItemsLink}
             </Link>
             <GearInventory

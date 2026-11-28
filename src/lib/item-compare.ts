@@ -124,7 +124,14 @@ function shares(a: number, b: number): [number, number] {
 const KIND_ORDER: Record<CompareRow["kind"], number> = { dps: 0, prop: 1, pseudo: 2, line: 3 };
 const DPS_ORDER = ["dps-physical", "dps-elemental", "dps-chaos", "dps-total"];
 
-export function compareItems(a: PricedItem, rawA: string, b: PricedItem, rawB: string, weights: Weights, dps: DpsSettings = DEFAULT_SETTINGS): CompareResult {
+/** Weight of a row in the score: the group's importance, or the build's wanted stats (see buildWeight). */
+export type RowWeight = (row: CompareRow) => number;
+export const groupWeight =
+  (weights: Weights): RowWeight =>
+  (r) =>
+    weights[r.group];
+
+export function compareItems(a: PricedItem, rawA: string, b: PricedItem, rawB: string, weightOf: RowWeight, dps: DpsSettings = DEFAULT_SETTINGS): CompareResult {
   const ra = rowsOf(a, rawA, dps);
   const rb = rowsOf(b, rawB, dps);
   const rows: CompareRow[] = [];
@@ -152,7 +159,7 @@ export function compareItems(a: PricedItem, rawA: string, b: PricedItem, rawB: s
   for (const r of rows) {
     if (!r.scored) continue;
     const [x, y] = shares(r.a ?? 0, r.b ?? 0);
-    const w = weights[r.group];
+    const w = weightOf(r);
     sa += w * x;
     sb += w * y;
     const g = groups.get(r.group) ?? { group: r.group, a: 0, b: 0 };
@@ -161,4 +168,143 @@ export function compareItems(a: PricedItem, rawA: string, b: PricedItem, rawB: s
     groups.set(r.group, g);
   }
   return { rows, a: sa, b: sb, groups: GROUPS.flatMap((g) => (groups.has(g) ? [groups.get(g)!] : [])) };
+}
+
+// ---------------------------------------------------------------------------------------------------------------
+// Build mode: the stats a build's guide asks for on the slot the item goes in, at a gear stage.
+
+export interface BuildTarget {
+  slug: string;
+  title: string;
+  className: string;
+  stages: { id: string; label: string; slots: Partial<Record<string, { unique: string | null; mods: string[] }>> }[];
+}
+
+/** Gear slots an item family can go in. */
+export function slotsFor(family: string | null): string[] {
+  if (!family) return [];
+  if (family.startsWith("weapon.")) return ["weapon", "weapon2"];
+  if (/^armour\.(shield|buckler|focus|quiver)$/.test(family)) return ["offhand", "offhand2"];
+  const one: Record<string, string> = {
+    "armour.helmet": "helmet",
+    "armour.chest": "body",
+    "armour.gloves": "gloves",
+    "armour.boots": "boots",
+    "accessory.amulet": "amulet",
+    "accessory.ring": "ring1",
+    "accessory.belt": "belt",
+  };
+  return family === "accessory.ring" ? ["ring1", "ring2"] : one[family] ? [one[family]] : [];
+}
+
+export interface Wanted {
+  /** Stats the guide asks for on this slot, most important first (English, numbers as #). */
+  mods: string[];
+  /** Uniques the build wears in this slot at that stage. */
+  uniques: string[];
+}
+
+export function wantedFor(stage: BuildTarget["stages"][number], family: string | null): Wanted {
+  const mods: string[] = [];
+  const uniques: string[] = [];
+  for (const slot of slotsFor(family)) {
+    const s = stage.slots[slot];
+    if (!s) continue;
+    if (s.unique) uniques.push(s.unique);
+    for (const m of s.mods) if (!mods.includes(m)) mods.push(m);
+  }
+  return { mods, uniques: [...new Set(uniques)] };
+}
+
+/** Comparison row keys a wanted stat counts on: its own line, the pseudo total it is part of, the weapon's DPS. */
+export function wantedKeys(mod: string, family: string | null): string[] {
+  const keys = [`line-${statKey(mod)}`];
+  if (/to (Fire|Cold|Lightning|all Elemental)( and (Fire|Cold|Lightning))? Resistances?$/i.test(mod)) keys.push("pseudo-elemental_resistance");
+  if (/to Chaos Resistance$/i.test(mod)) keys.push("pseudo-chaos_resistance");
+  if (/to maximum Life$/i.test(mod)) keys.push("pseudo-life");
+  if (/to maximum Mana$/i.test(mod)) keys.push("pseudo-mana");
+  for (const a of ["Strength", "Dexterity", "Intelligence"])
+    if (new RegExp(`to (${a}|all Attributes)\\b|and ${a}$`, "i").test(mod)) keys.push(`pseudo-${a.toLowerCase()}`);
+  if (/\bArmour\b/i.test(mod)) keys.push("prop-ar");
+  if (/\bEvasion\b/i.test(mod)) keys.push("prop-ev");
+  if (/\bEnergy Shield\b/i.test(mod)) keys.push("prop-es");
+  const attack = !!family?.startsWith("weapon.") && !CASTER_WEAPONS.has(family);
+  if (attack && IN_DPS.test(template(mod).replace(/^\+/, ""))) keys.push("dps-total");
+  return keys;
+}
+
+/**
+ * Build mode weights: a stat the guide asks for weighs 2 to 4 (higher in its list, heavier), the weapon's DPS 4,
+ * anything else 0.5 (still better to have than not).
+ */
+export function buildWeight(wanted: Wanted, family: string | null): RowWeight {
+  const weight = new Map<string, number>();
+  wanted.mods.forEach((m, i) => {
+    const w = 2 + (2 * (wanted.mods.length - i)) / wanted.mods.length;
+    for (const k of wantedKeys(m, family)) weight.set(k, Math.max(weight.get(k) ?? 0, w));
+  });
+  if (family?.startsWith("weapon.")) weight.set("dps-total", 4);
+  return (r) => weight.get(r.key) ?? 0.5;
+}
+
+/** Build targets as sent to the browser: every mod and unique name once in `strings`; a slot is a unique (index) or mods (indexes). */
+export interface PackedTargets {
+  strings: string[];
+  builds: (Omit<BuildTarget, "stages"> & { stages: { id: string; label: string; slots: Record<string, number | number[]> }[] })[];
+}
+
+export function packTargets(targets: BuildTarget[]): PackedTargets {
+  const strings: string[] = [];
+  const index = new Map<string, number>();
+  const id = (x: string) => {
+    if (!index.has(x)) index.set(x, strings.push(x) - 1);
+    return index.get(x)!;
+  };
+  return {
+    strings,
+    builds: targets.map((b) => ({
+      ...b,
+      stages: b.stages.map((st) => ({
+        ...st,
+        slots: Object.fromEntries(Object.entries(st.slots).flatMap(([k, v]) => (v ? [[k, v.unique ? id(v.unique) : v.mods.map(id)]] : []))),
+      })),
+    })),
+  };
+}
+
+export function unpackTargets(p: PackedTargets): BuildTarget[] {
+  return p.builds.map((b) => ({
+    ...b,
+    stages: b.stages.map((st) => ({
+      ...st,
+      slots: Object.fromEntries(
+        Object.entries(st.slots).map(([k, v]) => [k, typeof v === "number" ? { unique: p.strings[v], mods: [] } : { unique: null, mods: v.map((i) => p.strings[i]) }]),
+      ),
+    })),
+  }));
+}
+
+/**
+ * An item's value for a wanted stat: an element's resistance adds its own line, "all Elemental" and two-element lines;
+ * other stats take their line, or the total it is part of.
+ */
+export function wantedValue(mod: string, family: string | null, rows: CompareRow[], side: "a" | "b"): number | null {
+  const el = mod.match(/to (Fire|Cold|Lightning) Resistance$/i)?.[1].toLowerCase();
+  if (el) {
+    let sum: number | null = null;
+    for (const r of rows) {
+      const k = r.key.toLowerCase();
+      if (r.kind !== "line" || !k.includes("resistance") || k.includes("chaos")) continue;
+      if (!k.includes(el) && !k.includes("all elemental")) continue;
+      const v = r[side];
+      if (v !== null) sum = (sum ?? 0) + v;
+    }
+    return sum;
+  }
+  const byKey = new Map(rows.map((r) => [r.key, r]));
+  for (const k of wantedKeys(mod, family)) {
+    const v = byKey.get(k)?.[side];
+    if (v !== undefined && v !== null) return v;
+  }
+  return null;
 }

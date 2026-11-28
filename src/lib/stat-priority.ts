@@ -21,9 +21,9 @@ export interface StatPriorityStage {
 }
 
 /** Ladder characters list real rolls ("54% increased Spell Damage"): use # so equal stats group together. */
-const generic = (mod: string) => mod.replace(/\d+(?:\.\d+)?/g, "#").replace(/\(#-#\)/g, "#");
+export const generic = (mod: string) => mod.replace(/\d+(?:\.\d+)?/g, "#").replace(/\(#-#\)/g, "#");
 /** Farming stats that do not make the character stronger. */
-const IGNORED = /Rarity of Items|Quantity of Items/i;
+export const IGNORED = /Rarity of Items|Quantity of Items/i;
 
 /**
  * Ranks the stats a guide asks for on rare items. Each guide lists a slot's modifiers in the planner's order

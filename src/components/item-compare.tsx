@@ -1,9 +1,22 @@
 "use client";
 
+import { useSearchParams } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
 import { useI18n } from "@/i18n/client";
 import { Crafter } from "@/lib/craft";
-import { compareItems, defaultWeights, GROUPS, type CompareRow, type Weights } from "@/lib/item-compare";
+import {
+  buildWeight,
+  compareItems,
+  defaultWeights,
+  groupWeight,
+  GROUPS,
+  wantedFor,
+  wantedValue,
+  type PackedTargets,
+  unpackTargets,
+  type CompareRow,
+  type Weights,
+} from "@/lib/item-compare";
 import { readItem, StatIndex, type PricedItem, type StatList } from "@/lib/price-check";
 import { DEFAULT_SETTINGS, type DamageType, type DpsSettings } from "@/lib/weapon-dps";
 
@@ -26,7 +39,8 @@ const pct = (x: number) => `${Math.round(x * 100)} %`;
 
 type Read = PricedItem | { error: "empty" | "base" } | null;
 
-export function ItemCompare() {
+export function ItemCompare({ targets }: { targets: PackedTargets }) {
+  const builds = useMemo(() => unpackTargets(targets), [targets]);
   const { t, fmt } = useI18n();
   const ti = t.items;
   const tw = t.weapons;
@@ -36,16 +50,24 @@ export function ItemCompare() {
   const [weights, setWeights] = useState<Weights | null>(null);
   const [dps, setDps] = useState<DpsSettings>(DEFAULT_SETTINGS);
   const [detail, setDetail] = useState(false);
+  const params = useSearchParams();
+  const [buildSlug, setBuildSlug] = useState(() => {
+    const q = params.get("build");
+    return q && builds.some((b) => b.slug === q) ? q : "";
+  });
+  const build = builds.find((b) => b.slug === buildSlug) ?? null;
+  const [stageId, setStageId] = useState<string | null>(null);
+  const stage = build ? (build.stages.find((s) => s.id === stageId) ?? build.stages.find((s) => s.id === "endgame") ?? build.stages.at(-1)!) : null;
 
-  const wanted = texts.some((x) => x.trim());
+  const pasted = texts.some((x) => x.trim());
   useEffect(() => {
-    if (!wanted || loaded) return;
+    if (!pasted || loaded) return;
     let live = true;
     loadTools().then((x) => live && setLoaded(x));
     return () => {
       live = false;
     };
-  }, [wanted, loaded]);
+  }, [pasted, loaded]);
 
   const items: Read[] = useMemo(
     () => texts.map((x) => (x.trim() && loaded ? readItem(loaded.c, x, loaded.stats) : null)),
@@ -55,7 +77,9 @@ export function ItemCompare() {
   const family = ok[0]?.category ?? ok[1]?.category ?? null;
   const sameFamily = ok[0] && ok[1] && ok[0].category === ok[1].category;
   const w = weights ?? defaultWeights(family);
-  const result = sameFamily ? compareItems(ok[0]!, texts[0], ok[1]!, texts[1], w, dps) : null;
+  const wanted = stage ? wantedFor(stage, family) : null;
+  const byBuild = !!wanted?.mods.length;
+  const result = sameFamily ? compareItems(ok[0]!, texts[0], ok[1]!, texts[1], byBuild ? buildWeight(wanted!, family) : groupWeight(w), dps) : null;
   const familyName = (f: string | null) => (f ? (ti.families[f] ?? f) : ti.unknownFamily);
   const isWeapon = !!family?.startsWith("weapon.");
 
@@ -75,6 +99,48 @@ export function ItemCompare() {
 
   return (
     <div className="space-y-6">
+      <section className="rounded-xl border border-line bg-surface p-4">
+        <div className="flex flex-wrap items-end gap-x-6 gap-y-3">
+          <label className="min-w-0 flex-1 basis-64">
+            <span className="block text-[11px] uppercase tracking-wider text-faint">{ti.forBuild}</span>
+            <select
+              value={buildSlug}
+              onChange={(e) => {
+                setBuildSlug(e.target.value);
+                setStageId(null);
+              }}
+              className="mt-1 w-full rounded-lg border border-line bg-surface-2 px-3 py-2 text-sm focus:border-gold-soft focus:outline-none"
+            >
+              <option value="">{ti.noBuild}</option>
+              {builds.map((b) => (
+                <option key={b.slug} value={b.slug}>
+                  {b.title} · {b.className}
+                </option>
+              ))}
+            </select>
+          </label>
+          {build && build.stages.length > 1 && (
+            <div>
+              <span className="block text-[11px] uppercase tracking-wider text-faint">{ti.stage}</span>
+              <div className="mt-1 flex flex-wrap overflow-hidden rounded-lg border border-line">
+                {build.stages.map((st) => (
+                  <button
+                    key={st.id}
+                    type="button"
+                    aria-pressed={stage?.id === st.id}
+                    onClick={() => setStageId(st.id)}
+                    className={`px-3 py-2 text-sm ${stage?.id === st.id ? "bg-gold/20 text-gold" : "text-muted hover:text-ink"}`}
+                  >
+                    {st.label}
+                  </button>
+                ))}
+              </div>
+            </div>
+          )}
+        </div>
+        <p className="mt-2 text-xs text-faint">{build ? ti.forBuildOn : ti.forBuildHint}</p>
+      </section>
+
       <div className="grid gap-4 md:grid-cols-2">
         {[0, 1].map((k) => {
           const it = items[k];
@@ -128,9 +194,9 @@ export function ItemCompare() {
         <>
           <section className="rounded-2xl border border-gold-soft/50 bg-gradient-to-br from-gold/10 to-transparent p-5">
             <p className="font-display text-2xl" style={{ color: winner === null ? undefined : SIDE[winner] }}>
-              {winner === null ? ti.tie : fmt(ti.better, { w: winner ? ti.itemB : ti.itemA })}
+              {winner === null ? (byBuild ? ti.tieBuild : ti.tie) : fmt(ti.better, { w: winner ? ti.itemB : ti.itemA })}
             </p>
-            {winner !== null && <p className="mt-1 text-sm text-muted">{fmt(ti.betterBy, { p: `+${pct(gain)}` })}</p>}
+            {winner !== null && <p className="mt-1 text-sm text-muted">{fmt(byBuild ? ti.betterByBuild : ti.betterBy, { p: `+${pct(gain)}`, build: build?.title ?? "" })}</p>}
             <p className="mt-4 text-[11px] uppercase tracking-wider text-faint">{ti.share}</p>
             <div className="mt-1 flex h-7 overflow-hidden rounded-lg text-xs font-semibold text-bg">
               {[result.a, result.b].map((v, k) => (
@@ -166,6 +232,25 @@ export function ItemCompare() {
             </ul>
           </section>
 
+          {build && stage && wanted && (
+            <section className="rounded-xl border border-gold-soft/40 bg-surface p-4">
+              <h2 className="font-display text-lg text-gold">{fmt(ti.wantedTitle, { build: build.title, stage: stage.label })}</h2>
+              {wanted.uniques.length > 0 && (
+                <p className="mt-1 text-sm text-unique">{fmt(ti.wantedUnique, { u: wanted.uniques.join(", ") })}</p>
+              )}
+              {byBuild ? (
+                <>
+                  <p className="mt-1 text-xs text-faint">{ti.wantedHint}</p>
+                  <WantedList mods={wanted.mods} family={family} rows={result.rows} />
+                </>
+              ) : (
+                <p className="mt-1 text-sm text-muted">{ti.wantedNone}</p>
+              )}
+              {isWeapon && <DpsSettingsPanel settings={dps} set={setDps} title={ti.dpsSettings} tw={tw} />}
+            </section>
+          )}
+
+          {!byBuild && (
           <section className="rounded-xl border border-line bg-surface p-4">
             <div className="flex items-center justify-between gap-3">
               <h2 className="font-display text-lg text-gold">{ti.priorities}</h2>
@@ -196,8 +281,9 @@ export function ItemCompare() {
                 </div>
               ))}
             </div>
-            {isWeapon && <DpsSettingsPanel settings={dps} set={setDps} title={ti.dpsSettings} tw={tw} />}
+            {isWeapon && !build && <DpsSettingsPanel settings={dps} set={setDps} title={ti.dpsSettings} tw={tw} />}
           </section>
+          )}
 
           <div className="overflow-x-auto rounded-xl border border-line bg-surface">
             <table className="w-full text-sm">
@@ -248,6 +334,44 @@ export function ItemCompare() {
         </>
       )}
     </div>
+  );
+}
+
+/** The build's wanted stats for the slot, with each item's value. */
+function WantedList({ mods, family, rows }: { mods: string[]; family: string | null; rows: CompareRow[] }) {
+  const { t, fmt } = useI18n();
+  const ti = t.items;
+  const lines = mods.map((m) => ({ m, a: wantedValue(m, family, rows, "a"), b: wantedValue(m, family, rows, "b") }));
+  const has = (k: 0 | 1) => lines.filter((l) => (k ? l.b : l.a) !== null).length;
+  return (
+    <>
+      <p className="mt-3 flex flex-wrap gap-x-4 text-sm">
+        {([0, 1] as const).map((k) => (
+          <span key={k} style={{ color: SIDE[k] }}>
+            {fmt(ti.coverage, { side: k ? "B" : "A", n: has(k), total: mods.length })}
+          </span>
+        ))}
+      </p>
+      <ol className="mt-2 space-y-1 text-sm">
+        {lines.map(({ m, a, b }, i) => {
+          return (
+            <li key={m} className="flex items-center gap-2 rounded px-2 py-1 odd:bg-surface-2/40">
+              <span className="w-5 shrink-0 text-right text-xs tabular-nums text-faint">{i + 1}</span>
+              <span className="min-w-0 flex-1 text-muted">{m}</span>
+              {[a, b].map((v, k) => (
+                <span
+                  key={k}
+                  className="w-14 shrink-0 text-right tabular-nums"
+                  style={v !== null && v === Math.max(a ?? -Infinity, b ?? -Infinity) && a !== b ? { color: SIDE[k] } : undefined}
+                >
+                  {v === null ? <span className="text-red-300/70">✗</span> : fmtNum(v)}
+                </span>
+              ))}
+            </li>
+          );
+        })}
+      </ol>
+    </>
   );
 }
 
