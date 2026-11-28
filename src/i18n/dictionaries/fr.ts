@@ -336,6 +336,9 @@ export const fr: Dictionary = {
       nextStep: "À l'étape suivante",
       inFinal: "Gardée dans le build final",
       notInFinal: "Leveling uniquement",
+      skillGems: "Gemmes d'aptitude",
+      spiritGems: "Gemmes d'esprit",
+      spiritHint: "Elles réservent de l'Esprit au lieu de coûter du mana : auras, buffs permanents et méta-gemmes (totems, déclencheurs).",
       nothingNew: "Pas de nouvelle gemme à l'étape suivante.",
       stats: "Stats à chercher",
       otherSlots: "Autres objets rares",
@@ -384,7 +387,7 @@ export const fr: Dictionary = {
       weapon: "Arme : {from}",
       item: "Objet : {from}",
       ascendancy: "Ascendance : {from}",
-      gem: "Gemme de compétence",
+      gem: "Gemme d'aptitude",
       spirit: "Gemme d'esprit",
     },
     farming: {

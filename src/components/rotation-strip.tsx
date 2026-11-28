@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { Gem } from "@/lib/types";
 import { GemIcon } from "./ui";
 
-export interface RotationGem extends Pick<Gem, "id" | "name" | "icon" | "color"> {
+export interface RotationGem extends Pick<Gem, "id" | "name" | "icon" | "color" | "type"> {
   /** Hover-card data (lib/tips.ts), shown by the enclosing TipScope. */
   tip: string;
 }

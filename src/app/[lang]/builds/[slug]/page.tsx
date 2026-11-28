@@ -96,8 +96,9 @@ export default async function BuildPage({ params }: PageProps<"/[lang]/builds/[s
   const farming = build.farming && rankMechanics(build.farming, lang, build.farmingNotes);
 
   const gemView = (name: string): RotationGem => {
-    const { id, icon, color } = getGem(name)!;
-    return { id, name, icon, color, tip: gemTip(name)! };
+    const { id, icon, color, type, tags } = getGem(name)!;
+    // Persistent skills (auras, heralds, buffs) reserve Spirit like the spirit gems, even when typed as active.
+    return { id, name, icon, color, type: type === "active" && tags.includes("persistent") ? "spirit" : type, tip: gemTip(name)! };
   };
   const rotationView = (r: SkillRotation): RotationView => ({
     name: r.name,

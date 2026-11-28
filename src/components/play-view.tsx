@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
+import { Fragment, useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { createPortal } from "react-dom";
 import { useI18n } from "@/i18n/client";
 import { stepFr } from "@/lib/step-labels";
@@ -479,6 +479,31 @@ function SupportChip({ gem, children }: { gem: RotationGem; children?: ReactNode
   );
 }
 
+/** Skill gems first, then spirit gems (auras and buffs that reserve Spirit). */
+const byType = <T extends { gem: { type: string } }>(list: T[]) =>
+  [...list].sort((a, b) => Number(a.gem.type === "spirit") - Number(b.gem.type === "spirit"));
+
+const gemCard = (type: string, complete: boolean) =>
+  `rounded-lg border p-2.5 ${
+    complete ? "border-emerald-500/40" : type === "spirit" ? "border-teal-500/50" : "border-line"
+  } ${type === "spirit" ? "bg-teal-500/[0.07]" : "bg-surface-2/40"}`;
+
+/** "Skill gems" / "Spirit gems" header of a gem list. */
+function TypeHeading({ type, first }: { type: string; first: boolean }) {
+  const { t } = useI18n();
+  const tp = t.build.play;
+  const spirit = type === "spirit";
+  return (
+    <li className={`list-none ${first ? "" : "pt-2"}`}>
+      <p className={`flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider ${spirit ? "text-teal-300" : "text-gold-soft"}`}>
+        <span aria-hidden>{spirit ? "◇" : "◆"}</span>
+        {spirit ? tp.spiritGems : tp.skillGems}
+      </p>
+      {spirit && <p className="mt-0.5 text-xs text-faint">{tp.spiritHint}</p>}
+    </li>
+  );
+}
+
 const tagLabel = (tag: string) => tag.charAt(0).toUpperCase() + tag.slice(1);
 
 function StepGems({
@@ -504,13 +529,15 @@ function StepGems({
   return (
     <>
       <ul className="space-y-2.5">
-        {step.skills.map(({ gem, supports }) => {
+        {byType(step.skills).map(({ gem, supports }, i, list) => {
           const data = info[gem.name];
           const final = finals.find((f) => f.gem.name === gem.name);
           const keys = [gem.name, ...supports.map((s) => supportKey(gem.name, s.name))];
           const complete = keys.every((k) => obtained.has(k));
           return (
-            <li key={gem.name} className={`rounded-lg border bg-surface-2/40 p-2.5 ${complete ? "border-emerald-500/40" : "border-line"}`}>
+            <Fragment key={gem.name}>
+            {list[i - 1]?.gem.type !== gem.type && <TypeHeading type={gem.type} first={i === 0} />}
+            <li className={gemCard(gem.type, complete)}>
               <div className="flex items-start gap-2">
                 <span className="mt-2">
                   <Check on={obtained.has(gem.name)} label={fmt(t.build.checklistToggle, { gem: gem.name })} onClick={() => toggle(gem.name)} />
@@ -576,6 +603,7 @@ function StepGems({
                 </div>
               )}
             </li>
+            </Fragment>
           );
         })}
       </ul>
@@ -610,10 +638,12 @@ function FinalGems({ skills, obtained, toggle }: { skills: PlaySkill[]; obtained
         <span className="tabular-nums text-muted">{fmt(t.build.checklistCount, { n: done, total: keys.length })}</span>
       </div>
       <ul className="space-y-2.5">
-        {skills.map(({ gem, supports, source, weaponSet, level, note }) => {
+        {byType(skills).map(({ gem, supports, source, weaponSet, level, note }, i, list) => {
           const complete = [gem.name, ...supports.map((s) => supportKey(gem.name, s.name))].every((k) => obtained.has(k));
           return (
-            <li key={gem.name} className={`rounded-lg border bg-surface-2/40 p-2.5 ${complete ? "border-emerald-500/40" : "border-line"}`}>
+            <Fragment key={gem.name}>
+            {list[i - 1]?.gem.type !== gem.type && <TypeHeading type={gem.type} first={i === 0} />}
+            <li className={gemCard(gem.type, complete)}>
               <div className="flex items-start gap-2">
                 <span className="mt-2">
                   <Check on={obtained.has(gem.name)} label={fmt(t.build.checklistToggle, { gem: gem.name })} onClick={() => toggle(gem.name)} />
@@ -667,6 +697,7 @@ function FinalGems({ skills, obtained, toggle }: { skills: PlaySkill[]; obtained
                 </div>
               )}
             </li>
+            </Fragment>
           );
         })}
       </ul>

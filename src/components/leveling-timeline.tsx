@@ -10,7 +10,7 @@ import { RotationStrip, type RotationView } from "./rotation-strip";
 import { GemIcon } from "./ui";
 
 /** `tip` is the hover-card data (lib/tips.ts), shown by the enclosing TipScope. */
-export type TimelineGem = Pick<Gem, "id" | "name" | "icon" | "color"> & { tip: string; isNew: boolean };
+export type TimelineGem = Pick<Gem, "id" | "name" | "icon" | "color" | "type"> & { tip: string; isNew: boolean };
 export interface TimelinePath {
   name?: string;
   steps: { name: string; skills: { gem: TimelineGem; supports: TimelineGem[] }[]; rotations: RotationView[] }[];
