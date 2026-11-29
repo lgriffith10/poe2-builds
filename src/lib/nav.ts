@@ -29,6 +29,7 @@ export const NAV_GROUPS: NavGroup[] = [
     key: "guides",
     items: [
       { href: "/guides", key: "guides", menuLabel: "allGuides" },
+      { href: "/season", key: "season" },
       { href: "/release", key: "release" },
       { href: "/league-start", key: "leagueStart" },
       { href: "/farming", key: "farming" },
