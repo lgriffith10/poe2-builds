@@ -35,7 +35,7 @@ skills:
     supports: []
     note: Holds Comet
   - gem: Sigil of Power
-    supports: [Prolonged Duration II, Magnified Area II, Cooldown Recovery II, Efficiency II, Profanity II]
+    supports: [Prolonged Duration II, Magnified Area II, Cooldown Recovery II, Efficiency II, Pervasive Profanity]
   - gem: Mana Tempest
     supports: [Lightning Mastery, Morgana's Tempest, Lifetap, Efficiency II, Dialla's Desire]
   - gem: Powered by Verisium

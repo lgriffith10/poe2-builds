@@ -36,7 +36,7 @@ skills:
   - gem: "Skeletal Cleric"
     supports: [Rapid Casting II, Meat Shield II, Last Gasp, Minion Mastery, Prolonged Duration II]
   - gem: "Skeletal Storm Mage"
-    supports: [Muster, Feeding Frenzy II, Shock, Overcharge, Esh's Radiance]
+    supports: [Muster, Feeding Frenzy II, Shock, Overamplification, Esh's Radiance]
   - gem: "Despair"
     supports: [Heightened Curse, Cursed Ground, Efficiency II, Prolonged Duration II, Ritualistic Curse]
   - gem: "Skeletal Brute"
@@ -300,7 +300,7 @@ leveling:
       - name: "Act 4 & New Supports"
         skills:
           - gem: "Unearth"
-            supports: [Feeding Frenzy II, Brutality III]
+            supports: [Feeding Frenzy II, Pure Brutality]
           - gem: "Skeletal Warrior"
             supports: [Sacrificial Lamb I, Last Gasp, Meat Shield II]
           - gem: "Volcano"
@@ -328,7 +328,7 @@ leveling:
           - gem: "Skeletal Cleric"
             supports: [Last Gasp, Rapid Casting II, Meat Shield II, Minion Mastery]
           - gem: "Skeletal Storm Mage"
-            supports: [Shock, Muster, Feeding Frenzy II, Overcharge]
+            supports: [Shock, Muster, Feeding Frenzy II, Overamplification]
           - gem: "Freezing Mark"
             supports: [Mark for Death II, Armour Demolisher II, Prolonged Duration II]
           - gem: "Unearth"

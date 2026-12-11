@@ -40,7 +40,7 @@ skills:
   - gem: "Skeletal Cleric"
     supports: [Rapid Casting II, Last Gasp, Meat Shield II, Essence Harvest, Deathmarch]
   - gem: "Skeletal Storm Mage"
-    supports: [Shock, Muster, Overcharge, Feeding Frenzy II, Esh's Radiance]
+    supports: [Shock, Muster, Overamplification, Feeding Frenzy II, Esh's Radiance]
   - gem: "Skeletal Brute"
     supports: [Bidding III, Prolonged Duration II, Last Gasp, Efficiency II, Magnified Area II]
   - gem: "Despair"
@@ -80,7 +80,7 @@ gemPriority:
     - label: "Act 4"
       gems: [Danse Macabre, Muster, Feeding Frenzy II, Fire Exposure, Heightened Curse, Rapid Attacks II, Rapid Casting II, Meat Shield II]
     - label: "Interludes"
-      gems: [Minion Splash II, Rage III, Brutality III]
+      gems: [Minion Splash II, Rage III, Pure Brutality]
 leveling:
   - name: "Campaign"
     steps:
@@ -158,7 +158,7 @@ leveling:
       - name: "Act 4 & Vaal Guard"
         skills:
           - gem: "Unearth"
-            supports: [Muster, Feeding Frenzy II, Brutality III]
+            supports: [Muster, Feeding Frenzy II, Pure Brutality]
           - gem: "Volcano"
             supports: [Arcane Surge, Rapid Casting I]
           - gem: "Skeletal Warrior"
@@ -298,7 +298,7 @@ leveling:
       - name: "Act 4 & Interludes"
         skills:
           - gem: "Unearth"
-            supports: [Muster, Feeding Frenzy II, Brutality III]
+            supports: [Muster, Feeding Frenzy II, Pure Brutality]
           - gem: "Skeletal Sniper"
             supports: [Multishot II, Last Gasp, Feeding Frenzy II, Muster]
           - gem: "Volcano"
@@ -328,15 +328,15 @@ leveling:
           - gem: "Pain Offering"
             supports: [Danse Macabre, Meat Shield II, Efficiency II, Elemental Army]
           - gem: "Skeletal Reaver"
-            supports: [Last Gasp, Muster, Feeding Frenzy II, Brutality III, Minion Splash II]
+            supports: [Last Gasp, Muster, Feeding Frenzy II, Pure Brutality, Minion Splash II]
           - gem: "Skeletal Cleric"
             supports: [Rapid Casting II, Last Gasp, Meat Shield II, Essence Harvest]
           - gem: "Skeletal Storm Mage"
-            supports: [Shock, Muster, Feeding Frenzy II, Overcharge]
+            supports: [Shock, Muster, Feeding Frenzy II, Overamplification]
           - gem: "Skeletal Sniper"
             supports: [Last Gasp, Muster, Feeding Frenzy II, Rapid Attacks II]
           - gem: "Unearth"
-            supports: [Muster, Feeding Frenzy II, Brutality III, Minion Splash II]
+            supports: [Muster, Feeding Frenzy II, Pure Brutality, Minion Splash II]
           - gem: "Refutation"
             supports: [Cooldown Recovery II, Prolonged Duration II, Rapid Casting II, Mobility]
     rotations:

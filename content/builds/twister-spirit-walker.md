@@ -30,7 +30,7 @@ skills:
     supports: [Elemental Armament II, Retreat III, Frost Nexus, Projectile Acceleration III, Deliberation]
     note: Main skill
   - gem: Whirling Slash
-    supports: [Rage III, Rapid Attacks III, Knockback, Magnified Area II]
+    supports: [Rage III, Frantic Rapid Attacks, Knockback, Magnified Area II]
     note: Builds the whirlwind stages that empower Twister; use on tanky rares
     weaponSet: 1
   - gem: Ice-Tipped Arrows
@@ -43,7 +43,7 @@ skills:
     supports: [Charged Mark, Mark of Siphoning II, Prolonged Duration II, Eternal Mark]
     note: Freeze buildup and charge generation
   - gem: Vivid Stampede
-    supports: [Magnified Area II, Commiserate, Overcharge, Shock]
+    supports: [Magnified Area II, Commiserate, Overamplification, Shock]
     note: Spirit Walker skill
   - gem: Wild Protector
     supports: [Elemental Army, Meat Shield II, Loyalty, Exposing Cry]
@@ -85,7 +85,7 @@ gemPriority:
     - label: "Act Ii"
       gems: [Frost Nexus, Elemental Armament II, Prolonged Duration I, Magnified Area I, Overreach]
     - label: "Act Iii"
-      gems: [Retreat III, Projectile Acceleration III, Elemental Focus, Charged Mark, Cooldown Recovery II, Cold Attunement, Rage III, Rapid Attacks III, Frozen Spite, Life Leech III, Mark of Siphoning II, Eternal Mark, Charge Profusion I]
+      gems: [Retreat III, Projectile Acceleration III, Elemental Focus, Charged Mark, Cooldown Recovery II, Cold Attunement, Rage III, Frantic Rapid Attacks, Frozen Spite, Life Leech III, Mark of Siphoning II, Eternal Mark, Charge Profusion I]
 leveling:
   - name: "Campaign"
     steps:
@@ -120,7 +120,7 @@ leveling:
       - name: "Act 3 to Maps"
         skills:
           - gem: "Whirling Slash"
-            supports: [Rage III, Rapid Attacks III, Knockback]
+            supports: [Rage III, Frantic Rapid Attacks, Knockback]
           - gem: "Twister"
             supports: [Retreat III, Frost Nexus, Elemental Armament II, Projectile Acceleration III]
           - gem: "Ice-Tipped Arrows"
@@ -149,7 +149,7 @@ leveling:
           - gem: "Twister"
             supports: [Elemental Armament II, Retreat III, Frost Nexus, Projectile Acceleration III, Deliberation]
           - gem: "Whirling Slash"
-            supports: [Rage III, Rapid Attacks III, Knockback, Magnified Area II]
+            supports: [Rage III, Frantic Rapid Attacks, Knockback, Magnified Area II]
           - gem: "Ice-Tipped Arrows"
             supports: [Magnified Area II, Elemental Focus, Cooldown Recovery II, Elemental Armament II]
           - gem: "Barrage"
@@ -165,7 +165,7 @@ leveling:
           - gem: "Wind Dancer"
             supports: [Knockback, Life Leech III]
           - gem: "Vivid Stampede"
-            supports: [Magnified Area II, Commiserate, Overcharge, Shock]
+            supports: [Magnified Area II, Commiserate, Overamplification, Shock]
           - gem: "Wild Protector"
             supports: [Elemental Army, Meat Shield II, Loyalty, Exposing Cry]
           - gem: "Malice"

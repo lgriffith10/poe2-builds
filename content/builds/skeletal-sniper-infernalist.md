@@ -39,7 +39,7 @@ skills:
   - gem: "Skeletal Cleric"
     supports: [Rapid Casting II, Meat Shield II, Last Gasp, Prolonged Duration II]
   - gem: "Skeletal Storm Mage"
-    supports: [Shock, Muster, Overcharge, Feeding Frenzy II, Esh's Radiance]
+    supports: [Shock, Muster, Overamplification, Feeding Frenzy II, Esh's Radiance]
   - gem: "Skeletal Brute"
     supports: [Bidding III, Prolonged Duration II, Magnified Area II, Last Gasp, Physical Mastery]
   - gem: "Skeletal Sniper"
@@ -196,15 +196,15 @@ leveling:
           - gem: "Skeletal Cleric"
             supports: [Rapid Casting II, Meat Shield II, Last Gasp, Elemental Army]
           - gem: "Skeletal Storm Mage"
-            supports: [Shock, Muster, Feeding Frenzy II, Overcharge]
+            supports: [Shock, Muster, Feeding Frenzy II, Overamplification]
           - gem: "Skeletal Brute"
             supports: [Bidding III, Prolonged Duration II, Last Gasp, Magnified Area II]
           - gem: "Skeletal Sniper"
-            supports: [Muster, Feeding Frenzy II, Gambleshot, Brutality III, Rapid Attacks II]
+            supports: [Muster, Feeding Frenzy II, Gambleshot, Pure Brutality, Rapid Attacks II]
           - gem: "Vulnerability"
             supports: [Heightened Curse, Cursed Ground, Efficiency II, Focused Curse]
           - gem: "Unearth"
-            supports: [Muster, Feeding Frenzy II, Brutality III, Pin II]
+            supports: [Muster, Feeding Frenzy II, Pure Brutality, Pin II]
     rotations:
       - name: "Act 1 Step 1 & 2"
         steps:

@@ -28,7 +28,7 @@ cons:
   - Lots of minions on screen hurt visual clarity
 skills:
   - gem: Kelari, the Tainted Sands
-    supports: [Muster, Bidding II, Brutality III, Heft, Minion Mastery]
+    supports: [Muster, Bidding II, Pure Brutality, Heft, Minion Mastery]
     note: Djinn whose commands deal high physical area damage
   - gem: Ruzhan, the Blazing Sword
     supports: [Muster, Long Fuse II, Bidding II, Magnified Area II, Fire Attunement]
@@ -51,7 +51,7 @@ skills:
   - gem: Skeletal Reaver
     supports: [Last Gasp, Muster, Rage III, Feeding Frenzy II]
   - gem: Skeletal Storm Mage
-    supports: [Muster, Shock, Overcharge, Feeding Frenzy II]
+    supports: [Muster, Shock, Overamplification, Feeding Frenzy II]
   - gem: Skeletal Sniper
     supports: [Last Gasp, Maim, Chain III]
   - gem: Wolf Pack
@@ -87,7 +87,7 @@ gemPriority:
     - label: "Act 4"
       gems: [Bidding II, Long Fuse I, Feeding Frenzy II, Danse Macabre, Meat Shield II, Elemental Army, Muster]
     - label: "Interludes"
-      gems: [Pierce III, Wildshards II, Brutality III, Maim, Cursed Ground, Heightened Curse, Efficiency II, Chain III, Mobility, Heft]
+      gems: [Pierce III, Wildshards II, Pure Brutality, Maim, Cursed Ground, Heightened Curse, Efficiency II, Chain III, Mobility, Heft]
 leveling:
   - name: "Campaign"
     steps:
@@ -208,7 +208,7 @@ leveling:
           - gem: "Ruzhan, the Blazing Sword"
             supports: [Muster, Long Fuse II, Bidding II, Fire Attunement]
           - gem: "Kelari, the Tainted Sands"
-            supports: [Muster, Bidding II, Brutality III, Heft]
+            supports: [Muster, Bidding II, Pure Brutality, Heft]
           - gem: "Wolf Pack"
             supports: [Muster, Loyalty, Last Gasp, Feeding Frenzy II]
           - gem: "Skeletal Sniper"
@@ -238,7 +238,7 @@ leveling:
           - gem: "Ruzhan, the Blazing Sword"
             supports: [Muster, Long Fuse II, Bidding II, Magnified Area II, Fire Attunement]
           - gem: "Kelari, the Tainted Sands"
-            supports: [Muster, Bidding II, Brutality III, Heft, Minion Mastery]
+            supports: [Muster, Bidding II, Pure Brutality, Heft, Minion Mastery]
           - gem: "Wolf Pack"
             supports: [Muster, Last Gasp, Loyalty, Rage III, Feeding Frenzy II]
           - gem: "Skeletal Sniper"
@@ -246,7 +246,7 @@ leveling:
           - gem: "Skeletal Reaver"
             supports: [Last Gasp, Muster, Rage III, Feeding Frenzy II]
           - gem: "Skeletal Storm Mage"
-            supports: [Muster, Shock, Overcharge, Feeding Frenzy II]
+            supports: [Muster, Shock, Overamplification, Feeding Frenzy II]
     rotations:
       - name: "Act1 Step 1 & 2"
         steps:
@@ -600,7 +600,7 @@ Defensively, the build is built on energy shield: The Fourth Teaching improves e
 
 **Why do I get one-shot with Chaos Inoculation and high energy shield?** Under Chaos Inoculation you cannot have any modifier saying damage taken bypasses energy shield, such as the Heavy Buffer notable. The Mind Over Matter keystone is one way around it: damage is taken from mana before life, at the cost of 50% less mana recovery. Never use a mana flask that removes mana recovered from life when used, like a Caustic Ultimate Mana Flask with that modifier. Before CI, cap elemental resistances at 75% and aim for around 60% chaos resistance; ignore chaos resistance once you have CI.
 
-**Can I replace the Powered Zealots with another spectre?** Yes: they are mainly there for bosses, so another boss-killing spectre works. In Act 1, look for Death Knights in the Cemetery of the Eternals and bind a rare one, since normal and magic ones lack the special skill that greatly boosts single target damage. Support it with [[Muster]], [[Feeding Frenzy II]], [[Rage III]], [[Rapid Attacks II]], and [[Heft]] or [[Brutality III]] (if you have no extra chaos damage) or [[Dialla's Desire]].
+**Can I replace the Powered Zealots with another spectre?** Yes: they are mainly there for bosses, so another boss-killing spectre works. In Act 1, look for Death Knights in the Cemetery of the Eternals and bind a rare one, since normal and magic ones lack the special skill that greatly boosts single target damage. Support it with [[Muster]], [[Feeding Frenzy II]], [[Rage III]], [[Rapid Attacks II]], and [[Heft]] or [[Pure Brutality]] (if you have no extra chaos damage) or [[Dialla's Desire]].
 
 **How many of each minion should I use?** It depends on your Spirit. As a guide: one to three [[Skeletal Cleric]]s, up to one [[Skeletal Sniper]] and one [[Skeletal Reaver]], the two [[Skeletal Warrior]]s that come free with your Rattling Sceptre (do not spend Spirit on more), [[Wolf Pack]], and the rest on Powered Zealot spectres.
 

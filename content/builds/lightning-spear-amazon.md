@@ -39,12 +39,12 @@ skills:
   - gem: "Ghost Dance"
     supports: [Cooldown Recovery II, Clarity I]
   - gem: "Wind Dancer"
-    supports: [Magnified Area I, Maim, Blind II]
+    supports: [Magnified Area I, Maim, Blinding Potency]
   - gem: "Elemental Conflux"
     supports: [Prolonged Duration II, Fire Mastery]
   - gem: "Herald of Thunder"
     supports: [Eonyr's Thunder, Lightning Attunement, Elemental Focus, Elemental Armament II, Oisín's Oath]
-  - gem: "Mirage Archer"
+  - gem: "Projected Mirage"
     supports: [Lightning Spear, Deliberation, Cooldown Recovery II, Elemental Armament II, Lightning Penetration]
 gemPriority:
   skills:
@@ -114,7 +114,7 @@ leveling:
           - gem: "Sniper's Mark"
             supports: [Mark of Siphoning, Charge Profusion I]
           - gem: "Wind Dancer"
-            supports: [Magnified Area I, Blind I]
+            supports: [Magnified Area I, Surprise Attack]
       - name: "Act 4"
         skills:
           - gem: "Lightning Spear"
@@ -126,10 +126,10 @@ leveling:
           - gem: "Sniper's Mark"
             supports: [Mark of Siphoning, Charge Profusion I]
           - gem: "Wind Dancer"
-            supports: [Magnified Area I, Blind I]
+            supports: [Magnified Area I, Surprise Attack]
           - gem: "Herald of Thunder"
             supports: [Elemental Armament II, Elemental Focus]
-          - gem: "Mirage Archer"
+          - gem: "Projected Mirage"
             supports: [Lightning Spear, Deliberation, Cooldown Recovery II]
           - gem: "Refutation"
             supports: [Rapid Casting II, Prolonged Duration II, Cooldown Recovery II]
@@ -144,10 +144,10 @@ leveling:
           - gem: "Sniper's Mark"
             supports: [Mark of Siphoning, Charge Profusion I]
           - gem: "Wind Dancer"
-            supports: [Magnified Area I, Blind I]
+            supports: [Magnified Area I, Surprise Attack]
           - gem: "Herald of Thunder"
             supports: [Elemental Armament II, Elemental Focus]
-          - gem: "Mirage Archer"
+          - gem: "Projected Mirage"
             supports: [Lightning Spear, Deliberation, Cooldown Recovery II]
           - gem: "Refutation"
             supports: [Rapid Casting II, Prolonged Duration II, Cooldown Recovery II]
@@ -167,7 +167,7 @@ leveling:
             supports: [Magnified Area I, Maim]
           - gem: "Herald of Thunder"
             supports: [Elemental Armament II, Elemental Focus, Eonyr's Thunder, "Oisín's Oath"]
-          - gem: "Mirage Archer"
+          - gem: "Projected Mirage"
             supports: [Lightning Spear, Deliberation, Cooldown Recovery II, Elemental Armament II]
           - gem: "Eternal Rage"
           - gem: "Refutation"
@@ -430,7 +430,7 @@ The Amazon's Critical Strike and Penetrate scale critical hits and add accuracy-
 
 ## Leveling
 
-Throw Explosive Spear at tough enemies and use Contagion and Frost Bomb for clear until level 5, when Lightning Spear takes over. Parry then Disengage generates Frenzy Charges for Explosive Spear. At level 15, add Sniper's Mark (with Mark of Siphoning for mana) and Storm Lance. In the Interludes, +20 Spirit from gear (120 total) runs [[Mirage Archer]] on Lightning Spear: dodge roll to create it. The ascendancy order is Predatory Instinct and In for the Kill first, then In for the Kill is swapped for Critical Strike and Penetrate.
+Throw Explosive Spear at tough enemies and use Contagion and Frost Bomb for clear until level 5, when Lightning Spear takes over. Parry then Disengage generates Frenzy Charges for Explosive Spear. At level 15, add Sniper's Mark (with Mark of Siphoning for mana) and Storm Lance. In the Interludes, +20 Spirit from gear (120 total) runs [[Projected Mirage]] on Lightning Spear: dodge roll to create it. The ascendancy order is Predatory Instinct and In for the Kill first, then In for the Kill is swapped for Critical Strike and Penetrate.
 
 Upgrade the spear often: higher bases have more base damage. Socket elemental runes, and save Lesser Iron Runes for high physical damage spears. A Seaglass Spear at level 51 is your best until the Akoyan Spear. Iron Rings help in Act 1, and gloves with added attack damage. Use your Verisium on the gloves at the Runeforging station to unlock Refutation.
 

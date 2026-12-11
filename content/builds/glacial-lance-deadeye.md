@@ -28,7 +28,7 @@ cons:
 skills:
   - gem: "Glacial Lance"
     supports: [Elemental Armament II, Ice Bite II, Ricochet II, Deliberation, Rapid Attacks II]
-  - gem: "Mirage Archer"
+  - gem: "Projected Mirage"
     supports: [Glacial Lance, Elemental Armament II, Deliberation, Cooldown Recovery II, Ricochet II]
   - gem: "Mirage Deadeye"
     supports: [Glacial Lance, Elemental Armament II, Cooldown Recovery II, Deliberation, Ricochet II]
@@ -109,7 +109,7 @@ leveling:
         skills:
           - gem: "Glacial Lance"
             supports: [Cold Attunement, Elemental Armament II, Rapid Attacks I]
-          - gem: "Mirage Archer"
+          - gem: "Projected Mirage"
             supports: [Glacial Lance, Elemental Armament II, Rapid Attacks I]
           - gem: "Mirage Deadeye"
             supports: [Glacial Lance, Elemental Armament II, Rapid Attacks I]
@@ -130,7 +130,7 @@ leveling:
         skills:
           - gem: "Glacial Lance"
             supports: [Cold Attunement, Elemental Armament II, Rapid Attacks II]
-          - gem: "Mirage Archer"
+          - gem: "Projected Mirage"
             supports: [Glacial Lance, Elemental Armament II, Rapid Attacks I]
           - gem: "Mirage Deadeye"
             supports: [Glacial Lance, Elemental Armament II, Rapid Attacks II]
@@ -151,7 +151,7 @@ leveling:
         skills:
           - gem: "Glacial Lance"
             supports: [Elemental Armament II, Ice Bite II, Ricochet II, Deliberation, Rapid Attacks II]
-          - gem: "Mirage Archer"
+          - gem: "Projected Mirage"
             supports: [Glacial Lance, Elemental Armament II, Deliberation, Cooldown Recovery II, Ricochet II]
           - gem: "Mirage Deadeye"
             supports: [Glacial Lance, Elemental Armament II, Cooldown Recovery II, Deliberation, Ricochet II]
@@ -268,7 +268,7 @@ farming:
 ---
 ## How It Works
 
-[[Glacial Lance]] throws an icy spear that freezes and shatters enemies across the screen. [[Mirage Archer]] and the Deadeye's [[Mirage Deadeye]] add copies that attack alongside you, [[Barrage]] multiplies your projectiles, and [[Herald of Ice]] turns every shatter into an explosion. [[Called Shots]] and [[Combat Frenzy]] keep marks and frenzy charges flowing.
+[[Glacial Lance]] throws an icy spear that freezes and shatters enemies across the screen. [[Projected Mirage]] and the Deadeye's [[Mirage Deadeye]] add copies that attack alongside you, [[Barrage]] multiplies your projectiles, and [[Herald of Ice]] turns every shatter into an explosion. [[Called Shots]] and [[Combat Frenzy]] keep marks and frenzy charges flowing.
 
 ## Leveling
 

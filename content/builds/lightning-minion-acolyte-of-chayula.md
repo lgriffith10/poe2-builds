@@ -36,11 +36,11 @@ skills:
   - gem: "Wolf Pack"
     supports: [Tecrod's Revenge, Muster, Romira's Requital, Feeding Frenzy II, Rage III]
   - gem: "Skeletal Storm Mage"
-    supports: [Muster, Shock, Feeding Frenzy II, Overcharge, Lightning Attunement]
+    supports: [Muster, Shock, Feeding Frenzy II, Overamplification, Lightning Attunement]
   - gem: "Skeletal Cleric"
     supports: [Last Gasp, Meat Shield II, Rapid Casting II, Essence Harvest, Prolonged Duration II]
   - gem: "Skeletal Warrior"
-    supports: [Last Gasp, Sacrificial Lamb I, Blind II, Essence Harvest, Deathmarch]
+    supports: [Last Gasp, Sacrificial Lamb I, Blinding Potency, Essence Harvest, Deathmarch]
   - gem: "Into the Breach"
     supports: [Harmonic Remnants II, Remnant Potency III, Selfless Remnants, Khatal's Rejuvenation]
   - gem: "Refutation"
@@ -48,7 +48,7 @@ skills:
   - gem: "Convalescence"
     supports: [Prolonged Duration II, Cooldown Recovery II, Uhtred's Constellation, Rapid Casting II, Efficiency II]
   - gem: "Wardbound Minions"
-    supports: [Efficiency II, Rapid Casting II, Mobility, Blind II]
+    supports: [Efficiency II, Rapid Casting II, Mobility, Blinding Potency]
 gemPriority:
   skills:
     - label: "First"
@@ -78,7 +78,7 @@ gemPriority:
     - label: "ACT 1 & 2 Minion gems"
       gems: [Last Gasp, Loyalty, Selfless Remnants, Minion Splash I, Arcane Surge]
     - label: "Act 3"
-      gems: [Cooldown Recovery I, Remnant Potency II, Harmonic Remnants II, Cursed Ground, Feeding Frenzy I, Muster]
+      gems: [Cooldown Recovery I, Remnant Resonance, Harmonic Remnants II, Cursed Ground, Feeding Frenzy I, Muster]
     - label: "ACT 3 Minion gems"
       gems: [Last Gasp, Danse Macabre, Meat Shield II]
 leveling:
@@ -191,7 +191,7 @@ leveling:
           - gem: "Skeletal Storm Mage"
             supports: [Lightning Attunement]
           - gem: "Into the Breach"
-            supports: [Harmonic Remnants II, Remnant Potency II, Selfless Remnants]
+            supports: [Harmonic Remnants II, Remnant Resonance, Selfless Remnants]
           - gem: "Skeletal Warrior"
             supports: [Last Gasp, Sacrificial Lamb I]
       - name: "Act 4 New Supports"
@@ -259,7 +259,7 @@ leveling:
           - gem: "Refutation"
             supports: [Cooldown Recovery II, Prolonged Duration II, Rapid Casting II, Mobility]
           - gem: "Wardbound Minions"
-            supports: [Efficiency II, Rapid Casting II, Mobility, Blind II]
+            supports: [Efficiency II, Rapid Casting II, Mobility, Blinding Potency]
     rotations:
       - name: "Minion setup"
         steps:

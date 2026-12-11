@@ -20,8 +20,14 @@ const gems = JSON.parse(fs.readFileSync(P + "src/data/generated/gems.json"));
 const gemsRaw = JSON.parse(fs.readFileSync(P + ".cache/raw/skill_gems.json"));
 const gemByName = new Map(gems.map((g) => [g.name, g]));
 
+// Path of Building's gem list is up to date on patch day (new skills, renamed gems); RePoE comes after.
+const { parseLuaTable } = require("./lua-table.mjs");
+const pobGemsFile = path.resolve(__dirname, "..", ".cache/raw/pob-gems.lua");
+const pobGems = fs.existsSync(pobGemsFile) ? parseLuaTable(fs.readFileSync(pobGemsFile, "utf8")) : {};
 const gemName = (id) => {
-  for (const k of [id, id.replace("/Gems/", "/Gem/"), id.replace("/Gem/", "/Gems/")]) {
+  const keys = [id, id.replace("/Gems/", "/Gem/"), id.replace("/Gem/", "/Gems/")];
+  for (const k of keys) if (pobGems[k]?.name) return pobGems[k].name;
+  for (const k of keys) {
     const n = gemsRaw[k]?.base_item?.display_name;
     if (n) return n;
   }

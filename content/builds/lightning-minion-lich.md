@@ -39,7 +39,7 @@ skills:
     supports: [Rapid Casting II, Deathmarch, Meat Shield II, Last Gasp, Minion Mastery]
     note: "Heals and revives the army"
   - gem: "Skeletal Storm Mage"
-    supports: [Muster, Feeding Frenzy II, Shock, Overcharge, Esh's Radiance]
+    supports: [Muster, Feeding Frenzy II, Shock, Overamplification, Esh's Radiance]
     note: "Lightning minions that add damage and shock"
   - gem: "Elemental Weakness"
     supports: [Cursed Ground, Heightened Curse, Prolonged Duration II, Efficiency II, Magnified Area II]

@@ -27,7 +27,7 @@ cons:
   - "Channelling delay until you have enough skill speed"
 skills:
   - gem: "Rend"
-    supports: [Heightened Charges, Prolonged Duration II, Rage III, Perpetual Charge, Rapid Attacks III]
+    supports: [Heightened Charges, Prolonged Duration II, Rage III, Perpetual Charge, Frantic Rapid Attacks]
   - gem: "Hollow Focus"
     supports: [Cooldown Recovery II, Living Lightning II, Culmination II, Ailith's Chimes, Charge Profusion II]
   - gem: "Oil Barrage"
@@ -37,13 +37,13 @@ skills:
   - gem: "Tempest Bell"
     supports: [Ancestral Call II, Overabundance II, Delayed Gratification, Magnified Area II]
   - gem: "Whirling Assault"
-    supports: [Practiced Combo, Rage III, Rapid Attacks III, Magnified Area II]
+    supports: [Practiced Combo, Rage III, Frantic Rapid Attacks, Magnified Area II]
   - gem: "Hand of Chayula"
     supports: [Freezing Mark, Elemental Weakness, Mark of Siphoning II, Charged Mark, Mark for Death II]
   - gem: "Refutation"
     supports: [Cooldown Recovery II, Efficiency II, Prolonged Duration II, Mobility, Rapid Casting II]
   - gem: "Wind Dancer"
-    supports: [Magnified Area II, Stun III, Enduring Impact II, Rage III, Blind II]
+    supports: [Magnified Area II, Relentless Stun, Enduring Impact II, Rage III, Blinding Potency]
   - gem: "Ghost Dance"
     supports: [Cooldown Recovery II, Clarity I]
   - gem: "Charge Regulation"
@@ -194,13 +194,13 @@ leveling:
           - gem: "Tempest Bell"
             supports: [Ancestral Call II, Magnified Area II, Delayed Gratification]
           - gem: "Whirling Assault"
-            supports: [Practiced Combo, Rage III, Rapid Attacks III]
+            supports: [Practiced Combo, Rage III, Frantic Rapid Attacks]
           - gem: "Hand of Chayula"
             supports: [Freezing Mark, Elemental Weakness, Mark of Siphoning II]
           - gem: "Refutation"
             supports: [Cooldown Recovery II, Mobility, Efficiency II]
           - gem: "Wind Dancer"
-            supports: [Magnified Area II, Stun III, Enduring Impact II]
+            supports: [Magnified Area II, Relentless Stun, Enduring Impact II]
           - gem: "Ghost Dance"
             supports: [Cooldown Recovery II, Clarity I]
           - gem: "Charge Regulation"

@@ -30,7 +30,7 @@ skills:
     supports: [Rapid Attacks II, Ahn's Citadel, Kaom's Madness, Heft, Rageforged II]
     note: Creates fissures that every other skill detonates
   - gem: Fortifying Cry
-    supports: [Raging Cry, Heavy Swing, Brutality III, Atalui's Bloodletting, Heft]
+    supports: [Raging Cry, Heavy Swing, Pure Brutality, Atalui's Bloodletting, Heft]
     note: Guard, damage and fissure detonation
   - gem: Infernal Cry
     supports: [Raging Cry, Tireless, Echoing Cry, Magnified Area II]
@@ -39,7 +39,7 @@ skills:
     supports: [Rapid Attacks III, Rigwald's Ferocity, Rage III, Prolonged Duration II]
     note: Use after armour is broken
   - gem: Leap Slam
-    supports: [Holy Descent, Rage III, Rapid Attacks III, Magnified Area II]
+    supports: [Holy Descent, Rage III, Frantic Rapid Attacks, Magnified Area II]
     note: Movement that also detonates fissures
   - gem: Shield Charge
     supports: [Rapid Attacks III, Rage III, Magnified Area I, Close Combat II]
@@ -130,13 +130,13 @@ leveling:
           - gem: "Shield Wall"
             supports: [Rapid Attacks II, Ahn's Citadel, Kaom's Madness, Heft, Rageforged II]
           - gem: "Fortifying Cry"
-            supports: [Raging Cry, Heavy Swing, Brutality III, Atalui's Bloodletting, Heft]
+            supports: [Raging Cry, Heavy Swing, Pure Brutality, Atalui's Bloodletting, Heft]
           - gem: "Infernal Cry"
             supports: [Raging Cry, Tireless, Echoing Cry, Magnified Area II]
           - gem: "Sunder"
             supports: [Rapid Attacks III, Rigwald's Ferocity, Rage III, Prolonged Duration II]
           - gem: "Leap Slam"
-            supports: [Holy Descent, Rage III, Rapid Attacks III, Magnified Area II]
+            supports: [Holy Descent, Rage III, Frantic Rapid Attacks, Magnified Area II]
           - gem: "Shield Charge"
             supports: [Rapid Attacks III, Rage III, Magnified Area I, Close Combat II]
           - gem: "War Banner"

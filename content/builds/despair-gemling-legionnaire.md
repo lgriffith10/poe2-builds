@@ -47,7 +47,7 @@ skills:
   - gem: Sniper's Mark
     supports: [Charge Profusion I, Charged Mark, Second Wind I, Mobility]
   - gem: Bloodhound's Mark
-    supports: [Slow Potency, Overabundance II, Pin I, Brutality I, Mark for Death]
+    supports: [Slow Potency, Overabundance II, Pin, Brutality I, Mark for Death]
   - gem: Detonate Dead
     supports: [Corrosion, Armour Demolisher I, Searing Flame II, Brutality I]
     note: Explodes corpses for extra area damage

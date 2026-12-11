@@ -36,6 +36,8 @@ const UNIQUE_FILES = [
 const RAW_FILES = {
   // PoB ships tree.lua for every version (tree.json stopped at 0.5); parsed by lua-table.mjs.
   "tree.lua": `${POB}TreeData/${TREE_VERSION}/tree.lua`,
+  // Gems added by a patch RePoE has not caught up with yet (see addPobGems).
+  "pob-gems.lua": `${POB}Data/Gems.lua`,
   "skill_gems.json": `${REPOE}skill_gems.min.json`,
   "skills.json": `${REPOE}skills.min.json`,
   "base_items.json": `${REPOE}base_items.min.json`,
@@ -283,6 +285,37 @@ function buildGems(skillGems) {
     });
   }
   return gems.sort((a, b) => a.name.localeCompare(b.name));
+}
+
+/**
+ * Gems Path of Building knows and RePoE does not yet (a new patch: the 1.0 classes' skills, renamed gems).
+ * Same shape as buildGems, without icon, support text or recommended supports, which only RePoE has.
+ */
+function addPobGems(gems, pobGems) {
+  const known = new Set(gems.map((g) => g.name));
+  const added = [];
+  for (const g of Object.values(pobGems)) {
+    const name = g.name;
+    if (!name || known.has(name) || name.startsWith("[") || name.includes("{")) continue;
+    known.add(name);
+    const tags = Object.keys(g.tags ?? {});
+    const req = { str: g.reqStr ?? 0, dex: g.reqDex ?? 0, int: g.reqInt ?? 0 };
+    const attrs = Object.entries(req).filter(([, v]) => v > 0).map(([k]) => k);
+    added.push({
+      id: slugify(name),
+      name,
+      type: tags.includes("support") ? "support" : tags.includes("meta") ? "spirit" : "active",
+      color: attrs.length === 1 ? { str: "r", dex: "g", int: "b" }[attrs[0]] : "w",
+      tags: tags.filter((t) => !["grants_active_skill", "default", "repeatable"].includes(t)),
+      text: null,
+      tier: g.Tier ?? 0,
+      lineage: tags.includes("lineage"),
+      attr: req.str >= 50 ? "str" : req.dex >= 50 ? "dex" : req.int >= 50 ? "int" : "mixed",
+      icon: null,
+      recommended: [],
+    });
+  }
+  return { gems: [...gems, ...added].sort((a, b) => a.name.localeCompare(b.name)), added };
 }
 
 // ---------------------------------------------------------------------------
@@ -538,7 +571,9 @@ async function main() {
   }
   compactTree.icons = { url: "/data/tree-icons.webp", cols: icons.cols, cell: icons.cell };
   compactTree.art = await buildTreeArt(tree, readSheet, path.join(OUT_PUBLIC, "tree-art"));
-  const gems = buildGems(skillGems);
+  const pob = addPobGems(buildGems(skillGems), parseLuaTable(await fs.readFile(path.join(RAW, "pob-gems.lua"), "utf8")));
+  const gems = pob.gems;
+  if (pob.added.length) console.log(`gems: ${pob.added.length} added from Path of Building (not in RePoE yet)`);
   const bases = buildBases(baseItems);
   const uniques = await buildUniques(repoeUniques, bases);
   await mirrorIcons(gems, "gems", 64);

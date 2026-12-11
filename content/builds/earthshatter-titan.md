@@ -52,7 +52,7 @@ skills:
     supports: [Magnified Area II, Fire Mastery, Concentrated Area]
     note: Burning explosions for clear
   - gem: Combat Frenzy
-    supports: [Charge Profusion II, Empowered Sparks II]
+    supports: [Charge Profusion II, Polar Sparks]
   - gem: Berserk
     supports: []
   - gem: Raise Shield

@@ -39,7 +39,7 @@ skills:
   - gem: "Thunderstorm"
     supports: [Expand, Shock Conduction II, Prolonged Duration II, Potent Exposure]
   - gem: "Shockwave Totem"
-    supports: [Urgent Totems III, Overabundance II, Rapid Attacks III, Reinforced Totems II]
+    supports: [Urgent Totems III, Overabundance II, Frantic Rapid Attacks, Reinforced Totems II]
   - gem: "Herald of Ash"
     supports: [Magnified Area II, Fire Mastery]
   - gem: "Savage Fury"

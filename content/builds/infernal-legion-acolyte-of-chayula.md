@@ -40,7 +40,7 @@ skills:
   - gem: "Convalescence"
     supports: [Cooldown Recovery II, Second Wind III, Prolonged Duration II, Rapid Casting II]
   - gem: "Spearfield"
-    supports: [Bleed III, Rearm II, Magnified Area II, Rapid Attacks III]
+    supports: [Bleed III, Rearm II, Magnified Area II, Frantic Rapid Attacks]
   - gem: "Tame Beast"
     supports: [Infernal Legion II, Feeding Frenzy II, Scouring Flame, Magnified Area II, Hulking Minions]
     note: The tamed companion is your damage source; these supports go on it.

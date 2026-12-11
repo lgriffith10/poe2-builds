@@ -35,9 +35,9 @@ skills:
   - gem: "Ghost Dance"
     supports: [Cooldown Recovery II]
   - gem: "Spearfield"
-    supports: [Bleed III, Rearm II, Rapid Attacks III, Pinpoint Critical, Inexorable Critical II]
+    supports: [Bleed III, Rearm II, Frantic Rapid Attacks, Pinpoint Critical, Inexorable Critical II]
   - gem: "Sniper's Mark"
-    supports: [Charged Mark, Stormfire, Overcharge, Commiserate, Magnified Area II]
+    supports: [Charged Mark, Stormfire, Overamplification, Commiserate, Magnified Area II]
   - gem: "Skeletal Cleric"
     supports: [Minion Mastery, Rapid Casting II, Brutus' Brain]
   - gem: "Purity of Fire"
@@ -75,7 +75,7 @@ gemPriority:
     - label: "Act Iv"
       gems: [Rage II, Feeding Frenzy II, Opening Move]
     - label: "Interlude"
-      gems: [Infernal Legion II, Hulking Minions, Loyalty, Stormfire, Overcharge, Ritualistic Curse, Magnified Area II, Overabundance II, Spell Echo, Long Fuse II, Searing Flame II]
+      gems: [Infernal Legion II, Hulking Minions, Loyalty, Stormfire, Overamplification, Ritualistic Curse, Magnified Area II, Overabundance II, Spell Echo, Long Fuse II, Searing Flame II]
 leveling:
   - name: "Campaign"
     steps:
@@ -172,7 +172,7 @@ leveling:
           - gem: "Withering Presence"
             supports: [Chaos Mastery, Prolonged Duration II]
           - gem: "Spearfield"
-            supports: [Bleed III, Rearm II, Rapid Attacks III]
+            supports: [Bleed III, Rearm II, Frantic Rapid Attacks]
           - gem: "Purity of Fire"
             supports: [Upwelling II, Clarity II, Vitality II]
     rotations:

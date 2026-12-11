@@ -36,13 +36,13 @@ skills:
   - gem: "Skeletal Cleric"
     supports: [Rapid Casting II, Deathmarch, Meat Shield II, Last Gasp, Prolonged Duration II]
   - gem: "Skeletal Storm Mage"
-    supports: [Muster, Feeding Frenzy II, Shock, Overcharge, Esh's Radiance]
+    supports: [Muster, Feeding Frenzy II, Shock, Overamplification, Esh's Radiance]
   - gem: "Sigil of Power"
     supports: [Prolonged Duration II, Magnified Area II]
   - gem: "Skeletal Brute"
     supports: [Bidding III, Prolonged Duration II, Magnified Area II, Last Gasp, Efficiency II]
   - gem: "Skeletal Frost Mage"
-    supports: [Last Gasp, Bidding III, Magnified Area II, Prolonged Duration II, Efficiency II]
+    supports: [Last Gasp, Master's Will, Magnified Area II, Prolonged Duration II, Efficiency II]
   - gem: "Convalescence"
     supports: [Cooldown Recovery II, Prolonged Duration II, Upwelling I, Uhtred's Constellation, Rapid Casting II]
   - gem: "Wolf Pack"
@@ -205,13 +205,13 @@ leveling:
           - gem: "Skeletal Cleric"
             supports: [Last Gasp, Rapid Casting II, Meat Shield II, Elemental Army]
           - gem: "Skeletal Storm Mage"
-            supports: [Shock, Muster, Feeding Frenzy II, Overcharge]
+            supports: [Shock, Muster, Feeding Frenzy II, Overamplification]
           - gem: "Elemental Weakness"
             supports: [Cursed Ground, Heightened Curse, Efficiency II, Prolonged Duration II]
           - gem: "Frost Bomb"
             supports: [Overabundance II, Spell Echo, Potent Exposure, Prolonged Duration II]
           - gem: "Unearth"
-            supports: [Feeding Frenzy II, Muster, Brutality III, Pin II]
+            supports: [Feeding Frenzy II, Muster, Pure Brutality, Pin II]
           - gem: "Skeletal Brute"
             supports: [Bidding III, Last Gasp, Prolonged Duration II, Efficiency II]
           - gem: "Wolf Pack"

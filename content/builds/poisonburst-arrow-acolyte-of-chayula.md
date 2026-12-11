@@ -33,7 +33,7 @@ skills:
   - gem: "Poisonburst Arrow"
     supports: [Bleed III, Bursting Plague, Escalating Poison, Deadly Poison II, Fork]
   - gem: "Wind Dancer"
-    supports: [Rage II, Maim, Blind II, Life Leech III]
+    supports: [Rage II, Maim, Blinding Potency, Life Leech III]
   - gem: "Herald of Plague"
     supports: [Chaos Mastery]
   - gem: "Plague Bearer"
@@ -97,7 +97,7 @@ leveling:
           - gem: "Poisonburst Arrow"
             supports: [Bleed III, Bursting Plague, Escalating Poison, Deadly Poison II, Fork]
           - gem: "Wind Dancer"
-            supports: [Rage II, Maim, Blind II, Life Leech III]
+            supports: [Rage II, Maim, Blinding Potency, Life Leech III]
           - gem: "Herald of Plague"
             supports: [Chaos Mastery]
           - gem: "Plague Bearer"

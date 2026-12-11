@@ -40,7 +40,7 @@ skills:
   - gem: "Despair"
     supports: [Heightened Curse, Cursed Ground, Efficiency II, Prolonged Duration II, Ritualistic Curse]
   - gem: "Skeletal Storm Mage"
-    supports: [Shock, Overcharge, Muster, Feeding Frenzy II, Esh's Radiance]
+    supports: [Shock, Overamplification, Muster, Feeding Frenzy II, Esh's Radiance]
   - gem: "Convalescence"
     supports: [Cooldown Recovery II, Prolonged Duration II, Rapid Casting II, Uhtred's Constellation, Atziri's Communion]
   - gem: "Skeletal Sniper"
@@ -331,7 +331,7 @@ leveling:
           - gem: "Elemental Weakness"
             supports: [Efficiency II, Spell Cascade, Focused Curse, Arcane Surge]
           - gem: "Skeletal Storm Mage"
-            supports: [Shock, Muster, Feeding Frenzy II, Overcharge]
+            supports: [Shock, Muster, Feeding Frenzy II, Overamplification]
           - gem: "Unearth"
             supports: [Feeding Frenzy II, Muster, Rage III, Pin II]
           - gem: "Wolf Pack"

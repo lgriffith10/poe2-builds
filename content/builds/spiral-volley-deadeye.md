@@ -27,22 +27,22 @@ cons:
   - "Frenzy Charge generation needs a bow with physical damage"
 skills:
   - gem: "Spiral Volley"
-    supports: [Armour Break III, Enduring Impact II, Ambrosia, Ambush, Projectile Acceleration III]
+    supports: [Armour Break III, Enduring Impact II, Ambrosia, Find Weakness, Projectile Acceleration III]
   - gem: "Lightning Arrow"
     supports: [Rapid Attacks III, Chain II, Spectral Volley, Rigwald's Ferocity, Mobility]
     level: 1
   - gem: "Lightning Rod"
     supports: [Elemental Armament II, Execute II, Rakiata's Flow, Garukhan's Resolve, Projectile Acceleration III]
   - gem: "Herald of Thunder"
-    supports: [Elemental Armament II, Exploit Weakness, Elemental Focus, Ambush, Lightning Penetration]
+    supports: [Elemental Armament II, Exploit Weakness, Elemental Focus, Find Weakness, Lightning Penetration]
   - gem: "Barrage"
     supports: [Cooldown Recovery I, Heightened Charges, Perpetual Charge, Rapid Casting II]
   - gem: "Wind Dancer"
     supports: [Knockback, Cannibalism I, Punch Through]
   - gem: "Tornado Shot"
-    supports: [Prolonged Duration I, Efficiency II, Overabundance II, Rapid Attacks III]
+    supports: [Prolonged Duration I, Efficiency II, Overabundance II, Frantic Rapid Attacks]
   - gem: "Snipe"
-    supports: [Perfected Endurance, Hit and Run, Rapid Attacks III, Mana Leech]
+    supports: [Perfected Endurance, Hit and Run, Frantic Rapid Attacks, Mana Leech]
     level: 3
   - gem: "Charge Regulation"
     supports: [Precision I]
@@ -112,25 +112,25 @@ leveling:
           - gem: "Tornado Shot"
             supports: [Prolonged Duration I, Efficiency II, Overabundance II]
           - gem: "Snipe"
-            supports: [Perfected Endurance, Hit and Run, Rapid Attacks III]
+            supports: [Perfected Endurance, Hit and Run, Frantic Rapid Attacks]
       - name: "Endgame"
         skills:
           - gem: "Spiral Volley"
-            supports: [Armour Break III, Enduring Impact II, Ambrosia, Ambush, Pinpoint Critical]
+            supports: [Armour Break III, Enduring Impact II, Ambrosia, Find Weakness, Pinpoint Critical]
           - gem: "Lightning Arrow"
             supports: [Rapid Attacks III, Chain II, Spectral Volley, Rigwald's Ferocity]
           - gem: "Lightning Rod"
             supports: [Elemental Armament II, Execute II, Pinpoint Critical, Efficiency II, Lightning Penetration]
           - gem: "Herald of Thunder"
-            supports: [Elemental Armament II, Exploit Weakness, Elemental Focus, Ambush]
+            supports: [Elemental Armament II, Exploit Weakness, Elemental Focus, Find Weakness]
           - gem: "Barrage"
             supports: [Cooldown Recovery I, Heightened Charges, Perpetual Charge, Rapid Casting II]
           - gem: "Wind Dancer"
             supports: [Knockback, Cannibalism I, Punch Through]
           - gem: "Tornado Shot"
-            supports: [Prolonged Duration I, Efficiency II, Overabundance II, Rapid Attacks III]
+            supports: [Prolonged Duration I, Efficiency II, Overabundance II, Frantic Rapid Attacks]
           - gem: "Snipe"
-            supports: [Perfected Endurance, Hit and Run, Rapid Attacks III, Mana Leech]
+            supports: [Perfected Endurance, Hit and Run, Frantic Rapid Attacks, Mana Leech]
           - gem: "Charge Regulation"
             supports: [Precision I]
           - gem: "Called Shots"

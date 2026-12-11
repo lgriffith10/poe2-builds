@@ -22,8 +22,14 @@ const uniqueByArt = new Map(
   Object.values(raw("uniques.json")).map((u) => [u.visual_identity?.id?.replace(/_+$/, "").toLowerCase(), u.name]),
 );
 
+// Path of Building's gem list is up to date on patch day (new skills, renamed gems); RePoE comes after.
+const { parseLuaTable } = require("./lua-table.mjs");
+const pobGemsFile = path.resolve(__dirname, "..", ".cache/raw/pob-gems.lua");
+const pobGems = fs.existsSync(pobGemsFile) ? parseLuaTable(fs.readFileSync(pobGemsFile, "utf8")) : {};
 const gemName = (id) => {
-  for (const k of [id, id.replace("/Gems/", "/Gem/"), id.replace("/Gem/", "/Gems/")]) {
+  const keys = [id, id.replace("/Gems/", "/Gem/"), id.replace("/Gem/", "/Gems/")];
+  for (const k of keys) if (pobGems[k]?.name) return pobGems[k].name;
+  for (const k of keys) {
     const n = gemsRaw[k]?.base_item?.display_name;
     if (n) return n;
   }
@@ -244,8 +250,10 @@ function printStages(d, gearFor, mapArg) {
   const pv = variants.find((v) => v.name === treeArg) ?? variants.sort((a, b) => b.history.length - a.history.length)[0];
   if (treeArg && pv.name !== treeArg) console.error(`NOTE tree "${treeArg}" not found, using "${pv.name}"`);
   const main = pv.history.filter((n) => tree.nodes[n] && !tree.nodes[n].a);
-  const key = [...new Set(main.filter((n) => ["notable", "keystone"].includes(tree.nodes[n].t)).map((n) => tree.nodes[n].n))];
-  const setKey = (set) => [...new Set(pv.sets[set].filter((n) => ["notable", "keystone"].includes(tree.nodes[n].t)).map((n) => tree.nodes[n].n.trim()))];
+  // 1.0: some nodes have another name for some classes (see nodeFor in src/lib/tree.ts).
+  const nodeName = (n) => (tree.nodes[n].v?.[cls?.name]?.n ?? tree.nodes[n].n).trim();
+  const key = [...new Set(main.filter((n) => ["notable", "keystone"].includes(tree.nodes[n].t)).map(nodeName))];
+  const setKey = (set) => [...new Set(pv.sets[set].filter((n) => ["notable", "keystone"].includes(tree.nodes[n].t)).map(nodeName))];
   const weaponSet1 = setKey(1);
   const weaponSet2 = setKey(2);
   const ascOrder = pv.history.filter((n) => tree.nodes[n]?.a && tree.nodes[n].t === "notable").map((n) => tree.nodes[n].n);

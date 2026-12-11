@@ -33,7 +33,7 @@ skills:
   - gem: "Cluster Grenade"
     supports: [Elemental Armament II, Fire Attunement, Elemental Focus, Payload, Close Combat II]
   - gem: "Flash Grenade"
-    supports: [Armour Break II, Brutality III, Mana Leech, Uruk's Smelting]
+    supports: [Armour Break II, Pure Brutality, Mana Leech, Uruk's Smelting]
   - gem: "Rapid Shot"
     supports: [Rapid Attacks I, Nimble Reload, Mobility, Efficiency II, Maim]
   - gem: "War Banner"

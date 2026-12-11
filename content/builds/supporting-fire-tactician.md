@@ -29,7 +29,7 @@ cons:
   - "Plays as a crossbow build early on"
 skills:
   - gem: "Supporting Fire"
-    supports: [Muster, Bidding III, Minion Mastery, Kurgal's Leash, Heft]
+    supports: [Muster, Master's Will, Minion Mastery, Kurgal's Leash, Heft]
   - gem: "Malice"
     supports: [Prolonged Duration II, Upwelling II, Clarity II, Vitality II]
   - gem: "Withering Presence"
@@ -39,9 +39,9 @@ skills:
   - gem: "Blasphemy"
     supports: [Temporal Chains, Ritualistic Curse, Magnified Area II, Despair, Slow Potency]
   - gem: "Skeletal Arsonist"
-    supports: [Last Gasp, Efficiency II, Bidding III, Mobility]
+    supports: [Last Gasp, Efficiency II, Master's Will, Mobility]
   - gem: "Wolf Pack"
-    supports: [Romira's Requital, Infernal Legion I, Essence Harvest, Blind II]
+    supports: [Romira's Requital, Infernal Legion I, Essence Harvest, Blinding Potency]
   - gem: "Skeletal Brute"
     supports: [Last Gasp, Armour Break III, Uruk's Smelting, Muster]
   - gem: "Skeletal Storm Mage"
@@ -152,7 +152,7 @@ leveling:
           - gem: "Skeletal Reaver"
             supports: [Last Gasp]
           - gem: "Skeletal Storm Mage"
-            supports: [Last Gasp, Shock, Overcharge]
+            supports: [Last Gasp, Shock, Overamplification]
           - gem: "Skeletal Cleric"
             supports: [Last Gasp, Rapid Casting II, Meat Shield II]
           - gem: "Purity of Fire"
@@ -176,7 +176,7 @@ leveling:
           - gem: "Skeletal Reaver"
             supports: [Last Gasp, Rage III, Muster]
           - gem: "Skeletal Storm Mage"
-            supports: [Last Gasp, Shock, Overcharge]
+            supports: [Last Gasp, Shock, Overamplification]
           - gem: "Skeletal Cleric"
             supports: [Last Gasp, Rapid Casting II, Meat Shield II]
           - gem: "Malice"

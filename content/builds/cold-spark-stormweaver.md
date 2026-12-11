@@ -147,7 +147,7 @@ leveling:
           - gem: "Arctic Armour"
             supports: [Deep Freeze, Freeze]
           - gem: "Mana Remnants"
-            supports: [Harmonic Remnants II, Remnant Potency II]
+            supports: [Harmonic Remnants II, Remnant Resonance]
       - name: "Act 4"
         skills:
           - gem: "Sigil of Power"

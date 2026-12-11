@@ -36,11 +36,11 @@ skills:
   - gem: "Wolf Pack"
     supports: [Tecrod's Revenge, Romira's Requital, Muster, Feeding Frenzy II, Rage III]
   - gem: "Skeletal Storm Mage"
-    supports: [Muster, Shock, Feeding Frenzy II, Overcharge, Lightning Attunement]
+    supports: [Muster, Shock, Feeding Frenzy II, Overamplification, Lightning Attunement]
   - gem: "Skeletal Cleric"
     supports: [Last Gasp, Meat Shield II, Rapid Casting II, Essence Harvest, Prolonged Duration II]
   - gem: "Skeletal Warrior"
-    supports: [Last Gasp, Sacrificial Lamb I, Blind II, Essence Harvest, Deathmarch]
+    supports: [Last Gasp, Sacrificial Lamb I, Blinding Potency, Essence Harvest, Deathmarch]
   - gem: "Into the Breach"
     supports: [Harmonic Remnants II, Remnant Potency III, Selfless Remnants, Khatal's Rejuvenation]
   - gem: "Refutation"
@@ -78,7 +78,7 @@ gemPriority:
     - label: "ACT 1 & 2 Minion gems"
       gems: [Last Gasp, Loyalty, Selfless Remnants, Minion Splash I, Arcane Surge]
     - label: "Act 3"
-      gems: [Cooldown Recovery I, Remnant Potency II, Harmonic Remnants II, Cursed Ground, Feeding Frenzy I, Muster]
+      gems: [Cooldown Recovery I, Remnant Resonance, Harmonic Remnants II, Cursed Ground, Feeding Frenzy I, Muster]
     - label: "ACT 3 Minion gems"
       gems: [Last Gasp, Danse Macabre, Meat Shield II]
 leveling:
@@ -191,7 +191,7 @@ leveling:
           - gem: "Skeletal Storm Mage"
             supports: [Lightning Attunement]
           - gem: "Into the Breach"
-            supports: [Harmonic Remnants II, Remnant Potency II, Selfless Remnants]
+            supports: [Harmonic Remnants II, Remnant Resonance, Selfless Remnants]
           - gem: "Skeletal Warrior"
             supports: [Last Gasp, Sacrificial Lamb I]
       - name: "Act 4 New Supports"
@@ -253,7 +253,7 @@ leveling:
           - gem: "Wolf Pack"
             supports: [Last Gasp, Loyalty, Muster, Feeding Frenzy II, Rage III]
           - gem: "Skeletal Storm Mage"
-            supports: [Muster, Shock, Feeding Frenzy II, Overcharge]
+            supports: [Muster, Shock, Feeding Frenzy II, Overamplification]
           - gem: "Flame Wall"
             supports: [Arcane Surge, Rapid Casting II, Mobility]
           - gem: "Skeletal Cleric"

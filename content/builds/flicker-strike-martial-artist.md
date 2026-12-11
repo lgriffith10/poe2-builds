@@ -29,15 +29,15 @@ skills:
   - gem: Flicker Strike
     supports: [Rakiata's Flow, Elemental Armament II, Close Combat II, Hit and Run, Concentrated Area]
   - gem: Herald of Ice
-    supports: [Concussive Runes, Stun III, Elemental Armament II, Lightning Attunement, Magnified Area II]
+    supports: [Concussive Runes, Relentless Stun, Elemental Armament II, Lightning Attunement, Magnified Area II]
   - gem: Wind Dancer
-    supports: [Concussive Runes, Stun III, Elemental Armament II, Freeze, Magnified Area II]
+    supports: [Concussive Runes, Relentless Stun, Elemental Armament II, Freeze, Magnified Area II]
   - gem: Charged Staff
     supports: [Vorana's Siege, Elemental Armament II, Culling Strike II, Blazing Critical, Thrill of the Kill II]
   - gem: Whirling Assault
     supports: [Ailith's Chimes, Culmination II, Living Lightning II, Magnified Area II, Ice Bite II]
   - gem: Herald of Thunder
-    supports: [Concussive Runes, Stun III, Elemental Armament II, Freeze, Magnified Area II]
+    supports: [Concussive Runes, Relentless Stun, Elemental Armament II, Freeze, Magnified Area II]
   - gem: Remnants of Kalguur
     supports: [Khatal's Rejuvenation, Remnant Potency I, Harmonic Remnants II]
   - gem: Mana Remnants

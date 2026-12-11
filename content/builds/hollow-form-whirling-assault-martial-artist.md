@@ -30,19 +30,19 @@ skills:
     supports: [Whirling Assault, Rigwald's Ferocity, Vorana's Siege, Rakiata's Flow, Blindside]
     weaponSet: 2
   - gem: "Hollow Focus"
-    supports: [Magnified Area II, Blind II, Cooldown Recovery II, Armour Break III, Living Lightning II]
+    supports: [Magnified Area II, Blinding Potency, Cooldown Recovery II, Armour Break III, Living Lightning II]
     weaponSet: 2
   - gem: "Rend"
-    supports: [Prolonged Duration II, Blazing Critical, Rage III, Perpetual Charge, Rapid Attacks III]
+    supports: [Prolonged Duration II, Blazing Critical, Rage III, Perpetual Charge, Frantic Rapid Attacks]
     weaponSet: 1
   - gem: "Killing Palm"
     supports: [Rage III, Rapid Attacks II, Charge Profusion II, Ancestral Call II, Thrill of the Kill II]
   - gem: "Pounce"
-    supports: [Prolonged Duration II, Mark for Death, Brutus' Brain, Cooldown Recovery II, Rapid Attacks III]
+    supports: [Prolonged Duration II, Mark for Death, Brutus' Brain, Cooldown Recovery II, Frantic Rapid Attacks]
   - gem: "Charge Regulation"
     supports: [Uhtred's Exodus]
   - gem: "Wind Dancer"
-    supports: [Magnified Area II, Rage III, Blind II, Maim, Heavy Swing]
+    supports: [Magnified Area II, Rage III, Blinding Potency, Maim, Heavy Swing]
   - gem: "Ghost Dance"
     supports: [Cooldown Recovery II, Clarity I, Cool Headed, Her Declaration]
   - gem: "Refutation"
@@ -118,9 +118,9 @@ leveling:
           - gem: "Rend"
             supports: [Prolonged Duration II, Blazing Critical, Rage III, Perpetual Charge, Rapid Attacks II]
           - gem: "Hollow Focus"
-            supports: [Cooldown Recovery II, Magnified Area II, Armour Break III, Blind II, Life Leech III]
+            supports: [Cooldown Recovery II, Magnified Area II, Armour Break III, Blinding Potency, Life Leech III]
           - gem: "Wind Dancer"
-            supports: [Magnified Area II, Blind II, Maim, Rage III, Heavy Swing]
+            supports: [Magnified Area II, Blinding Potency, Maim, Rage III, Heavy Swing]
           - gem: "Charge Regulation"
           - gem: "Ghost Dance"
             supports: [Cooldown Recovery II, Vitality I, Clarity I, Strong Hearted, Cool Headed]
@@ -133,17 +133,17 @@ leveling:
           - gem: "Hollow Form"
             supports: [Whirling Assault, Rigwald's Ferocity, Vorana's Siege, Rakiata's Flow, Blindside]
           - gem: "Hollow Focus"
-            supports: [Magnified Area II, Blind II, Cooldown Recovery II, Armour Break III, Living Lightning II]
+            supports: [Magnified Area II, Blinding Potency, Cooldown Recovery II, Armour Break III, Living Lightning II]
           - gem: "Rend"
-            supports: [Prolonged Duration II, Blazing Critical, Rage III, Perpetual Charge, Rapid Attacks III]
+            supports: [Prolonged Duration II, Blazing Critical, Rage III, Perpetual Charge, Frantic Rapid Attacks]
           - gem: "Killing Palm"
             supports: [Rage III, Rapid Attacks II, Charge Profusion II, Ancestral Call II, Thrill of the Kill II]
           - gem: "Pounce"
-            supports: [Prolonged Duration II, Mark for Death, Brutus' Brain, Cooldown Recovery II, Rapid Attacks III]
+            supports: [Prolonged Duration II, Mark for Death, Brutus' Brain, Cooldown Recovery II, Frantic Rapid Attacks]
           - gem: "Charge Regulation"
             supports: [Uhtred's Exodus]
           - gem: "Wind Dancer"
-            supports: [Magnified Area II, Rage III, Blind II, Maim, Heavy Swing]
+            supports: [Magnified Area II, Rage III, Blinding Potency, Maim, Heavy Swing]
           - gem: "Ghost Dance"
             supports: [Cooldown Recovery II, Clarity I, Cool Headed, Her Declaration]
           - gem: "Refutation"

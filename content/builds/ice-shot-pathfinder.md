@@ -45,11 +45,11 @@ skills:
   - gem: Barrage
     supports: [Rapid Casting II, Cooldown Recovery II, Perpetual Charge, Efficiency II, Olroth's Conviction]
   - gem: Tornado Shot
-    supports: [Prolonged Duration II, Durability, Blind II, Overabundance II]
+    supports: [Prolonged Duration II, Durability, Blinding Potency, Overabundance II]
   - gem: Cackling Companions
-    supports: [Brutus' Brain, Maim, Blind II]
+    supports: [Brutus' Brain, Maim, Blinding Potency]
   - gem: Wind Dancer
-    supports: [Knockback, Blind II, Magnified Area I]
+    supports: [Knockback, Blinding Potency, Magnified Area I]
   - gem: Ghost Dance
     supports: [Cooldown Recovery II]
 levelingSource:

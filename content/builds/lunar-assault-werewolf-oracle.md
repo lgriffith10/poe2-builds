@@ -41,7 +41,7 @@ skills:
     supports: [Close Combat II, Supercritical, Culmination II, Ailith's Chimes, Heavy Swing]
     note: "Combo finisher that pulls ice fragments together"
   - gem: "Lunar Blessing"
-    supports: [Magnified Area II, Prolonged Duration II, Elemental Armament III, Cooldown Recovery II, Supercritical]
+    supports: [Magnified Area II, Prolonged Duration II, Elemental Conflux, Cooldown Recovery II, Supercritical]
     note: "Moonbeams from the sky"
   - gem: "Herald of Ice"
     supports: [Magnified Area II, Armour Break III, Armour Explosion, Uruk's Smelting, Dialla's Desire]
@@ -53,7 +53,7 @@ skills:
     supports: [Vitality II, Prolonged Duration II, Uhtred's Augury]
     note: "Defensive buff"
   - gem: "Combat Frenzy"
-    supports: [Charge Profusion II, Empowered Sparks II, Cannibalism I]
+    supports: [Charge Profusion II, Polar Sparks, Cannibalism I]
   - gem: "Charge Regulation"
     supports: [Uhtred's Omen]
   - gem: "Rend"
@@ -90,7 +90,7 @@ gemPriority:
     - label: "Maps"
       gems: [Crescendo II, Bhatair's Vengeance, Close Combat II, Ice Bite II, Mark of Siphoning II, Tireless, Raging Cry, Rage III, Armour Break III, Armour Explosion, Armour Demolisher II]
     - label: "High Budget"
-      gems: [Ailith's Chimes, Garukhan's Resolve, Rakiata's Flow, Dialla's Desire, Prolonged Duration II, Blazing Critical, Rage III, Rapid Attacks III, Innervate, Cooldown Recovery II, Vitality II, Charge Profusion II, Empowered Sparks II, Uhtred's Augury, Uhtred's Exodus, Uhtred's Omen, Uruk's Smelting]
+      gems: [Ailith's Chimes, Garukhan's Resolve, Rakiata's Flow, Dialla's Desire, Prolonged Duration II, Blazing Critical, Rage III, Frantic Rapid Attacks, Innervate, Cooldown Recovery II, Vitality II, Charge Profusion II, Polar Sparks, Uhtred's Augury, Uhtred's Exodus, Uhtred's Omen, Uruk's Smelting]
 leveling:
   - steps:
       - name: "Level 3"
@@ -177,7 +177,7 @@ leveling:
           - gem: "Cross Slash"
             supports: [Close Combat II, Supercritical, Culmination II, Heavy Swing]
           - gem: "Lunar Blessing"
-            supports: [Magnified Area II, Prolonged Duration II, Elemental Armament III]
+            supports: [Magnified Area II, Prolonged Duration II, Elemental Conflux]
           - gem: "Herald of Ice"
             supports: [Elemental Armament II, Elemental Focus, Magnified Area II]
           - gem: "Savage Fury"
@@ -197,7 +197,7 @@ leveling:
           - gem: "Cross Slash"
             supports: [Close Combat II, Supercritical, Culmination II, Heavy Swing]
           - gem: "Lunar Blessing"
-            supports: [Magnified Area II, Prolonged Duration II, Elemental Armament III, Cooldown Recovery II]
+            supports: [Magnified Area II, Prolonged Duration II, Elemental Conflux, Cooldown Recovery II]
           - gem: "Herald of Ice"
             supports: [Elemental Armament II, Magnified Area II, Armour Break III, Armour Demolisher II, Armour Explosion]
           - gem: "Savage Fury"

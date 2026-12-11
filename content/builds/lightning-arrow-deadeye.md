@@ -150,7 +150,7 @@ leveling:
           - gem: "Tame Beast"
             supports: [Loyalty]
           - gem: "Electrocuting Arrow"
-            supports: [Prolonged Duration II, Rapid Attacks III]
+            supports: [Prolonged Duration II, Frantic Rapid Attacks]
 rotations:
   - name: "Rares"
     steps:

@@ -50,7 +50,7 @@ skills:
     supports: [Magnified Area II, Cold Attunement]
     note: Shattering explosions for clear
   - gem: Wind Dancer
-    supports: [Blind II, Pin I, Knockback]
+    supports: [Blind II, Pin, Knockback]
     note: Evasion buff and melee knockback
   - gem: Called Shots
     supports: [Sniper's Mark, Freezing Mark, Charged Mark, Mark of Siphoning, Charge Profusion II]
@@ -151,7 +151,7 @@ leveling:
           - gem: "Barrage"
             supports: [Perpetual Charge, Cooldown Recovery II]
           - gem: "Wind Dancer"
-            supports: [Blind I, Pin I]
+            supports: [Blind I, Pin]
           - gem: "Called Shots"
             supports: [Freezing Mark, Mark of Siphoning, Charged Mark]
       - name: "Early Maps"
@@ -165,7 +165,7 @@ leveling:
           - gem: "Tornado Shot"
             supports: [Prolonged Duration II, Durability, Overabundance II]
           - gem: "Wind Dancer"
-            supports: [Blind II, Pin I, Knockback]
+            supports: [Blind II, Pin, Knockback]
           - gem: "Herald of Ice"
             supports: [Magnified Area II, Cold Attunement]
           - gem: "Ice-Tipped Arrows"

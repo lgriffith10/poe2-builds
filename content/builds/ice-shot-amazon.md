@@ -34,7 +34,7 @@ skills:
   - gem: "Herald of Ice"
     supports: [Cold Attunement, Overreach, Longshot II, Elemental Armament II]
   - gem: "Tornado Shot"
-    supports: [Prolonged Duration II, Durability, Blind II, Overabundance II]
+    supports: [Prolonged Duration II, Durability, Blinding Potency, Overabundance II]
   - gem: "Snipe"
     supports: [Window of Opportunity II, Elemental Armament II, Concentrated Area, Inexorable Critical I, Blindside]
   - gem: "Barrage"
@@ -42,7 +42,7 @@ skills:
   - gem: "Freezing Mark"
     supports: [Charged Mark, Prolonged Duration II, Eternal Mark, Rapid Casting II]
   - gem: "Wind Dancer"
-    supports: [Blind I, Pin I, Knockback]
+    supports: [Blind I, Pin, Knockback]
   - gem: "Ghost Dance"
     supports: [Compressed Duration II]
   - gem: "Rhoa Mount"
@@ -154,7 +154,7 @@ leveling:
           - gem: "Combat Frenzy"
             supports: [Charge Profusion I]
           - gem: "Wind Dancer"
-            supports: [Blind I, Pin I]
+            supports: [Blind I, Pin]
           - gem: "Freezing Mark"
             supports: [Charged Mark, Prolonged Duration II, Eternal Mark]
           - gem: "Ice-Tipped Arrows"
@@ -166,7 +166,7 @@ leveling:
           - gem: "Herald of Ice"
             supports: [Cold Attunement, Overreach, Longshot II, Elemental Armament II]
           - gem: "Tornado Shot"
-            supports: [Prolonged Duration II, Durability, Blind II, Overabundance II]
+            supports: [Prolonged Duration II, Durability, Blinding Potency, Overabundance II]
           - gem: "Snipe"
             supports: [Window of Opportunity II, Elemental Armament II, Concentrated Area, Inexorable Critical I, Blindside]
           - gem: "Barrage"
@@ -174,7 +174,7 @@ leveling:
           - gem: "Freezing Mark"
             supports: [Charged Mark, Prolonged Duration II, Eternal Mark, Rapid Casting II]
           - gem: "Wind Dancer"
-            supports: [Blind I, Pin I, Knockback]
+            supports: [Blind I, Pin, Knockback]
           - gem: "Ghost Dance"
             supports: [Compressed Duration II]
           - gem: "Rhoa Mount"

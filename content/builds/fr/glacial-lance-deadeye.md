@@ -14,7 +14,7 @@ cons:
 
 ## Fonctionnement
 
-[[Glacial Lance]] lance une lance de glace qui gèle et brise les ennemis sur tout l'écran. [[Mirage Archer]] et le [[Mirage Deadeye]] du Deadeye ajoutent des copies qui attaquent avec vous, [[Barrage]] multiplie vos projectiles, et [[Herald of Ice]] transforme chaque bris de glace en explosion. [[Called Shots]] et [[Combat Frenzy]] entretiennent les marques et les charges de frénésie.
+[[Glacial Lance]] lance une lance de glace qui gèle et brise les ennemis sur tout l'écran. [[Projected Mirage]] et le [[Mirage Deadeye]] du Deadeye ajoutent des copies qui attaquent avec vous, [[Barrage]] multiplie vos projectiles, et [[Herald of Ice]] transforme chaque bris de glace en explosion. [[Called Shots]] et [[Combat Frenzy]] entretiennent les marques et les charges de frénésie.
 
 ## Montée en niveau
 

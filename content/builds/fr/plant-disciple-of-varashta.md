@@ -17,7 +17,7 @@ farmingNotes:
 
 ## Fonctionnement
 
-[[Entangle]] couvre le sol de lianes. [[Thunderstorm]] les « arrose » ensuite : avec [[Accelerated Growth II]] lié à [[Entangle]], les lianes poussent sans contrôle puis éclatent. [[Thrashing Vines]] invoque des lianes plus grosses qui frappent les ennemis et s'occupent des cibles résistantes.
+[[Entangle]] couvre le sol de lianes. [[Thunderstorm]] les « arrose » ensuite : avec [[Malignant Growth]] lié à [[Entangle]], les lianes poussent sans contrôle puis éclatent. [[Thrashing Vines]] invoque des lianes plus grosses qui frappent les ennemis et s'occupent des cibles résistantes.
 
 La Disciple of Varashta apporte deux Djinns. [[Ruzhan, the Blazing Sword]] ajoute des dégâts de feu et [[Kelari, the Tainted Sands]] brise l'armure : tous deux combattent à vos côtés pendant que vous lancez vos sorts. [[Mana Tempest]], [[Mana Remnants]] et [[Sigil of Power]] renforcent vos sorts pendant les gros combats.
 
@@ -60,7 +60,7 @@ En début de partie, vous jouez un hybride vie et bouclier d'énergie avec de l'
 
 **Peut-on monter de niveau avec Entangle ?** Pas seul avant le niveau 14 : il lui faut le support Accelerated Growth et [[Thunderstorm]] pour faire assez de dégâts. D'ici là, jouez [[Essence Drain]] et [[Contagion]], avec [[Bonestorm]] contre une cible unique.
 
-**Pourquoi mes dégâts sont-ils faibles pendant la campagne ?** Pour un lanceur de sorts, il manque presque toujours des niveaux de compétence en plus : continuez à vérifier les marchands en progressant. Dès que vous avez accès aux gemmes de support de rang 3, [[Accelerated Growth II]] sur [[Entangle]] est un gros gain, et [[Living Lightning]] peut ajouter beaucoup de dégâts au début grâce à sa chance d'empalement.
+**Pourquoi mes dégâts sont-ils faibles pendant la campagne ?** Pour un lanceur de sorts, il manque presque toujours des niveaux de compétence en plus : continuez à vérifier les marchands en progressant. Dès que vous avez accès aux gemmes de support de rang 3, [[Malignant Growth]] sur [[Entangle]] est un gros gain, et [[Living Lightning]] peut ajouter beaucoup de dégâts au début grâce à sa chance d'empalement.
 
 **Quand mes Djinns gagnent-ils des supports et des niveaux ?** Ils évoluent avec le niveau de votre personnage. Emplacements de support : 3 au niveau 40, 4 au niveau 65 et 5 au niveau 90. Les paliers clés de niveau de gemme sont 17 au niveau 72 du personnage, 18 au 78, 19 au 84 et 20 au 90.
 

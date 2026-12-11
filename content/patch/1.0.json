@@ -163,7 +163,8 @@
       "text": {
         "en": "Renamed Malignant Growth: no longer Blinds, explosion radius 1.8 m → 2.5 m, explodes after 3s (was 1.2s), and deals 5–7 up to 225–338 Physical damage at level 20 (was 4–6 up to 111–167).",
         "fr": "Renommé Malignant Growth : n'aveugle plus, rayon d'explosion 1,8 m → 2,5 m, explose après 3 s (au lieu de 1,2 s), et inflige 5–7 jusqu'à 225–338 dégâts physiques au niveau 20 (au lieu de 4–6 jusqu'à 111–167)."
-      }
+      },
+      "newName": "Malignant Growth"
     },
     {
       "kind": "gem",
@@ -217,7 +218,8 @@
       "text": {
         "en": "Renamed Find Weakness: no longer grants 100% more crit chance against Full Life enemies; instead inflicts 5 Critical Weakness on hit against Full Life enemies.",
         "fr": "Renommé Find Weakness : ne donne plus 100 % de chance de critique en plus contre les ennemis à pleine vie ; inflige à la place 5 Critical Weakness à l'impact contre les ennemis à pleine vie."
-      }
+      },
+      "newName": "Find Weakness"
     },
     {
       "kind": "gem",
@@ -388,7 +390,8 @@
       "text": {
         "en": "Renamed Master's Will.",
         "fr": "Renommé Master's Will."
-      }
+      },
+      "newName": "Master's Will"
     },
     {
       "kind": "gem",
@@ -442,7 +445,8 @@
       "text": {
         "en": "Renamed Surprise Attack: now only Blinds enemies on Full Life (was any enemy hit).",
         "fr": "Renommé Surprise Attack : n'aveugle plus que les ennemis à pleine vie (au lieu de tout ennemi touché)."
-      }
+      },
+      "newName": "Surprise Attack"
     },
     {
       "kind": "gem",
@@ -451,7 +455,8 @@
       "text": {
         "en": "Renamed Blinding Potency: no longer Blinds on hit; Blind you inflict has 40% increased effect (was 20%).",
         "fr": "Renommé Blinding Potency : n'aveugle plus à l'impact ; le Blind infligé a 40 % d'effet augmenté (au lieu de 20 %)."
-      }
+      },
+      "newName": "Blinding Potency"
     },
     {
       "kind": "gem",
@@ -568,7 +573,8 @@
       "text": {
         "en": "Renamed Pure Brutality; loses the 20% chance to ignore Physical damage reduction.",
         "fr": "Renommé Pure Brutality ; perd les 20 % de chance d'ignorer la réduction des dégâts physiques."
-      }
+      },
+      "newName": "Pure Brutality"
     },
     {
       "kind": "gem",
@@ -874,7 +880,8 @@
       "text": {
         "en": "Reworked and renamed Elemental Conflux: 20% more Elemental Attack damage, cannot inflict Elemental Ailments, and 5% more Attack damage per Elemental Ailment on the target.",
         "fr": "Refonte, renommé Elemental Conflux : 20 % de dégâts d'attaque élémentaires en plus, ne peut pas infliger d'altérations élémentaires, et 5 % de dégâts d'attaque en plus par altération élémentaire sur la cible."
-      }
+      },
+      "newName": "Elemental Conflux"
     },
     {
       "kind": "gem",
@@ -901,7 +908,8 @@
       "text": {
         "en": "Renamed Polar Sparks and reworked: generating a Power Charge makes your next 3 Spell casts trigger Polar Sparks.",
         "fr": "Renommé Polar Sparks et refondu : générer une Power Charge fait déclencher Polar Sparks à vos 3 prochains sorts."
-      }
+      },
+      "newName": "Polar Sparks"
     },
     {
       "kind": "gem",
@@ -1666,7 +1674,8 @@
       "text": {
         "en": "Renamed Projected Mirage. Gemling Advanced Thaumaturgy quality bonus (20%): 20% increased Reservation Efficiency (was 40%).",
         "fr": "Renommé Projected Mirage. Bonus de qualité Gemling (Advanced Thaumaturgy, 20 %) : 20 % d'efficacité de réservation augmentée (au lieu de 40 %)."
-      }
+      },
+      "newName": "Projected Mirage"
     },
     {
       "kind": "gem",
@@ -1756,7 +1765,8 @@
       "text": {
         "en": "Renamed Overamplification.",
         "fr": "Renommé Overamplification."
-      }
+      },
+      "newName": "Overamplification"
     },
     {
       "kind": "gem",
@@ -1810,7 +1820,8 @@
       "text": {
         "en": "Renamed Pin.",
         "fr": "Renommé Pin."
-      }
+      },
+      "newName": "Pin"
     },
     {
       "kind": "gem",
@@ -1936,7 +1947,8 @@
       "text": {
         "en": "Renamed Pervasive Profanity.",
         "fr": "Renommé Pervasive Profanity."
-      }
+      },
+      "newName": "Pervasive Profanity"
     },
     {
       "kind": "gem",
@@ -1954,7 +1966,8 @@
       "text": {
         "en": "Renamed Phasing: 40% increased projectile speed (was 40% more, plus 40% chance to Pierce) and projectiles don't collide with enemies within 6 m.",
         "fr": "Renommé Phasing : 40 % de vitesse de projectile augmentée (au lieu de 40 % en plus et 40 % de chance de Pierce) et les projectiles ne heurtent pas les ennemis à moins de 6 m."
-      }
+      },
+      "newName": "Phasing"
     },
     {
       "kind": "gem",
@@ -2022,11 +2035,12 @@
     {
       "kind": "gem",
       "name": "Rapid Attacks III",
-      "type": "removed",
+      "type": "rework",
       "text": {
         "en": "The notes list it as no longer obtainable, and also as renamed Frantic Rapid Attacks (contradictory; check in game).",
         "fr": "Les notes l'indiquent à la fois comme retiré et comme renommé Frantic Rapid Attacks (contradictoire ; à vérifier en jeu)."
-      }
+      },
+      "newName": "Frantic Rapid Attacks"
     },
     {
       "kind": "gem",
@@ -2089,7 +2103,8 @@
       "text": {
         "en": "Renamed Remnant Resonance: 40% increased Remnant effect after 5s (was 30% after 4s); now Tier 5.",
         "fr": "Renommé Remnant Resonance : 40 % d'effet des vestiges augmenté après 5 s (au lieu de 30 % après 4 s) ; désormais tier 5."
-      }
+      },
+      "newName": "Remnant Resonance"
     },
     {
       "kind": "gem",
@@ -2431,7 +2446,8 @@
       "text": {
         "en": "Renamed Relentless Stun.",
         "fr": "Renommé Relentless Stun."
-      }
+      },
+      "newName": "Relentless Stun"
     },
     {
       "kind": "gem",
@@ -2476,7 +2492,8 @@
       "text": {
         "en": "Renamed Acute Affliction.",
         "fr": "Renommé Acute Affliction."
-      }
+      },
+      "newName": "Acute Affliction"
     },
     {
       "kind": "gem",
@@ -2539,7 +2556,8 @@
       "text": {
         "en": "Renamed Thrill of the Kill I; the 25% of damage as Lightning now applies to all skills (was Attacks only) and also works on Electrocute.",
         "fr": "Renommé Thrill of the Kill I ; les 25 % des dégâts en foudre s'appliquent à toutes les compétences (au lieu des attaques seulement) et fonctionnent aussi avec l'Electrocute."
-      }
+      },
+      "newName": "Thrill of the Kill I"
     },
     {
       "kind": "gem",
@@ -2638,7 +2656,8 @@
       "text": {
         "en": "Renamed Seismic Upheaval.",
         "fr": "Renommé Seismic Upheaval."
-      }
+      },
+      "newName": "Seismic Upheaval"
     },
     {
       "kind": "gem",

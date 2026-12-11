@@ -38,7 +38,7 @@ skills:
   - gem: "Mana Tempest"
     supports: []
   - gem: "Entangle"
-    supports: [Rapid Casting II, Accelerated Growth II, Branching Fissures II, Heft]
+    supports: [Rapid Casting II, Malignant Growth, Branching Fissures II, Heft]
   - gem: "Thrashing Vines"
     supports: [Heft, Considered Casting, Concentrated Area, Blindside]
   - gem: "Mana Remnants"
@@ -110,7 +110,7 @@ leveling:
           - gem: "Attrition"
           - gem: "Mana Tempest"
           - gem: "Entangle"
-            supports: [Rapid Casting II, Accelerated Growth II, Branching Fissures II, Heft]
+            supports: [Rapid Casting II, Malignant Growth, Branching Fissures II, Heft]
           - gem: "Barkskin"
             supports: [Mysticism I, Prolonged Duration II]
           - gem: "Thrashing Vines"
@@ -138,7 +138,7 @@ leveling:
           - gem: "Barkskin"
             supports: [Prolonged Duration II]
           - gem: "Thrashing Vines"
-            supports: [Considered Casting, Prolonged Duration II, Accelerated Growth II, Heft, Exploit Weakness]
+            supports: [Considered Casting, Prolonged Duration II, Malignant Growth, Heft, Exploit Weakness]
       - name: "CI Late Game Swap"
         skills:
           - gem: "Ruzhan, the Blazing Sword"
@@ -205,7 +205,7 @@ leveling:
             supports: [Prolonged Duration II, Shock Conduction, Shock]
           - gem: "Mana Tempest"
           - gem: "Entangle"
-            supports: [Rapid Casting II, Accelerated Growth II, Branching Fissures II, Heft]
+            supports: [Rapid Casting II, Malignant Growth, Branching Fissures II, Heft]
           - gem: "Thrashing Vines"
             supports: [Heft, Considered Casting, Concentrated Area, Blindside]
           - gem: "Mana Remnants"
@@ -445,7 +445,7 @@ farming:
 
 ## How It Works
 
-[[Entangle]] covers the ground in vines. [[Thunderstorm]] then "waters" them: with [[Accelerated Growth II]] linked to [[Entangle]], the vines grow out of control and burst. [[Thrashing Vines]] summons larger vines that slam enemies and handle tough targets.
+[[Entangle]] covers the ground in vines. [[Thunderstorm]] then "waters" them: with [[Malignant Growth]] linked to [[Entangle]], the vines grow out of control and burst. [[Thrashing Vines]] summons larger vines that slam enemies and handle tough targets.
 
 The Disciple of Varashta brings two Djinns. [[Ruzhan, the Blazing Sword]] adds fire damage and [[Kelari, the Tainted Sands]] breaks armour, so both keep fighting at your side while you cast. [[Mana Tempest]], [[Mana Remnants]] and [[Sigil of Power]] boost your spells during big fights.
 
@@ -488,7 +488,7 @@ Early on you play a life and energy shield hybrid with armour. Later the source 
 
 **Can I level with Entangle?** Not on its own before level 14: it needs the Accelerated Growth support and [[Thunderstorm]] to deal enough damage. Until then, play [[Essence Drain]] and [[Contagion]], with [[Bonestorm]] for single target.
 
-**Why is my damage low in the campaign?** For a spellcaster it is almost always missing +skill levels, so keep checking vendors as you progress. Once you have tier 3 support gems, [[Accelerated Growth II]] on [[Entangle]] is a big upgrade, and [[Living Lightning]] can add a lot of early damage through its impale chance.
+**Why is my damage low in the campaign?** For a spellcaster it is almost always missing +skill levels, so keep checking vendors as you progress. Once you have tier 3 support gems, [[Malignant Growth]] on [[Entangle]] is a big upgrade, and [[Living Lightning]] can add a lot of early damage through its impale chance.
 
 **When do my Djinns get more supports and levels?** They grow with your character level. Support slots: 3 at level 40, 4 at level 65 and 5 at level 90. The key gem level breakpoints are level 17 at character level 72, 18 at 78, 19 at 84 and 20 at 90.
 

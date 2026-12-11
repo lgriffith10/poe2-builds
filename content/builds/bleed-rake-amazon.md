@@ -30,10 +30,10 @@ cons:
   - Weaker start than most builds on the list
 skills:
   - gem: "Herald of Blood"
-    supports: [Poison III, Bursting Plague, Deadly Poison II, Overreach, Blind II]
+    supports: [Poison III, Bursting Plague, Deadly Poison II, Overreach, Blinding Potency]
     note: "Blood explosions; with Bursting Plague, poisoned enemies explode too"
   - gem: "Rake"
-    supports: [Momentum, Heft, Deep Cuts II, Close Combat II, Brutality III]
+    supports: [Momentum, Heft, Deep Cuts II, Close Combat II, Pure Brutality]
     note: "Dash that deals more bleed the farther you travel"
   - gem: "Blood Hunt"
     supports: [Rapid Attacks III, Magnified Area I, Life Leech III, Armour Break III]
@@ -42,13 +42,13 @@ skills:
     supports: [Mark for Death, Rupture, Stun I, Close Combat II]
     note: "Bleeding builds up heavy stun on the marked target"
   - gem: "Spearfield"
-    supports: [Incision, Brutality III, Rage III, Heft, Rearm II]
+    supports: [Incision, Pure Brutality, Rage III, Heft, Rearm II]
     note: "Main clear skill; also the best damage on big bosses"
   - gem: "Disengage"
     supports: [Rapid Attacks II, Cooldown Recovery I, Holy Descent, Shocking Leap, Culling Strike I]
     note: "Retreat dash that hits in a cone"
   - gem: "Wind Dancer"
-    supports: [Cannibalism I, Maim, Blind I, Culling Strike I, Magnified Area I]
+    supports: [Cannibalism I, Maim, Surprise Attack, Culling Strike I, Magnified Area I]
     note: "Evasion buff"
   - gem: "War Banner"
     supports: [Prolonged Duration I, Magnified Area II]
@@ -86,7 +86,7 @@ leveling:
           - gem: "Disengage"
             supports: [Rapid Attacks I, Brutality I]
           - gem: "Wind Dancer"
-            supports: [Cannibalism I, Maim, Blind I]
+            supports: [Cannibalism I, Maim, Surprise Attack]
           - gem: "War Banner"
             supports: [Prolonged Duration II, Magnified Area II]
       - name: "Early Maps"
@@ -94,17 +94,17 @@ leveling:
           - gem: "Herald of Blood"
             supports: [Poison III, Bursting Plague, Bleed III, Magnified Area II]
           - gem: "Rake"
-            supports: [Momentum, Brutality III, Deep Cuts II, Heft]
+            supports: [Momentum, Pure Brutality, Deep Cuts II, Heft]
           - gem: "Blood Hunt"
             supports: [Rapid Attacks II, Magnified Area I]
           - gem: "Bloodhound's Mark"
             supports: [Mark for Death, Rupture, Stun I, Close Combat II]
           - gem: "Spearfield"
-            supports: [Incision, Rage III, Knockback, Brutality III, Heft]
+            supports: [Incision, Rage III, Knockback, Pure Brutality, Heft]
           - gem: "Disengage"
             supports: [Rapid Attacks I, Cooldown Recovery I, Holy Descent]
           - gem: "Wind Dancer"
-            supports: [Cannibalism I, Maim, Blind I, Culling Strike I]
+            supports: [Cannibalism I, Maim, Surprise Attack, Culling Strike I]
           - gem: "War Banner"
             supports: [Magnified Area II, Prolonged Duration II]
 rotations:

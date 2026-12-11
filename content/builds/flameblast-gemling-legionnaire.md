@@ -31,7 +31,7 @@ skills:
   - gem: Sigil of Power
     supports: [Efficiency II, Prolonged Duration II, Overabundance I, Arcane Surge, Magnified Area II]
   - gem: Arctic Armour
-    supports: [Cold Mastery, Blind II, Knockback, Elemental Focus, Lasting Shock]
+    supports: [Cold Mastery, Blinding Potency, Knockback, Elemental Focus, Lasting Shock]
   - gem: Wind Dancer
     supports: [Fire Penetration II, Brutality I, Cooldown Recovery II, Maim, Bounty I]
   - gem: Refutation
@@ -41,7 +41,7 @@ skills:
     supports: []
     note: Holds Refutation
   - gem: Pounce
-    supports: [Brutus' Brain, Elemental Focus, Rapid Attacks III, Minion Splash II, Heightened Accuracy II]
+    supports: [Brutus' Brain, Elemental Focus, Frantic Rapid Attacks, Minion Splash II, Heightened Accuracy II]
   - gem: Despair
     supports: [Magnified Area II, Ritualistic Curse, Rapid Casting II, Prolonged Duration II]
     note: Socketed in Blasphemy
@@ -59,7 +59,7 @@ skills:
     supports: []
     note: Holds Contagion
   - gem: Explosive Grenade
-    supports: [Poison I, Deliberation, Pin I, Rapid Attacks I, Multishot I]
+    supports: [Poison I, Deliberation, Pin, Rapid Attacks I, Multishot I]
   - gem: Cluster Grenade
     supports: [Fire Penetration II, Short Fuse II, Swift Affliction I, Slow Potency]
   - gem: Artillery Ballista

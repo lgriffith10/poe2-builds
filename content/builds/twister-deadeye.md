@@ -27,7 +27,7 @@ cons:
   - "Weapon sets must be set up carefully"
 skills:
   - gem: "Whirling Slash"
-    supports: [Rage III, Rapid Attacks III, Pinpoint Critical, Inexorable Critical II, Blazing Critical]
+    supports: [Rage III, Frantic Rapid Attacks, Pinpoint Critical, Inexorable Critical II, Blazing Critical]
     level: 1
   - gem: "Twister"
     supports: [Retreat II, Elemental Armament II, Projectile Acceleration III, Deliberation, Salvo]
@@ -70,7 +70,7 @@ gemPriority:
     - label: "Act Iii"
       gems: [Retreat II, Deliberation, Cooldown Recovery I, Knockback, Thrill of the Kill II]
     - label: "Act Iv"
-      gems: [Charged Mark, Projectile Acceleration III, Rage III, Rapid Attacks III, Mark of Siphoning II]
+      gems: [Charged Mark, Projectile Acceleration III, Rage III, Frantic Rapid Attacks, Mark of Siphoning II]
 leveling:
   - name: "Campaign"
     steps:
@@ -149,7 +149,7 @@ leveling:
       - name: "Early Maps"
         skills:
           - gem: "Whirling Slash"
-            supports: [Rage III, Rapid Attacks III, Knockback, Magnified Area II]
+            supports: [Rage III, Frantic Rapid Attacks, Knockback, Magnified Area II]
           - gem: "Twister"
             supports: [Retreat II, Elemental Armament II, Projectile Acceleration III, Deliberation]
           - gem: "Ice-Tipped Arrows"

@@ -37,9 +37,9 @@ skills:
   - gem: "Sniper's Mark"
     supports: [Mark for Death II, Eternal Mark, Charged Mark, Cooldown Recovery II]
   - gem: "Skeletal Warrior"
-    supports: [Last Gasp, Deathmarch, Meat Shield II, Blind II]
+    supports: [Last Gasp, Deathmarch, Meat Shield II, Blinding Potency]
   - gem: "Skeletal Sniper"
-    supports: [Last Gasp, Maim, Blind II, Chain III]
+    supports: [Last Gasp, Maim, Blinding Potency, Chain III]
   - gem: "Despair"
     supports: [Heightened Curse, Cursed Ground, Efficiency II, Prolonged Duration II]
   - gem: "Skeletal Cleric"
@@ -313,9 +313,9 @@ leveling:
           - gem: "Sniper's Mark"
             supports: [Mark for Death II, Eternal Mark, Charged Mark, Cooldown Recovery II]
           - gem: "Skeletal Warrior"
-            supports: [Last Gasp, Deathmarch, Meat Shield II, Blind II]
+            supports: [Last Gasp, Deathmarch, Meat Shield II, Blinding Potency]
           - gem: "Skeletal Sniper"
-            supports: [Last Gasp, Maim, Blind II, Chain III]
+            supports: [Last Gasp, Maim, Blinding Potency, Chain III]
           - gem: "Despair"
             supports: [Heightened Curse, Cursed Ground, Efficiency II, Prolonged Duration II]
           - gem: "Skeletal Cleric"

@@ -41,7 +41,7 @@ skills:
   - gem: "Hand of Chayula"
     supports: [Elemental Weakness, Freezing Mark, Mark of Siphoning II, Culmination II, Ailith's Chimes]
   - gem: "Charged Staff"
-    supports: [Culling Strike II, Innervate, Blind I, Blazing Critical, Ice Bite II]
+    supports: [Culling Strike II, Innervate, Surprise Attack, Blazing Critical, Ice Bite II]
   - gem: "Storm Wave"
     supports: [Rapid Attacks II, Kaom's Madness, Elemental Armament II, Garukhan's Resolve, Vorana's Siege]
   - gem: "Herald of Ice"
@@ -95,11 +95,11 @@ leveling:
           - gem: "Hand of Chayula"
             supports: [Culmination I, Elemental Weakness, Freezing Mark, Heightened Curse]
           - gem: "Charged Staff"
-            supports: [Innervate, Blazing Critical, Blind I, Culling Strike II]
+            supports: [Innervate, Blazing Critical, Surprise Attack, Culling Strike II]
           - gem: "Storm Wave"
-            supports: [Magnified Area II, Upheaval II, Elemental Armament II, Freeze, Rapid Attacks II]
+            supports: [Magnified Area II, Seismic Upheaval, Elemental Armament II, Freeze, Rapid Attacks II]
           - gem: "Wind Dancer"
-            supports: [Maim, Pin I]
+            supports: [Maim, Pin]
     rotations:
       - name: "Clear"
         steps:

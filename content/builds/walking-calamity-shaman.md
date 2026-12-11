@@ -31,13 +31,13 @@ skills:
   - gem: "Rampage"
     supports: [Momentum, Burgeon II, Close Combat II, Stomping Ground, Heavy Swing]
   - gem: "Walking Calamity"
-    supports: [Prolonged Duration II, Elemental Armament II, Magnified Area II, Ambush, Close Combat II]
+    supports: [Prolonged Duration II, Elemental Armament II, Magnified Area II, Find Weakness, Close Combat II]
   - gem: "Maul"
     supports: [Rapid Attacks II, Armour Break III, Armour Demolisher II, Close Combat II]
   - gem: "Ferocious Roar"
     supports: [Echoing Cry, Raging Cry, Enraged Warcry II, Magnified Area II]
   - gem: "Herald of Ice"
-    supports: [Magnified Area II, Armour Explosion, Armour Break III, Armour Demolisher II, Ambush]
+    supports: [Magnified Area II, Armour Explosion, Armour Break III, Armour Demolisher II, Find Weakness]
   - gem: "Savage Fury"
     supports: [Prolonged Duration II]
   - gem: "Charge Regulation"

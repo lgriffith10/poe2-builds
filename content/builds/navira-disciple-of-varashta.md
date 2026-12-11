@@ -43,7 +43,7 @@ skills:
   - gem: Purity of Ice
     supports: [Clarity II, Warm Blooded, Strong Hearted, Upwelling II]
   - gem: Skeletal Arsonist
-    supports: [Brutus' Brain, Minion Mastery, Bidding III, Efficiency II]
+    supports: [Brutus' Brain, Minion Mastery, Master's Will, Efficiency II]
   - gem: Enfeeble
     supports: [Magnified Area II, Ritualistic Curse]
     note: Socketed in Blasphemy

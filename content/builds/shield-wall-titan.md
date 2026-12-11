@@ -35,7 +35,7 @@ skills:
     supports: [Rapid Attacks II, Ahn's Citadel, Kaom's Madness, Heft, Atalui's Bloodletting]
     note: "Main skill; lineage supports turn it into branching fissures"
   - gem: "Fortifying Cry"
-    supports: [Enraged Warcry II, Raging Cry, Heavy Swing, Brutality III, Life Leech III]
+    supports: [Enraged Warcry II, Raging Cry, Heavy Swing, Pure Brutality, Life Leech III]
     note: "Guard, damage and fissure detonation; consumes Rage to skip its cooldown"
   - gem: "Infernal Cry"
     supports: [Enraged Warcry II, Raging Cry, Tireless, Echoing Cry]
@@ -44,7 +44,7 @@ skills:
     supports: [Rapid Attacks III, Rigwald's Ferocity, Rage III, Prolonged Duration II]
     note: "Extra damage on armour-broken enemies; also detonates fissures"
   - gem: "Leap Slam"
-    supports: [Holy Descent, Rage III, Rapid Attacks III, Magnified Area II]
+    supports: [Holy Descent, Rage III, Frantic Rapid Attacks, Magnified Area II]
     note: "Movement that detonates fissures"
   - gem: "Shield Charge"
     supports: [Rapid Attacks III, Rage III, Magnified Area I, Close Combat II]
@@ -133,13 +133,13 @@ leveling:
           - gem: "Shield Wall"
             supports: [Rapid Attacks II, Ahn's Citadel, Kaom's Madness, Heft, Atalui's Bloodletting]
           - gem: "Fortifying Cry"
-            supports: [Enraged Warcry II, Raging Cry, Heavy Swing, Brutality III, Life Leech III]
+            supports: [Enraged Warcry II, Raging Cry, Heavy Swing, Pure Brutality, Life Leech III]
           - gem: "Infernal Cry"
             supports: [Enraged Warcry II, Raging Cry, Tireless, Echoing Cry]
           - gem: "Sunder"
             supports: [Rapid Attacks III, Rigwald's Ferocity, Rage III, Prolonged Duration II]
           - gem: "Leap Slam"
-            supports: [Holy Descent, Rage III, Rapid Attacks III, Magnified Area II]
+            supports: [Holy Descent, Rage III, Frantic Rapid Attacks, Magnified Area II]
           - gem: "Shield Charge"
             supports: [Rapid Attacks III, Rage III, Magnified Area I, Close Combat II]
           - gem: "War Banner"

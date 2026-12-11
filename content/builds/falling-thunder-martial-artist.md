@@ -32,7 +32,7 @@ skills:
   - gem: "Falling Thunder"
     supports: [Elemental Armament II, Pinpoint Critical, Rageforged II, Culmination II, Nova Projectiles I]
   - gem: "Charged Staff"
-    supports: [Prolonged Duration II, Oisín's Oath, Innervate, Blind II, Blazing Critical]
+    supports: [Prolonged Duration II, Oisín's Oath, Innervate, Blinding Potency, Blazing Critical]
   - gem: "Tempest Bell"
     supports: [Ancestral Call II, Concentrated Area, Pinpoint Critical, Heavy Swing, Close Combat II]
   - gem: "Mantra of Destruction"
@@ -40,13 +40,13 @@ skills:
   - gem: "Herald of Thunder"
     supports: [Magnified Area II, Elemental Armament II, Elemental Focus]
   - gem: "Wind Dancer"
-    supports: [Maim, Magnified Area II, Pin I]
+    supports: [Maim, Magnified Area II, Pin]
   - gem: "Reaper's Invocation"
-    supports: [Profane Ritual, Overabundance II, Compressed Duration II, Charge Profusion II, Swift Affliction III]
+    supports: [Profane Ritual, Overabundance II, Compressed Duration II, Charge Profusion II, Acute Affliction]
   - gem: "Killing Palm"
-    supports: [Thrill of the Kill II, Charge Profusion II, Rapid Attacks III]
+    supports: [Thrill of the Kill II, Charge Profusion II, Frantic Rapid Attacks]
   - gem: "Rend"
-    supports: [Prolonged Duration II, Rapid Attacks III]
+    supports: [Prolonged Duration II, Frantic Rapid Attacks]
   - gem: "Hollow Focus"
     supports: [Concentrated Area, Cooldown Recovery II]
 gemPriority:
@@ -62,7 +62,7 @@ gemPriority:
       gems: [Herald of Thunder]
   supports:
     - label: "Act I"
-      gems: [Rage I, Rapid Attacks I, Thrill of the Kill, Lightning Attunement, Elemental Armament I]
+      gems: [Rage I, Rapid Attacks I, Thrill of the Kill I, Lightning Attunement, Elemental Armament I]
     - label: "Act Ii"
       gems: [Magnified Area I, Concentrated Area, Ice Bite I]
     - label: "Act Iii"
@@ -184,7 +184,7 @@ leveling:
           - gem: "Falling Thunder"
             supports: [Elemental Armament II, Pinpoint Critical, Rageforged II, Culmination II]
           - gem: "Charged Staff"
-            supports: [Prolonged Duration II, "Oisín's Oath", Innervate, Blind II]
+            supports: [Prolonged Duration II, "Oisín's Oath", Innervate, Blinding Potency]
           - gem: "Tempest Bell"
             supports: [Ancestral Call II, Concentrated Area, Pinpoint Critical, Heavy Swing]
           - gem: "Mantra of Destruction"
@@ -192,11 +192,11 @@ leveling:
           - gem: "Herald of Thunder"
             supports: [Magnified Area II, Elemental Armament II, Elemental Focus]
           - gem: "Wind Dancer"
-            supports: [Maim, Magnified Area II, Pin I]
+            supports: [Maim, Magnified Area II, Pin]
           - gem: "Reaper's Invocation"
             supports: [Profane Ritual, Overabundance II, Compressed Duration II, Charge Profusion II]
           - gem: "Killing Palm"
-            supports: [Thrill of the Kill II, Charge Profusion II, Rapid Attacks III]
+            supports: [Thrill of the Kill II, Charge Profusion II, Frantic Rapid Attacks]
     rotations:
       - name: "Act 1 Bossing"
         steps:

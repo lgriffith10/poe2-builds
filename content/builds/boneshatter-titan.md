@@ -37,7 +37,7 @@ skills:
     supports: []
     note: "Fire damage and burning explosions"
   - gem: "Leap Slam"
-    supports: [Brink II, Rapid Attacks III, Holy Descent, Crater, Branching Fissures II]
+    supports: [Brink II, Frantic Rapid Attacks, Holy Descent, Crater, Branching Fissures II]
     note: "Movement that primes enemies for stun"
   - gem: "Scavenged Plating"
     supports: [Prolonged Duration II, Physical Mastery]
@@ -139,7 +139,7 @@ leveling:
           - gem: "Herald of Ash"
             supports: [Cannibalism I]
           - gem: "Leap Slam"
-            supports: [Brink II, Rapid Attacks III, Holy Descent, Crater]
+            supports: [Brink II, Frantic Rapid Attacks, Holy Descent, Crater]
           - gem: "Scavenged Plating"
             supports: [Prolonged Duration I]
           - gem: "Hammer of the Gods"

@@ -52,7 +52,7 @@ skills:
   - gem: Eye of Winter
     supports: [Mórrigan's Insight, Cold Mastery, Prolonged Duration II, Second Wind III, Efficiency II]
   - gem: Freezing Mark
-    supports: [Charged Mark, Prolonged Duration II, Overcharge, Eternal Mark]
+    supports: [Charged Mark, Prolonged Duration II, Overamplification, Eternal Mark]
   - gem: Powered by Verisium
     supports: [Efficiency II, Cooldown Recovery II, Rapid Casting II, Second Wind III]
   - gem: Sigil of Power

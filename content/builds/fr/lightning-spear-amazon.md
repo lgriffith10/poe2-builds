@@ -20,7 +20,7 @@ Critical Strike et Penetrate de l'Amazon renforcent les coups critiques et ajout
 
 ## Montée en niveau
 
-Lancez Explosive Spear sur les ennemis coriaces et utilisez Contagion et Frost Bomb pour nettoyer jusqu'au niveau 5, où Lightning Spear prend le relais. Parry puis Disengage génèrent des Frenzy Charges pour Explosive Spear. Au niveau 15, ajoutez Sniper's Mark (avec Mark of Siphoning pour la mana) et Storm Lance. Pendant les Interludes, +20 d'Esprit sur l'équipement (120 au total) permet [[Mirage Archer]] sur Lightning Spear : faites une roulade pour le créer. L'ordre d'ascendance est Predatory Instinct et In for the Kill d'abord, puis In for the Kill est remplacé par Critical Strike et Penetrate.
+Lancez Explosive Spear sur les ennemis coriaces et utilisez Contagion et Frost Bomb pour nettoyer jusqu'au niveau 5, où Lightning Spear prend le relais. Parry puis Disengage génèrent des Frenzy Charges pour Explosive Spear. Au niveau 15, ajoutez Sniper's Mark (avec Mark of Siphoning pour la mana) et Storm Lance. Pendant les Interludes, +20 d'Esprit sur l'équipement (120 au total) permet [[Projected Mirage]] sur Lightning Spear : faites une roulade pour le créer. L'ordre d'ascendance est Predatory Instinct et In for the Kill d'abord, puis In for the Kill est remplacé par Critical Strike et Penetrate.
 
 Améliorez souvent la lance : les bases plus élevées ont plus de dégâts de base. Sertissez des runes élémentaires, et gardez les Lesser Iron Runes pour les lances à forts dégâts physiques. Une Seaglass Spear au niveau 51 est votre meilleure option jusqu'à l'Akoyan Spear. Les Iron Rings aident à l'acte 1, ainsi que des gants avec dégâts ajoutés aux attaques. Utilisez votre Verisium sur les gants à la station de Runeforging pour débloquer Refutation.
 

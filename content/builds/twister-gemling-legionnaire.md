@@ -30,7 +30,7 @@ skills:
     supports: [Elemental Armament II, Projectile Acceleration III, Ice Bite II, Retreat II, Salvo]
     note: Main damage, weapon set 2
   - gem: Whirling Slash
-    supports: [Rapid Attacks III, Rage III, Punch Through, Blind II, Maim]
+    supports: [Rapid Attacks III, Rage III, Punch Through, Blinding Potency, Maim]
     note: Builds up to three stages for multiple Twisters; also your movement. Keep it at gem level 1 and on weapon set 1.
     level: 1
   - gem: Barrage
@@ -48,7 +48,7 @@ skills:
     supports: [Vitality II, Precision II, Cool Headed]
     note: Aura
   - gem: Wind Dancer
-    supports: [Blind II, Freeze, Magnified Area II, Ambush]
+    supports: [Blind II, Freeze, Magnified Area II, Find Weakness]
     note: Defensive buff
   - gem: Combat Frenzy
     supports: [Charge Profusion II]
@@ -101,9 +101,9 @@ leveling:
           - gem: "Purity of Ice"
             supports: [Vitality II, Precision II, Cool Headed]
           - gem: "Wind Dancer"
-            supports: [Blind II, Freeze, Magnified Area II, Ambush]
+            supports: [Blind II, Freeze, Magnified Area II, Find Weakness]
           - gem: "Whirling Slash"
-            supports: [Rapid Attacks III, Rage III, Punch Through, Blind II, Maim]
+            supports: [Rapid Attacks III, Rage III, Punch Through, Blinding Potency, Maim]
           - gem: "Combat Frenzy"
             supports: [Charge Profusion II]
           - gem: "Barrage"

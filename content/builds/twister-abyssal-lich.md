@@ -39,7 +39,7 @@ skills:
   - gem: Whirling Slash
     supports: [Rapid Attacks III, Rage III, Magnified Area II, Knockback]
   - gem: Herald of Thunder
-    supports: [Elemental Armament II, Culling Strike II, Blind II, Maim]
+    supports: [Elemental Armament II, Culling Strike II, Blinding Potency, Maim]
   - gem: Impurity
     supports: [Cool Headed, Direstrike II, Precision II]
   - gem: Elemental Conflux

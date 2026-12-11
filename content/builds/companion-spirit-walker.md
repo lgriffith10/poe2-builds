@@ -37,7 +37,7 @@ skills:
   - gem: "Sniper's Mark"
     supports: [Mark for Death, Eternal Mark, Charged Mark]
   - gem: "Pounce"
-    supports: [Holy Descent, Blind II]
+    supports: [Holy Descent, Blinding Potency]
   - gem: "Refutation"
     supports: [Prolonged Duration II, Cooldown Recovery II, Rapid Casting II, Mobility]
   - gem: "Skeletal Sniper"
@@ -82,7 +82,7 @@ leveling:
             supports: [Eternal Mark, Mark for Death II, Charged Mark]
           - gem: "Magma Barrier"
           - gem: "Pounce"
-            supports: [Holy Descent, Blind II]
+            supports: [Holy Descent, Blinding Potency]
           - gem: "Pain Offering"
             supports: [Prolonged Duration II, Efficiency II]
       - name: "40+"
@@ -93,7 +93,7 @@ leveling:
             supports: [Eternal Mark, Mark for Death II, Charged Mark]
           - gem: "Magma Barrier"
           - gem: "Pounce"
-            supports: [Holy Descent, Blind II]
+            supports: [Holy Descent, Blinding Potency]
           - gem: "Pain Offering"
             supports: [Prolonged Duration II, Efficiency II, Meat Shield II]
       - name: "Endgame"
@@ -107,7 +107,7 @@ leveling:
           - gem: "Sniper's Mark"
             supports: [Mark for Death, Eternal Mark, Charged Mark]
           - gem: "Pounce"
-            supports: [Holy Descent, Blind II]
+            supports: [Holy Descent, Blinding Potency]
           - gem: "Refutation"
             supports: [Prolonged Duration II, Cooldown Recovery II, Rapid Casting II, Mobility]
           - gem: "Skeletal Sniper"

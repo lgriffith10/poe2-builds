@@ -29,7 +29,7 @@ skills:
   - gem: Twister
     supports: [Elemental Armament II, Rakiata's Flow, Garukhan's Resolve, Projectile Acceleration III, Execute III]
   - gem: Whirling Slash
-    supports: [Rage III, Rapid Attacks III, Heightened Accuracy II, Rigwald's Ferocity, Knockback]
+    supports: [Rage III, Frantic Rapid Attacks, Heightened Accuracy II, Rigwald's Ferocity, Knockback]
   - gem: Barrage
     supports: [Perpetual Charge, Efficiency II, Heightened Charges, Olroth's Conviction, Uhtred's Constellation]
   - gem: Herald of Ice
@@ -131,7 +131,7 @@ leveling:
           - gem: "Blood Hunt"
             supports: [Heavy Swing, Execute I]
           - gem: "Herald of Blood"
-            supports: [Magnified Area I, Blind I]
+            supports: [Magnified Area I, Surprise Attack]
           - gem: "Disengage"
             supports: [Holy Descent, Rage II, Rapid Attacks II]
           - gem: "Thunderous Leap"
@@ -141,23 +141,23 @@ leveling:
       - name: "Endgame"
         skills:
           - gem: "Rake"
-            supports: [Momentum, Brutality III, Close Combat II, Deep Cuts II, Heft]
+            supports: [Momentum, Pure Brutality, Close Combat II, Deep Cuts II, Heft]
           - gem: "Spearfield"
-            supports: [Incision, Brutality III, Rage III, Armour Break III, Rearm II]
+            supports: [Incision, Pure Brutality, Rage III, Armour Break III, Rearm II]
           - gem: "Bloodhound's Mark"
             supports: [Mark for Death II, Mark of Siphoning II, Exploit Weakness, Rupture]
           - gem: "Blood Hunt"
-            supports: [Rapid Attacks II, Brutality III, Physical Mastery, Life Leech III, Magnified Area II]
+            supports: [Rapid Attacks II, Pure Brutality, Physical Mastery, Life Leech III, Magnified Area II]
           - gem: "Herald of Blood"
             supports: [Blind II, Magnified Area II, Poison III, Bursting Plague]
           - gem: "Wind Dancer"
-            supports: [Magnified Area II, Blind II, Life Leech III, Maim]
+            supports: [Magnified Area II, Blinding Potency, Life Leech III, Maim]
           - gem: "Disengage"
-            supports: [Holy Descent, Cooldown Recovery II, Blind II, Rage III]
+            supports: [Holy Descent, Cooldown Recovery II, Blinding Potency, Rage III]
           - gem: "Thunderous Leap"
             supports: [Knockback, Holy Descent, Rage III, Brambleslam]
           - gem: "Parry"
-            supports: [Mobility, Prolonged Duration II, Steadfast II, Blind II, Rage III]
+            supports: [Mobility, Prolonged Duration II, Steadfast II, Blinding Potency, Rage III]
     rotations:
       - name: "A1: Early Frenzy"
         steps:

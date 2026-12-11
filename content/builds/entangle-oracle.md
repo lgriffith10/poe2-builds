@@ -29,7 +29,7 @@ skills:
   - gem: "Entangle"
     supports: [Accelerated Growth II, Branching Fissures II, Atalui's Bloodletting, Uruk's Smelting, Rapid Casting II]
   - gem: "Thrashing Vines"
-    supports: [Lifetap, Accelerated Growth II, Blindside, Exploit Weakness, Prolonged Duration II]
+    supports: [Lifetap, Malignant Growth, Blindside, Exploit Weakness, Prolonged Duration II]
   - gem: "Thunderstorm"
     supports: [Shock, Living Lightning II, Concussive Spells, Lifetap, Prolonged Duration II]
   - gem: "Temporal Chains"

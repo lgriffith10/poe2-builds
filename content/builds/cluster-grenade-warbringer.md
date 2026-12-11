@@ -33,7 +33,7 @@ skills:
     supports: []
     note: Fires the socketed grenade
   - gem: Ancestral Spirits
-    supports: [Culling Strike II, Blind I, Minion Mastery, Armour Demolisher II]
+    supports: [Culling Strike II, Surprise Attack, Minion Mastery, Armour Demolisher II]
     note: Warbringer skill from Answered Call (every player in this group takes it)
   - gem: Voltaic Grenade
     supports: [Lightning Attunement, Shock, Payload, Elemental Armament II]

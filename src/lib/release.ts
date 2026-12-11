@@ -25,6 +25,8 @@ export interface PatchChange {
   kind: ChangeKind;
   /** Exact in-game name (gem, unique, notable…), used to find the builds that use it. */
   name: string;
+  /** Name after the patch, when it renamed the gem (guides are updated to it). */
+  newName?: string;
   type: ChangeType;
   text: { en: string; fr: string };
 }
@@ -51,7 +53,7 @@ export function changesFor(fp: BuildFootprint, changes: PatchChange[] = patch.ch
   const uniques = new Set(fp.uniques);
   const passives = new Set(fp.passives);
   return changes.filter(
-    (c) => (c.kind === "gem" && gems.has(c.name)) || (c.kind === "unique" && uniques.has(c.name)) || (c.kind === "passive" && passives.has(c.name)),
+    (c) => (c.kind === "gem" && (gems.has(c.name) || (c.newName !== undefined && gems.has(c.newName)))) || (c.kind === "unique" && uniques.has(c.name)) || (c.kind === "passive" && passives.has(c.name)),
   );
 }
 

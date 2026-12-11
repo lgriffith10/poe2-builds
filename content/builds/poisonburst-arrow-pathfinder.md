@@ -29,7 +29,7 @@ cons:
   - "Few sources of life"
 skills:
   - gem: "Poisonburst Arrow"
-    supports: [Deadly Poison II, Bursting Plague, Multishot II, Ambush]
+    supports: [Deadly Poison II, Bursting Plague, Multishot II, Find Weakness]
   - gem: "Toxic Growth"
     supports: [Arakaali's Lust, Long Fuse II, Deadly Poison II, Concentrated Area]
   - gem: "Vine Arrow"
@@ -103,7 +103,7 @@ leveling:
       - name: "Early Maps"
         skills:
           - gem: "Poisonburst Arrow"
-            supports: [Deadly Poison II, Bursting Plague, Multishot II, Ambush]
+            supports: [Deadly Poison II, Bursting Plague, Multishot II, Find Weakness]
           - gem: "Toxic Growth"
             supports: [Arakaali's Lust, Long Fuse II, Deadly Poison II, Concentrated Area]
           - gem: "Vine Arrow"
