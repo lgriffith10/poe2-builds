@@ -215,26 +215,19 @@ passives:
   path:
     - Critical Overload
     - Sudden Escalation
-    - Critical Exploit
     - Void
     - Dynamism
     - Eldritch Battery
     - Mind Over Matter
     - Raw Mana
     - Arcane Intensity
-    - For the Jugular
     - Impending Doom
-    - True Strike
-    - Careful Assassin
-    - Deadly Force
     - Whispers of Doom
     - Pain Attunement
     - Evocational Practitioner
     - Throatseeker
     - Dark Entries
-    - Heartbreaking
     - Stupefy
-    - Heartstopping
     - Dizzying Hits
   ascendancy: [Essence of Virtue, Advanced Thaumaturgy, Gem Studded, Implanted Gems]
 farming:

@@ -224,14 +224,13 @@ passives:
     - "Evocational Practitioner"
     - "Archon of the Storm"
     - "Embodiment of Lightning"
-    - "Controlling Magic"
     - "Invigorating Archon"
     - "Practiced Signs"
     - "Raw Power"
     - "Elemental Force"
     - "Principal Infusion"
   ascendancy: [Essence of Virtue, Advanced Thaumaturgy, Implanted Gems, Gem Studded]
-  weaponSet1: [Careful Assassin, Critical Exploit, Blessing of the Moon]
+  weaponSet1: [Blessing of the Moon]
   weaponSet2: [Lust for Power]
 farming:
   clear: 3

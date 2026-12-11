@@ -319,25 +319,19 @@ passives:
     - "Sniper"
     - "Acceleration"
     - "The Wild Cat"
-    - "Heartbreaking"
     - "Enhanced Reflexes"
-    - "Struck Through"
-    - "Heartstopping"
     - "First Principle of the Hollow"
     - "Thin Ice"
     - "Spectral Ward"
-    - "For the Jugular"
-    - "True Strike"
     - "Shimmering"
     - "Crashing Wave"
     - "Flow Like Water"
     - "Mindful Awareness"
     - "Step Like Mist"
     - "Essence of the Mountain"
-    - "Serrated Edges"
   ascendancy: [Path Seeker, Relentless Pursuit, Traveller's Wisdom, Running Assault]
-  weaponSet1: [Maiming Strike, Catalysis, Coming Calamity, Stupefy, Dizzying Hits, Throatseeker, Deadly Force, Moment of Truth]
-  weaponSet2: [Marked for Sickness, Marked Agility, Frazzled, Marathon Runner, The Noble Wolf]
+  weaponSet1: [Maiming Strike, Catalysis, Coming Calamity, Stupefy, Dizzying Hits, Throatseeker, Moment of Truth]
+  weaponSet2: [Marked for Sickness, Marked Agility, Frazzled, Marathon Runner]
 farming:
   clear: 3
   single: 2

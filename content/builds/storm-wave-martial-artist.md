@@ -282,21 +282,16 @@ passives:
     - "Chakra of Rhythm"
     - "Chakra of Impact"
     - "Stupefy"
-    - "Heartbreaking"
-    - "Struck Through"
-    - "Heartstopping"
     - "Enhanced Reflexes"
     - "Beastial Skin"
     - "Dizzying Hits"
     - "First Principle of the Hollow"
     - "First Teachings of the Keeper"
     - "The Hollowkeeper"
-    - "True Strike"
-    - "For the Jugular"
     - "Mindful Awareness"
     - "Step Like Mist"
   ascendancy: [Way of the Mountain, Way of the Stonefist, Runic Meridians, Hollow Focus Technique]
-  weaponSet1: [Moment of Truth, Harness the Elements, Dizzying Sweep, Resolute Reach, Frantic Reach, Throatseeker, Careful Assassin]
+  weaponSet1: [Moment of Truth, Harness the Elements, Dizzying Sweep, Resolute Reach, Frantic Reach, Throatseeker]
   weaponSet2: [Shimmering, Agile Sprinter, Marathon Runner, Mending Deflection]
 farming:
   clear: 3

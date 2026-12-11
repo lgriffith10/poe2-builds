@@ -577,7 +577,7 @@ passives:
     - "The Hollowkeeper"
     - "Shimmering"
     - "Immaterial"
-  ascendancy: [Wild Protector, The Natural Order, The Catha's Balance]
+  ascendancy: [Wild Protector, The Natural Order, The Mórrigan's Balance]
 farming:
   clear: 2
   single: 3
@@ -588,7 +588,7 @@ farming:
 ---
 ## How It Works
 
-Spirit Walker's [[Wild Protector]] and the ascendancy notables The Natural Order and The Catha's Balance strengthen your companions, while a skeleton army ([[Skeletal Warrior]], [[Skeletal Sniper]], [[Skeletal Cleric]]) and a tamed companion do the fighting. [[Pain Offering]] buffs the army, [[Despair]] and [[Sniper's Mark]] weaken targets.
+Spirit Walker's [[Wild Protector]] and the ascendancy notables The Natural Order and The Mórrigan's Balance strengthen your companions, while a skeleton army ([[Skeletal Warrior]], [[Skeletal Sniper]], [[Skeletal Cleric]]) and a tamed companion do the fighting. [[Pain Offering]] buffs the army, [[Despair]] and [[Sniper's Mark]] weaken targets.
 
 ## Leveling
 
@@ -612,7 +612,7 @@ Gemcutter's Prisms on both Companion gems lower the Spirit they reserve. The [[W
 
 ## Endgame Progression
 
-**Early maps.** Once you have The Catha's Balance, your companions use your weapon's damage: get a Runemastered [[Tyranny's Grip]] with as much physical damage as you can afford (buy one, or Runemaster it twice with Verisium Ore at Dannig's bench in Kingsmarch) and put a Greater Iron Rune in it. Instill your amulet with High Alert, or with Warlord Leader if you can afford it (allies in your presence deal 40% increased damage). Fluxes (Blazing, Chilling, Crackling, Void) turn one resistance into another to balance them.
+**Early maps.** Once you have The Mórrigan's Balance, your companions use your weapon's damage: get a Runemastered [[Tyranny's Grip]] with as much physical damage as you can afford (buy one, or Runemaster it twice with Verisium Ore at Dannig's bench in Kingsmarch) and put a Greater Iron Rune in it. Instill your amulet with High Alert, or with Warlord Leader if you can afford it (allies in your presence deal 40% increased damage). Fluxes (Blazing, Chilling, Crackling, Void) turn one resistance into another to balance them.
 
 **Mid and late game.**
 - Get a rare belt with "Minion strikes have melee splash", then replace [[Minion Splash II]] with [[Rapid Attacks II]].

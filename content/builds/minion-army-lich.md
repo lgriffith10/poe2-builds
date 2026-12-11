@@ -618,15 +618,12 @@ gearStages:
 passives:
   attribute: int
   path:
-    - "Raw Power"
-    - "Elemental Force"
     - "Crystalline Flesh"
     - "Restless Dead"
     - "Lord of Horrors"
     - "Right Hand of Darkness"
     - "Relentless Fallen"
     - "Necrotised Flesh"
-    - "Splintering Force"
     - "Enhanced Barrier"
     - "Profane Commander"
     - "Heavy Buffer"

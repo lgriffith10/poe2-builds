@@ -343,7 +343,6 @@ passives:
     - "Overwhelm"
     - "Grenadier"
     - "Cluster Bombs"
-    - "Distracting Presence"
     - "Repeating Explosives"
     - "Engineered Blaze"
     - "Giantslayer"

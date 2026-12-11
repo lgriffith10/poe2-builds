@@ -338,7 +338,7 @@ passives:
     - "Practiced Signs"
     - "Raw Power"
   ascendancy: [Constant Gale, Force of Will, Strike Twice, Refracted Infusion]
-  weaponSet1: [Thin Ice, Heavy Frost, Careful Assassin, Controlling Magic, Inescapable Cold, Endless Blizzard, Critical Exploit, Harsh Winter, Alternating Current]
+  weaponSet1: [Thin Ice, Heavy Frost, Inescapable Cold, Endless Blizzard, Harsh Winter, Alternating Current]
   weaponSet2: [Preservation, Lingering Whispers, Master of Hexes, Overexposure]
 farming:
   clear: 3

@@ -261,11 +261,30 @@ export interface AllocationStep {
   set?: WeaponSet;
 }
 
+/** The node as a class sees it: 1.0 nodes can have another name and stats for some classes. */
+export function nodeFor(node: TreeNode, className: string | null | undefined): TreeNode {
+  const v = className ? node.v?.[className] : undefined;
+  return v ? { ...node, n: v.n, s: v.s ?? node.s } : node;
+}
+
+/** The whole tree with class variants applied (for components that read names and stats directly). */
+export function treeForClass(data: TreeData, className: string | null | undefined): TreeData {
+  if (!className) return data;
+  let changed = false;
+  const nodes: TreeData["nodes"] = {};
+  for (const [id, n] of Object.entries(data.nodes)) {
+    const m = nodeFor(n, className);
+    if (m !== n) changed = true;
+    nodes[id] = m;
+  }
+  return changed ? { ...data, nodes } : data;
+}
+
 /** Finds the node with this name allowed for the class/ascendancy, preferring the closest one to the start. */
 export function findNodeByName(graph: TreeGraph, name: string, cls: ClassInfo, ascendancy: string | null): number | null {
   const lower = name.trim().toLowerCase();
   const matches = Object.entries(graph.data.nodes)
-    .filter(([, n]) => n.n.trim().toLowerCase() === lower && n.t !== "start" && isAllocatable(n, cls, ascendancy))
+    .filter(([, n]) => nodeFor(n, cls.name).n.trim().toLowerCase() === lower && n.t !== "start" && isAllocatable(n, cls, ascendancy))
     .map(([id]) => Number(id));
   if (matches.length <= 1) return matches[0] ?? null;
   // Duplicate names (e.g. generic notables): pick the one closest to the class start.

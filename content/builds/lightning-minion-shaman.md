@@ -474,7 +474,6 @@ gearStages:
 passives:
   attribute: int
   path:
-    - "Devoted Protector"
     - "Restless Dead"
     - "Crystalline Flesh"
     - "Lord of Horrors"

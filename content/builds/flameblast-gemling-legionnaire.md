@@ -313,7 +313,7 @@ passives:
     - "Immolation"
   ascendancy: [Essence of Virtue, Advanced Thaumaturgy, Gem Studded, Implanted Gems]
   weaponSet1: [Arsonist, Flamekeeper, Searing Heat, Deterioration]
-  weaponSet2: [Distracting Presence, Cluster Bombs, Utility Ordnance, Multitasking, Primal Growth, Swift Flight]
+  weaponSet2: [Cluster Bombs, Utility Ordnance, Multitasking, Primal Growth]
 farming:
   clear: 2
   single: 3

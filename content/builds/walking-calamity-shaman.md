@@ -319,10 +319,7 @@ gearStages:
 passives:
   attribute: str
   path:
-    - "Relentless Vindicator"
-    - "Bolstering Presence"
     - "Radial Force"
-    - "Cruel Fate"
     - "Viciousness"
     - "Among the Hordes"
     - "Primal Rage"
@@ -335,7 +332,6 @@ passives:
     - "Grounded in the Earth"
     - "Sigil of Fire"
     - "Prism Guard"
-    - "Devoted Protector"
     - "Spirit of the Bear"
     - "Hide of the Bear"
     - "Molten Claw"
@@ -345,9 +341,6 @@ passives:
     - "Overwhelming Strike"
     - "Vulgar Methods"
     - "Barbaric Strength"
-    - "Howling Beast"
-    - "Bonded Precision"
-    - "Leaping Ambush"
     - "Direct Approach"
     - "Chronomancy"
   ascendancy: [Druidic Champion, Furious Wellspring, Reactive Growth, Avatar of Evolution]

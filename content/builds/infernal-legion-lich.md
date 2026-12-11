@@ -429,7 +429,7 @@ passives:
     - "Illuminated Crown"
   ascendancy: [Rupture the Soul, Crystalline Phylactery, Necromantic Conduit, Blackened Heart]
   weaponSet1: [Inspiring Ally, Easy Going, Unspoken Bond, Right Hand of Darkness, Lord of Horrors, Necrotised Flesh]
-  weaponSet2: [Overexposure, Stripped Defences, Acceleration, Preservation, Efficient Contraptions, Careful Assassin]
+  weaponSet2: [Overexposure, Stripped Defences, Acceleration, Preservation, Efficient Contraptions]
 farming:
   clear: 2
   single: 2

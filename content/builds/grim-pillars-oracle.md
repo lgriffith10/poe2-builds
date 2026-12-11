@@ -371,8 +371,6 @@ gearStages:
 passives:
   attribute: str
   path:
-    - Relentless Vindicator
-    - Bolstering Presence
     - Vulgar Methods
     - Barbaric Strength
     - Sigil of Lightning
@@ -381,7 +379,6 @@ passives:
     - All Natural
     - Endless Blizzard
     - Glaciation
-    - Controlling Magic
     - Ancestral Bond
     - Lasting Incantations
     - Wasting Casts
@@ -389,7 +386,7 @@ passives:
     - Calculated Hunter
     - Cower Before the First Ones
   ascendancy: [The Unseen Path, The Lesser Harm, Forced Outcome, Unnamed Heartwood]
-  weaponSet1: [Ancestral Alacrity, Supportive Ancestors, Ancestral Reach, Ancestral Conduits, Stormcharged, Rustle of the Leaves, Mighty Trunk]
+  weaponSet1: [Ancestral Alacrity, Stormcharged, Rustle of the Leaves, Mighty Trunk]
   weaponSet2: [Radial Force, Splitting Ground, Touch the Arcane, Erraticism, Casting Cascade, Overzealous]
 farming:
   clear: 3

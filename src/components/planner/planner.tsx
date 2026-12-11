@@ -15,6 +15,7 @@ import {
   nodesForSet,
   pruneWithWeaponSets,
   roots,
+  treeForClass,
 } from "@/lib/tree";
 import type { PlannerState, SkillGroup, TreeData, WeaponSet } from "@/lib/types";
 import { WEAPON_SET_COLORS } from "@/lib/weapon-sets";
@@ -57,12 +58,14 @@ export function Planner() {
   return <PlannerInner tree={loaded.tree} initial={loaded.initial} />;
 }
 
-function PlannerInner({ tree, initial }: { tree: TreeData; initial: PlannerState }) {
+function PlannerInner({ tree: baseTree, initial }: { tree: TreeData; initial: PlannerState }) {
   const { t: tr, fmt, path } = useI18n();
   const attrShort = [tr.planner.strShort, tr.planner.dexShort, tr.planner.intShort];
   const attrNames = [tr.planner.strength, tr.planner.dexterity, tr.planner.intelligence];
-  const graph = useMemo(() => createGraph(tree), [tree]);
+  const graph = useMemo(() => createGraph(baseTree), [baseTree]);
   const [classIndex, setClassIndex] = useState(initial.classIndex);
+  // Names and stats as the selected class sees them (1.0 class variants).
+  const tree = useMemo(() => treeForClass(baseTree, baseTree.classes[classIndex]?.name), [baseTree, classIndex]);
   const [ascIndex, setAscIndex] = useState(initial.ascIndex);
   const [allocated, setAllocated] = useState<Set<number>>(() => new Set(initial.nodes));
   const [weaponSets, setWeaponSets] = useState<Record<number, WeaponSet>>(initial.weaponSets ?? {});

@@ -378,7 +378,7 @@ passives:
     - "Close Confines"
     - "Swift Flight"
   ascendancy: [Essence of Virtue, Advanced Thaumaturgy, Gem Studded]
-  weaponSet1: [Arsonist, Searing Heat, Fast Acting Toxins, Deterioration, Steady Footing]
+  weaponSet1: [Arsonist, Searing Heat, Fast Acting Toxins, Deterioration]
   weaponSet2: [Volatile Grenades, Grenadier, Cluster Bombs, Utility Ordnance, Multitasking]
 farming:
   clear: 3

@@ -315,12 +315,10 @@ passives:
     - "Unspoken Bond"
     - "Bond of the Cat"
     - "Gravedigger"
-    - "Splintering Force"
     - "Relentless Fallen"
     - "Necrotised Flesh"
     - "Tempered Defences"
-    - "Warlord Leader"
-  ascendancy: [Wild Protector, The Catha's Balance, The Natural Order, Idolatry]
+  ascendancy: [Wild Protector, The Mórrigan's Balance, The Natural Order, Idolatry]
 farming:
   clear: 2
   single: 2
@@ -337,7 +335,7 @@ farming:
 
 Your damage comes from a tamed boss. In Act 3, capture the **Mighty Silverfist** in the **Jungle Ruins** with [[Tame Beast]]: it becomes a Companion gem that slams enemies with its totem. The Natural Order lets Tame Beast capture unique beasts, and Trusted Kinship lets you run a second companion of a different type. [[Wild Protector]] and a few skeletons fill the screen, while [[Pain Offering]] and [[Sniper's Mark]] boost the companions.
 
-The Catha's Balance gives companions part of your weapon's damage, which is why a Runemastered [[Tyranny's Grip]] is the big upgrade. Idolatry, the fourth ascendancy point, rewards socketing Idols for reservation efficiency.
+The Mórrigan's Balance gives companions part of your weapon's damage, which is why a Runemastered [[Tyranny's Grip]] is the big upgrade. Idolatry, the fourth ascendancy point, rewards socketing Idols for reservation efficiency.
 
 ## Leveling
 
@@ -362,14 +360,14 @@ Use [[Spear Stab]] and Whirling Assault until Clearfell, then switch to a crossb
 **Early maps.**
 - 75% elemental resistances; chaos resistance is optional but welcome. As much life as possible.
 - + to Level of all Minion Skills on sceptre, helmet and amulet. On the sceptre, look for "Allies in your Presence deal increased Damage" too.
-- Equip [[Tyranny's Grip]] once The Catha's Balance is allocated, and upgrade it twice at the Verisium Anvil from the Runes of Aldur quest. [[Trenchtimbre]] is the safer option for slightly less damage.
-- In Hardcore, the source guide suggests a shield and Sacred Unity instead of The Catha's Balance and Idolatry, for much more mitigation from the bear.
+- Equip [[Tyranny's Grip]] once The Mórrigan's Balance is allocated, and upgrade it twice at the Verisium Anvil from the Runes of Aldur quest. [[Trenchtimbre]] is the safer option for slightly less damage.
+- In Hardcore, the source guide suggests a shield and Sacred Unity instead of The Mórrigan's Balance and Idolatry, for much more mitigation from the bear.
 
 **Endgame.** Sylvan's Effigy lets you run several companions and Forgotten Warden adds another one for free, so reservation and Idols matter more, along with Idolatry. Both items need a Perfect Jeweller's Orb for maximum sockets when they are level 19 or lower (not possible once corrupted). Idol priority: Idol of Ralakesh in the helmet, Fox Idol in the body armour, Primate Idol in the sceptre, then filler Idols in gloves and boots (Carved Majesty for a big budget). Cheap aura beasts with low reservation and good speed: Venomous Crab Matriarch (27.6%), Bramble Rhoa (34.2%), Alpha Primate (39.6%).
 
 ## Gear Priorities
 
-Life and resistances everywhere, + minion levels on sceptre, helmet and amulet, and the best physical damage weapon you can get for The Catha's Balance. Movement speed on boots.
+Life and resistances everywhere, + minion levels on sceptre, helmet and amulet, and the best physical damage weapon you can get for The Mórrigan's Balance. Movement speed on boots.
 
 ## FAQ
 

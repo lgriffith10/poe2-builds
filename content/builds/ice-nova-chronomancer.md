@@ -316,7 +316,7 @@ passives:
     - "Brain Freeze"
     - "Lucidity"
   ascendancy: [Unbound Encore, Quicksand Hourglass, Phased Form, Ultimate Command]
-  weaponSet1: [Turn the Clock Forward, Controlling Magic, Careful Assassin, Climate Change, Stripped Defences, Overexposure, Stormbreaker]
+  weaponSet1: [Turn the Clock Forward, Climate Change, Stripped Defences, Overexposure, Stormbreaker]
   weaponSet2: [Harsh Winter, Preservation, Lingering Horror, Devoted Protector, Grounded in the Earth, Chronomancy]
 farming:
   clear: 3

@@ -1,6 +1,3301 @@
 {
   "version": "1.0",
-  "published": false,
-  "notesUrl": null,
-  "changes": []
+  "published": true,
+  "notesUrl": "https://pathofexile2.com/community/post/683",
+  "changes": [
+    {
+      "kind": "mechanic",
+      "name": "Poison",
+      "type": "rework",
+      "text": {
+        "en": "Base Poison duration 2s → 4s. Chance to Poison was removed from the passive tree, jewels and corruption implicits, Poison I/II/III supports are removed, and Gas Clouds now apply a single Necrotic Poison (does not count toward the poison limit).",
+        "fr": "Durée de base du Poison 2 s → 4 s. Les chances d'empoisonner disparaissent de l'arbre passif, des joyaux et des implicites de corruption, les supports Poison I/II/III sont retirés, et les nuages de gaz appliquent désormais un seul Necrotic Poison (non compté dans la limite de poisons)."
+      }
+    },
+    {
+      "kind": "mechanic",
+      "name": "Bleeding",
+      "type": "rework",
+      "text": {
+        "en": "Base Bleed magnitude 15% → 30% of the hit's pre-mitigation Physical damage per second, and Bleed lasts 8s on monsters (was 5s). Bleed chance was removed from the passive tree, jewels and corruptions, and Bleed I–IV supports are removed.",
+        "fr": "Magnitude de base du saignement 15 % → 30 % des dégâts physiques du coup (avant mitigation) par seconde, et durée sur les monstres 5 s → 8 s. Les chances de saignement disparaissent de l'arbre passif, des joyaux et des corruptions, et les supports Bleed I à IV sont retirés."
+      }
+    },
+    {
+      "kind": "mechanic",
+      "name": "Ignite",
+      "type": "buff",
+      "text": {
+        "en": "Base Ignite duration 4s → 5s, and Ignites spread by Wildfire-type effects now spread every 0.5s (was 1s).",
+        "fr": "Durée de base de l'Ignite 4 s → 5 s, et les Ignites propagés par les effets de type Wildfire se propagent toutes les 0,5 s (au lieu de 1 s)."
+      }
+    },
+    {
+      "kind": "mechanic",
+      "name": "Critical Hits",
+      "type": "nerf",
+      "text": {
+        "en": "Almost all increased Critical Hit Chance was removed from the passive tree and jewels. Martial weapon crit mods are now local increased (T1 57–66%, was +4.41–5%), and Critical Weakness now adds +1% total crit (was base), lasts 8s (was 4s) and stacks to 10 (was 20). Crit damage mods no longer roll on gloves, but crit chance mods now can.",
+        "fr": "Presque toutes les sources d'augmentation de chance de coup critique disparaissent de l'arbre passif et des joyaux. Les mods de critique des armes martiales deviennent des augmentations locales (T1 57–66 %, au lieu de +4,41–5 %), et Critical Weakness ajoute +1 % de critique total (au lieu de base), dure 8 s (au lieu de 4) et cumule jusqu'à 10 (au lieu de 20). Les mods de dégâts critiques ne peuvent plus apparaître sur les gants, mais la chance de critique oui."
+      }
+    },
+    {
+      "kind": "mechanic",
+      "name": "Charms",
+      "type": "buff",
+      "text": {
+        "en": "Maximum Charm slots 3 → 6. Belt implicits now grant +1–2 Charm slots (was +1–3), and Rune of Acrobatics is renamed Rune of Liberation and grants +1 Charm slot in weapons.",
+        "fr": "Nombre maximum d'emplacements de charmes 3 → 6. Les implicites de ceinture donnent +1–2 emplacements (au lieu de +1–3), et la Rune of Acrobatics devient Rune of Liberation et donne +1 emplacement de charme dans une arme."
+      }
+    },
+    {
+      "kind": "mechanic",
+      "name": "Exposure",
+      "type": "buff",
+      "text": {
+        "en": "Default Exposure now applies -30% to Elemental Resistances (was -20%). Potent Exposure now grants 30% increased Exposure effect (was 20%).",
+        "fr": "L'Exposure par défaut applique désormais -30 % aux résistances élémentaires (au lieu de -20 %). Potent Exposure donne 30 % d'effet d'Exposure augmenté (au lieu de 20 %)."
+      }
+    },
+    {
+      "kind": "mechanic",
+      "name": "Armour Break",
+      "type": "rework",
+      "text": {
+        "en": "Armour Break and Fully Broken Armour last 15s (was 12s), Fully Broken Armour gives 25% increased Physical damage taken (was 20%) and Sundered Armour 25% more (was 20%). Armour Break, Blind, Daze and Impale sources were removed from the passive tree, and Impale's default limit drops from 60 to 20 stacks.",
+        "fr": "Armour Break et Fully Broken Armour durent 15 s (au lieu de 12), Fully Broken Armour donne 25 % de dégâts physiques subis augmentés (au lieu de 20 %) et Sundered Armour 25 % de plus (au lieu de 20 %). Les sources d'Armour Break, Blind, Daze et Impale disparaissent de l'arbre passif, et la limite par défaut d'Impale passe de 60 à 20 cumuls."
+      }
+    },
+    {
+      "kind": "mechanic",
+      "name": "Minions",
+      "type": "rework",
+      "text": {
+        "en": "A bug fix makes Spectres and Tamed Beasts deal much less spell and flat-added damage (about 25% less at gem level 10, 55% at 20, 70% at 30), partly offset for high-power attack minions. Companions now revive after 15s (other minions 7.5s), and Archon of Undeath only boosts Undead minions (25% more damage).",
+        "fr": "Une correction de bug fait que les Spectres et Tamed Beasts infligent beaucoup moins de dégâts de sorts et de dégâts ajoutés (environ 25 % de moins au niveau de gemme 10, 55 % au 20, 70 % au 30), en partie compensé pour les sbires d'attaque puissants. Les compagnons ressuscitent après 15 s (7,5 s pour les autres sbires), et Archon of Undeath ne renforce plus que les sbires morts-vivants (25 % de dégâts en plus)."
+      }
+    },
+    {
+      "kind": "mechanic",
+      "name": "Passive Tree",
+      "type": "rework",
+      "text": {
+        "en": "Free passive refund. Jewel sockets moved off the attribute highways (63 sockets, now behind notables), and radius jewels have 30% smaller radius. Max Endurance/Frenzy/Power charge sources were removed except the former +2 notables (now +1), and 'during Flask effect' passives now last a fixed duration.",
+        "fr": "Remise à zéro gratuite des passifs. Les emplacements de joyaux quittent les autoroutes d'attributs (63 emplacements, désormais derrière des notables), et les joyaux à rayon ont un rayon réduit de 30 %. Les sources de charges max d'Endurance, Frenzy et Power disparaissent, sauf les anciens notables à +2 (désormais +1), et les passifs « pendant l'effet de flasque » durent désormais une durée fixe."
+      }
+    },
+    {
+      "kind": "mechanic",
+      "name": "Spell gem levels",
+      "type": "nerf",
+      "text": {
+        "en": "+levels to all Spell gems now roll up to +4 on staves (was +6), +3 on wands (was +4) and +1 on foci (was +2), and are now prefixes. Spell damage prefixes on staves, wands and foci become 'more' damage at generally lower values.",
+        "fr": "Les niveaux à toutes les gemmes de sort montent désormais jusqu'à +4 sur les bâtons (au lieu de +6), +3 sur les baguettes (au lieu de +4) et +1 sur les focus (au lieu de +2), et deviennent des préfixes. Les préfixes de dégâts des sorts sur bâtons, baguettes et focus deviennent des dégâts « more », avec des valeurs généralement plus basses."
+      }
+    },
+    {
+      "kind": "class",
+      "name": "Duelist",
+      "type": "new",
+      "text": {
+        "en": "New Duelist class focused on swords (over 20 one-hand and 20 two-hand sword bases), with 23 new skills (e.g. Cyclone, Charged Slash, Eviscerate, Rain of Steel) and 140 new passives in the Duelist/Mercenary area. Ascendancies: Knight and Master at Arms.",
+        "fr": "Nouvelle classe Duelist axée sur les épées (plus de 20 bases d'épées à une main et 20 à deux mains), avec 23 nouvelles compétences (par ex. Cyclone, Charged Slash, Eviscerate, Rain of Steel) et 140 nouveaux passifs dans la zone Duelist/Mercenary. Ascendances : Knight et Master at Arms."
+      }
+    },
+    {
+      "kind": "class",
+      "name": "Shadow",
+      "type": "new",
+      "text": {
+        "en": "New Shadow class built around daggers, traps and shades (over 20 dagger and 20 trap bases), with 29 new skills (e.g. Blade Vortex, Ethereal Knives, Cluster Trap, Viper Strike) and 166 new passives in the Shadow/Monk area. Ascendancies: Assassin and Infiltrator.",
+        "fr": "Nouvelle classe Shadow autour des dagues, pièges et ombres (plus de 20 bases de dagues et 20 de pièges), avec 29 nouvelles compétences (par ex. Blade Vortex, Ethereal Knives, Cluster Trap, Viper Strike) et 166 nouveaux passifs dans la zone Shadow/Monk. Ascendances : Assassin et Infiltrator."
+      }
+    },
+    {
+      "kind": "class",
+      "name": "Knight",
+      "type": "new",
+      "text": {
+        "en": "New Duelist ascendancy class. The patch notes do not detail its nodes.",
+        "fr": "Nouvelle ascendance du Duelist. Les notes de patch ne détaillent pas ses nœuds."
+      }
+    },
+    {
+      "kind": "class",
+      "name": "Master at Arms",
+      "type": "new",
+      "text": {
+        "en": "New Duelist ascendancy class. The patch notes do not detail its nodes.",
+        "fr": "Nouvelle ascendance du Duelist. Les notes de patch ne détaillent pas ses nœuds."
+      }
+    },
+    {
+      "kind": "class",
+      "name": "Assassin",
+      "type": "new",
+      "text": {
+        "en": "New Shadow ascendancy class. The patch notes do not detail its nodes.",
+        "fr": "Nouvelle ascendance du Shadow. Les notes de patch ne détaillent pas ses nœuds."
+      }
+    },
+    {
+      "kind": "class",
+      "name": "Infiltrator",
+      "type": "new",
+      "text": {
+        "en": "New Shadow ascendancy class. The patch notes do not detail its nodes.",
+        "fr": "Nouvelle ascendance du Shadow. Les notes de patch ne détaillent pas ses nœuds."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Accelerated Growth",
+      "type": "buff",
+      "text": {
+        "en": "The triggered explosion now deals 3–5 Physical damage at level 1, up to 150–225 at level 20 (was 4–6 up to 111–167). It now supports both Attacks and Spells.",
+        "fr": "L'explosion déclenchée inflige 3–5 dégâts physiques au niveau 1, jusqu'à 150–225 au niveau 20 (au lieu de 4–6 jusqu'à 111–167). Supporte désormais attaques et sorts."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Accelerated Growth II",
+      "type": "rework",
+      "text": {
+        "en": "Renamed Malignant Growth: no longer Blinds, explosion radius 1.8 m → 2.5 m, explodes after 3s (was 1.2s), and deals 5–7 up to 225–338 Physical damage at level 20 (was 4–6 up to 111–167).",
+        "fr": "Renommé Malignant Growth : n'aveugle plus, rayon d'explosion 1,8 m → 2,5 m, explose après 3 s (au lieu de 1,2 s), et inflige 5–7 jusqu'à 225–338 dégâts physiques au niveau 20 (au lieu de 4–6 jusqu'à 111–167)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Acrimony",
+      "type": "buff",
+      "text": {
+        "en": "Enemies hit by non-ailment DoT now have 100% reduced Life regeneration (was 50%) and supported skills deal 20% more non-ailment DoT. Cost multiplier 110% → 120%.",
+        "fr": "Les ennemis touchés par des DoT hors altérations ont 100 % de régénération de vie réduite (au lieu de 50 %) et les compétences supportées infligent 20 % de DoT hors altérations en plus. Multiplicateur de coût 110 % → 120 %."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Adhesive Grenades II",
+      "type": "buff",
+      "text": {
+        "en": "Grenades now also deal 10% more damage per second they have been stationary, up to 40%.",
+        "fr": "Les grenades infligent aussi 10 % de dégâts en plus par seconde passée immobiles, jusqu'à 40 %."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Admixture",
+      "type": "removed",
+      "text": {
+        "en": "Can no longer be obtained.",
+        "fr": "Ne peut plus être obtenu."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Ailith's Chimes",
+      "type": "rework",
+      "text": {
+        "en": "Now grants a Power Charge when expending Combo (was 25% surpassing chance per Combo expended).",
+        "fr": "Donne désormais une Power Charge en dépensant le Combo (au lieu de 25 % de chance surpassante par Combo dépensé)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Amanamu's Tithe",
+      "type": "rework",
+      "text": {
+        "en": "Now grants an Abyssal modifier for 20s when you cull an enemy (was 50% chance when a minion dies), max 1 modifier (was 3). Level requirement 25 → 65.",
+        "fr": "Donne un modificateur abyssal pendant 20 s en achevant (cull) un ennemi (au lieu de 50 % de chance à la mort d'un sbire), 1 modificateur max (au lieu de 3). Niveau requis 25 → 65."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Ambush",
+      "type": "rework",
+      "text": {
+        "en": "Renamed Find Weakness: no longer grants 100% more crit chance against Full Life enemies; instead inflicts 5 Critical Weakness on hit against Full Life enemies.",
+        "fr": "Renommé Find Weakness : ne donne plus 100 % de chance de critique en plus contre les ennemis à pleine vie ; inflige à la place 5 Critical Weakness à l'impact contre les ennemis à pleine vie."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Ancestral Spirits",
+      "type": "buff",
+      "text": {
+        "en": "The Warbringer's spirits gain new effects: Jadecaster makes pinned enemies take 20% increased Physical damage, Jade Hulk grants 25% surpassing Aftershock chance to slams, Warhorn makes Strikes splash, and Spirit Turtle grants an Endurance Charge every 6s.",
+        "fr": "Les esprits du Warbringer gagnent de nouveaux effets : Jadecaster fait subir 20 % de dégâts physiques augmentés aux ennemis épinglés, Jade Hulk donne 25 % de chance surpassante d'Aftershock aux slams, Warhorn donne du splash aux Strikes, et Spirit Turtle donne une Endurance Charge toutes les 6 s."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Arakaali's Lust",
+      "type": "nerf",
+      "text": {
+        "en": "Bug fix: the 8% more hit damage per Poison is now properly capped at 40% more (it was capped at 40 Poisons).",
+        "fr": "Correction de bug : les 8 % de dégâts en plus par Poison sont désormais bien plafonnés à 40 % (le plafond était de 40 Poisons)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Arc",
+      "type": "buff",
+      "text": {
+        "en": "Now deals 3–59 Lightning damage at level 5 up to 31–585 at level 20 (was 2–39 up to 20–386), but Lightning Infusion bonus 200% → 100% more. Gemling Advanced Thaumaturgy quality bonus (20%): 2% more damage per remaining Chain (was 3%).",
+        "fr": "Inflige 3–59 dégâts de foudre au niveau 5 jusqu'à 31–585 au niveau 20 (au lieu de 2–39 jusqu'à 20–386), mais le bonus d'infusion de foudre passe de 200 % à 100 % en plus. Bonus de qualité Gemling (Advanced Thaumaturgy, 20 %) : 2 % de dégâts en plus par Chain restant (au lieu de 3 %)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Arcane Surge",
+      "type": "buff",
+      "text": {
+        "en": "Now grants Arcane Surge after spending 40% of max Mana (was 100%), for 8s (was 10s); the Arcane Surge buff itself now lasts 8s by default (was 4s).",
+        "fr": "Donne Arcane Surge après avoir dépensé 40 % du mana max (au lieu de 100 %), pendant 8 s (au lieu de 10) ; le buff Arcane Surge dure désormais 8 s par défaut (au lieu de 4)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Archon of Chayula",
+      "type": "rework",
+      "text": {
+        "en": "Now has the Sustained tag.",
+        "fr": "A désormais le tag Sustained."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Arctic Armour",
+      "type": "rework",
+      "text": {
+        "en": "No longer deals Cold damage per stage: now 164–246 Cold damage at level 20 (was 101–152 per stage), with 300% more Chill magnitude (was 100%) and 200% more Freeze buildup (was 100%). Gemling Advanced Thaumaturgy quality bonus (20%): 5% increased Armour per stage (was 20%).",
+        "fr": "N'inflige plus de dégâts de froid par palier : désormais 164–246 dégâts de froid au niveau 20 (au lieu de 101–152 par palier), avec 300 % de magnitude de Chill en plus (au lieu de 100 %) et 200 % d'accumulation de Freeze en plus (au lieu de 100 %). Bonus de qualité Gemling (Advanced Thaumaturgy, 20 %) : 5 % d'armure augmentée par palier (au lieu de 20 %)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Armour Break I",
+      "type": "removed",
+      "text": {
+        "en": "Can no longer be obtained; existing gems now work like Break Endurance (10% surpassing chance per enemy Power to gain an Endurance Charge on Fully Breaking Armour).",
+        "fr": "Ne peut plus être obtenu ; les gemmes existantes fonctionnent comme Break Endurance (10 % de chance surpassante par Power ennemi de gagner une Endurance Charge en brisant totalement l'armure)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Armour Break II",
+      "type": "removed",
+      "text": {
+        "en": "Can no longer be obtained; existing gems now work like Break Endurance (10% surpassing chance per enemy Power to gain an Endurance Charge on Fully Breaking Armour).",
+        "fr": "Ne peut plus être obtenu ; les gemmes existantes fonctionnent comme Break Endurance (10 % de chance surpassante par Power ennemi de gagner une Endurance Charge en brisant totalement l'armure)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Armour Break III",
+      "type": "removed",
+      "text": {
+        "en": "Can no longer be obtained; existing gems now work like Break Endurance (10% surpassing chance per enemy Power to gain an Endurance Charge on Fully Breaking Armour).",
+        "fr": "Ne peut plus être obtenu ; les gemmes existantes fonctionnent comme Break Endurance (10 % de chance surpassante par Power ennemi de gagner une Endurance Charge en brisant totalement l'armure)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Armour Demolisher I",
+      "type": "buff",
+      "text": {
+        "en": "Now supports any skill that Hits.",
+        "fr": "Supporte désormais toute compétence qui touche."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Armour Demolisher II",
+      "type": "buff",
+      "text": {
+        "en": "Now supports any skill that Hits.",
+        "fr": "Supporte désormais toute compétence qui touche."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Armour Explosion",
+      "type": "buff",
+      "text": {
+        "en": "Explosion now deals 75–365% Attack damage at levels 1–20, scaling with the parent gem (was 30% of default attack damage), radius 1.4 m → 1.6 m.",
+        "fr": "L'explosion inflige 75–365 % des dégâts d'attaque aux niveaux 1–20, selon la gemme parente (au lieu de 30 % des dégâts d'attaque par défaut), rayon 1,4 m → 1,6 m."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Artillery Ballista",
+      "type": "rework",
+      "text": {
+        "en": "Bolts now deal 29–52% of base Attack damage at levels 7–20 (was 24–40%), but the Ballista has 35% less Life.",
+        "fr": "Les carreaux infligent 29–52 % des dégâts d'attaque de base aux niveaux 7–20 (au lieu de 24–40 %), mais la baliste a 35 % de vie en moins."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Astral Projection",
+      "type": "buff",
+      "text": {
+        "en": "No longer has 25% less Area of Effect.",
+        "fr": "N'a plus 25 % de zone d'effet en moins."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Barkskin",
+      "type": "buff",
+      "text": {
+        "en": "Quality now grants Armour equal to 15% of Energy Shield lost (was 5%).",
+        "fr": "La qualité donne de l'armure égale à 15 % du bouclier d'énergie perdu (au lieu de 5 %)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Barrage",
+      "type": "nerf",
+      "text": {
+        "en": "Gemling Advanced Thaumaturgy quality bonus (20%): 10% chance not to remove Charges (was 20%).",
+        "fr": "Bonus de qualité Gemling (Advanced Thaumaturgy, 20 %) : 10 % de chance de ne pas consommer les charges (au lieu de 20 %)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Berserk",
+      "type": "nerf",
+      "text": {
+        "en": "Gemling Advanced Thaumaturgy quality bonus (20%): +5 maximum Rage (was +8).",
+        "fr": "Bonus de qualité Gemling (Advanced Thaumaturgy, 20 %) : +5 rage maximum (au lieu de +8)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Bhatair's Vengeance",
+      "type": "buff",
+      "text": {
+        "en": "Can now support skills you use or Trigger yourself (was only skills you use).",
+        "fr": "Peut désormais supporter les compétences que vous utilisez ou déclenchez (au lieu de seulement celles que vous utilisez)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Bidding III",
+      "type": "rework",
+      "text": {
+        "en": "Renamed Master's Will.",
+        "fr": "Renommé Master's Will."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Bind Spectre",
+      "type": "rework",
+      "text": {
+        "en": "Spectres now cost up to 35% less Spirit (weaker monsters only), but a minion damage bug fix makes Spectres deal much less spell and flat-added damage (about 25% less at gem level 10, 55% at 20, 70% at 30).",
+        "fr": "Les Spectres coûtent jusqu'à 35 % d'esprit en moins (monstres faibles seulement), mais une correction de bug fait qu'ils infligent beaucoup moins de dégâts de sorts et ajoutés (environ 25 % de moins au niveau 10, 55 % au 20, 70 % au 30)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Biting Frost I",
+      "type": "nerf",
+      "text": {
+        "en": "No longer grants 20% more damage against Frozen Unique enemies.",
+        "fr": "Ne donne plus 20 % de dégâts en plus contre les ennemis uniques gelés."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Bleed I",
+      "type": "removed",
+      "text": {
+        "en": "Can no longer be obtained (Bleed I–IV removed).",
+        "fr": "Ne peut plus être obtenu (Bleed I à IV retirés)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Bleed II",
+      "type": "removed",
+      "text": {
+        "en": "Can no longer be obtained (Bleed I–IV removed).",
+        "fr": "Ne peut plus être obtenu (Bleed I à IV retirés)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Bleed III",
+      "type": "removed",
+      "text": {
+        "en": "Can no longer be obtained (Bleed I–IV removed).",
+        "fr": "Ne peut plus être obtenu (Bleed I à IV retirés)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Blind I",
+      "type": "rework",
+      "text": {
+        "en": "Renamed Surprise Attack: now only Blinds enemies on Full Life (was any enemy hit).",
+        "fr": "Renommé Surprise Attack : n'aveugle plus que les ennemis à pleine vie (au lieu de tout ennemi touché)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Blind II",
+      "type": "rework",
+      "text": {
+        "en": "Renamed Blinding Potency: no longer Blinds on hit; Blind you inflict has 40% increased effect (was 20%).",
+        "fr": "Renommé Blinding Potency : n'aveugle plus à l'impact ; le Blind infligé a 40 % d'effet augmenté (au lieu de 20 %)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Blindside",
+      "type": "removed",
+      "text": {
+        "en": "Can no longer be obtained.",
+        "fr": "Ne peut plus être obtenu."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Blood Boil",
+      "type": "rework",
+      "text": {
+        "en": "Reworked: each Blood Boil makes targets take 0.2–0.3% of their Corrupted Blood as Physical damage over 1s, and pops on death inflict Corrupted Blood equal to 2% of the slain target's max Life on nearby enemies.",
+        "fr": "Refonte : chaque Blood Boil fait subir 0,2–0,3 % du Corrupted Blood de la cible en dégâts physiques sur 1 s, et l'éclatement à la mort inflige aux ennemis proches du Corrupted Blood égal à 2 % de la vie max de la cible tuée."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Blood Hunt",
+      "type": "rework",
+      "text": {
+        "en": "Now has 0.15s Added Attack Time (was 0.15s Total Attack Time), so it scales with attack speed.",
+        "fr": "A désormais 0,15 s de temps d'attaque ajouté (au lieu de 0,15 s de temps d'attaque total), donc profite de la vitesse d'attaque."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Bone Cage",
+      "type": "rework",
+      "text": {
+        "en": "Gemling Advanced Thaumaturgy quality bonus (20%): 20% more Area of Effect (was 40% more Bleed magnitude).",
+        "fr": "Bonus de qualité Gemling (Advanced Thaumaturgy, 20 %) : 20 % de zone d'effet en plus (au lieu de 40 % de magnitude de saignement en plus)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Boneshatter",
+      "type": "buff",
+      "text": {
+        "en": "Stuns now grant Endurance Charges (1 Normal/Magic, 2 Rare, 3 Unique). Attack speed 60% → 100% of base with +0.45s Added Attack Time, no more +0.2 m strike range, quality now 20% more Physical damage. Gemling Advanced Thaumaturgy quality bonus (20%): 20% more AoE (was +2 m radius).",
+        "fr": "Les étourdissements donnent des Endurance Charges (1 normal/magique, 2 rare, 3 unique). Vitesse d'attaque 60 % → 100 % de la base avec +0,45 s de temps d'attaque ajouté, plus de +0,2 m de portée, la qualité donne 20 % de dégâts physiques en plus. Bonus de qualité Gemling (Advanced Thaumaturgy, 20 %) : 20 % de zone en plus (au lieu de +2 m de rayon)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Bonestorm",
+      "type": "rework",
+      "text": {
+        "en": "Gemling Advanced Thaumaturgy quality bonus (20%): 60% more Impale magnitude (was 20% chance not to remove Charges).",
+        "fr": "Bonus de qualité Gemling (Advanced Thaumaturgy, 20 %) : 60 % de magnitude d'Impale en plus (au lieu de 20 % de chance de ne pas consommer les charges)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Bounty I",
+      "type": "rework",
+      "text": {
+        "en": "Reworked: kills grant 5 Life Flask, Mana Flask and Charm charges, plus 10 more of each 4s after the kill.",
+        "fr": "Refonte : chaque élimination donne 5 charges de flasque de vie, de mana et de charme, plus 10 de chaque 4 s après."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Brambleslam",
+      "type": "rework",
+      "text": {
+        "en": "The triggered skill now scales with the supported skill's level (50–109% weapon damage at level 20) instead of a fixed 35% of default attack damage.",
+        "fr": "La compétence déclenchée évolue avec le niveau de la compétence supportée (50–109 % des dégâts de l'arme au niveau 20) au lieu de 35 % fixes des dégâts d'attaque par défaut."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Branching Fissures I",
+      "type": "removed",
+      "text": {
+        "en": "Can no longer be obtained.",
+        "fr": "Ne peut plus être obtenu."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Branching Fissures II",
+      "type": "removed",
+      "text": {
+        "en": "Can no longer be obtained.",
+        "fr": "Ne peut plus être obtenu."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Brutality I",
+      "type": "rework",
+      "text": {
+        "en": "Now gains 25% of damage as extra Physical and deals 50% less Elemental damage (was 25% more Physical damage, no Elemental or Chaos damage).",
+        "fr": "Gagne 25 % des dégâts en physique supplémentaire et inflige 50 % de dégâts élémentaires en moins (au lieu de 25 % de dégâts physiques en plus, sans dégâts élémentaires ni chaos)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Brutality II",
+      "type": "rework",
+      "text": {
+        "en": "Now gains 30% of damage as extra Physical and deals 50% less Elemental damage (was 30% more Physical damage, no Elemental or Chaos damage).",
+        "fr": "Gagne 30 % des dégâts en physique supplémentaire et inflige 50 % de dégâts élémentaires en moins (au lieu de 30 % de dégâts physiques en plus, sans dégâts élémentaires ni chaos)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Brutality III",
+      "type": "rework",
+      "text": {
+        "en": "Renamed Pure Brutality; loses the 20% chance to ignore Physical damage reduction.",
+        "fr": "Renommé Pure Brutality ; perd les 20 % de chance d'ignorer la réduction des dégâts physiques."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Brutus' Brain",
+      "type": "removed",
+      "text": {
+        "en": "Can no longer be obtained.",
+        "fr": "Ne peut plus être obtenu."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Cast on Critical",
+      "type": "nerf",
+      "text": {
+        "en": "A hidden multiplier generating more energy than intended was removed. Gemling Advanced Thaumaturgy quality bonus (20%): buff grants 10% increased crit chance (was 20%).",
+        "fr": "Un multiplicateur caché qui générait trop d'énergie a été retiré. Bonus de qualité Gemling (Advanced Thaumaturgy, 20 %) : le buff donne 10 % de chance de critique augmentée (au lieu de 20 %)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Cast on Dodge",
+      "type": "nerf",
+      "text": {
+        "en": "Gemling Advanced Thaumaturgy quality bonus (20%): +0.5 m Dodge Roll distance (was 1 m).",
+        "fr": "Bonus de qualité Gemling (Advanced Thaumaturgy, 20 %) : +0,5 m de distance de roulade (au lieu de 1 m)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Cast on Elemental Ailment",
+      "type": "buff",
+      "text": {
+        "en": "Energy from Igniting now correctly accounts for the Ignite's share of enemy Ailment Threshold, so Ignite duration and magnitude now generate more energy.",
+        "fr": "L'énergie gagnée en enflammant tient désormais compte de la part du seuil d'altération de l'ennemi, donc la durée et la magnitude d'Ignite génèrent plus d'énergie."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Chain I",
+      "type": "buff",
+      "text": {
+        "en": "The damage penalty no longer applies to the first hit, only to chains.",
+        "fr": "La pénalité de dégâts ne s'applique plus au premier impact, seulement aux rebonds."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Chain II",
+      "type": "buff",
+      "text": {
+        "en": "The damage penalty no longer applies to the first hit, only to chains.",
+        "fr": "La pénalité de dégâts ne s'applique plus au premier impact, seulement aux rebonds."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Chain III",
+      "type": "buff",
+      "text": {
+        "en": "The damage penalty no longer applies to the first hit, only to chains.",
+        "fr": "La pénalité de dégâts ne s'applique plus au premier impact, seulement aux rebonds."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Charge Regulation",
+      "type": "rework",
+      "text": {
+        "en": "At levels 14–20 a Power Charge now grants 27–30% increased crit chance (was 24–26% more), and a Frenzy Charge 18–19% increased Skill Speed (was 24–25%).",
+        "fr": "Aux niveaux 14–20, une Power Charge donne 27–30 % de chance de critique augmentée (au lieu de 24–26 % en plus), et une Frenzy Charge 18–19 % de vitesse des compétences augmentée (au lieu de 24–25 %)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Charged Staff",
+      "type": "nerf",
+      "text": {
+        "en": "Gemling Advanced Thaumaturgy quality bonus (20%): 10% chance not to remove Charges (was 20%).",
+        "fr": "Bonus de qualité Gemling (Advanced Thaumaturgy, 20 %) : 10 % de chance de ne pas consommer les charges (au lieu de 20 %)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Cluster Grenade",
+      "type": "buff",
+      "text": {
+        "en": "Now consumes 5 Heat (was 15); grenades now use 1 cooldown use each and fire in quick succession. Gemling Advanced Thaumaturgy quality bonus (20%): gain 10% as Cold and 10% as Lightning (was 40% reduced detonation time).",
+        "fr": "Consomme 5 de chaleur (au lieu de 15) ; chaque grenade consomme 1 utilisation de recharge et elles partent en rafale. Bonus de qualité Gemling (Advanced Thaumaturgy, 20 %) : gain de 10 % en froid et 10 % en foudre (au lieu de 40 % de temps de détonation réduit)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Cold Exposure",
+      "type": "rework",
+      "text": {
+        "en": "Now inflicts Exposure for 8s on Freezing (was on Critical Hit with Cold damage).",
+        "fr": "Inflige l'Exposure pendant 8 s en gelant (au lieu de sur coup critique de froid)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Cold Penetration",
+      "type": "removed",
+      "text": {
+        "en": "Can no longer be obtained; existing gems were converted into the new Elemental Penetration support.",
+        "fr": "Ne peut plus être obtenu ; les gemmes existantes sont converties en nouveau support Elemental Penetration."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Comet",
+      "type": "rework",
+      "text": {
+        "en": "No longer has +1s to total cast time; now has a 2.4s base cast time (was 1s).",
+        "fr": "N'a plus +1 s au temps d'incantation total ; temps d'incantation de base 2,4 s (au lieu de 1 s)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Commiserate",
+      "type": "removed",
+      "text": {
+        "en": "Can no longer be obtained.",
+        "fr": "Ne peut plus être obtenu."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Contagion",
+      "type": "rework",
+      "text": {
+        "en": "Now spreads each Poison to one enemy (different enemies if possible) instead of to all, and inflicts 1–47 Decay per second at levels 1–20. Gemling Advanced Thaumaturgy quality bonus (20%): 20% more AoE (was 50%).",
+        "fr": "Propage chaque Poison à un seul ennemi (différents si possible) au lieu de tous, et inflige 1–47 de Decay par seconde aux niveaux 1–20. Bonus de qualité Gemling (Advanced Thaumaturgy, 20 %) : 20 % de zone en plus (au lieu de 50 %)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Controlled Destruction",
+      "type": "buff",
+      "text": {
+        "en": "Supported Spells deal 30% more Hit damage (was 25%).",
+        "fr": "Les sorts supportés infligent 30 % de dégâts de coup en plus (au lieu de 25 %)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Cooldown Recovery I",
+      "type": "buff",
+      "text": {
+        "en": "30% increased Cooldown Recovery Rate (was 25%).",
+        "fr": "30 % de vitesse de recharge augmentée (au lieu de 25 %)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Cooldown Recovery II",
+      "type": "buff",
+      "text": {
+        "en": "40% increased Cooldown Recovery Rate (was 30%).",
+        "fr": "40 % de vitesse de recharge augmentée (au lieu de 30 %)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Corrosion",
+      "type": "nerf",
+      "text": {
+        "en": "Now Breaks Armour equal to 30% of Poison damage (was 80%).",
+        "fr": "Brise l'armure à hauteur de 30 % des dégâts de Poison (au lieu de 80 %)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Crater",
+      "type": "buff",
+      "text": {
+        "en": "Triggered skill now scales with the supported skill's level (50–109% weapon damage at level 20, was a fixed 35% of default attack damage), and fissures last 10s (was 6s).",
+        "fr": "La compétence déclenchée évolue avec le niveau de la compétence supportée (50–109 % des dégâts de l'arme au niveau 20, au lieu de 35 % fixes), et les fissures durent 10 s (au lieu de 6)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Creeping Chill",
+      "type": "rework",
+      "text": {
+        "en": "Now deals Cold damage per second based on the supported skill's level: 9.7–469.6 at levels 1–20.",
+        "fr": "Inflige des dégâts de froid par seconde selon le niveau de la compétence supportée : 9,7–469,6 aux niveaux 1–20."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Crescendo II",
+      "type": "rework",
+      "text": {
+        "en": "Non-final strikes now get 25% increased Attack Speed (was 15% more).",
+        "fr": "Les coups non finaux gagnent 25 % de vitesse d'attaque augmentée (au lieu de 15 % en plus)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Cross Slash",
+      "type": "buff",
+      "text": {
+        "en": "Now gains more damage per gem level.",
+        "fr": "Gagne plus de dégâts par niveau de gemme."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Cull The Weak",
+      "type": "buff",
+      "text": {
+        "en": "Successfully culling an enemy now strikes additional targets.",
+        "fr": "Achever un ennemi frappe désormais des cibles supplémentaires."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Culmination I",
+      "type": "rework",
+      "text": {
+        "en": "Now supports skills you use yourself.",
+        "fr": "Supporte désormais les compétences que vous utilisez vous-même."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Culmination II",
+      "type": "rework",
+      "text": {
+        "en": "Now supports skills you use yourself.",
+        "fr": "Supporte désormais les compétences que vous utilisez vous-même."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Dark Effigy",
+      "type": "buff",
+      "text": {
+        "en": "Mana cost reduced by 70%.",
+        "fr": "Coût en mana réduit de 70 %."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Decaying Hex",
+      "type": "rework",
+      "text": {
+        "en": "Profane Decay now applies a non-damaging debuff that inflicts Decay over time (was Chaos damage over time).",
+        "fr": "Profane Decay applique un débuff non offensif qui inflige du Decay au fil du temps (au lieu de dégâts de chaos sur la durée)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Despair",
+      "type": "rework",
+      "text": {
+        "en": "Gemling Advanced Thaumaturgy quality bonus (20%): 20% more AoE (was 50% reduced mana cost).",
+        "fr": "Bonus de qualité Gemling (Advanced Thaumaturgy, 20 %) : 20 % de zone en plus (au lieu de 50 % de coût en mana réduit)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Disengage",
+      "type": "rework",
+      "text": {
+        "en": "Now has 0.2s Added Attack Time (was 0.2s Total Attack Time).",
+        "fr": "A 0,2 s de temps d'attaque ajouté (au lieu de 0,2 s de temps total)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Earthshatter",
+      "type": "buff",
+      "text": {
+        "en": "Spikes renamed Earthen Pillars: 6–9 pillars at levels 7–20 (was 6), 8s duration (was 6s). Attack speed 80% → 100% of base with +0.1s Added Attack Time, and it now steps forward.",
+        "fr": "Les pointes deviennent Earthen Pillars : 6–9 piliers aux niveaux 7–20 (au lieu de 6), durée 8 s (au lieu de 6). Vitesse d'attaque 80 % → 100 % de la base avec +0,1 s de temps ajouté, et avance d'un pas."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Electrocute",
+      "type": "buff",
+      "text": {
+        "en": "Supported skills can now inflict Shock.",
+        "fr": "Les compétences supportées peuvent désormais infliger Shock."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Electrocuting Arrow",
+      "type": "buff",
+      "text": {
+        "en": "Hits against targets with attached Rods gain 20% of damage as extra Lightning by default.",
+        "fr": "Les coups contre des cibles avec des tiges attachées gagnent 20 % des dégâts en foudre supplémentaire par défaut."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Elemental Armament III",
+      "type": "rework",
+      "text": {
+        "en": "Reworked and renamed Elemental Conflux: 20% more Elemental Attack damage, cannot inflict Elemental Ailments, and 5% more Attack damage per Elemental Ailment on the target.",
+        "fr": "Refonte, renommé Elemental Conflux : 20 % de dégâts d'attaque élémentaires en plus, ne peut pas infliger d'altérations élémentaires, et 5 % de dégâts d'attaque en plus par altération élémentaire sur la cible."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Elemental Weakness",
+      "type": "buff",
+      "text": {
+        "en": "Duration 8.4–9s at levels 7–20 (was 6.4–7.4s).",
+        "fr": "Durée 8,4–9 s aux niveaux 7–20 (au lieu de 6,4–7,4 s)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Embitter",
+      "type": "buff",
+      "text": {
+        "en": "Cost multiplier 120% → 100%.",
+        "fr": "Multiplicateur de coût 120 % → 100 %."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Empowered Sparks II",
+      "type": "rework",
+      "text": {
+        "en": "Renamed Polar Sparks and reworked: generating a Power Charge makes your next 3 Spell casts trigger Polar Sparks.",
+        "fr": "Renommé Polar Sparks et refondu : générer une Power Charge fait déclencher Polar Sparks à vos 3 prochains sorts."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Encroaching Ground",
+      "type": "nerf",
+      "text": {
+        "en": "Now 10% more radius per second up to 50% (was 20% increased AoE per second up to 100%).",
+        "fr": "Désormais 10 % de rayon en plus par seconde jusqu'à 50 % (au lieu de 20 % de zone augmentée par seconde jusqu'à 100 %)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Enduring Impact II",
+      "type": "rework",
+      "text": {
+        "en": "Reworked: +15% surpassing chance per enemy Power to gain an Endurance Charge on Heavy Stun.",
+        "fr": "Refonte : +15 % de chance surpassante par Power ennemi de gagner une Endurance Charge sur Heavy Stun."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Enfeeble",
+      "type": "buff",
+      "text": {
+        "en": "Duration 8–9s at levels 3–20 (was 6.2–7.4s). Gemling Advanced Thaumaturgy quality bonus (20%): 20% more AoE (was 50% reduced mana cost).",
+        "fr": "Durée 8–9 s aux niveaux 3–20 (au lieu de 6,2–7,4 s). Bonus de qualité Gemling (Advanced Thaumaturgy, 20 %) : 20 % de zone en plus (au lieu de 50 % de coût en mana réduit)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Eonyr's Thunder",
+      "type": "rework",
+      "text": {
+        "en": "Voltaic explosion has no cooldown and no longer scales with gem level: deals Lightning damage equal to 15% of the corpse's max Life (was 5–14%), radius 2 m (was 1.5–2.1 m); it cannot build Electrocute.",
+        "fr": "L'explosion n'a plus de recharge et n'évolue plus avec le niveau : dégâts de foudre égaux à 15 % de la vie max du cadavre (au lieu de 5–14 %), rayon 2 m (au lieu de 1,5–2,1 m) ; ne contribue pas à l'Electrocute."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Escape Shot",
+      "type": "rework",
+      "text": {
+        "en": "0.4s Added Attack Time (was Total), travel distance -15%, min use time 0.5s; Ice Fragments now deal 60–245% damage (was 60–187%).",
+        "fr": "0,4 s de temps d'attaque ajouté (au lieu de total), distance -15 %, temps d'utilisation min 0,5 s ; les Ice Fragments infligent 60–245 % (au lieu de 60–187 %)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Essence Drain",
+      "type": "rework",
+      "text": {
+        "en": "DoT now 16.5–454.8 Chaos damage per second at levels 3–20 (was 19.3–443.5): slightly weaker early, stronger late (2368.1 at level 30, was 1955.8). It now also applies Decay.",
+        "fr": "DoT désormais 16,5–454,8 dégâts de chaos par seconde aux niveaux 3–20 (au lieu de 19,3–443,5) : un peu plus faible au début, plus fort ensuite (2368,1 au niveau 30, au lieu de 1955,8). Applique aussi du Decay."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Excise",
+      "type": "removed",
+      "text": {
+        "en": "Can no longer be obtained.",
+        "fr": "Ne peut plus être obtenu."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Expanse",
+      "type": "buff",
+      "text": {
+        "en": "Now 100% increased AoE (was 50%), but it is now in the Increased Area of Effect support family (may conflict with other AoE supports).",
+        "fr": "100 % de zone augmentée (au lieu de 50 %), mais fait désormais partie de la famille Increased Area of Effect (peut entrer en conflit avec d'autres supports de zone)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Exploit Weakness",
+      "type": "buff",
+      "text": {
+        "en": "Cost multiplier 130% → 120%.",
+        "fr": "Multiplicateur de coût 130 % → 120 %."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Explosive Grenade",
+      "type": "buff",
+      "text": {
+        "en": "Now consumes 5 Heat (was 15); grenades now use 1 cooldown use each and fire in quick succession.",
+        "fr": "Consomme 5 de chaleur (au lieu de 15) ; chaque grenade consomme 1 utilisation de recharge et elles partent en rafale."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Explosive Spear",
+      "type": "buff",
+      "text": {
+        "en": "Frenzy-charged variant deals 200–817% at levels 1–20 (was 200–724%) and has 100% more Ignite magnitude (was increased); movement penalty 70% → 50%. Gemling Advanced Thaumaturgy quality bonus (20%): gain 25% as extra Fire (was 20% chance not to remove charges).",
+        "fr": "La variante Frenzy inflige 200–817 % aux niveaux 1–20 (au lieu de 200–724 %) et a 100 % de magnitude d'Ignite en plus (au lieu d'augmentée) ; pénalité de déplacement 70 % → 50 %. Bonus de qualité Gemling (Advanced Thaumaturgy, 20 %) : gain de 25 % en feu supplémentaire (au lieu de 20 % de chance de ne pas consommer les charges)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Eye of Winter",
+      "type": "rework",
+      "text": {
+        "en": "Cooldown removed, but damage cut: 22–32 Cold at level 20 (was 40–59), 20 shards/s (was 30), Elemental Ground bonus 50% (was 100%), cast time 2s (was 1.4s), first-hit bonus 400% more (was 900%). Gemling Advanced Thaumaturgy quality bonus (20%): 20% chance to return (was 50%).",
+        "fr": "Recharge retirée, mais dégâts réduits : 22–32 froid au niveau 20 (au lieu de 40–59), 20 éclats/s (au lieu de 30), bonus de sol élémentaire 50 % (au lieu de 100 %), incantation 2 s (au lieu de 1,4 s), bonus du premier coup 400 % (au lieu de 900 %). Bonus de qualité Gemling (Advanced Thaumaturgy, 20 %) : 20 % de chance de retour (au lieu de 50 %)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Falling Thunder",
+      "type": "buff",
+      "text": {
+        "en": "Quality now 30% more damage per Power Charge (was 20%), and a bug fix lets it cause Aftershocks. Gemling Advanced Thaumaturgy quality bonus (20%): 20% increased Shock magnitude (was 20% chance not to consume a charge).",
+        "fr": "La qualité donne 30 % de dégâts en plus par Power Charge (au lieu de 20 %), et une correction lui permet de causer des Aftershocks. Bonus de qualité Gemling (Advanced Thaumaturgy, 20 %) : 20 % de magnitude de Shock augmentée (au lieu de 20 % de chance de ne pas consommer une charge)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Feeding Frenzy II",
+      "type": "rework",
+      "text": {
+        "en": "Minions deal 35% more damage (was 30%) but take 30% more damage (was 15%).",
+        "fr": "Les sbires infligent 35 % de dégâts en plus (au lieu de 30 %) mais subissent 30 % de dégâts en plus (au lieu de 15 %)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Ferocious Roar",
+      "type": "nerf",
+      "text": {
+        "en": "Armour Break per empowered hit reduced by about 30%.",
+        "fr": "Armour Break par coup renforcé réduit d'environ 30 %."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Fire Penetration I",
+      "type": "removed",
+      "text": {
+        "en": "Can no longer be obtained; existing gems were converted into the new Elemental Penetration support.",
+        "fr": "Ne peut plus être obtenu ; les gemmes existantes sont converties en nouveau support Elemental Penetration."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Fire Penetration II",
+      "type": "removed",
+      "text": {
+        "en": "Can no longer be obtained.",
+        "fr": "Ne peut plus être obtenu."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Firestorm",
+      "type": "buff",
+      "text": {
+        "en": "Fire bolts 133–200 at level 20 (was 111–167), Ice bolts 114–171 (was 95–143), Lightning bolts 19–361 (was 16–302); Fire Infusion now grants 100% more damage (was increased).",
+        "fr": "Projectiles de feu 133–200 au niveau 20 (au lieu de 111–167), de glace 114–171 (au lieu de 95–143), de foudre 19–361 (au lieu de 16–302) ; l'infusion de feu donne 100 % de dégâts en plus (au lieu d'augmentés)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Fist of War III",
+      "type": "buff",
+      "text": {
+        "en": "Ancestral Boost up to once every 10s (was 14s).",
+        "fr": "Ancestral Boost au plus une fois toutes les 10 s (au lieu de 14)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Flameblast",
+      "type": "rework",
+      "text": {
+        "en": "Cooldown removed. Gemling Advanced Thaumaturgy quality bonus (20%): 10% more ailment magnitude per stage (was 40%).",
+        "fr": "Recharge retirée. Bonus de qualité Gemling (Advanced Thaumaturgy, 20 %) : 10 % de magnitude d'altérations en plus par palier (au lieu de 40 %)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Flicker Strike",
+      "type": "rework",
+      "text": {
+        "en": "Flickers after the first find targets with 35% reduced distance. Gemling Advanced Thaumaturgy quality bonus (20%): 30% more damage against Full Life enemies (was 20% chance not to remove charges).",
+        "fr": "Les téléportations après la première cherchent des cibles à 35 % de distance réduite. Bonus de qualité Gemling (Advanced Thaumaturgy, 20 %) : 30 % de dégâts en plus contre les ennemis à pleine vie (au lieu de 20 % de chance de ne pas consommer les charges)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Forge Hammer",
+      "type": "rework",
+      "text": {
+        "en": "Attack speed 70% → 100% of base with +0.3s Added Attack Time. All Molten Fissure skills now deal 70% less Aftershock damage, with 0.5s minimum between aftershocks (was 0.2s), but overlapping fissures can hit the same target.",
+        "fr": "Vitesse d'attaque 70 % → 100 % de la base avec +0,3 s de temps ajouté. Toutes les compétences à Molten Fissure infligent 70 % de dégâts d'Aftershock en moins, avec 0,5 s minimum entre deux (au lieu de 0,2 s), mais des fissures superposées peuvent toucher la même cible."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Fortress II",
+      "type": "buff",
+      "text": {
+        "en": "No longer has 20% less AoE.",
+        "fr": "N'a plus 20 % de zone en moins."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Fragmentation Rounds",
+      "type": "nerf",
+      "text": {
+        "en": "No longer has 50% more hit damage for explosions originating from Unique enemies.",
+        "fr": "N'a plus 50 % de dégâts de coup en plus pour les explosions provenant d'ennemis uniques."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Freezing Mark",
+      "type": "rework",
+      "text": {
+        "en": "Gemling Advanced Thaumaturgy quality bonus (20%): buff grants +10% of damage as Cold (was 50% reduced mana cost).",
+        "fr": "Bonus de qualité Gemling (Advanced Thaumaturgy, 20 %) : le buff donne +10 % des dégâts en froid (au lieu de 50 % de coût en mana réduit)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Frenzied Riposte",
+      "type": "nerf",
+      "text": {
+        "en": "Supported skills can no longer apply Parried.",
+        "fr": "Les compétences supportées ne peuvent plus appliquer Parried."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Frost Bomb",
+      "type": "buff",
+      "text": {
+        "en": "Infusions it generates are now collected automatically, whatever the distance.",
+        "fr": "Les infusions générées sont désormais ramassées automatiquement, quelle que soit la distance."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Frost Darts",
+      "type": "nerf",
+      "text": {
+        "en": "Gemling Advanced Thaumaturgy quality bonus (20%): Forks 1 additional time (was 2).",
+        "fr": "Bonus de qualité Gemling (Advanced Thaumaturgy, 20 %) : Fork 1 fois de plus (au lieu de 2)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Frost Wall",
+      "type": "rework",
+      "text": {
+        "en": "Now 1 cooldown use (was 3) with a 3s cooldown (was 5s). Gemling Advanced Thaumaturgy quality bonus (20%): 100% increased Ice Crystal Life (was 400%).",
+        "fr": "Désormais 1 utilisation (au lieu de 3) avec 3 s de recharge (au lieu de 5). Bonus de qualité Gemling (Advanced Thaumaturgy, 20 %) : 100 % de vie des cristaux augmentée (au lieu de 400 %)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Frostbolt",
+      "type": "rework",
+      "text": {
+        "en": "Gemling Advanced Thaumaturgy quality bonus (20%): +10% chance to fire 8 extra projectiles in a circle (was 40% more projectile speed).",
+        "fr": "Bonus de qualité Gemling (Advanced Thaumaturgy, 20 %) : +10 % de chance de tirer 8 projectiles en cercle (au lieu de 40 % de vitesse de projectile en plus)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Frozen Locus",
+      "type": "rework",
+      "text": {
+        "en": "Quality now grants 20% more Cold damage (was 20% more Chill magnitude).",
+        "fr": "La qualité donne 20 % de dégâts de froid en plus (au lieu de 20 % de magnitude de Chill en plus)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Frozen Spite",
+      "type": "buff",
+      "text": {
+        "en": "Can now support any skill that Hits (was Attacks only).",
+        "fr": "Supporte désormais toute compétence qui touche (au lieu des attaques seulement)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Furious Slam",
+      "type": "rework",
+      "text": {
+        "en": "Quality now grants 20% of damage as extra Physical (was 40% increased Stun Threshold).",
+        "fr": "La qualité donne 20 % des dégâts en physique supplémentaire (au lieu de 40 % de seuil d'étourdissement augmenté)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Fury of the Mountain",
+      "type": "buff",
+      "text": {
+        "en": "Base mana cost -25% and gains the Fire tag. Gemling Advanced Thaumaturgy quality bonus (20%): +3 Fissure limit (was 20% more Attack Speed).",
+        "fr": "Coût en mana de base -25 % et gagne le tag Fire. Bonus de qualité Gemling (Advanced Thaumaturgy, 20 %) : +3 à la limite de fissures (au lieu de 20 % de vitesse d'attaque en plus)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Galvanic Field",
+      "type": "buff",
+      "text": {
+        "en": "Orb duration 6s → 8s.",
+        "fr": "Durée de l'orbe 6 s → 8 s."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Gambleshot",
+      "type": "buff",
+      "text": {
+        "en": "No longer has 15% less Projectile damage; cost multiplier 100% → 120%.",
+        "fr": "N'a plus 15 % de dégâts de projectile en moins ; multiplicateur de coût 100 % → 120 %."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Garukhan's Resolve",
+      "type": "rework",
+      "text": {
+        "en": "Now in the Combo Finisher family; supported skills require 12 Combo.",
+        "fr": "Fait désormais partie de la famille Combo Finisher ; les compétences supportées demandent 12 Combo."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Gas Arrow",
+      "type": "buff",
+      "text": {
+        "en": "Gas Cloud applies a Necrotic Poison. Explosion 307–876% at levels 7–20 (was 147–281%), Gas Cloud 273–779% (was 115–218%).",
+        "fr": "Le nuage applique un Necrotic Poison. Explosion 307–876 % aux niveaux 7–20 (au lieu de 147–281 %), nuage 273–779 % (au lieu de 115–218 %)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Gas Grenade",
+      "type": "buff",
+      "text": {
+        "en": "Radius 1.8 m at all levels (was 1.4–2 m), up to 6 cooldown uses at level 20 (was 3), larger and faster clouds; explosion 261–735% at levels 5–20 (was 218–612%), cloud 232–779% (was 218–612%).",
+        "fr": "Rayon 1,8 m à tous les niveaux (au lieu de 1,4–2 m), jusqu'à 6 utilisations au niveau 20 (au lieu de 3), nuages plus grands et plus rapides ; explosion 261–735 % aux niveaux 5–20 (au lieu de 218–612 %), nuage 232–779 % (au lieu de 218–612 %)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Glacial Cascade",
+      "type": "rework",
+      "text": {
+        "en": "Final burst consumes Freeze for 250% more damage at level 1 up to 345% at 20 (was 250% vs non-Unique / 425% vs Unique), base attack speed 75% → 80%, quality 20% extra Cold (was 15%). Gemling Advanced Thaumaturgy quality bonus (20%): 20% more AoE (was 20% more Attack Speed).",
+        "fr": "L'explosion finale consomme le Freeze pour 250 % de dégâts en plus au niveau 1 jusqu'à 345 % au 20 (au lieu de 250 % contre non-uniques / 425 % contre uniques), vitesse d'attaque de base 75 % → 80 %, qualité 20 % de froid supplémentaire (au lieu de 15 %). Bonus de qualité Gemling (Advanced Thaumaturgy, 20 %) : 20 % de zone en plus (au lieu de 20 % de vitesse d'attaque en plus)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Glacial Lance",
+      "type": "buff",
+      "text": {
+        "en": "Explosion 314–755% at levels 7–20 (was 307–670%), movement penalty 70% → 50%. Gemling Advanced Thaumaturgy quality bonus (20%): gain 25% as extra Cold (was 20% chance not to remove charges).",
+        "fr": "Explosion 314–755 % aux niveaux 7–20 (au lieu de 307–670 %), pénalité de déplacement 70 % → 50 %. Bonus de qualité Gemling (Advanced Thaumaturgy, 20 %) : gain de 25 % en froid supplémentaire (au lieu de 20 % de chance de ne pas consommer les charges)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Grim Pillars",
+      "type": "nerf",
+      "text": {
+        "en": "Level 20 eruption 74–111 Cold (was 99–149), explosion 128–191 (was 159–239), cast time 0.7s → 1s, 5 pillars (was 8).",
+        "fr": "Éruption au niveau 20 74–111 froid (au lieu de 99–149), explosion 128–191 (au lieu de 159–239), incantation 0,7 s → 1 s, 5 piliers (au lieu de 8)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Hammer of the Gods",
+      "type": "nerf",
+      "text": {
+        "en": "Hammerfall duration is now unscalable. Gemling Advanced Thaumaturgy quality bonus (20%): 20% chance not to consume Glory (was 50%).",
+        "fr": "La durée de Hammerfall n'est plus modifiable. Bonus de qualité Gemling (Advanced Thaumaturgy, 20 %) : 20 % de chance de ne pas consommer la Glory (au lieu de 50 %)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Hand of Chayula",
+      "type": "buff",
+      "text": {
+        "en": "Attack speed 89% → 100% of base with 0.5s Added Attack Time (was 0.35s Total). Gemling Advanced Thaumaturgy quality bonus (20%): gain 20% as Chaos (was 50% reduced mana cost).",
+        "fr": "Vitesse d'attaque 89 % → 100 % de la base avec 0,5 s de temps ajouté (au lieu de 0,35 s total). Bonus de qualité Gemling (Advanced Thaumaturgy, 20 %) : gain de 20 % en chaos (au lieu de 50 % de coût en mana réduit)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Harmonic Remnants I",
+      "type": "buff",
+      "text": {
+        "en": "Remnants can be collected from 40% further (was 35%).",
+        "fr": "Les vestiges se ramassent 40 % plus loin (au lieu de 35 %)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Harmonic Remnants II",
+      "type": "rework",
+      "text": {
+        "en": "Remnants can be collected from 60% further (was 35%), but loses the 20% chance for an extra Remnant.",
+        "fr": "Les vestiges se ramassent 60 % plus loin (au lieu de 35 %), mais perd les 20 % de chance de vestige supplémentaire."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Heightened Charges",
+      "type": "buff",
+      "text": {
+        "en": "25% chance to double charge-consumption benefits (was 20%).",
+        "fr": "25 % de chance de doubler les bonus de consommation de charges (au lieu de 20 %)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Herald of Ash",
+      "type": "rework",
+      "text": {
+        "en": "Now ignites as though dealing 30–49% of overkill damage as Fire at levels 4–20 (was Ignite for 17.67–23% of overkill per second); same function, fixes Ignite bugs.",
+        "fr": "Enflamme comme si infligeant 30–49 % des dégâts excédentaires en feu aux niveaux 4–20 (au lieu d'un Ignite à 17,67–23 % par seconde) ; même fonctionnement, corrige des bugs d'Ignite."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Herald of Blood",
+      "type": "rework",
+      "text": {
+        "en": "Now grants 10–29% increased Bleed magnitude at levels 4–20 instead of 43–59% chance to Aggravate, and no longer destroys exploded corpses. Gemling Advanced Thaumaturgy quality bonus (20%): buff grants 20% increased Physical damage (was 15%).",
+        "fr": "Donne 10–29 % de magnitude de saignement augmentée aux niveaux 4–20 au lieu de 43–59 % de chance d'aggraver, et ne détruit plus les cadavres explosés. Bonus de qualité Gemling (Advanced Thaumaturgy, 20 %) : le buff donne 20 % de dégâts physiques augmentés (au lieu de 15 %)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Herald of Plague",
+      "type": "rework",
+      "text": {
+        "en": "Now spreads all regular Poisons (was only the strongest), but each Poison to a single enemy.",
+        "fr": "Propage tous les Poisons normaux (au lieu du plus fort seulement), mais chaque Poison à un seul ennemi."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Hollow Form",
+      "type": "nerf",
+      "text": {
+        "en": "You cannot gain Power Charges while using it.",
+        "fr": "Vous ne pouvez plus gagner de Power Charges en l'utilisant."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Holy Descent",
+      "type": "buff",
+      "text": {
+        "en": "Consecrated Ground on landing lasts 8s (was 4s).",
+        "fr": "Le sol consacré à l'atterrissage dure 8 s (au lieu de 4)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Ice Bite I",
+      "type": "buff",
+      "text": {
+        "en": "Can support skills you use or Trigger; the 25% extra Cold buff lasts 6s (was 5s), 50% longer when Freezing a Unique.",
+        "fr": "Peut supporter les compétences utilisées ou déclenchées ; le buff de 25 % de froid dure 6 s (au lieu de 5), 50 % de plus en gelant un unique."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Ice Bite II",
+      "type": "buff",
+      "text": {
+        "en": "Can support skills you use or Trigger; buff lasts 50% longer when Freezing a Unique.",
+        "fr": "Peut supporter les compétences utilisées ou déclenchées ; le buff dure 50 % de plus en gelant un unique."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Ice Nova",
+      "type": "nerf",
+      "text": {
+        "en": "Gemling Advanced Thaumaturgy quality bonus (20%): 20% chance not to consume Infusions (was 40%).",
+        "fr": "Bonus de qualité Gemling (Advanced Thaumaturgy, 20 %) : 20 % de chance de ne pas consommer les infusions (au lieu de 40 %)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Ice Shot",
+      "type": "rework",
+      "text": {
+        "en": "Now a Tier 5 gem; shards always fire 7 projectiles and can't be modified (was 8–11 at levels 9–20). Gemling Advanced Thaumaturgy quality bonus (20%): 20% reduced movement penalty (was 40%).",
+        "fr": "Désormais gemme de tier 5 ; les éclats tirent toujours 7 projectiles, non modifiables (au lieu de 8–11 aux niveaux 9–20). Bonus de qualité Gemling (Advanced Thaumaturgy, 20 %) : 20 % de pénalité de déplacement réduite (au lieu de 40 %)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Ice-Tipped Arrows",
+      "type": "nerf",
+      "text": {
+        "en": "Now a Tier 9 gem; Ice Fragments can only trigger once per enemy per skill use.",
+        "fr": "Désormais gemme de tier 9 ; les Ice Fragments ne se déclenchent qu'une fois par ennemi et par utilisation."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Ignite I",
+      "type": "rework",
+      "text": {
+        "en": "Flammability magnitude 100% → 30% more, but Ignites deal damage 20% faster.",
+        "fr": "Magnitude de Flammability 100 % → 30 % en plus, mais les Ignites infligent leurs dégâts 20 % plus vite."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Ignite II",
+      "type": "rework",
+      "text": {
+        "en": "Flammability magnitude 150% → 40% more, but Ignites deal damage 25% faster.",
+        "fr": "Magnitude de Flammability 150 % → 40 % en plus, mais les Ignites infligent leurs dégâts 25 % plus vite."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Ignite III",
+      "type": "rework",
+      "text": {
+        "en": "Flammability magnitude 200% → 50% more, Ignites deal damage 30% faster (was 15%).",
+        "fr": "Magnitude de Flammability 200 % → 50 % en plus, les Ignites infligent leurs dégâts 30 % plus vite (au lieu de 15 %)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Impending Doom",
+      "type": "rework",
+      "text": {
+        "en": "Doom Blast now triggers when a target Cursed by the supported skill dies (was when the Curse expired).",
+        "fr": "Doom Blast se déclenche quand une cible maudite par la compétence supportée meurt (au lieu de l'expiration de la malédiction)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Incendiary Shot",
+      "type": "buff",
+      "text": {
+        "en": "Ignites deal damage 200% more rapidly (was faster), 30% more Ignite duration per fragment (was increased), 13–40% Attack damage at levels 3–20 (was 11–36%), Heat cost 15 → 5.",
+        "fr": "Les Ignites infligent leurs dégâts 200 % plus rapidement (« more » au lieu de « faster »), 30 % de durée d'Ignite en plus par fragment (au lieu d'augmentée), 13–40 % de dégâts d'attaque aux niveaux 3–20 (au lieu de 11–36 %), chaleur 15 → 5."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Incision",
+      "type": "removed",
+      "text": {
+        "en": "Can no longer be obtained (Incision sources also removed from the tree and jewels).",
+        "fr": "Ne peut plus être obtenu (les sources d'Incision disparaissent aussi de l'arbre et des joyaux)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Inexorable Critical I",
+      "type": "removed",
+      "text": {
+        "en": "Can no longer be obtained.",
+        "fr": "Ne peut plus être obtenu."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Inexorable Critical II",
+      "type": "removed",
+      "text": {
+        "en": "Can no longer be obtained.",
+        "fr": "Ne peut plus être obtenu."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Infernal Cry",
+      "type": "rework",
+      "text": {
+        "en": "Combust now deals Attack damage based on weapon damage: 61–181% at levels 3–20 (was base Fire attack damage). Gemling Advanced Thaumaturgy quality bonus (20%): 20% more AoE (was +3 m radius).",
+        "fr": "Combust inflige des dégâts d'attaque basés sur l'arme : 61–181 % aux niveaux 3–20 (au lieu de dégâts de feu de base). Bonus de qualité Gemling (Advanced Thaumaturgy, 20 %) : 20 % de zone en plus (au lieu de +3 m de rayon)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Innervate",
+      "type": "rework",
+      "text": {
+        "en": "Now grants 25% of damage as Lightning for 5s on Shocking or Electrocuting (was on killing a Shocked enemy).",
+        "fr": "Donne 25 % des dégâts en foudre pendant 5 s en infligeant Shock ou Electrocute (au lieu de tuer un ennemi choqué)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Jagged Ground I",
+      "type": "buff",
+      "text": {
+        "en": "Base duration 4s → 8s; Jagged Ground now also slows enemies by 40%.",
+        "fr": "Durée de base 4 s → 8 s ; le Jagged Ground ralentit aussi les ennemis de 40 %."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Killing Palm",
+      "type": "nerf",
+      "text": {
+        "en": "Now dashes to 2–4 additional targets at levels 1–20 (was unintentionally unlimited).",
+        "fr": "Se précipite sur 2–4 cibles supplémentaires aux niveaux 1–20 (au lieu d'un nombre illimité par erreur)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Leap Slam",
+      "type": "rework",
+      "text": {
+        "en": "+0.65s Added Attack Time plus up to 0.5s based on distance (was Total Attack Time), minimum use time 0.65s.",
+        "fr": "+0,65 s de temps d'attaque ajouté plus jusqu'à 0,5 s selon la distance (au lieu de temps total), temps d'utilisation min 0,65 s."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Lightning Arrow",
+      "type": "buff",
+      "text": {
+        "en": "Attack speed 90% → 100% of base.",
+        "fr": "Vitesse d'attaque 90 % → 100 % de la base."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Lightning Penetration",
+      "type": "removed",
+      "text": {
+        "en": "Can no longer be obtained; existing gems were converted into the new Elemental Penetration support.",
+        "fr": "Ne peut plus être obtenu ; les gemmes existantes sont converties en nouveau support Elemental Penetration."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Lightning Rod",
+      "type": "rework",
+      "text": {
+        "en": "Gemling Advanced Thaumaturgy quality bonus (20%): +2 maximum Lightning Rods (was 20% more Attack Speed).",
+        "fr": "Bonus de qualité Gemling (Advanced Thaumaturgy, 20 %) : +2 Lightning Rods maximum (au lieu de 20 % de vitesse d'attaque en plus)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Lightning Spear",
+      "type": "buff",
+      "text": {
+        "en": "Movement penalty while using it 70% → 50%. Gemling Advanced Thaumaturgy quality bonus (20%): 10% chance to double charge benefits (was 20%).",
+        "fr": "Pénalité de déplacement 70 % → 50 %. Bonus de qualité Gemling (Advanced Thaumaturgy, 20 %) : 10 % de chance de doubler les bonus de charges (au lieu de 20 %)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Living Bomb",
+      "type": "buff",
+      "text": {
+        "en": "The 1 active seed limit is now per enemy (was global), and Infusions are collected automatically.",
+        "fr": "La limite d'une graine active est désormais par ennemi (au lieu de globale), et les infusions sont ramassées automatiquement."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Living Lightning",
+      "type": "buff",
+      "text": {
+        "en": "Can now support Spells as well as Attacks.",
+        "fr": "Peut désormais supporter les sorts en plus des attaques."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Living Lightning II",
+      "type": "buff",
+      "text": {
+        "en": "Can now support Spells as well as Attacks.",
+        "fr": "Peut désormais supporter les sorts en plus des attaques."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Long Fuse I",
+      "type": "buff",
+      "text": {
+        "en": "Grenades can now be detonated early and still get the damage bonus.",
+        "fr": "Les grenades peuvent désormais exploser plus tôt tout en gardant le bonus de dégâts."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Long Fuse II",
+      "type": "buff",
+      "text": {
+        "en": "Grenades can now be detonated early and still get the damage bonus.",
+        "fr": "Les grenades peuvent désormais exploser plus tôt tout en gardant le bonus de dégâts."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Lunar Assault",
+      "type": "buff",
+      "text": {
+        "en": "Quality now 20% extra Cold (was 10%). Gemling Advanced Thaumaturgy quality bonus (20%): 40% more Freeze duration (was 20% Cold penetration).",
+        "fr": "La qualité donne 20 % de froid supplémentaire (au lieu de 10 %). Bonus de qualité Gemling (Advanced Thaumaturgy, 20 %) : 40 % de durée de Freeze en plus (au lieu de 20 % de pénétration de froid)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Magma Barrier",
+      "type": "buff",
+      "text": {
+        "en": "Becomes fully imbued after 4s (was 8s); charge time is now a repeat interval affected by cooldown recovery.",
+        "fr": "Est totalement imprégné après 4 s (au lieu de 8) ; le temps de charge devient un intervalle affecté par la vitesse de recharge."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Mantra of Destruction",
+      "type": "rework",
+      "text": {
+        "en": "Now counts as a Spell.",
+        "fr": "Compte désormais comme un sort."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Mark for Death",
+      "type": "rework",
+      "text": {
+        "en": "Marked enemies take 30% increased Armour Break (was: hits Break Armour equal to 10% of Physical damage).",
+        "fr": "Les ennemis marqués subissent 30 % d'Armour Break augmenté (au lieu de briser l'armure à hauteur de 10 % des dégâts physiques)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Mark for Death II",
+      "type": "rework",
+      "text": {
+        "en": "Marked enemies take 40% increased Armour Break (was: hits Break Armour equal to 15% of Physical damage).",
+        "fr": "Les ennemis marqués subissent 40 % d'Armour Break augmenté (au lieu de briser l'armure à hauteur de 15 % des dégâts physiques)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Mirage Archer",
+      "type": "rework",
+      "text": {
+        "en": "Renamed Projected Mirage. Gemling Advanced Thaumaturgy quality bonus (20%): 20% increased Reservation Efficiency (was 40%).",
+        "fr": "Renommé Projected Mirage. Bonus de qualité Gemling (Advanced Thaumaturgy, 20 %) : 20 % d'efficacité de réservation augmentée (au lieu de 40 %)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Molten Crash",
+      "type": "rework",
+      "text": {
+        "en": "Now 0.65s Added Attack Time (was 0.55s Total Attack Time).",
+        "fr": "Désormais 0,65 s de temps d'attaque ajouté (au lieu de 0,55 s de temps total)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Morgana's Tempest",
+      "type": "buff",
+      "text": {
+        "en": "No longer has 35% less damage.",
+        "fr": "N'a plus 35 % de dégâts en moins."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Mortar Cannon",
+      "type": "rework",
+      "text": {
+        "en": "Cooldown now equals the socketed Grenade's cooldown, duration 8s → 12s, 35% less Life, 50% cheaper to place and 50% less mana cost for supported Grenades; default limit fixed to 1 (was 2 despite the tooltip).",
+        "fr": "La recharge est celle de la grenade associée, durée 8 s → 12 s, 35 % de vie en moins, 50 % moins cher à poser et 50 % de coût en mana en moins pour les grenades ; limite par défaut corrigée à 1 (au lieu de 2 malgré l'infobulle)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Muster",
+      "type": "nerf",
+      "text": {
+        "en": "The 7% more damage per distinct reviving minion type now only applies to Undead minions and Undead types.",
+        "fr": "Les 7 % de dégâts en plus par type de sbire ressuscitable ne s'appliquent plus qu'aux sbires morts-vivants."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Mysticism I",
+      "type": "rework",
+      "text": {
+        "en": "Reworked: while the supported skill is active and you are on full ES you have Mysticism: 15% more Spell damage and Mana costs converted to ES costs.",
+        "fr": "Refonte : tant que la compétence supportée est active et l'ES plein, vous avez Mysticism : 15 % de dégâts des sorts en plus et coûts en mana convertis en coûts d'ES."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Mysticism II",
+      "type": "rework",
+      "text": {
+        "en": "Reworked: grants Mysticism on full ES while the supported skill is active, with 35% increased Mysticism effect.",
+        "fr": "Refonte : donne Mysticism à ES plein tant que la compétence supportée est active, avec 35 % d'effet de Mysticism augmenté."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Oil Barrage",
+      "type": "nerf",
+      "text": {
+        "en": "Empowered Oil Barrage can't gain Power Charges while used. Gemling Advanced Thaumaturgy quality bonus (20%): gain 25% as extra Lightning (was 20% chance not to remove charges).",
+        "fr": "Oil Barrage renforcé ne peut plus gagner de Power Charges pendant l'utilisation. Bonus de qualité Gemling (Advanced Thaumaturgy, 20 %) : gain de 25 % en foudre supplémentaire (au lieu de 20 % de chance de ne pas consommer les charges)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Olroth's Conviction",
+      "type": "rework",
+      "text": {
+        "en": "Now costs +500 Runic Ward (was extra Runic Ward equal to 100% of Life and Mana cost).",
+        "fr": "Coûte désormais +500 Runic Ward (au lieu d'un coût en Runic Ward égal à 100 % du coût en vie et mana)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Orb of Storms",
+      "type": "rework",
+      "text": {
+        "en": "Now a Tier 5 gem (was Tier 3); Infusions are collected automatically.",
+        "fr": "Désormais gemme de tier 5 (au lieu de 3) ; les infusions sont ramassées automatiquement."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Overcharge",
+      "type": "rework",
+      "text": {
+        "en": "Renamed Overamplification.",
+        "fr": "Renommé Overamplification."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Overreach",
+      "type": "removed",
+      "text": {
+        "en": "Can no longer be obtained.",
+        "fr": "Ne peut plus être obtenu."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Overwhelming Presence",
+      "type": "buff",
+      "text": {
+        "en": "Enemies in Presence get 18–24% less Elemental Ailment Threshold and 19–25% less Stun Threshold at levels 8–20 (both were 'reduced').",
+        "fr": "Les ennemis dans la Presence ont 18–24 % de seuil d'altération élémentaire en moins et 19–25 % de seuil d'étourdissement en moins aux niveaux 8–20 (les deux étaient « réduits »)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Parry",
+      "type": "buff",
+      "text": {
+        "en": "Now scales with gem level: 65–171% damage at levels 1–20 (was 65%), and adds Physical damage from the shield's Armour and Evasion (was Evasion only). Targes now grant Parry.",
+        "fr": "Évolue avec le niveau : 65–171 % de dégâts aux niveaux 1–20 (au lieu de 65 %), et ajoute des dégâts physiques selon l'armure et l'évasion du bouclier (au lieu de l'évasion seule). Les targes donnent désormais Parry."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Perfect Strike",
+      "type": "buff",
+      "text": {
+        "en": "Can now be charged while moving. Gemling Advanced Thaumaturgy quality bonus (20%): 30% more damage vs Heavy Stunned enemies (was 40% more Attack Speed).",
+        "fr": "Peut désormais se charger en se déplaçant. Bonus de qualité Gemling (Advanced Thaumaturgy, 20 %) : 30 % de dégâts en plus contre les ennemis en Heavy Stun (au lieu de 40 % de vitesse d'attaque en plus)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Persistent Ground III",
+      "type": "removed",
+      "text": {
+        "en": "Can no longer be obtained.",
+        "fr": "Ne peut plus être obtenu."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Pin I",
+      "type": "rework",
+      "text": {
+        "en": "Renamed Pin.",
+        "fr": "Renommé Pin."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Pin II",
+      "type": "removed",
+      "text": {
+        "en": "Can no longer be obtained.",
+        "fr": "Ne peut plus être obtenu."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Pinnacle of Power",
+      "type": "rework",
+      "text": {
+        "en": "Base duration is now a flat 12s (was 5s per Power Charge consumed).",
+        "fr": "Durée de base fixe de 12 s (au lieu de 5 s par Power Charge consommée)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Pinpoint Critical",
+      "type": "removed",
+      "text": {
+        "en": "Can no longer be obtained.",
+        "fr": "Ne peut plus être obtenu."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Poison I",
+      "type": "removed",
+      "text": {
+        "en": "Can no longer be obtained (Poison I/II/III removed).",
+        "fr": "Ne peut plus être obtenu (Poison I/II/III retirés)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Poison II",
+      "type": "removed",
+      "text": {
+        "en": "Can no longer be obtained (Poison I/II/III removed).",
+        "fr": "Ne peut plus être obtenu (Poison I/II/III retirés)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Poison III",
+      "type": "removed",
+      "text": {
+        "en": "Can no longer be obtained (Poison I/II/III removed).",
+        "fr": "Ne peut plus être obtenu (Poison I/II/III retirés)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Plague Bearer",
+      "type": "rework",
+      "text": {
+        "en": "Now stores 6% of expected Poison damage (was 4%), cap 296–22,886 at levels 4–20 (was 197–15,257); its damage is now unscalable and it inflicts Necrotic Poison.",
+        "fr": "Stocke 6 % des dégâts de Poison attendus (au lieu de 4 %), plafond 296–22 886 aux niveaux 4–20 (au lieu de 197–15 257) ; ses dégâts ne sont plus modifiables et il inflige du Necrotic Poison."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Poisonburst Arrow",
+      "type": "buff",
+      "text": {
+        "en": "Poison duration 3s → 4s.",
+        "fr": "Durée du Poison 3 s → 4 s."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Potent Exposure",
+      "type": "buff",
+      "text": {
+        "en": "30% increased Exposure effect (was 20%).",
+        "fr": "30 % d'effet d'Exposure augmenté (au lieu de 20 %)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Pounce",
+      "type": "rework",
+      "text": {
+        "en": "0.35s Added Attack Time (was 0.2s Total Attack Time), minimum use time 0.5s.",
+        "fr": "0,35 s de temps d'attaque ajouté (au lieu de 0,2 s total), temps d'utilisation min 0,5 s."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Practiced Combo",
+      "type": "buff",
+      "text": {
+        "en": "50% chance for an extra Combo on hit (was 40%).",
+        "fr": "50 % de chance de Combo supplémentaire à l'impact (au lieu de 40 %)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Primal Bounty",
+      "type": "rework",
+      "text": {
+        "en": "Empowered skills get 20–25% increased projectile speed at levels 1–20 (was 30–68%) plus new 5–8% of damage as extra Cold; quality 20% projectile speed (was 30%). Works better with Olroth's Conviction via Mhacha's Gift.",
+        "fr": "Les compétences renforcées gagnent 20–25 % de vitesse de projectile aux niveaux 1–20 (au lieu de 30–68 %) plus 5–8 % des dégâts en froid supplémentaire ; qualité 20 % de vitesse de projectile (au lieu de 30 %). Meilleure synergie avec Olroth's Conviction via Mhacha's Gift."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Profane Ritual",
+      "type": "rework",
+      "text": {
+        "en": "Now inflicts 39–326.1 Decay per second at levels 7–20.",
+        "fr": "Inflige désormais 39–326,1 de Decay par seconde aux niveaux 7–20."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Profanity II",
+      "type": "rework",
+      "text": {
+        "en": "Renamed Pervasive Profanity.",
+        "fr": "Renommé Pervasive Profanity."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Projectile Acceleration I",
+      "type": "nerf",
+      "text": {
+        "en": "Now 40% increased projectile speed (was 40% more).",
+        "fr": "Désormais 40 % de vitesse de projectile augmentée (au lieu de 40 % en plus)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Projectile Acceleration II",
+      "type": "rework",
+      "text": {
+        "en": "Renamed Phasing: 40% increased projectile speed (was 40% more, plus 40% chance to Pierce) and projectiles don't collide with enemies within 6 m.",
+        "fr": "Renommé Phasing : 40 % de vitesse de projectile augmentée (au lieu de 40 % en plus et 40 % de chance de Pierce) et les projectiles ne heurtent pas les ennemis à moins de 6 m."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Projectile Acceleration III",
+      "type": "removed",
+      "text": {
+        "en": "Can no longer be obtained.",
+        "fr": "Ne peut plus être obtenu."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Punch Through",
+      "type": "rework",
+      "text": {
+        "en": "Now applies Easy Target at 15% magnitude (was 3% per metre of expected knockback).",
+        "fr": "Applique Easy Target à 15 % de magnitude (au lieu de 3 % par mètre de recul attendu)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Raging Cry",
+      "type": "rework",
+      "text": {
+        "en": "Now part of the Enraged Warcry family.",
+        "fr": "Fait désormais partie de la famille Enraged Warcry."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Rakiata's Flow",
+      "type": "nerf",
+      "text": {
+        "en": "Now only supports empowered Spells or Attacks (was any skill that hits).",
+        "fr": "Ne supporte plus que les sorts ou attaques renforcés (au lieu de toute compétence qui touche)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Rake",
+      "type": "nerf",
+      "text": {
+        "en": "No longer has 100% more Bleed magnitude; 0.4s Added Attack Time (was Total); quality now up to 40% more damage by distance (was 30%).",
+        "fr": "N'a plus 100 % de magnitude de saignement en plus ; 0,4 s de temps ajouté (au lieu de total) ; la qualité donne jusqu'à 40 % de dégâts en plus selon la distance (au lieu de 30 %)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Rampage",
+      "type": "buff",
+      "text": {
+        "en": "Costs 4 Rage per second (was 5) and deals about 6% more damage.",
+        "fr": "Coûte 4 de rage par seconde (au lieu de 5) et inflige environ 6 % de dégâts en plus."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Rapid Attacks II",
+      "type": "nerf",
+      "text": {
+        "en": "20% increased Attack Speed (was 25%).",
+        "fr": "20 % de vitesse d'attaque augmentée (au lieu de 25 %)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Rapid Attacks III",
+      "type": "removed",
+      "text": {
+        "en": "The notes list it as no longer obtainable, and also as renamed Frantic Rapid Attacks (contradictory; check in game).",
+        "fr": "Les notes l'indiquent à la fois comme retiré et comme renommé Frantic Rapid Attacks (contradictoire ; à vérifier en jeu)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Rapid Shot",
+      "type": "buff",
+      "text": {
+        "en": "No longer overheats: you can keep firing at max Heat. Gemling Advanced Thaumaturgy quality bonus (20%): 20% more Attack Speed (was +30 max Heat).",
+        "fr": "Ne surchauffe plus : on peut continuer à tirer à chaleur max. Bonus de qualité Gemling (Advanced Thaumaturgy, 20 %) : 20 % de vitesse d'attaque en plus (au lieu de +30 de chaleur max)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Ravenous Swarm",
+      "type": "buff",
+      "text": {
+        "en": "Swarms attack 40% faster and no longer expire.",
+        "fr": "Les essaims attaquent 40 % plus vite et n'expirent plus."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Rearm II",
+      "type": "buff",
+      "text": {
+        "en": "35% surpassing chance to rearm Hazards (was 30% chance).",
+        "fr": "35 % de chance surpassante de réarmer les pièges (au lieu de 30 %)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Refutation",
+      "type": "removed",
+      "text": {
+        "en": "Can no longer be obtained.",
+        "fr": "Ne peut plus être obtenu."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Reinforced Totems II",
+      "type": "removed",
+      "text": {
+        "en": "Can no longer be obtained.",
+        "fr": "Ne peut plus être obtenu."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Remnant Potency I",
+      "type": "buff",
+      "text": {
+        "en": "25% increased Remnant effect (was 20%); now Tier 3 (was 2).",
+        "fr": "25 % d'effet des vestiges augmenté (au lieu de 20 %) ; désormais tier 3 (au lieu de 2)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Remnant Potency II",
+      "type": "rework",
+      "text": {
+        "en": "Renamed Remnant Resonance: 40% increased Remnant effect after 5s (was 30% after 4s); now Tier 5.",
+        "fr": "Renommé Remnant Resonance : 40 % d'effet des vestiges augmenté après 5 s (au lieu de 30 % après 4 s) ; désormais tier 5."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Remnant Potency III",
+      "type": "removed",
+      "text": {
+        "en": "Can no longer be obtained.",
+        "fr": "Ne peut plus être obtenu."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Remnants of Kalguur",
+      "type": "buff",
+      "text": {
+        "en": "Now 50% chance to spawn a Remnant on Immobilising an enemy (was only on Stun).",
+        "fr": "50 % de chance de créer un vestige en immobilisant un ennemi (au lieu de seulement en étourdissant)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Repulsion",
+      "type": "buff",
+      "text": {
+        "en": "Runic Ward cost reduced by about 66% (now paid per explosion); duration 8–9s at levels 3–20 (was 6.2–7.4s).",
+        "fr": "Coût en Runic Ward réduit d'environ 66 % (payé par explosion) ; durée 8–9 s aux niveaux 3–20 (au lieu de 6,2–7,4 s)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Retaliate II",
+      "type": "rework",
+      "text": {
+        "en": "Reworked: 40% more Attack damage while you have any Stun buildup (was up to 40% scaling with your Stun bar).",
+        "fr": "Refonte : 40 % de dégâts d'attaque en plus tant que vous avez une accumulation d'étourdissement (au lieu de jusqu'à 40 % selon la barre)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Retreat III",
+      "type": "buff",
+      "text": {
+        "en": "35% more Projectile damage if you hit with Melee Recently (was 30% in the last 2s).",
+        "fr": "35 % de dégâts de projectile en plus après un coup de mêlée récent (au lieu de 30 % dans les 2 dernières secondes)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Ricochet I",
+      "type": "buff",
+      "text": {
+        "en": "75% chance to Chain off terrain (was 40%); cost multiplier 100% → 120%.",
+        "fr": "75 % de chance de rebondir sur le terrain (au lieu de 40 %) ; multiplicateur de coût 100 % → 120 %."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Ricochet II",
+      "type": "buff",
+      "text": {
+        "en": "100% chance to Chain off terrain (was 50%); cost multiplier 100% → 120%.",
+        "fr": "100 % de chance de rebondir sur le terrain (au lieu de 50 %) ; multiplicateur de coût 100 % → 120 %."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Righteous Descent",
+      "type": "rework",
+      "text": {
+        "en": "Can now use supports for leaping skills; 2.5s Added Attack Time (was 2s Total Attack Time).",
+        "fr": "Peut utiliser les supports des compétences de saut ; 2,5 s de temps ajouté (au lieu de 2 s total)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Rising Tempest",
+      "type": "buff",
+      "text": {
+        "en": "Tracks elemental skill types used in the past 8s (was 'Recently'), doubling the window; still 12% more Elemental damage per type.",
+        "fr": "Compte les types élémentaires utilisés dans les 8 dernières secondes (au lieu de « récemment »), fenêtre doublée ; toujours 12 % de dégâts élémentaires en plus par type."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Rolling Slam",
+      "type": "rework",
+      "text": {
+        "en": "Gemling Advanced Thaumaturgy quality bonus (20%): 20% more AoE (was Break Armour equal to 40% of Physical damage).",
+        "fr": "Bonus de qualité Gemling (Advanced Thaumaturgy, 20 %) : 20 % de zone en plus (au lieu de briser l'armure à hauteur de 40 % des dégâts physiques)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Searing Flame II",
+      "type": "buff",
+      "text": {
+        "en": "Now 20% less Hit damage (was 30%) and 75% more Ignite magnitude (was 100%).",
+        "fr": "Désormais 20 % de dégâts de coup en moins (au lieu de 30 %) et 75 % de magnitude d'Ignite en plus (au lieu de 100 %)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Shield Wall",
+      "type": "buff",
+      "text": {
+        "en": "Base attack time 1.25s → 1s.",
+        "fr": "Temps d'attaque de base 1,25 s → 1 s."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Shockwave Totem",
+      "type": "buff",
+      "text": {
+        "en": "Mana cost reduced by 70%; totem skill costs are now paid by the player.",
+        "fr": "Coût en mana réduit de 70 % ; les coûts des compétences de totems sont désormais payés par le joueur."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Siphoning Strike",
+      "type": "rework",
+      "text": {
+        "en": "Shock-consumption damage scales more with gem level; quality now 30% more Stun buildup (was 50% chance to Daze).",
+        "fr": "Les dégâts de consommation du Shock évoluent davantage avec le niveau ; la qualité donne 30 % d'accumulation d'étourdissement en plus (au lieu de 50 % de chance de Daze)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Skeletal Arsonist",
+      "type": "rework",
+      "text": {
+        "en": "Minions exploding from Explosive Demise now count as detonators.",
+        "fr": "Les sbires qui explosent via Explosive Demise comptent désormais comme détonateurs."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Skeletal Brute",
+      "type": "buff",
+      "text": {
+        "en": "20% more damage; Shattering Roar 326–489 Cold at level 20 (was 188–282), cooldown 8s → 3s.",
+        "fr": "20 % de dégâts en plus ; Shattering Roar 326–489 froid au niveau 20 (au lieu de 188–282), recharge 8 s → 3 s."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Skeletal Cleric",
+      "type": "nerf",
+      "text": {
+        "en": "Gemling Advanced Thaumaturgy quality bonus (20%): minions take 20% reduced damage (was 40%).",
+        "fr": "Bonus de qualité Gemling (Advanced Thaumaturgy, 20 %) : les sbires subissent 20 % de dégâts réduits (au lieu de 40 %)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Skeletal Frost Mage",
+      "type": "rework",
+      "text": {
+        "en": "Ice Armour command cooldown 12s → 6s, duration 6s → 4s.",
+        "fr": "Recharge de l'ordre Ice Armour 12 s → 6 s, durée 6 s → 4 s."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Skeletal Reaver",
+      "type": "nerf",
+      "text": {
+        "en": "Gemling Advanced Thaumaturgy quality bonus (20%): Break Armour equal to 15% of Physical damage (was 30%).",
+        "fr": "Bonus de qualité Gemling (Advanced Thaumaturgy, 20 %) : brise l'armure à hauteur de 15 % des dégâts physiques (au lieu de 30 %)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Skeletal Sniper",
+      "type": "buff",
+      "text": {
+        "en": "Gas Arrow command cooldown 6s → 4s.",
+        "fr": "Recharge de l'ordre Gas Arrow 6 s → 4 s."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Skeletal Storm Mage",
+      "type": "nerf",
+      "text": {
+        "en": "Gemling Advanced Thaumaturgy quality bonus (20%): 20% increased minion cast speed (was 30%).",
+        "fr": "Bonus de qualité Gemling (Advanced Thaumaturgy, 20 %) : 20 % de vitesse d'incantation des sbires (au lieu de 30 %)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Snap",
+      "type": "rework",
+      "text": {
+        "en": "No cooldown, cast time 0.5s → 0.75s, can consume Freeze multiple times on Rares/Uniques, now Tier 3 (was 5), loses 50% more damage vs Unique-origin explosions. Gemling Advanced Thaumaturgy quality bonus (20%): 20% more AoE (was 100% increased cooldown recovery).",
+        "fr": "Plus de recharge, incantation 0,5 s → 0,75 s, peut consommer le Freeze plusieurs fois sur rares/uniques, désormais tier 3 (au lieu de 5), perd le bonus de 50 % contre les explosions issues d'uniques. Bonus de qualité Gemling (Advanced Thaumaturgy, 20 %) : 20 % de zone en plus (au lieu de 100 % de vitesse de recharge)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Snipe",
+      "type": "rework",
+      "text": {
+        "en": "No longer breaks Stealth until released, base mana cost -50%, Iceburst 484–2337% at levels 3–20 (was 764–3067%) and no more bonus vs Unique-origin explosions; can consume Freeze multiple times.",
+        "fr": "Ne rompt plus la furtivité avant le tir, coût en mana de base -50 %, Iceburst 484–2337 % aux niveaux 3–20 (au lieu de 764–3067 %) et plus de bonus contre les explosions issues d'uniques ; peut consommer le Freeze plusieurs fois."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Sniper's Mark",
+      "type": "buff",
+      "text": {
+        "en": "Consuming the Mark now grants Frenzy Charges: 1 (Normal/Magic), 2 (Rare), 3 (Unique).",
+        "fr": "Consommer la marque donne des Frenzy Charges : 1 (normal/magique), 2 (rare), 3 (unique)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Sorcery Ward",
+      "type": "nerf",
+      "text": {
+        "en": "Witch Hunter's barrier now absorbs Elemental damage up to 30% of Armour + Evasion, capped at 5,000 (was 32,000).",
+        "fr": "La barrière du Witch Hunter absorbe des dégâts élémentaires jusqu'à 30 % de l'armure + évasion, plafonnée à 5 000 (au lieu de 32 000)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Spark",
+      "type": "nerf",
+      "text": {
+        "en": "Projectiles fired together can hit the same target once per 1s (was 0.66s). Gemling Advanced Thaumaturgy quality bonus (20%): +3 projectiles (was +4).",
+        "fr": "Les projectiles tirés ensemble touchent une même cible au plus une fois par seconde (au lieu de 0,66 s). Bonus de qualité Gemling (Advanced Thaumaturgy, 20 %) : +3 projectiles (au lieu de +4)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Spearfield",
+      "type": "rework",
+      "text": {
+        "en": "Gemling Advanced Thaumaturgy quality bonus (20%): +20 maximum active spears (was 20% more Attack Speed).",
+        "fr": "Bonus de qualité Gemling (Advanced Thaumaturgy, 20 %) : +20 lances actives max (au lieu de 20 % de vitesse d'attaque en plus)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Spectral Volley",
+      "type": "rework",
+      "text": {
+        "en": "No longer has 60% less damage when not fired from Spectral Projectiles; now 20% less damage when fired from them (was 20% more).",
+        "fr": "N'a plus 60 % de dégâts en moins hors projectiles spectraux ; désormais 20 % de dégâts en moins depuis ceux-ci (au lieu de 20 % en plus)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Spell Totem",
+      "type": "buff",
+      "text": {
+        "en": "Socketed skills deal 20% more damage per Power Charge consumed (was 10%); totem skill costs are now paid by the player.",
+        "fr": "Les compétences associées infligent 20 % de dégâts en plus par Power Charge consommée (au lieu de 10 %) ; les coûts des compétences de totems sont payés par le joueur."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Spiral Volley",
+      "type": "buff",
+      "text": {
+        "en": "+0.4s Added Attack Time (was Total), 60% more damage per Frenzy Charge (was 30%), Chains 2 times per charge (was 1). Gemling Advanced Thaumaturgy quality bonus (20%): 10% chance to double charge benefits (was 20%).",
+        "fr": "+0,4 s de temps ajouté (au lieu de total), 60 % de dégâts en plus par Frenzy Charge (au lieu de 30 %), 2 rebonds par charge (au lieu de 1). Bonus de qualité Gemling (Advanced Thaumaturgy, 20 %) : 10 % de chance de doubler les bonus de charges (au lieu de 20 %)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Spirit Vessel",
+      "type": "buff",
+      "text": {
+        "en": "Spirit Vessel minions (Forgotten Warden) can now trigger Slam and Warcry effects as if they were the player.",
+        "fr": "Les sbires de Spirit Vessel (Forgotten Warden) peuvent déclencher les effets de Slam et de cri comme le joueur."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Stoicism II",
+      "type": "buff",
+      "text": {
+        "en": "5% more damage every second (was 2%).",
+        "fr": "5 % de dégâts en plus chaque seconde (au lieu de 2 %)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Stomping Ground",
+      "type": "rework",
+      "text": {
+        "en": "Shockwaves now scale with the parent gem level: 50–156% weapon damage at levels 1–20 (was a fixed 50% of default attack damage).",
+        "fr": "Les ondes de choc évoluent avec le niveau de la gemme : 50–156 % des dégâts de l'arme aux niveaux 1–20 (au lieu de 50 % fixes)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Storm Lance",
+      "type": "buff",
+      "text": {
+        "en": "Frenzy variant 36–102% at levels 5–20 (was 36–91%), detonation 189–531% (was 185–405%), movement penalty 70% → 50%.",
+        "fr": "Variante Frenzy 36–102 % aux niveaux 5–20 (au lieu de 36–91 %), détonation 189–531 % (au lieu de 185–405 %), pénalité de déplacement 70 % → 50 %."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Storm Wave",
+      "type": "rework",
+      "text": {
+        "en": "Gemling Advanced Thaumaturgy quality bonus (20%): 20% more AoE (was +4 m radius).",
+        "fr": "Bonus de qualité Gemling (Advanced Thaumaturgy, 20 %) : 20 % de zone en plus (au lieu de +4 m de rayon)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Stormcaller Arrow",
+      "type": "buff",
+      "text": {
+        "en": "Attack speed 80% → 90% of base; bolt 110–367% at levels 3–20 (was 109–281%).",
+        "fr": "Vitesse d'attaque 80 % → 90 % de la base ; éclair 110–367 % aux niveaux 3–20 (au lieu de 109–281 %)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Stormfire",
+      "type": "buff",
+      "text": {
+        "en": "Ignites on Shocked targets deal 25% of Fire as extra Lightning (was 20%).",
+        "fr": "Les Ignites sur cibles choquées infligent 25 % du feu en foudre supplémentaire (au lieu de 20 %)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Stun III",
+      "type": "rework",
+      "text": {
+        "en": "Renamed Relentless Stun.",
+        "fr": "Renommé Relentless Stun."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Sunder",
+      "type": "buff",
+      "text": {
+        "en": "Attack speed 40% → 100% of base with 0.7s Added Attack Time, smoother animation, keeps momentum while moving. Gemling Advanced Thaumaturgy quality bonus (20%): inflicts Sundered Armour on Fully Broken targets (was 20% more Attack Speed).",
+        "fr": "Vitesse d'attaque 40 % → 100 % de la base avec 0,7 s de temps ajouté, animation plus fluide, conserve l'élan en mouvement. Bonus de qualité Gemling (Advanced Thaumaturgy, 20 %) : inflige Sundered Armour aux cibles à armure totalement brisée (au lieu de 20 % de vitesse d'attaque en plus)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Supercritical",
+      "type": "nerf",
+      "text": {
+        "en": "75% increased Critical Damage Bonus (was 100%).",
+        "fr": "75 % de bonus de dégâts critiques augmenté (au lieu de 100 %)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Swift Affliction I",
+      "type": "buff",
+      "text": {
+        "en": "Now also grants 30% more Damaging Ailment magnitude.",
+        "fr": "Donne aussi 30 % de magnitude des altérations offensives en plus."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Swift Affliction II",
+      "type": "buff",
+      "text": {
+        "en": "Now also grants 30% more Damaging Ailment magnitude.",
+        "fr": "Donne aussi 30 % de magnitude des altérations offensives en plus."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Swift Affliction III",
+      "type": "rework",
+      "text": {
+        "en": "Renamed Acute Affliction.",
+        "fr": "Renommé Acute Affliction."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Tame Beast",
+      "type": "nerf",
+      "text": {
+        "en": "Bug fix: Tamed Beasts deal much less spell and flat-added damage (about 25% less at gem level 10, 55% at 20, 70% at 30); high-power attack beasts get more from flat added attack damage.",
+        "fr": "Correction de bug : les bêtes apprivoisées infligent beaucoup moins de dégâts de sorts et ajoutés (environ 25 % de moins au niveau 10, 55 % au 20, 70 % au 30) ; les bêtes d'attaque puissantes profitent davantage des dégâts d'attaque ajoutés."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Tectonic Slams",
+      "type": "buff",
+      "text": {
+        "en": "Aftershocks now deal 35% less damage (was 45% less).",
+        "fr": "Les Aftershocks infligent 35 % de dégâts en moins (au lieu de 45 %)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Tempest Bell",
+      "type": "nerf",
+      "text": {
+        "en": "Gemling Advanced Thaumaturgy quality bonus (20%): bell destroyed after +5 hits (was +10).",
+        "fr": "Bonus de qualité Gemling (Advanced Thaumaturgy, 20 %) : cloche détruite après +5 coups (au lieu de +10)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Temporal Chains",
+      "type": "buff",
+      "text": {
+        "en": "Duration 8.4–9s at levels 7–20 (was 6.4–7.4s).",
+        "fr": "Durée 8,4–9 s aux niveaux 7–20 (au lieu de 6,4–7,4 s)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "The Stars Answer",
+      "type": "rework",
+      "text": {
+        "en": "Base crit 11% small / 14% large stars (was 8% / 12%); level 20 damage 245–368 Phys + Cold small (was 240–361), 394–592 large (was 601–902), with less growth per level; AoE 1 m / 1.7 m (was 0.8 / 1.4 m).",
+        "fr": "Critique de base 11 % petites / 14 % grandes étoiles (au lieu de 8 / 12 %) ; dégâts au niveau 20 245–368 phys + froid pour les petites (au lieu de 240–361), 394–592 pour les grandes (au lieu de 601–902), moins de progression par niveau ; zone 1 m / 1,7 m (au lieu de 0,8 / 1,4 m)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Thrashing Vines",
+      "type": "buff",
+      "text": {
+        "en": "The interval at which vines lock onto targets now scales with cast speed.",
+        "fr": "L'intervalle d'accroche des lianes évolue désormais avec la vitesse d'incantation."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Thrill of the Kill",
+      "type": "buff",
+      "text": {
+        "en": "Renamed Thrill of the Kill I; the 25% of damage as Lightning now applies to all skills (was Attacks only) and also works on Electrocute.",
+        "fr": "Renommé Thrill of the Kill I ; les 25 % des dégâts en foudre s'appliquent à toutes les compétences (au lieu des attaques seulement) et fonctionnent aussi avec l'Electrocute."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Thrill of the Kill II",
+      "type": "buff",
+      "text": {
+        "en": "The 25% of damage as Lightning now applies to all skills (was Attacks only).",
+        "fr": "Les 25 % des dégâts en foudre s'appliquent à toutes les compétences (au lieu des attaques seulement)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Thunderous Leap",
+      "type": "nerf",
+      "text": {
+        "en": "1.1s Added Attack Time (was Total), max travel -15%, min use time 0.7s. Gemling Advanced Thaumaturgy quality bonus (20%): 20% Aftershock chance (was 40%).",
+        "fr": "1,1 s de temps ajouté (au lieu de total), distance max -15 %, temps d'utilisation min 0,7 s. Bonus de qualité Gemling (Advanced Thaumaturgy, 20 %) : 20 % de chance d'Aftershock (au lieu de 40 %)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Thunderstorm",
+      "type": "rework",
+      "text": {
+        "en": "Quality now 0–20% more Drenched magnitude (was Freeze buildup and Shock chance).",
+        "fr": "La qualité donne 0–20 % de magnitude de Drenched en plus (au lieu d'accumulation de Freeze et chance de Shock)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Tireless",
+      "type": "buff",
+      "text": {
+        "en": "Can now support skills that empower a set number of other skill uses (was Warcries only).",
+        "fr": "Peut supporter les compétences qui renforcent un nombre défini d'utilisations (au lieu des cris seulement)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Tornado",
+      "type": "buff",
+      "text": {
+        "en": "50% more Physical damage at all levels; gains Fire, Cold and Lightning tags. Gemling Advanced Thaumaturgy quality bonus (20%): +1 tornado limit (was +2).",
+        "fr": "50 % de dégâts physiques en plus à tous les niveaux ; gagne les tags Fire, Cold et Lightning. Bonus de qualité Gemling (Advanced Thaumaturgy, 20 %) : +1 à la limite de tornades (au lieu de +2)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Toxic Growth",
+      "type": "rework",
+      "text": {
+        "en": "Fires 4 pustules (was 5) with a limit of 12 (was 5), mana cost 16–64 (was 24–98), explosion 45–93% at levels 5–20 (was 46–100%); pustules now grow from actual poison damage taken.",
+        "fr": "Tire 4 pustules (au lieu de 5) avec une limite de 12 (au lieu de 5), coût 16–64 (au lieu de 24–98), explosion 45–93 % aux niveaux 5–20 (au lieu de 46–100 %) ; les pustules grossissent selon les dégâts de poison réellement subis."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Twister",
+      "type": "nerf",
+      "text": {
+        "en": "65–171% Attack damage at levels 1–20 (was 80–232%), same-target hit limit 1s (was 0.66s), movement penalty 70% → 50%. Gemling Advanced Thaumaturgy quality bonus (20%): 20% more duration (was 20% more projectile speed).",
+        "fr": "65–171 % de dégâts d'attaque aux niveaux 1–20 (au lieu de 80–232 %), une même cible touchée au plus une fois par seconde (au lieu de 0,66 s), pénalité de déplacement 70 % → 50 %. Bonus de qualité Gemling (Advanced Thaumaturgy, 20 %) : 20 % de durée en plus (au lieu de 20 % de vitesse de projectile)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Uhtred's Constellation",
+      "type": "nerf",
+      "text": {
+        "en": "Can no longer support Triggered gems; cost multiplier 100% → 150%.",
+        "fr": "Ne peut plus supporter les gemmes déclenchées ; multiplicateur de coût 100 % → 150 %."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Uhtred's Rite",
+      "type": "rework",
+      "text": {
+        "en": "20% more damage if you used a Life Flask in the past 8s and 20% increased Mana Cost Efficiency if you used a Mana Flask in the past 8s (was during Flask effect).",
+        "fr": "20 % de dégâts en plus si vous avez utilisé une flasque de vie dans les 8 dernières secondes et 20 % d'efficacité du coût en mana avec une flasque de mana (au lieu de pendant l'effet)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Unearth",
+      "type": "nerf",
+      "text": {
+        "en": "Gemling Advanced Thaumaturgy quality bonus (20%): 30% more minion Attack Speed (was 50%).",
+        "fr": "Bonus de qualité Gemling (Advanced Thaumaturgy, 20 %) : 30 % de vitesse d'attaque des sbires en plus (au lieu de 50 %)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Upheaval II",
+      "type": "rework",
+      "text": {
+        "en": "Renamed Seismic Upheaval.",
+        "fr": "Renommé Seismic Upheaval."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Upwelling I",
+      "type": "removed",
+      "text": {
+        "en": "Can no longer be obtained.",
+        "fr": "Ne peut plus être obtenu."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Upwelling II",
+      "type": "removed",
+      "text": {
+        "en": "Can no longer be obtained.",
+        "fr": "Ne peut plus être obtenu."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Urgent Totems III",
+      "type": "removed",
+      "text": {
+        "en": "Can no longer be obtained.",
+        "fr": "Ne peut plus être obtenu."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Uul-Netol's Embrace",
+      "type": "nerf",
+      "text": {
+        "en": "Breaks Armour equal to 5% of Chaos damage dealt (was 20%).",
+        "fr": "Brise l'armure à hauteur de 5 % des dégâts de chaos infligés (au lieu de 20 %)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Vanguard II",
+      "type": "rework",
+      "text": {
+        "en": "Now scales with gem level: 10–66 Guard on Stun (was 2 per 10 Str) and 15–300 on Heavy Stun (was 6 per 10 Str).",
+        "fr": "Évolue avec le niveau de gemme : 10–66 de Guard sur étourdissement (au lieu de 2 par 10 For) et 15–300 sur Heavy Stun (au lieu de 6 par 10 For)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Vine Arrow",
+      "type": "buff",
+      "text": {
+        "en": "Vines last 12s (was 8s); poisoned-plant bonus scales up to 67% of Poison DPS at level 20 (was 50%).",
+        "fr": "Les lianes durent 12 s (au lieu de 8) ; le bonus de la plante empoisonnée monte à 67 % des DPS de Poison au niveau 20 (au lieu de 50 %)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Volcano",
+      "type": "buff",
+      "text": {
+        "en": "Level 20 eruption 129–194 Fire (was 121–181), projectiles 99–149 (was 92–138); +1 limit at gem level 10 and +2 at 20.",
+        "fr": "Éruption au niveau 20 129–194 feu (au lieu de 121–181), projectiles 99–149 (au lieu de 92–138) ; +1 à la limite au niveau 10 et +2 au 20."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Volt",
+      "type": "buff",
+      "text": {
+        "en": "4 Voltaic charges per metre up to 40 (was 2, up to 30), and +1 Chain per 40 charges.",
+        "fr": "4 charges Voltaic par mètre jusqu'à 40 (au lieu de 2, jusqu'à 30), et +1 Chain par 40 charges."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Voltaic Mark",
+      "type": "rework",
+      "text": {
+        "en": "Gemling Advanced Thaumaturgy quality bonus (20%): buff grants +10% of damage as Lightning (was 50% reduced mana cost).",
+        "fr": "Bonus de qualité Gemling (Advanced Thaumaturgy, 20 %) : le buff donne +10 % des dégâts en foudre (au lieu de 50 % de coût en mana réduit)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Vorana's Siege",
+      "type": "buff",
+      "text": {
+        "en": "25% more hit damage against Isolated targets (was 20%).",
+        "fr": "25 % de dégâts de coup en plus contre les cibles isolées (au lieu de 20 %)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Vulnerability",
+      "type": "buff",
+      "text": {
+        "en": "Duration 8.4–9s at levels 7–20 (was 6.4–7.4s). Gemling Advanced Thaumaturgy quality bonus (20%): 20% more AoE (was 50% reduced mana cost).",
+        "fr": "Durée 8,4–9 s aux niveaux 7–20 (au lieu de 6,4–7,4 s). Bonus de qualité Gemling (Advanced Thaumaturgy, 20 %) : 20 % de zone en plus (au lieu de 50 % de coût en mana réduit)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Walking Calamity",
+      "type": "nerf",
+      "text": {
+        "en": "Gemling Advanced Thaumaturgy quality bonus (20%): 20% chance not to consume Glory (was 25%).",
+        "fr": "Bonus de qualité Gemling (Advanced Thaumaturgy, 20 %) : 20 % de chance de ne pas consommer la Glory (au lieu de 25 %)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Wardbound Minions",
+      "type": "rework",
+      "text": {
+        "en": "Loses the Repeatable tag and gains the Cold tag.",
+        "fr": "Perd le tag Repeatable et gagne le tag Cold."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Wave of Frost",
+      "type": "buff",
+      "text": {
+        "en": "12% more damage at all levels. Gemling Advanced Thaumaturgy quality bonus (20%): Frozen enemies take 20% increased damage (was 40%).",
+        "fr": "12 % de dégâts en plus à tous les niveaux. Bonus de qualité Gemling (Advanced Thaumaturgy, 20 %) : les ennemis gelés subissent 20 % de dégâts augmentés (au lieu de 40 %)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Whirling Assault",
+      "type": "rework",
+      "text": {
+        "en": "1.5s Added Attack Time (was 1s Total), no longer gains AoE per level, quality now 30% more Stun buildup (was 20% increased Attack Speed).",
+        "fr": "1,5 s de temps ajouté (au lieu de 1 s total), ne gagne plus de zone par niveau, qualité 30 % d'accumulation d'étourdissement en plus (au lieu de 20 % de vitesse d'attaque)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Whirling Slash",
+      "type": "rework",
+      "text": {
+        "en": "Gemling Advanced Thaumaturgy quality bonus (20%): Elemental Whirlwinds gain +15% as the matching element (was 10% more Attack Speed).",
+        "fr": "Bonus de qualité Gemling (Advanced Thaumaturgy, 20 %) : les Elemental Whirlwinds gagnent +15 % de l'élément correspondant (au lieu de 10 % de vitesse d'attaque en plus)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Wind Blast",
+      "type": "buff",
+      "text": {
+        "en": "10% more damage at all levels. Gemling Advanced Thaumaturgy quality bonus (20%): Break Armour equal to 20% of Physical damage (was 40%).",
+        "fr": "10 % de dégâts en plus à tous les niveaux. Bonus de qualité Gemling (Advanced Thaumaturgy, 20 %) : brise l'armure à hauteur de 20 % des dégâts physiques (au lieu de 40 %)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Wind Dancer",
+      "type": "nerf",
+      "text": {
+        "en": "Gale Force's triggered attack no longer deals melee damage. Gemling Advanced Thaumaturgy quality bonus (20%): 40% more damage per stage (was 50%).",
+        "fr": "L'attaque déclenchée par Gale Force n'inflige plus de dégâts de mêlée. Bonus de qualité Gemling (Advanced Thaumaturgy, 20 %) : 40 % de dégâts en plus par palier (au lieu de 50 %)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Window of Opportunity II",
+      "type": "rework",
+      "text": {
+        "en": "45% more damage on Perfect Timing (was 35%), but no longer grants Deflection equal to 15% of Evasion for 8s.",
+        "fr": "45 % de dégâts en plus en Perfect Timing (au lieu de 35 %), mais ne donne plus de déviation égale à 15 % de l'évasion pendant 8 s."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Wing Blast",
+      "type": "buff",
+      "text": {
+        "en": "0.3s Added Attack Time (was Total) and about 10% more damage.",
+        "fr": "0,3 s de temps ajouté (au lieu de total) et environ 10 % de dégâts en plus."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Withering Touch",
+      "type": "buff",
+      "text": {
+        "en": "No longer has 25% less damage.",
+        "fr": "N'a plus 25 % de dégâts en moins."
+      }
+    },
+    {
+      "kind": "unique",
+      "name": "Adonia's Ego",
+      "type": "rework",
+      "text": {
+        "en": "Pinnacle of Power now has a flat 12s base duration (was 5s per Power Charge consumed).",
+        "fr": "Pinnacle of Power a une durée de base fixe de 12 s (au lieu de 5 s par Power Charge consommée)."
+      }
+    },
+    {
+      "kind": "unique",
+      "name": "Alpha's Howl",
+      "type": "rework",
+      "text": {
+        "en": "Now grants the Werewolf Pack skill (Werewolf Companions that explode for Cold on death, buffed by Lunar Blessing) and the Packleader modifier, but Spirit +100 → +60. Divine updates only the Spirit on old copies.",
+        "fr": "Donne la compétence Werewolf Pack (compagnons loups-garous qui explosent en froid à leur mort, renforcés par Lunar Blessing) et le modificateur Packleader, mais l'esprit passe de +100 à +60. Un Divine ne met à jour que l'esprit sur les anciens exemplaires."
+      }
+    },
+    {
+      "kind": "unique",
+      "name": "Blackflame",
+      "type": "nerf",
+      "text": {
+        "en": "Withered now increases Fire Hit damage taken (was all Fire damage taken).",
+        "fr": "Withered augmente désormais les dégâts de feu des coups subis (au lieu de tous les dégâts de feu)."
+      }
+    },
+    {
+      "kind": "unique",
+      "name": "Cadiro's Gambit",
+      "type": "nerf",
+      "text": {
+        "en": "Crescendo Arrows chain 6 times but lose the 60% increased damage per chain; Diamond Arrows crit chance is now Lucky (was always crit), still with 60% increased Crit Damage Bonus.",
+        "fr": "Les Crescendo Arrows rebondissent 6 fois mais perdent les 60 % de dégâts par rebond ; la chance de critique des Diamond Arrows devient Lucky (au lieu de toujours critique), toujours avec 60 % de bonus de dégâts critiques."
+      }
+    },
+    {
+      "kind": "unique",
+      "name": "Doedre's Tenure",
+      "type": "rework",
+      "text": {
+        "en": "Now +0.1s to total Spell cast time (was 15–25% reduced cast speed). Existing copies unchanged.",
+        "fr": "Désormais +0,1 s au temps d'incantation total des sorts (au lieu de 15–25 % de vitesse d'incantation réduite). Les exemplaires existants ne changent pas."
+      }
+    },
+    {
+      "kind": "unique",
+      "name": "Enfolding Dawn",
+      "type": "buff",
+      "text": {
+        "en": "All Elemental Resistances +5–15% → +10–20% (Divine to update).",
+        "fr": "Résistances élémentaires +5–15 % → +10–20 % (Divine pour mettre à jour)."
+      }
+    },
+    {
+      "kind": "unique",
+      "name": "Forgotten Warden",
+      "type": "rework",
+      "text": {
+        "en": "Evasion and ES 200–300% → 150–200% increased, but Spirit Vessel minions can now trigger Slam and Warcry effects as if they were you.",
+        "fr": "Évasion et ES 200–300 % → 150–200 % augmentés, mais les sbires de Spirit Vessel peuvent déclencher les effets de Slam et de cri comme vous."
+      }
+    },
+    {
+      "kind": "unique",
+      "name": "Fury of the King",
+      "type": "rework",
+      "text": {
+        "en": "Molten Crash now has 0.65s Added Attack Time (was 0.55s Total Attack Time).",
+        "fr": "Molten Crash a 0,65 s de temps d'attaque ajouté (au lieu de 0,55 s de temps total)."
+      }
+    },
+    {
+      "kind": "unique",
+      "name": "Guiding Palm",
+      "type": "nerf",
+      "text": {
+        "en": "The Guiding Palm variants (of the Eye, Heart and Mind) now have 50% reduced Spirit. Existing copies unchanged.",
+        "fr": "Les variantes de Guiding Palm (of the Eye, of the Heart, of the Mind) ont désormais 50 % d'esprit réduit. Les exemplaires existants ne changent pas."
+      }
+    },
+    {
+      "kind": "unique",
+      "name": "Guiding Palm of the Eye",
+      "type": "nerf",
+      "text": {
+        "en": "Now has 50% reduced Spirit. Existing copies unchanged.",
+        "fr": "A désormais 50 % d'esprit réduit. Les exemplaires existants ne changent pas."
+      }
+    },
+    {
+      "kind": "unique",
+      "name": "Headhunter",
+      "type": "nerf",
+      "text": {
+        "en": "Strength and Dexterity +20–40 → +10–20 each. Corrupting it can now give an enchantment swapping one specific stolen mod for another.",
+        "fr": "Force et Dextérité +20–40 → +10–20 chacune. La corruption peut désormais donner un enchantement qui remplace un modificateur volé précis par un autre."
+      }
+    },
+    {
+      "kind": "unique",
+      "name": "Lifesprig",
+      "type": "rework",
+      "text": {
+        "en": "Loses 'Leech 1% of max Life on Spell cast'; now grants 5–10 Life regen per second if you cast a Spell Recently, and your next Plant skill is Overgrown after spending 200 Mana.",
+        "fr": "Perd « Leech 1 % de la vie max au lancement d'un sort » ; donne 5–10 de régénération de vie par seconde après un sort récent, et votre prochaine compétence de plante est Overgrown après 200 mana dépensés."
+      }
+    },
+    {
+      "kind": "unique",
+      "name": "Meginord's Girdle",
+      "type": "buff",
+      "text": {
+        "en": "Cold Resistance +10–15% → +30–45% (Divine). New copies: level 40 requirement, 10 Glory per second during Life Flasks, and 5–30 Rage when a Life Flask ends with 200+ Strength.",
+        "fr": "Résistance au froid +10–15 % → +30–45 % (Divine). Nouveaux exemplaires : niveau 40 requis, 10 Glory par seconde pendant les flasques de vie, et 5–30 de rage à la fin d'une flasque de vie avec 200+ de Force."
+      }
+    },
+    {
+      "kind": "unique",
+      "name": "Nightscale",
+      "type": "rework",
+      "text": {
+        "en": "Now grants the Siren's Scales skill (persistent buff that drains Mana to reduce Physical and Cold damage taken). Loses 'cannot regenerate Mana without a recent crit'; Mana regen after crit 150% → 100%, crit chance 30–50% → 30–40%.",
+        "fr": "Donne la compétence Siren's Scales (buff persistant qui draine le mana pour réduire les dégâts physiques et de froid subis). Perd « pas de régénération de mana sans critique récent » ; régénération de mana après critique 150 % → 100 %, chance de critique 30–50 % → 30–40 %."
+      }
+    },
+    {
+      "kind": "unique",
+      "name": "Palm of the Dreamer",
+      "type": "nerf",
+      "text": {
+        "en": "Now has 100% reduced Spirit. Existing copies unchanged.",
+        "fr": "A désormais 100 % d'esprit réduit. Les exemplaires existants ne changent pas."
+      }
+    },
+    {
+      "kind": "unique",
+      "name": "Reverie",
+      "type": "nerf",
+      "text": {
+        "en": "Now 60–70% less Life Flask recovery (was 40–60%); Rite of Restoration now displays its limit.",
+        "fr": "Désormais 60–70 % de récupération des flasques de vie en moins (au lieu de 40–60 %) ; Rite of Restoration affiche sa limite."
+      }
+    },
+    {
+      "kind": "unique",
+      "name": "Runeseeker's Call",
+      "type": "nerf",
+      "text": {
+        "en": "Effect of socketed Runes 200% → 100% increased. The Stars Answer reworked: higher base crit (11%/14%), larger AoE, large stars 394–592 at level 20 (was 601–902) with less per-level growth.",
+        "fr": "Effet des runes serties 200 % → 100 % augmenté. The Stars Answer refondu : critique de base plus élevé (11 %/14 %), zone plus grande, grandes étoiles 394–592 au niveau 20 (au lieu de 601–902) avec moins de progression par niveau."
+      }
+    },
+    {
+      "kind": "unique",
+      "name": "Ryslatha's Coil",
+      "type": "buff",
+      "text": {
+        "en": "Now always 30% less minimum Physical attack damage (was 30–40%).",
+        "fr": "Désormais toujours 30 % de dégâts d'attaque physiques minimum en moins (au lieu de 30–40 %)."
+      }
+    },
+    {
+      "kind": "unique",
+      "name": "Sacred Flame",
+      "type": "nerf",
+      "text": {
+        "en": "Now has 50% reduced Spirit. Existing copies unchanged.",
+        "fr": "A désormais 50 % d'esprit réduit. Les exemplaires existants ne changent pas."
+      }
+    },
+    {
+      "kind": "unique",
+      "name": "Serpent's Egg",
+      "type": "rework",
+      "text": {
+        "en": "Now drops incubating a new modifier that hatches after 1,000 kills while equipped. Existing copies can't hatch.",
+        "fr": "Tombe désormais avec un modificateur en incubation qui éclot après 1 000 monstres tués en le portant. Les exemplaires existants ne peuvent pas éclore."
+      }
+    },
+    {
+      "kind": "unique",
+      "name": "Sine Aequo",
+      "type": "buff",
+      "text": {
+        "en": "Its Runemastered base type has been improved.",
+        "fr": "Sa base Runemastered a été améliorée."
+      }
+    },
+    {
+      "kind": "unique",
+      "name": "Surefooted Sigil",
+      "type": "buff",
+      "text": {
+        "en": "Dexterity +5–15 → +10–15, and leap skills now grant Agility on landing (temporary sprint benefits).",
+        "fr": "Dextérité +5–15 → +10–15, et les compétences de saut donnent Agility à l'atterrissage (bonus de sprint temporaires)."
+      }
+    },
+    {
+      "kind": "unique",
+      "name": "The Brass Dome",
+      "type": "nerf",
+      "text": {
+        "en": "Maximum Elemental Resistances penalty -5 to -1% → -10 to -5% (Divine to update).",
+        "fr": "Malus aux résistances élémentaires max -5 à -1 % → -10 à -5 % (Divine pour mettre à jour)."
+      }
+    },
+    {
+      "kind": "unique",
+      "name": "The Taming",
+      "type": "rework",
+      "text": {
+        "en": "Wind skills no longer count as boosted by all three Elemental Grounds at once; each element now has an independent 25–50% chance. A bug preventing its extra elemental damage on triggered skills is fixed.",
+        "fr": "Les compétences de vent ne comptent plus comme renforcées par les trois sols élémentaires à la fois ; chaque élément a une chance indépendante de 25–50 %. Un bug qui bloquait ses dégâts élémentaires sur les compétences déclenchées est corrigé."
+      }
+    },
+    {
+      "kind": "unique",
+      "name": "The Unborn Lich",
+      "type": "rework",
+      "text": {
+        "en": "Desecrated prefix now grants 40–50% increased Pin buildup (was 20–30% Bleed chance). His Foul Emergence: 2.4s base cast time (was 1s + 1s total). Grave Command Soul Crystals give more damage per Undead minion and count as Undead.",
+        "fr": "Le préfixe profané donne 40–50 % d'accumulation de Pin (au lieu de 20–30 % de chance de saignement). His Foul Emergence : incantation de base 2,4 s (au lieu de 1 s + 1 s total). Les Soul Crystals de Grave Command donnent plus de dégâts par sbire mort-vivant et comptent comme morts-vivants."
+      }
+    },
+    {
+      "kind": "passive",
+      "name": "Advanced Thaumaturgy",
+      "type": "rework",
+      "text": {
+        "en": "The extra quality effects for about 70 skills were rewritten, many weaker (e.g. Arctic Armour 20% → 5% Armour per stage, Spark +4 → +3 projectiles, Tornado limit +2 → +1, Berserk +8 → +5 Rage).",
+        "fr": "Les effets de qualité supplémentaires d'environ 70 compétences sont réécrits, souvent plus faibles (ex. Arctic Armour 20 % → 5 % d'armure par palier, Spark +4 → +3 projectiles, Tornado limite +2 → +1, Berserk +8 → +5 rage)."
+      }
+    },
+    {
+      "kind": "passive",
+      "name": "Altered Flesh",
+      "type": "rework",
+      "text": {
+        "en": "Now 15% of Physical damage taken as Fire (was 20% of Physical taken as Chaos).",
+        "fr": "Désormais 15 % des dégâts physiques subis en feu (au lieu de 20 % en chaos)."
+      }
+    },
+    {
+      "kind": "passive",
+      "name": "Answered Call",
+      "type": "buff",
+      "text": {
+        "en": "The Ancestral Spirits gain new effects (Jadecaster pin bonus, Jade Hulk Aftershock chance, Warhorn Strike splash, Spirit Turtle Endurance Charge every 6s).",
+        "fr": "Les Ancestral Spirits gagnent de nouveaux effets (bonus d'épinglage du Jadecaster, chance d'Aftershock du Jade Hulk, splash des Strikes du Warhorn, Endurance Charge toutes les 6 s du Spirit Turtle)."
+      }
+    },
+    {
+      "kind": "passive",
+      "name": "Archon of Undeath",
+      "type": "nerf",
+      "text": {
+        "en": "Now 25% more damage for Undead minions only (was all minions) and 100% increased cooldown recovery for Undead command skills (was 200% more for all commands).",
+        "fr": "Désormais 25 % de dégâts en plus pour les sbires morts-vivants seulement (au lieu de tous) et 100 % de vitesse de recharge augmentée pour les ordres des morts-vivants (au lieu de 200 % en plus pour tous les ordres)."
+      }
+    },
+    {
+      "kind": "passive",
+      "name": "Beidat's Hand",
+      "type": "nerf",
+      "text": {
+        "en": "Now reserves 33% of maximum Life (was 25%).",
+        "fr": "Réserve désormais 33 % de la vie max (au lieu de 25 %)."
+      }
+    },
+    {
+      "kind": "passive",
+      "name": "Beidat's Will",
+      "type": "nerf",
+      "text": {
+        "en": "Now reserves 33% of maximum Life (was 25%).",
+        "fr": "Réserve désormais 33 % de la vie max (au lieu de 25 %)."
+      }
+    },
+    {
+      "kind": "passive",
+      "name": "Bringer of Flame",
+      "type": "removed",
+      "text": {
+        "en": "This Infernalist ascendancy node was removed.",
+        "fr": "Ce nœud d'ascendance de l'Infernalist a été retiré."
+      }
+    },
+    {
+      "kind": "passive",
+      "name": "Grinning Immolation",
+      "type": "removed",
+      "text": {
+        "en": "This Infernalist ascendancy node was removed.",
+        "fr": "Ce nœud d'ascendance de l'Infernalist a été retiré."
+      }
+    },
+    {
+      "kind": "passive",
+      "name": "Chayula's Gift",
+      "type": "buff",
+      "text": {
+        "en": "Now also grants 20% of Physical damage taken as Chaos.",
+        "fr": "Donne aussi 20 % des dégâts physiques subis en chaos."
+      }
+    },
+    {
+      "kind": "passive",
+      "name": "Corrupted Lifeforce",
+      "type": "rework",
+      "text": {
+        "en": "Blood Boil reworked around the new Corrupted Blood: each Boil deals 0.2–0.3% of the target's Corrupted Blood as Physical over 1s, and pops on death inflict Corrupted Blood equal to 2% of the slain target's max Life.",
+        "fr": "Blood Boil refondu autour du nouveau Corrupted Blood : chaque Boil inflige 0,2–0,3 % du Corrupted Blood de la cible en physique sur 1 s, et l'éclatement à la mort inflige du Corrupted Blood égal à 2 % de la vie max de la cible tuée."
+      }
+    },
+    {
+      "kind": "passive",
+      "name": "Dance with Death",
+      "type": "rework",
+      "text": {
+        "en": "Keystone reworked and moved to the Duelist area: Parry hits Heavily Stun enemies unless you have Danced with Death (gained on Parry Heavy Stun, 2s per monster Power); Parry now builds 20% Heavy Stun on you.",
+        "fr": "Keystone refondu et déplacé dans la zone Duelist : les coups de Parry infligent Heavy Stun sauf si vous avez Danced with Death (gagné sur Heavy Stun via Parry, 2 s par Power du monstre) ; utiliser Parry vous inflige 20 % d'accumulation de Heavy Stun."
+      }
+    },
+    {
+      "kind": "passive",
+      "name": "Earthbreaker",
+      "type": "buff",
+      "text": {
+        "en": "35% surpassing chance for your Slams to cause an extra Aftershock (was 25%).",
+        "fr": "35 % de chance surpassante que vos Slams causent un Aftershock supplémentaire (au lieu de 25 %)."
+      }
+    },
+    {
+      "kind": "passive",
+      "name": "Effervescent",
+      "type": "buff",
+      "text": {
+        "en": "Bug fix: now actually grants its increased cast speed.",
+        "fr": "Correction de bug : donne enfin sa vitesse d'incantation augmentée."
+      }
+    },
+    {
+      "kind": "passive",
+      "name": "Forced Outcome",
+      "type": "nerf",
+      "text": {
+        "en": "Inevitable Critical Hits now have 50% less Crit Damage Bonus per missed crit roll (was 30%).",
+        "fr": "Les Inevitable Critical Hits ont 50 % de bonus de dégâts critiques en moins par jet raté (au lieu de 30 %)."
+      }
+    },
+    {
+      "kind": "passive",
+      "name": "Hollow Form Technique",
+      "type": "nerf",
+      "text": {
+        "en": "Hollow Form: you cannot gain Power Charges while using it.",
+        "fr": "Hollow Form : vous ne pouvez plus gagner de Power Charges en l'utilisant."
+      }
+    },
+    {
+      "kind": "passive",
+      "name": "I am the Blizzard...",
+      "type": "buff",
+      "text": {
+        "en": "Now 15% of damage as extra Cold (was 10%).",
+        "fr": "Désormais 15 % des dégâts en froid supplémentaire (au lieu de 10 %)."
+      }
+    },
+    {
+      "kind": "passive",
+      "name": "I am the Thunder...",
+      "type": "buff",
+      "text": {
+        "en": "Now 15% of damage as extra Lightning (was 10%).",
+        "fr": "Désormais 15 % des dégâts en foudre supplémentaire (au lieu de 10 %)."
+      }
+    },
+    {
+      "kind": "passive",
+      "name": "Loyal Hellhound",
+      "type": "rework",
+      "text": {
+        "en": "The Hellhound is no longer a Companion and gains a command to charge and explode for Fire damage; new Loyal Pack node (requires it) summons 2 more Hellhounds.",
+        "fr": "Le Hellhound n'est plus un compagnon et gagne un ordre pour charger et exploser en feu ; le nouveau nœud Loyal Pack (qui le requiert) invoque 2 Hellhounds de plus."
+      }
+    },
+    {
+      "kind": "passive",
+      "name": "Obsessive Rituals",
+      "type": "nerf",
+      "text": {
+        "en": "Sorcery Ward barrier capped at 5,000 (was 32,000), still 30% of Armour + Evasion.",
+        "fr": "Barrière de Sorcery Ward plafonnée à 5 000 (au lieu de 32 000), toujours 30 % de l'armure + évasion."
+      }
+    },
+    {
+      "kind": "passive",
+      "name": "Pain Attunement",
+      "type": "rework",
+      "text": {
+        "en": "Keystone reworked: 20% more damage for 8s when Hit on Low Life, and Hits against you have 50% more Crit Damage Bonus.",
+        "fr": "Keystone refondu : 20 % de dégâts en plus pendant 8 s quand vous êtes touché à Low Life, et les coups contre vous ont 50 % de bonus de dégâts critiques en plus."
+      }
+    },
+    {
+      "kind": "passive",
+      "name": "Pyromantic Pact",
+      "type": "rework",
+      "text": {
+        "en": "Now grants the Pyromantic Pact skill and 5% of damage as extra Fire: non-channelling Spells spend extra Mana based on max Mana and deal extra Fire based on current Mana, both doubled on High Mana.",
+        "fr": "Donne la compétence Pyromantic Pact et 5 % des dégâts en feu supplémentaire : les sorts non canalisés coûtent du mana en plus selon le mana max et infligent du feu en plus selon le mana actuel, doublés en High Mana."
+      }
+    },
+    {
+      "kind": "passive",
+      "name": "Running Assault",
+      "type": "buff",
+      "text": {
+        "en": "40% less movement speed penalty from skills (was 30%).",
+        "fr": "40 % de pénalité de déplacement des compétences en moins (au lieu de 30 %)."
+      }
+    },
+    {
+      "kind": "passive",
+      "name": "Ruzhan's Trap",
+      "type": "rework",
+      "text": {
+        "en": "Renamed Ruzhan's Gambit (node and skill).",
+        "fr": "Renommé Ruzhan's Gambit (nœud et compétence)."
+      }
+    },
+    {
+      "kind": "passive",
+      "name": "The Catha's Balance",
+      "type": "rework",
+      "text": {
+        "en": "Spirit Walker node renamed: the notes say the two affected nodes are now The Catha's Guidance and The Mórrigan's Balance (check which name this node now has).",
+        "fr": "Nœud du Spirit Walker renommé : les notes indiquent que les deux nœuds concernés s'appellent désormais The Catha's Guidance et The Mórrigan's Balance (vérifier le nouveau nom de celui-ci)."
+      }
+    },
+    {
+      "kind": "passive",
+      "name": "The Natural Order",
+      "type": "rework",
+      "text": {
+        "en": "Tamed uniques changed: Ashar, Akthi and Karash deal added Chaos instead of Impale, Chetza and Scourge of the Skies deal more Physical instead of Corrupted Blood; new tameables The Vermin Lord and Siro, the Tortured Beast.",
+        "fr": "Bêtes uniques apprivoisées modifiées : Ashar, Akthi et Karash infligent du chaos ajouté au lieu d'Impale, Chetza et Scourge of the Skies plus de physique au lieu de Corrupted Blood ; nouvelles bêtes : The Vermin Lord et Siro, the Tortured Beast."
+      }
+    },
+    {
+      "kind": "passive",
+      "name": "The Unseen Path",
+      "type": "rework",
+      "text": {
+        "en": "First Sting: 50% chance to Poison non-Poisoned enemies (was 30%), but 30% increased Poison magnitude on them (was 80%).",
+        "fr": "First Sting : 50 % de chance d'empoisonner les ennemis non empoisonnés (au lieu de 30 %), mais 30 % de magnitude de Poison augmentée sur eux (au lieu de 80 %)."
+      }
+    },
+    {
+      "kind": "passive",
+      "name": "Wooden Wall",
+      "type": "buff",
+      "text": {
+        "en": "30% of Hit damage is now taken from your nearest Totem's Life before you (was 20%).",
+        "fr": "30 % des dégâts des coups sont pris sur la vie du totem le plus proche avant vous (au lieu de 20 %)."
+      }
+    }
+  ]
 }

@@ -604,8 +604,6 @@ gearStages:
 passives:
   attribute: int
   path:
-    - "Raw Power"
-    - "Elemental Force"
     - "Crystalline Flesh"
     - "Restless Dead"
     - "Growing Swarm"

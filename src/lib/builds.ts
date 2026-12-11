@@ -9,7 +9,7 @@ import { renderItemCards } from "./item-cards";
 import { renderAtlasTree } from "./atlas-tree";
 import { renderFlow, renderLoot } from "./diagrams";
 import { currencyHref, currencyTip, getCurrency } from "./currency";
-import { allocateTargets, allocateWeaponSetTargets, createGraph, findNodeByName, isAllocatable, pruneDisconnected, roots } from "./tree";
+import { allocateTargets, allocateWeaponSetTargets, createGraph, findNodeByName, isAllocatable, nodeFor, pruneDisconnected, roots } from "./tree";
 import { encodeBuild } from "./build-code";
 import { buildRatings, type Ratings } from "./ratings";
 import { MECHANICS, parseFarming, type FarmingProfile, type MechanicId } from "./farming";
@@ -220,7 +220,7 @@ function readTreeVariants(
   if (!fs.existsSync(p)) return { treeVariants: [], treeVariantsSource: null };
   const where = `trees/${path.basename(p)}`;
   const data = JSON.parse(fs.readFileSync(p, "utf8")) as { planner?: string; trees: TreeVariantFile[] };
-  const name = (id: number) => tree.nodes[id].n.trim();
+  const name = (id: number) => nodeFor(tree.nodes[id], cls.name).n.trim();
   const out: TreeVariant[] = [];
   for (const v of data.trees) {
     const fail = (msg: string): never => {
@@ -412,7 +412,7 @@ function parseBuild(file: string): { build: Build; markdown: string } {
   const targets = [...keyPassives, ...ascendancyOrder].map(resolve);
   const startFrom = startClass(fm.passives?.startFrom, cls, fail);
   const { allocated: shared, unreachable, steps: sharedSteps } = allocateTargets(graph, cls, ascendancy, targets, startFrom);
-  if (unreachable.length) fail(`Unreachable passives: ${unreachable.map((id) => tree.nodes[id].n).join(", ")}`);
+  if (unreachable.length) fail(`Unreachable passives: ${unreachable.map((id) => nodeFor(tree.nodes[id], cls.name).n).join(", ")}`);
   // Weapon-set passives: notables taken with each weapon set's own points, pathed from the shared tree.
   const setTargets = {
     1: ((fm.passives?.weaponSet1 ?? []) as string[]).map(resolve),
@@ -420,13 +420,13 @@ function parseBuild(file: string): { build: Build; markdown: string } {
   };
   const sets = allocateWeaponSetTargets(graph, cls, ascendancy, shared, setTargets);
   const passiveSteps: PassiveStep[] = [...sharedSteps.filter((st) => !tree.nodes[st.target].a), ...sets.steps].map((st) => ({
-    name: tree.nodes[st.target].n.trim(),
+    name: nodeFor(tree.nodes[st.target], cls.name).n.trim(),
     id: st.target,
     nodes: st.nodes,
     points: st.nodes.filter((id) => !tree.nodes[id].free && tree.nodes[id].t !== "start").length,
     ...(st.set && { set: st.set }),
   }));
-  if (sets.unreachable.length) fail(`Unreachable weapon-set passives: ${sets.unreachable.map((id) => tree.nodes[id].n).join(", ")}`);
+  if (sets.unreachable.length) fail(`Unreachable weapon-set passives: ${sets.unreachable.map((id) => nodeFor(tree.nodes[id], cls.name).n).join(", ")}`);
   const allocated = sets.allocated;
 
   const attrChoice = { str: 0, dex: 1, int: 2 }[fm.passives?.attribute as string] ?? 0;

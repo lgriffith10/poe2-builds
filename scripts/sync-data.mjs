@@ -14,6 +14,7 @@ import path from "node:path";
 import { createCanvas, loadImage } from "@napi-rs/canvas";
 import { buildIconAtlas, ICON_SHEETS } from "./tree-icons.mjs";
 import { ART_SHEETS, buildTreeArt } from "./tree-art.mjs";
+import { parseLuaTable } from "./lua-table.mjs";
 
 const ROOT = path.resolve(import.meta.dirname, "..");
 const RAW = path.join(ROOT, ".cache", "raw");
@@ -24,7 +25,7 @@ const FORCE = process.argv.includes("--force");
 
 const REPOE = "https://repoe-fork.github.io/poe2/";
 const POB = "https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/dev/src/";
-const TREE_VERSION = "0_5";
+const TREE_VERSION = "1_0";
 
 const UNIQUE_FILES = [
   "amulet", "axe", "belt", "body", "boots", "bow", "claw", "crossbow", "dagger", "flail", "flask",
@@ -33,7 +34,8 @@ const UNIQUE_FILES = [
 ];
 
 const RAW_FILES = {
-  "tree.json": `${POB}TreeData/${TREE_VERSION}/tree.json`,
+  // PoB ships tree.lua for every version (tree.json stopped at 0.5); parsed by lua-table.mjs.
+  "tree.lua": `${POB}TreeData/${TREE_VERSION}/tree.lua`,
   "skill_gems.json": `${REPOE}skill_gems.min.json`,
   "skills.json": `${REPOE}skills.min.json`,
   "base_items.json": `${REPOE}base_items.min.json`,
@@ -41,9 +43,31 @@ const RAW_FILES = {
   "ascendancies.json": `${REPOE}ascendancies.min.json`,
   "characters.json": `${REPOE}characters.min.json`,
   ...Object.fromEntries(UNIQUE_FILES.map((f) => [`uniques/${f}.lua`, `${POB}Data/Uniques/${f}.lua`])),
-  ...Object.fromEntries(ICON_SHEETS.map((f) => [`icons/${f}`, `${POB}TreeData/${TREE_VERSION}/${f}`])),
-  ...Object.fromEntries(ART_SHEETS.map((f) => [`art/${f}`, `${POB}TreeData/${TREE_VERSION}/${f}`])),
 };
+
+/** Texture files the tree refers to: WebP sprite sheets (`spriteCoords`, 1.0+) or DDS arrays (`ddsCoords`, up to 0.5). */
+const sheetFiles = (tree) =>
+  Object.keys(tree.spriteCoords ?? {}).length
+    ? Object.keys(tree.spriteCoords)
+    : [...ICON_SHEETS, ...ART_SHEETS];
+
+async function downloadSheets(tree) {
+  await fs.mkdir(path.join(RAW, "sheets"), { recursive: true });
+  let fetched = 0;
+  const files = sheetFiles(tree);
+  await Promise.all(
+    files.map(async (f) => {
+      const dest = path.join(RAW, "sheets", f);
+      if (!FORCE && (await exists(dest))) return;
+      const res = await fetch(`${POB}TreeData/${TREE_VERSION}/${f}`);
+      if (!res.ok) throw new Error(`Download failed (${res.status}): ${f}`);
+      await fs.writeFile(dest, Buffer.from(await res.arrayBuffer()));
+      fetched++;
+    }),
+  );
+  console.log(`tree sheets: ${fetched} downloaded, ${files.length - fetched} cached`);
+}
+const readSheet = (f) => fs.readFile(path.join(RAW, "sheets", f));
 
 async function exists(p) {
   try {
@@ -56,8 +80,6 @@ async function exists(p) {
 
 async function download() {
   await fs.mkdir(path.join(RAW, "uniques"), { recursive: true });
-  await fs.mkdir(path.join(RAW, "icons"), { recursive: true });
-  await fs.mkdir(path.join(RAW, "art"), { recursive: true });
   const entries = Object.entries(RAW_FILES);
   let fetched = 0;
   await Promise.all(
@@ -129,7 +151,27 @@ function buildTree(tree, ascendancyData) {
     if (n.flavourText) node.f = n.flavourText;
     if (n.isAttribute && n.options) node.o = n.options.map((o) => o.name);
     if (n.isFreeAllocate) node.free = 1;
+    // 1.0: some main-tree nodes have another name and effect for some classes (e.g. Duelist / Mercenary).
+    if (n.isSwitchable && n.options && !n.ascendancyName) {
+      const v = {};
+      for (const [cls, o] of Object.entries(n.options)) {
+        const s = o.stats?.map(cleanMarkup);
+        if ((o.name ?? n.name) !== n.name || JSON.stringify(s) !== JSON.stringify(node.s)) v[cls] = { n: o.name ?? n.name, ...(s?.length && { s }) };
+      }
+      if (Object.keys(v).length) node.v = v;
+    }
     nodes[id] = node;
+  }
+
+  // An ascendancy sharing another one's nodes (Abyssal Lich on the Lich) and left without a start of its own in the
+  // data (PoB 1.0) starts from the start of the ascendancy it shares nodes with.
+  for (const c of tree.classes) {
+    for (const asc of c.ascendancies ?? []) {
+      const hasStart = Object.values(nodes).some((n) => n.t === "ascStart" && (n.a === asc.name || n.a2?.includes(asc.name)));
+      const host = Object.values(nodes).find((n) => n.a2?.includes(asc.name))?.a;
+      const start = host && Object.values(nodes).find((n) => n.t === "ascStart" && n.a === host);
+      if (!hasStart && start) start.a2 = [...(start.a2 ?? []), asc.name];
+    }
   }
 
   // Ascendancy sub-trees are drawn at the centre of the main tree, like in game.
@@ -479,7 +521,7 @@ function buildGemDetails(skillGems, skills, gems) {
 async function main() {
   await download();
   const [tree, skillGems, skills, baseItems, repoeUniques, ascendancies] = await Promise.all([
-    readJson("tree.json"),
+    fs.readFile(path.join(RAW, "tree.lua"), "utf8").then(parseLuaTable),
     readJson("skill_gems.json"),
     readJson("skills.json"),
     readJson("base_items.json"),
@@ -488,16 +530,14 @@ async function main() {
   ]);
 
   const compactTree = buildTree(tree, ascendancies);
-  const sheets = Object.fromEntries(
-    await Promise.all(ICON_SHEETS.map(async (f) => [f, await fs.readFile(path.join(RAW, "icons", f))])),
-  );
-  const icons = await buildIconAtlas(tree, sheets);
+  await downloadSheets(tree);
+  const icons = await buildIconAtlas(tree, readSheet);
   for (const [id, node] of Object.entries(compactTree.nodes)) {
     const i = icons.index.get(tree.nodes[id].icon);
     if (i !== undefined) node.i = i;
   }
   compactTree.icons = { url: "/data/tree-icons.webp", cols: icons.cols, cell: icons.cell };
-  compactTree.art = await buildTreeArt(tree, (f) => fs.readFile(path.join(RAW, "art", f)), path.join(OUT_PUBLIC, "tree-art"));
+  compactTree.art = await buildTreeArt(tree, readSheet, path.join(OUT_PUBLIC, "tree-art"));
   const gems = buildGems(skillGems);
   const bases = buildBases(baseItems);
   const uniques = await buildUniques(repoeUniques, bases);

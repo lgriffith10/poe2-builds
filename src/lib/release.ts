@@ -7,10 +7,11 @@ export const RELEASE = {
   /** Launch day (Pacific time). */
   date: "2026-12-11",
   /** Exact launch moment (ISO, with offset) once GGG announces it; null until then. */
-  launchAt: null as string | null,
+  launchAt: "2026-12-11T11:00:00-08:00" as string | null,
   sources: [
     { title: "Path of Exile 2 Fully Releases on December 11! (pathofexile.com)", url: "https://www.pathofexile.com/forum/view-thread/3999366" },
     { title: "ExileCon 2026 Announcements (pathofexile.com)", url: "https://www.pathofexile.com/forum/view-thread/4012710" },
+    { title: "Content Update 1.0.0 patch notes (pathofexile2.com)", url: "https://pathofexile2.com/community/post/683" },
   ],
 };
 

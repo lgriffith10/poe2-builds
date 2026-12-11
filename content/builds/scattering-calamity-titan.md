@@ -274,13 +274,8 @@ passives:
     - "Constricting"
     - "Mind Over Matter"
     - "Raw Mana"
-    - "Controlling Magic"
     - "Arcane Intensity"
     - "Eldritch Battery"
-    - "For the Jugular"
-    - "True Strike"
-    - "Heartbreaking"
-    - "Heartstopping"
     - "Remnant Attraction"
     - "Tempered Mind"
     - "Dreamcatcher"
@@ -291,8 +286,8 @@ passives:
     - "Brain Storm"
     - "Cooked"
   ascendancy: [Mysterious Lineage, Hulking Form, Crushing Impacts, Colossal Capacity]
-  weaponSet1: [Turn the Clock Back, Turn the Clock Forward, Forthcoming, Careful Assassin, Throatseeker, Near at Hand]
-  weaponSet2: [Preservation, Effervescent, Casting Cascade, Overzealous, Final Barrage, Reverberation]
+  weaponSet1: [Turn the Clock Back, Turn the Clock Forward, Forthcoming, Throatseeker, Near at Hand]
+  weaponSet2: [Casting Cascade, Overzealous, Final Barrage, Reverberation]
 farming:
   clear: 3
   single: 2

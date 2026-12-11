@@ -449,14 +449,10 @@ gearStages:
 passives:
   attribute: str
   path:
-    - "Relentless Vindicator"
-    - "Cruel Fate"
     - "Personal Touch"
     - "Primal Rage"
-    - "Devoted Protector"
     - "Grounded in the Earth"
     - "Mystical Rage"
-    - "Deadly Swarm"
     - "Lasting Incantations"
     - "Spiral into Depression"
     - "Resilient Soul"

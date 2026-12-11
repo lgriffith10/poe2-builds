@@ -45,6 +45,7 @@ export function SeasonChallenges() {
         </ol>
         <p className="mt-2 text-xs text-faint">{ts.rewardNote}</p>
       </div>
+      {CHALLENGES.length === 0 && <p className="rounded-xl border border-dashed border-line p-5 text-sm text-muted">{ts.noChallenges}</p>}
       <ul className="space-y-4">
         {CHALLENGES.map((c) => (
           <ChallengeCard key={c.id} c={c} obtained={obtained} toggle={toggle} />

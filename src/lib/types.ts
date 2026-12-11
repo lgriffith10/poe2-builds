@@ -21,6 +21,8 @@ export interface TreeNode {
   f?: string;
   /** attribute options */
   o?: string[];
+  /** class variants (1.0): another name and stats for these classes; see nodeFor() */
+  v?: Record<string, { n: string; s?: string[] }>;
   free?: 1;
   /** cell index in the icon atlas */
   i?: number;

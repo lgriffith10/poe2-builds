@@ -342,22 +342,15 @@ gear:
 passives:
   attribute: int
   path:
-    - "Controlling Magic"
     - "Turn the Clock Forward"
-    - "Bone Chains"
     - "Turn the Clock Back"
-    - "Sanguine Tolerance"
-    - "Rupturing Pins"
-    - "Careful Assassin"
     - "Invocated Efficiency"
     - "Energise"
     - "Core of the Guardian"
     - "Evocational Practitioner"
     - "Wide Barrier"
-    - "Heartbreaking"
-    - "Heartstopping"
     - "Cooked"
-  ascendancy: [Pyromantic Pact, Loyal Hellhound, Bringer of Flame, Grinning Immolation]
+  ascendancy: [Pyromantic Pact, Loyal Hellhound]
 farming:
   clear: 3
   single: 3

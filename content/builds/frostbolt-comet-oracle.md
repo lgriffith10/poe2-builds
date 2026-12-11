@@ -375,8 +375,6 @@ gearStages:
 passives:
   attribute: int
   path:
-    - "Relentless Vindicator"
-    - "Bolstering Presence"
     - "All Natural"
     - "Wildsurge Incantation"
     - "Illuminated Crown"

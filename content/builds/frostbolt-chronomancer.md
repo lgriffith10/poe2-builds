@@ -331,9 +331,8 @@ passives:
     - "Mind Over Matter"
     - "Pain Attunement"
     - "Well of Power"
-    - "True Strike"
   ascendancy: [Unbound Encore, Quicksand Hourglass, Now and Again, Ultimate Command]
-  weaponSet1: [Critical Overload, For the Jugular, Evocational Practitioner, Turn the Clock Forward]
+  weaponSet1: [Critical Overload, Evocational Practitioner, Turn the Clock Forward]
   weaponSet2: [Preservation, Lingering Horror, Devoted Protector, Grounded in the Earth]
 farming:
   clear: 3

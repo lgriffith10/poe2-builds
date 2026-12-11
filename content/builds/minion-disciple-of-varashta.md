@@ -526,7 +526,7 @@ passives:
   path:
     - Gigantic Following
     - At your Command
-    - Puppet Master chance
+    - Puppet Master Effect
     - Lord of Horrors
     - Archon of Undeath
     - Necrotic Touch
@@ -544,7 +544,7 @@ passives:
     - Melding
     - Crystalline Flesh
     - Insightfulness
-  ascendancy: [Barya of Kelari, Kelari's Deception, Barya of Ruzhan, Ruzhan's Trap, The Fourth Teaching, Sacred Rituals]
+  ascendancy: [Barya of Kelari, Kelari's Deception, Barya of Ruzhan, Ruzhan's Gambit, The Fourth Teaching, Sacred Rituals]
 farming:
   clear: 2
   single: 3
@@ -556,7 +556,7 @@ farming:
 
 ## How It Works
 
-The Disciple of Varashta binds djinn to her service. Barya of Kelari and Kelari's Deception unlock the command skills of [[Kelari, the Tainted Sands]], who deals large physical area bursts. Barya of Ruzhan brings [[Ruzhan, the Blazing Sword]], who attacks whenever you cast a damaging spell such as [[Frost Bomb]], and whose Ruzhan's Trap command lays traps that spawn fire tornadoes. A skeleton army and [[Wolf Pack]] fill out the ranks and keep enemies busy.
+The Disciple of Varashta binds djinn to her service. Barya of Kelari and Kelari's Deception unlock the command skills of [[Kelari, the Tainted Sands]], who deals large physical area bursts. Barya of Ruzhan brings [[Ruzhan, the Blazing Sword]], who attacks whenever you cast a damaging spell such as [[Frost Bomb]], and whose Ruzhan's Gambit command lays traps that spawn fire tornadoes. A skeleton army and [[Wolf Pack]] fill out the ranks and keep enemies busy.
 
 Defensively, the build is built on energy shield: The Fourth Teaching improves energy shield recharge and Sacred Rituals reduces physical damage taken. The source guide later moves to Chaos Inoculation around level 83, once you have roughly 5,000 to 6,000 energy shield.
 
@@ -564,7 +564,7 @@ Defensively, the build is built on energy shield: The Fourth Teaching improves e
 
 **Mapping.**
 
-1. Command Ruzhan's Trap to scatter fire tornado traps ahead of you.
+1. Command Ruzhan's Gambit to scatter fire tornado traps ahead of you.
 2. Throw [[Frost Bomb]] on packs for exposure and to make Ruzhan strike.
 3. Command Kelari's Deception on rares (consecutive casts deal more damage), and Kelari's Brutality when the others are on cooldown.
 4. Use [[Pain Offering]] on very large packs.

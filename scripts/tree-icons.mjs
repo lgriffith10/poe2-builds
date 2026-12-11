@@ -1,9 +1,10 @@
 // Builds a single icon atlas for the passive tree from Path of Building's sprite textures.
 //
-// PoB ships passive icons as zstd-compressed DDS texture arrays (DX10 header, BC1 blocks, full mip chains).
+// From 1.0, PoB ships passive icons in one WebP sheet: `tree.spriteCoords["skills.webp"][iconPath]` = { x, y, w, h }.
+// Up to 0.5 they were zstd-compressed DDS texture arrays (DX10 header, BC1 blocks, full mip chains), where
 // `tree.ddsCoords[file][iconPath]` gives the 1-based array slice of each icon.
 import zlib from "node:zlib";
-import { createCanvas, ImageData } from "@napi-rs/canvas";
+import { createCanvas, ImageData, loadImage } from "@napi-rs/canvas";
 
 export const ICON_SHEETS = ["skills_64_64_BC1.dds.zst", "skills_128_128_BC1.dds.zst", "skills_172_172_BC1.dds.zst", "skills_176_176_BC1.dds.zst"];
 const CELL = 64;
@@ -65,12 +66,29 @@ function readTextureArray(compressed) {
 
 /**
  * Packs every icon used by the tree into one WebP atlas.
- * @param tree raw PoB tree.json
- * @param sheets map of sheet file name -> compressed bytes
+ * @param tree raw PoB tree (tree.lua parsed)
+ * @param readSheet (fileName) => Promise<Buffer>
  * @returns { atlas: Buffer, index: Map<iconPath, cellIndex>, cols, cell }
  */
-export async function buildIconAtlas(tree, sheets) {
+export async function buildIconAtlas(tree, readSheet) {
   const used = new Set(Object.values(tree.nodes).map((n) => n.icon).filter(Boolean));
+  const sprites = tree.spriteCoords?.["skills.webp"];
+  if (sprites) {
+    const sheet = await loadImage(await readSheet("skills.webp"));
+    const icons = [...used].filter((icon) => sprites[icon]).sort();
+    const cols = Math.ceil(Math.sqrt(icons.length));
+    const atlas = createCanvas(cols * CELL, Math.ceil(icons.length / cols) * CELL);
+    const ctx = atlas.getContext("2d");
+    ctx.imageSmoothingQuality = "high";
+    const index = new Map();
+    icons.forEach((icon, i) => {
+      const { x, y, w, h } = sprites[icon];
+      ctx.drawImage(sheet, x, y, w, h, (i % cols) * CELL, Math.floor(i / cols) * CELL, CELL, CELL);
+      index.set(icon, i);
+    });
+    return { atlas: await atlas.encode("webp", 88), index, cols, cell: CELL, missing: used.size - index.size };
+  }
+  const sheets = Object.fromEntries(await Promise.all(ICON_SHEETS.map(async (f) => [f, await readSheet(f)])));
   const sources = new Map(); // icon path -> { sheet, slice }
   // Prefer the largest source for each icon (sheets are listed small to large).
   for (const sheet of ICON_SHEETS) {

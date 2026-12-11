@@ -2,7 +2,7 @@
 // Snapshots ladder statistics from poe.ninja into src/data/generated/ladder.json (committed, read at build time).
 // The site never calls poe.ninja at runtime.
 //
-// Usage: node scripts/sync-ninja.mjs [leagueUrl]   (default: forbiddenrites)
+// Usage: node scripts/sync-ninja.mjs [leagueUrl]   (default: conquerorsofwraeclast)
 
 import fs from "node:fs/promises";
 import path from "node:path";
@@ -10,7 +10,7 @@ import { search, snapshot } from "./ninja-lib.mjs";
 
 const ROOT = path.resolve(import.meta.dirname, "..");
 const OUT = path.join(ROOT, "src", "data", "generated", "ladder.json");
-const LEAGUE = process.argv[2] ?? "forbiddenrites";
+const LEAGUE = process.argv[2] ?? "conquerorsofwraeclast";
 const MIN_ASCENDANCY = 100; // ignore base classes that only have a handful of characters
 
 const isUnique = (name) => !/^(Rare|Magic|Normal) /.test(name);

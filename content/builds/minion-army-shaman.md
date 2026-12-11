@@ -639,14 +639,12 @@ gearStages:
 passives:
   attribute: int
   path:
-    - "Devoted Protector"
     - "Restless Dead"
     - "Crystalline Flesh"
     - "Lord of Horrors"
     - "Enhanced Barrier"
     - "Necrotised Flesh"
     - "Relentless Fallen"
-    - "Splintering Force"
     - "Profane Commander"
     - "Entropic Incarnation"
     - "Vile Mending"

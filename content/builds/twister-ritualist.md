@@ -345,28 +345,22 @@ gear:
 passives:
   attribute: int
   path:
-    - "Dance with Death"
     - "Acceleration"
     - "Javelin"
-    - "Heartbreaking"
     - "Fervour"
     - "Crystal Elixir"
-    - "Struck Through"
     - "The Fabled Stag"
-    - "Heartstopping"
     - "First Principle of the Hollow"
     - "Spectral Ward"
     - "Immortal Infamy"
     - "Tenfold Attacks"
     - "Kite Runner"
     - "Patient Barrier"
-    - "For the Jugular"
     - "Distracted Target"
     - "Unsight"
     - "Stylebender"
-    - "True Strike"
   ascendancy: [Intricate Sigils, Mystic Attunement, Unfurled Finger, Corrupted Lifeforce]
-  weaponSet1: [Falcon Dive, Precision Salvo, Versatile Arms, Stimulants]
+  weaponSet1: [Precision Salvo, Versatile Arms, Stimulants]
   weaponSet2: [Immortal Thirst, Killer Instinct, Dizzying Hits, Stupefy, Throatseeker, Cooked]
 farming:
   clear: 3

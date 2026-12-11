@@ -256,12 +256,9 @@ gear:
 passives:
   attribute: dex
   path:
-    - Honed Instincts
-    - Clean Shot
     - Hail
     - Harness the Elements
     - Escape Velocity
-    - Dance with Death
     - Acceleration
     - Catalysis
     - Maiming Strike

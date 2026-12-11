@@ -391,7 +391,6 @@ gearStages:
 passives:
   attribute: int
   path:
-    - "Honed Instincts"
     - "Escape Velocity"
     - "Cooked"
     - "Catalysis"
@@ -402,14 +401,10 @@ passives:
     - "Javelin"
     - "The Wild Cat"
     - "Acceleration"
-    - "Falcon Dive"
     - "Coming Calamity"
     - "Beastial Skin"
     - "Dizzying Hits"
     - "Stupefy"
-    - "Heartbreaking"
-    - "Struck Through"
-    - "Heartstopping"
     - "Throatseeker"
     - "Spectral Ward"
     - "Immortal Thirst"
@@ -417,9 +412,6 @@ passives:
     - "Flow State"
     - "Crashing Wave"
     - "Flow Like Water"
-    - "For the Jugular"
-    - "True Strike"
-    - "Deadly Force"
     - "Killer Instinct"
   ascendancy: [Critical Strike, Penetrate, Predatory Instinct, In for the Kill]
 farming:

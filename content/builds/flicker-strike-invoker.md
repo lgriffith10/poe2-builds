@@ -362,10 +362,8 @@ passives:
     - "Step Like Mist"
     - "The Power Within"
     - "Killer Instinct"
-    - "Critical Exploit"
     - "Melding"
     - "Dampening Shield"
-    - "For the Jugular"
     - "Pure Energy"
     - "Spectral Ward"
     - "Overflowing Power"
@@ -374,14 +372,11 @@ passives:
     - "First Teachings of the Keeper"
     - "The Hollowkeeper"
     - "Chakra of Impact"
-    - "Heartbreaking"
-    - "Heartstopping"
     - "The Fabled Stag"
-    - "Struck Through"
     - "Well of Power"
   ascendancy: [I am the Thunder..., Lead me through Grace..., I am the Blizzard...]
   weaponSet1: [Rapid Recharge, Soul Bloom, Essence Infusion, Chakra of Breathing]
-  weaponSet2: [Stupefy, Dizzying Hits, True Strike, Careful Assassin, Whirling Assault, Martial Artistry, Concussive Attack]
+  weaponSet2: [Stupefy, Dizzying Hits, Whirling Assault, Martial Artistry, Concussive Attack]
 farming:
   clear: 3
   single: 2

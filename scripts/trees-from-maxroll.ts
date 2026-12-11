@@ -8,6 +8,9 @@
 //   than 20 such nodes is skipped: it starts from somewhere our tree cannot model (Pathfinder's "Path of the ...",
 //   From Nothing, Split Personality...).
 // Variant names are Maxroll's labels; `stage` is our classification (leveling, mapping, endgame, minmax).
+// - A planner last saved before TREE_SINCE (the day the current tree data came out) is skipped: its node ids belong to
+//   the previous tree, and the few that still connect would make a wrong tree. Its file is removed, so the guide page
+//   falls back to the tree re-pathed from the guide's notables.
 // Usage: npm run trees:maxroll -- [slug...]   (no slug: every guide whose source is maxroll.gg)
 import fs from "node:fs";
 import { guidePlanner } from "./maxroll-planner.cjs";
@@ -16,6 +19,8 @@ import { getClass, tree } from "@/lib/data";
 import { createGraph, isAllocatable, pruneDisconnected, roots } from "@/lib/tree";
 
 const DIR = "content/builds/";
+/** 1.0 passive tree data (Maxroll planners updated for 1.0 were saved from this day on). */
+const TREE_SINCE = "2026-12-08";
 const OUT = DIR + "trees/";
 const graph = createGraph(tree);
 
@@ -93,7 +98,7 @@ function stage(profile: string, variant: string): TreeVariantFile["stage"] {
 async function planner(url: string) {
   const found = await guidePlanner(url);
   if (!found.data) return null;
-  return { id: found.id as string, profiles: (found.data as { profiles: Profile[] }).profiles };
+  return { id: found.id as string, date: (found.date as string | undefined) ?? "", profiles: (found.data as { profiles: Profile[] }).profiles };
 }
 
 (async () => {
@@ -114,6 +119,12 @@ async function planner(url: string) {
     const p = await planner(url);
     if (!p) {
       console.log(`! ${slug}: no planner on ${url}`);
+      continue;
+    }
+    const target = `${OUT}${slug}.json`;
+    if (p.date < TREE_SINCE) {
+      if (fs.existsSync(target)) fs.rmSync(target);
+      console.log(`- ${slug}: planner last saved ${p.date.slice(0, 10) || "?"}, before the current tree (${TREE_SINCE}): nothing written`);
       continue;
     }
     const out: TreeVariantFile[] = [];
@@ -151,7 +162,6 @@ async function planner(url: string) {
         });
       }
     }
-    const target = `${OUT}${slug}.json`;
     if (out.length < 2) {
       if (fs.existsSync(target)) fs.rmSync(target);
       console.log(`- ${slug}: ${out.length} usable tree(s), nothing written${notes.length ? ` (${notes.join("; ")})` : ""}`);

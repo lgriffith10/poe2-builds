@@ -331,9 +331,7 @@ gearStages:
 passives:
   attribute: int
   path:
-    - "Relentless Vindicator"
     - "Resilient Soul"
-    - "Bolstering Presence"
     - "Scarred Faith"
     - "Zealot's Oath"
     - "Primal Hunger"
@@ -345,9 +343,7 @@ passives:
     - "Blackflame Covenant"
     - "Eldritch Battery"
     - "Wildsurge Incantation"
-    - "Deadly Swarm"
     - "Grounded in the Earth"
-    - "Devoted Protector"
     - "Everlasting Bloom"
     - "Arcane Nature"
     - "Arcane Intensity"
@@ -360,7 +356,7 @@ passives:
     - "Erraticism"
     - "Full Recovery"
   ascendancy: [The Unseen Path, Entwined Realities, The Lesser Harm, Forced Outcome]
-  weaponSet1: [Deadly Thorns, Calculated Hunter, Wasting Casts, Cut to the Bone, Blood Tearing]
+  weaponSet1: [Deadly Thorns, Calculated Hunter, Wasting Casts, Cut to the Bone]
   weaponSet2: [Power Conduction]
 farming:
   clear: 3

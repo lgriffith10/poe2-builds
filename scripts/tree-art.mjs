@@ -5,7 +5,7 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 import zlib from "node:zlib";
-import { createCanvas, ImageData } from "@napi-rs/canvas";
+import { createCanvas, ImageData, loadImage } from "@napi-rs/canvas";
 import { decodeImage, parseDDSHeader } from "dds-ktx-parser";
 
 export const ART_SHEETS = [
@@ -65,13 +65,70 @@ function resized(canvas, size) {
 }
 
 /**
- * @param tree raw PoB tree.json
+ * 1.0+: frames, ring and class art come from WebP sprite sheets (`tree.spriteCoords[file][name]` = { x, y, w, h }).
+ * The class start ornament is no longer shipped: the cell from the previous build of frames.webp is kept.
+ */
+async function buildFromSprites(tree, readSheet, outDir) {
+  const images = {};
+  const image = async (file) => (images[file] ??= await loadImage(await readSheet(file)));
+  const crop = async (file, name) => {
+    const r = tree.spriteCoords[file]?.[name];
+    if (!r) return null;
+    const c = createCanvas(r.w, r.h);
+    c.getContext("2d").drawImage(await image(file), r.x, r.y, r.w, r.h, 0, 0, r.w, r.h);
+    return c;
+  };
+
+  const keys = Object.keys(FRAMES);
+  const previous = await fs.readFile(path.join(outDir, "frames.webp")).then(loadImage).catch(() => null);
+  const atlas = createCanvas(FRAME_CELL * keys.length, FRAME_CELL);
+  const actx = atlas.getContext("2d");
+  actx.imageSmoothingQuality = "high";
+  for (const [i, key] of keys.entries()) {
+    const frame = await crop("frame.webp", FRAMES[key]);
+    if (frame) actx.drawImage(frame, i * FRAME_CELL, 0, FRAME_CELL, FRAME_CELL);
+    else if (previous && previous.width >= (i + 1) * FRAME_CELL)
+      actx.drawImage(previous, i * FRAME_CELL, 0, FRAME_CELL, FRAME_CELL, i * FRAME_CELL, 0, FRAME_CELL, FRAME_CELL);
+    else console.warn(`tree-art: no sprite for frame ${key}`);
+  }
+  await fs.writeFile(path.join(outDir, "frames.webp"), await atlas.encode("webp", 85));
+
+  const ring = await crop("group-background.webp", "BGTree");
+  if (ring) await fs.writeFile(path.join(outDir, "ring.webp"), await resized(ring, 1200).encode("webp", 75));
+
+  const classes = [];
+  const art = async (name, bg) => {
+    const file = bg?.image?.split(":")[0];
+    const img = file && (await crop(`background-${file.replace(/^class/, "").toLowerCase()}.webp`, bg.image));
+    if (!img) return;
+    const out = `${name.toLowerCase().replace(/[^a-z]+/g, "-")}.webp`;
+    await fs.writeFile(path.join(outDir, "classes", out), await resized(img, 900).encode("webp", 72));
+    classes.push([name, out]);
+  };
+  for (const c of tree.classes) {
+    await art(c.name, c.background);
+    for (const a of c.ascendancies ?? []) await art(a.name, a.background);
+  }
+  return classes;
+}
+
+/**
+ * @param tree raw PoB tree (tree.lua parsed)
  * @param readSheet (fileName) => Promise<Buffer>
  * @param outDir public output directory (e.g. public/data/tree-art)
  * @returns metadata stored in the compact tree under `art`
  */
 export async function buildTreeArt(tree, readSheet, outDir) {
   await fs.mkdir(path.join(outDir, "classes"), { recursive: true });
+  if (Object.keys(tree.spriteCoords ?? {}).length) {
+    const classes = await buildFromSprites(tree, readSheet, outDir);
+    return {
+      base: "/data/tree-art/",
+      frames: { url: "frames.webp", cell: FRAME_CELL, keys: Object.keys(FRAMES) },
+      ring: "ring.webp",
+      classes: Object.fromEntries(classes.map(([id, file]) => [id, `classes/${file}`])),
+    };
+  }
   const sheets = {};
   const sheet = async (file) => (sheets[file] ??= decodeSheet(await readSheet(file)));
   const findSprite = (name) => {

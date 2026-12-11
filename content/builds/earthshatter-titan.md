@@ -287,14 +287,12 @@ passives:
     - "Unforgiving"
     - "Made to Last"
     - "Tempered Defences"
-    - "Fast Metabolism"
     - "Goring"
     - "Battle Trance"
     - "Ignore Pain"
     - "Unyielding"
     - "Gem Enthusiast"
     - "Sand in the Eyes"
-    - "Dance with Death"
     - "Versatile Arms"
     - "Price of Freedom"
     - "Bestial Rage"
@@ -303,7 +301,7 @@ passives:
     - "Vengeful Fury"
   ascendancy: [Ancestral Empowerment, Hulking Form, Earthbreaker, Colossal Capacity]
   weaponSet1: [Brutal, Bond of the Wolf, Sturdy Metal, Relentless, Mass Hysteria, Blurred Motion]
-  weaponSet2: [Acceleration, Split the Earth, Crushing Verdict, Channelled Heritage, Guided Hand, Bloodthirsty]
+  weaponSet2: [Acceleration, Split the Earth, Crushing Verdict, Channelled Heritage]
 farming:
   clear: 3
   single: 2

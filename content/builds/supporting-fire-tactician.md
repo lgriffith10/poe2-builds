@@ -398,7 +398,7 @@ passives:
     - "Enduring Archon"
     - "Resurging Archon"
     - "Gigantic Following"
-    - "Puppet Master chance"
+    - "Puppet Master Effect"
     - "Entropic Incarnation"
     - "Necrotic Touch"
     - "Grip of Evil"

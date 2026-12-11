@@ -351,20 +351,18 @@ passives:
     - "Spectral Ward"
     - "Chaos Inoculation"
     - "The Soul Meridian"
-    - "Heartbreaking"
     - "Stupefy"
     - "Dizzying Hits"
     - "Beastial Skin"
     - "Patient Barrier"
     - "Catalysis"
     - "Tempered Mind"
-    - "Controlled Chaos"
     - "Enhanced Barrier"
     - "Coated Arms"
     - "Invocated Efficiency"
-  ascendancy: [Crystalline Phylactery, Necromantic Conduit, Eternal Life, Soulless Form]
+  ascendancy: [Necromantic Conduit]
   weaponSet1: [Tenfold Attacks, Flow State, Acceleration, Deep Trance, Flow Like Water, Chakra of Thought, Stimulants]
-  weaponSet2: [Heartstopping, Javelin, Careful Assassin, For the Jugular]
+  weaponSet2: [Javelin]
 farming:
   clear: 3
   single: 2

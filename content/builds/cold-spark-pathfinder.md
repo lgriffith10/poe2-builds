@@ -319,7 +319,7 @@ passives:
     - "Spell Haste"
     - "Spaghettification"
   ascendancy: [Relentless Pursuit, Running Assault, Path Seeker, Traveller's Wisdom]
-  weaponSet1: [Preservation, Controlling Magic, Careful Assassin, Effervescent, Evocational Practitioner, Critical Exploit]
+  weaponSet1: [Preservation, Effervescent, Evocational Practitioner]
   weaponSet2: [Forthcoming, Roil, Stripped Defences, Secrets of the Orb, Overexposure]
 farming:
   clear: 3

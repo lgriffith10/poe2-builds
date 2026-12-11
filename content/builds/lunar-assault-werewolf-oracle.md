@@ -362,7 +362,6 @@ gearStages:
 passives:
   attribute: str
   path:
-    - "Relentless Vindicator"
     - "Radial Force"
     - "Primal Rage"
     - "Vulgar Methods"
@@ -376,8 +375,6 @@ passives:
     - "Vengeful Fury"
     - "Ancestral Bond"
     - "In Your Face"
-    - "Devoted Protector"
-    - "Deadly Swarm"
     - "Anger Management"
     - "Barrier of Venarius"
     - "Iron Slippers"
@@ -385,14 +382,13 @@ passives:
     - "Left Ventricle"
     - "Enhanced Barrier"
   ascendancy: [The Lesser Harm, Forced Outcome, The Unseen Path, Entwined Realities]
-  weaponSet1: [Cruel Fate, Stormcharged]
+  weaponSet1: [Stormcharged]
 farming:
   clear: 2
   single: 3
   tank: 2
   speed: 2
   style: melee
-  traits: []
 ---
 ## How It Works
 

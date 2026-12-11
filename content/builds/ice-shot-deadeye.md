@@ -357,7 +357,7 @@ passives:
     - Maiming Strike
     - Acceleration
     - Coming Calamity
-    - Snowpiercer
+    - Piercing Ice
     - Marked for Sickness
     - Marked for Death
     - Blinding Strike
@@ -365,14 +365,8 @@ passives:
     - Feathered Fletching
     - Catlike Agility
     - Blur
-    - Heartstopping
-    - Struck Through
-    - Heartbreaking
     - Moment of Truth
     - Crashing Wave
-    - True Strike
-    - For the Jugular
-    - Deadly Force
     - Distracted Target
     - Stand and Deliver
     - Frenetic

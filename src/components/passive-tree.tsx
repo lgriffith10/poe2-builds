@@ -2,7 +2,7 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useI18n } from "@/i18n/client";
-import { belongsToAscendancy, nodeStats, type WeaponSetMap } from "@/lib/tree";
+import { belongsToAscendancy, nodeStats, treeForClass, type WeaponSetMap } from "@/lib/tree";
 import type { TreeData, TreeNode, WeaponSet } from "@/lib/types";
 import { WEAPON_SET_COLORS } from "@/lib/weapon-sets";
 
@@ -179,7 +179,7 @@ function useIconAtlas(url: string | undefined) {
 }
 
 export function PassiveTree({
-  tree,
+  tree: rawTree,
   classIndex,
   ascendancy,
   view,
@@ -193,6 +193,8 @@ export function PassiveTree({
   className = "h-[600px]",
 }: Props) {
   const { t } = useI18n();
+  // Names and stats as the selected class sees them (1.0 class variants).
+  const tree = useMemo(() => treeForClass(rawTree, rawTree.classes[classIndex]?.name), [rawTree, classIndex]);
   const wrapRef = useRef<HTMLDivElement>(null);
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const camera = useRef({ x: 0, y: 0, scale: 0.05 });

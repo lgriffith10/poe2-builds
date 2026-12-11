@@ -429,7 +429,6 @@ passives:
     - "Dampening Shield"
     - "Insightfulness"
     - "Melding"
-    - "Critical Exploit"
   ascendancy: [Barya of Kelari, Barya of Ruzhan, Instruments of Power]
 farming:
   clear: 3

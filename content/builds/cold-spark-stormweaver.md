@@ -278,7 +278,6 @@ passives:
     - Efficient Casting
     - Lightning Storm
     - Insightfulness
-    - Critical Exploit
     - Empowering Infusions
     - Endless Blizzard
     - Ingenuity
@@ -287,14 +286,12 @@ passives:
     - Secrets of the Orb
     - Enhanced Barrier
     - Patient Barrier
-    - Controlling Magic
     - Archon of the Storm
     - Preservation
     - Turn the Clock Forward
     - Chaos Inoculation
     - Heavy Frost
     - Thin Ice
-    - Careful Assassin
     - Invocated Efficiency
     - Evocational Practitioner
   ascendancy: [Strike Twice, Constant Gale, Shaper of Storms, Storm's Recollection]

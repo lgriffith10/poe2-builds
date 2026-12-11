@@ -390,7 +390,6 @@ passives:
     - "Dampening Shield"
     - "Melding"
     - "Efficient Casting"
-    - "Critical Exploit"
     - "Roil"
     - "Enhanced Barrier"
     - "Patient Barrier"
@@ -413,7 +412,7 @@ passives:
     - "Warding Fetish"
     - "Touch the Arcane"
   ascendancy: [Instruments of Power, The Fourth Teaching, Sacred Rituals, Baryanic Leylines]
-  weaponSet1: [Endless Blizzard, Glaciation, Careful Assassin, Controlling Magic, Turn the Clock Forward, Echoing Frost, Echoing Flames, Echoing Thunder]
+  weaponSet1: [Endless Blizzard, Glaciation, Turn the Clock Forward, Echoing Frost, Echoing Flames, Echoing Thunder]
   weaponSet2: [Stripped Defences, Lingering Whispers, Master of Hexes, Overexposure]
 farming:
   clear: 3

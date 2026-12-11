@@ -422,8 +422,6 @@ gearStages:
 passives:
   attribute: int
   path:
-    - Raw Power
-    - Principal Infusion
     - Lingering Horror
     - Melding
     - Mana Blessing

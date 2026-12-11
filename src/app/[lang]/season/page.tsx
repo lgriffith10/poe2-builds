@@ -21,9 +21,11 @@ export default async function SeasonPage({ params }: PageProps<"/[lang]/season">
   return (
     <>
       <PageHeader title={fmt(ts.heading, { name: SEASON.name, patch: SEASON.patch })} sub={ts.intro}>
-        <p className="mt-4 text-sm text-muted">{fmt(ts.dates, { start: date(SEASON.start), end: date(SEASON.end) })}</p>
+        <p className="mt-4 text-sm text-muted">
+          {SEASON.end ? fmt(ts.dates, { start: date(SEASON.start), end: date(SEASON.end) }) : fmt(ts.datesOpen, { start: date(SEASON.start) })}
+        </p>
         <p className="mt-1 font-display text-xl font-bold text-gold">
-          {ts.endsIn} <ReleaseCountdown at={releaseMoment().toISOString()} exact={!!RELEASE.launchAt} />
+          {ts.startsIn} <ReleaseCountdown at={releaseMoment().toISOString()} exact={!!RELEASE.launchAt} />
         </p>
         <nav className="mt-4 flex flex-wrap gap-2 text-sm">
           {(["challenges", "mechanic", "additions", "changes"] as const).map((id) => (

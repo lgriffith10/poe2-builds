@@ -264,8 +264,6 @@ gearStages:
 passives:
   attribute: str
   path:
-    - "Honed Instincts"
-    - "Vile Wounds"
     - "Escape Velocity"
     - "Acceleration"
     - "Focused Thrust"
@@ -275,21 +273,15 @@ passives:
     - "Tainted Strike"
     - "Perfectly Placed Knife"
     - "Versatile Arms"
-    - "Falcon Dive"
-    - "Heartstopping"
-    - "Heartbreaking"
     - "Enhanced Reflexes"
     - "Beastial Skin"
     - "Maiming Strike"
     - "Cooked"
     - "Splinters"
     - "Deterioration"
-    - "Struck Through"
     - "Wasting"
     - "Avoiding Deflection"
     - "Enduring Deflection"
-    - "Thousand Cuts"
-    - "Inevitable Rupture"
   ascendancy: [Critical Strike, Penetrate, Predatory Instinct, In for the Kill]
 farming:
   clear: 2

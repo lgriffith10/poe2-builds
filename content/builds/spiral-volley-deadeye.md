@@ -383,8 +383,6 @@ passives:
     - "Wrapped Quiver"
     - "Blur"
     - "Savagery"
-    - "Heartstopping"
-    - "Struck Through"
     - "Death from Afar"
     - "Precision Salvo"
   ascendancy: [Gathering Winds, Endless Munitions, Called Shots]

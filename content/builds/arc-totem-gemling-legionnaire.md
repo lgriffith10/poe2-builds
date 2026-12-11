@@ -207,28 +207,21 @@ passives:
   path:
     - Barbaric Strength
     - Electrifying Nature
-    - Bonded Precision
     - Desensitisation
     - Ancestral Bond
     - All Natural
     - Mind Over Matter
     - Ingenuity
     - Raw Mana
-    - Controlling Magic
     - Turn the Clock Forward
     - Pure Power
     - Arcane Intensity
     - Eldritch Battery
     - Efficient Inscriptions
-    - For the Jugular
-    - True Strike
   ascendancy: [Essence of Virtue, Advanced Thaumaturgy, Gem Studded, Implanted Gems]
   weaponSet1:
-    - Ancestral Reach
     - Sigil of Lightning
-    - Supportive Ancestors
     - Ancestral Alacrity
-    - Ancestral Conduits
   weaponSet2:
     - Lingering Whispers
     - Overexposure
