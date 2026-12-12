@@ -59,6 +59,6 @@ DPS et chance de critique du bâton, Lochtonial Caress avec un bon jet de Power 
 
 **Comment Hollow Form et Hollow Focus gagnent des emplacements ?** Ce sont des compétences d'ascendance qui montent avec votre niveau : 5e emplacement au niveau 65, 6e au 90. Les Gemcutter's Prisms ne fonctionnent pas dessus.
 
-**Comment fabriquer un premier bâton ?** Prenez un Sinister, Skullcrusher, Razor, Striking, Aegis, Lunar ou Wyrm Quarterstaff normal ou magique. Utilisez des Greater Orbs of Transmutation ou d'Augmentation jusqu'à obtenir des dégâts physiques augmentés (100 % suffisent pour environ 400 DPS), puis une Greater Essence of Abrasion et deux Greater Iron Runes. Remplissez le reste avec deux Exalted ou Greater Exalted Orbs et terminez avec un Preserved Jawbone.
+**Comment fabriquer un premier bâton ?** Prenez un Sinister, Skullcrusher, Razor, Striking, Aegis ou Lunar Quarterstaff normal ou magique. Utilisez des Greater Orbs of Transmutation ou d'Augmentation jusqu'à obtenir des dégâts physiques augmentés (100 % suffisent pour environ 400 DPS), puis une Greater Essence of Abrasion et deux Greater Iron Runes. Remplissez le reste avec deux Exalted ou Greater Exalted Orbs et terminez avec un Preserved Jawbone.
 
 **Quelle amulette faut-il ?** N'importe quelle amulette avec + niveaux de mêlée et un peu d'Esprit, de rareté, de bouclier d'énergie ou de stats critiques suffit pour la majorité du contenu. Le guide source détaille aussi un craft complet d'endgame autour d'un +3 aux compétences de mêlée fracturé sur une Gold Amulet.

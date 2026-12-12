@@ -27,7 +27,7 @@ cons:
   - Evasion-based defences struggle against damage over time
 skills:
   - gem: Twister
-    supports: [Elemental Armament II, Retreat III, Frost Nexus, Projectile Acceleration III, Deliberation]
+    supports: [Elemental Armament II, Retreat III, Frost Nexus, Projectile Acceleration, Deliberation]
     note: Main skill
   - gem: Whirling Slash
     supports: [Rage III, Frantic Rapid Attacks, Knockback, Magnified Area II]
@@ -85,7 +85,7 @@ gemPriority:
     - label: "Act Ii"
       gems: [Frost Nexus, Elemental Armament II, Prolonged Duration I, Magnified Area I, Overreach]
     - label: "Act Iii"
-      gems: [Retreat III, Projectile Acceleration III, Elemental Focus, Charged Mark, Cooldown Recovery II, Cold Attunement, Rage III, Frantic Rapid Attacks, Frozen Spite, Life Leech III, Mark of Siphoning II, Eternal Mark, Charge Profusion I]
+      gems: [Retreat III, Projectile Acceleration, Elemental Focus, Charged Mark, Cooldown Recovery II, Cold Attunement, Rage III, Frantic Rapid Attacks, Frozen Spite, Life Leech III, Mark of Siphoning II, Eternal Mark, Charge Profusion I]
 leveling:
   - name: "Campaign"
     steps:
@@ -122,7 +122,7 @@ leveling:
           - gem: "Whirling Slash"
             supports: [Rage III, Frantic Rapid Attacks, Knockback]
           - gem: "Twister"
-            supports: [Retreat III, Frost Nexus, Elemental Armament II, Projectile Acceleration III]
+            supports: [Retreat III, Frost Nexus, Elemental Armament II, Projectile Acceleration]
           - gem: "Ice-Tipped Arrows"
             supports: [Magnified Area II, Elemental Focus, Cooldown Recovery II, Elemental Armament II]
           - gem: "Barrage"
@@ -147,7 +147,7 @@ leveling:
       - name: "Early Maps"
         skills:
           - gem: "Twister"
-            supports: [Elemental Armament II, Retreat III, Frost Nexus, Projectile Acceleration III, Deliberation]
+            supports: [Elemental Armament II, Retreat III, Frost Nexus, Projectile Acceleration, Deliberation]
           - gem: "Whirling Slash"
             supports: [Rage III, Frantic Rapid Attacks, Knockback, Magnified Area II]
           - gem: "Ice-Tipped Arrows"

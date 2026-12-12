@@ -52,18 +52,18 @@ skills:
   - gem: "Blink"
     supports: [Cooldown Recovery II, Uhtred's Omen]
   - gem: "Mana Remnants"
-    supports: [Harmonic Remnants II, Remnant Potency I, Khatal's Rejuvenation]
+    supports: [Harmonic Remnants II, Remnant Potency, Khatal's Rejuvenation]
   - gem: "Convalescence"
     supports: [Cooldown Recovery II, Prolonged Duration II, Second Wind II]
   - gem: "Siphon Elements"
-    supports: [Harmonic Remnants II, Remnant Potency I]
+    supports: [Harmonic Remnants II, Remnant Potency]
   - gem: "Virtuous Barrier"
     supports: []
   - gem: "Purity of Fire"
     supports: [Clarity II, Mysticism II, Cool Headed, Warm Blooded]
     weaponSet: 1
   - gem: "Power Siphon"
-    supports: [Blind II, Shock, Lightning Attunement, Charge Profusion I, Slow Potency]
+    supports: [Blinding Potency, Shock, Lightning Attunement, Charge Profusion I, Slow Potency]
     weaponSet: 1
 rotations:
   - name: "Adonia's Buff"

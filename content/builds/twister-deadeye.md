@@ -27,10 +27,10 @@ cons:
   - "Weapon sets must be set up carefully"
 skills:
   - gem: "Whirling Slash"
-    supports: [Rage III, Frantic Rapid Attacks, Pinpoint Critical, Inexorable Critical II, Blazing Critical]
+    supports: [Rage III, Frantic Rapid Attacks, Pinpoint Critical, Inexorable Critical, Blazing Critical]
     level: 1
   - gem: "Twister"
-    supports: [Retreat II, Elemental Armament II, Projectile Acceleration III, Deliberation, Salvo]
+    supports: [Retreat II, Elemental Armament II, Projectile Acceleration, Deliberation, Salvo]
   - gem: "Ice-Tipped Arrows"
     supports: [Retreat II, Elemental Armament II, Magnified Area II, Deliberation, Elemental Focus]
   - gem: "Barrage"
@@ -42,7 +42,7 @@ skills:
   - gem: "Herald of Thunder"
     supports: [Elemental Armament II, Concentrated Area, Elemental Focus, Longshot II]
   - gem: "Wind Dancer"
-    supports: [Blind II, Knockback, Maim, Life Leech III]
+    supports: [Blinding Potency, Knockback, Maim, Life Leech III]
   - gem: "Combat Frenzy"
     supports: [Charge Profusion II]
   - gem: "Called Shots"
@@ -70,7 +70,7 @@ gemPriority:
     - label: "Act Iii"
       gems: [Retreat II, Deliberation, Cooldown Recovery I, Knockback, Thrill of the Kill II]
     - label: "Act Iv"
-      gems: [Charged Mark, Projectile Acceleration III, Rage III, Frantic Rapid Attacks, Mark of Siphoning II]
+      gems: [Charged Mark, Projectile Acceleration, Rage III, Frantic Rapid Attacks, Mark of Siphoning II]
 leveling:
   - name: "Campaign"
     steps:
@@ -129,7 +129,7 @@ leveling:
           - gem: "Whirling Slash"
             supports: [Rapid Attacks I, Rage I, Knockback]
           - gem: "Twister"
-            supports: [Retreat II, Frost Nexus, Elemental Armament II, Projectile Acceleration III]
+            supports: [Retreat II, Frost Nexus, Elemental Armament II, Projectile Acceleration]
           - gem: "Ice-Tipped Arrows"
             supports: [Elemental Armament II, Magnified Area II, Retreat II, Deliberation]
           - gem: "Barrage"
@@ -151,7 +151,7 @@ leveling:
           - gem: "Whirling Slash"
             supports: [Rage III, Frantic Rapid Attacks, Knockback, Magnified Area II]
           - gem: "Twister"
-            supports: [Retreat II, Elemental Armament II, Projectile Acceleration III, Deliberation]
+            supports: [Retreat II, Elemental Armament II, Projectile Acceleration, Deliberation]
           - gem: "Ice-Tipped Arrows"
             supports: [Retreat II, Elemental Armament II, Magnified Area II, Deliberation]
           - gem: "Barrage"
@@ -163,7 +163,7 @@ leveling:
           - gem: "Herald of Ice"
             supports: [Elemental Armament II, Magnified Area II, Elemental Focus]
           - gem: "Wind Dancer"
-            supports: [Blind II, Knockback, Maim]
+            supports: [Blinding Potency, Knockback, Maim]
           - gem: "Combat Frenzy"
             supports: [Charge Profusion II]
           - gem: "Malice"

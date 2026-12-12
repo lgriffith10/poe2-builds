@@ -40,7 +40,7 @@ skills:
   - gem: Spark
     supports: [Rakiata's Flow, Pierce III, Commiserate, Considered Casting, Execute III]
   - gem: Arc
-    supports: [Sione's Temper, Pierce III, Projectile Acceleration III, Execute III, Considered Casting]
+    supports: [Sione's Temper, Pierce III, Projectile Acceleration, Execute III, Considered Casting]
   - gem: Ice Nova
     supports: [Magnified Area II, Boundless Energy II, Execute III]
     note: Socketed in Cast on Block
@@ -56,11 +56,11 @@ skills:
   - gem: The Stars Answer
     supports: [Efficiency II, Prolonged Duration II]
   - gem: Remnants of Kalguur
-    supports: [Remnant Potency I, Harmonic Remnants II]
+    supports: [Remnant Potency, Harmonic Remnants II]
   - gem: Elemental Conflux
     supports: [Cold Mastery, Uhtred's Omen]
   - gem: Siphon Elements
-    supports: [Remnant Potency I, Harmonic Remnants II]
+    supports: [Remnant Potency, Harmonic Remnants II]
   - gem: Charge Regulation
     supports: [Armour Demolisher II]
 levelingSource:
@@ -167,7 +167,7 @@ leveling:
           - gem: "Essence Drain"
             supports: [Chain III, Zenith II, Swift Affliction II, Considered Casting]
           - gem: "Contagion"
-            supports: [Rapid Casting III, Magnified Area II, Unleash]
+            supports: [Shifting Rapid Casting, Magnified Area II, Unleash]
           - gem: "Despair"
             supports: [Decaying Hex, Heightened Curse, Prolonged Duration II]
           - gem: "Dark Effigy"
@@ -185,7 +185,7 @@ leveling:
           - gem: "Essence Drain"
             supports: [Chain III, Zenith II, Swift Affliction II, Considered Casting]
           - gem: "Contagion"
-            supports: [Rapid Casting III, Magnified Area II, Unleash]
+            supports: [Shifting Rapid Casting, Magnified Area II, Unleash]
           - gem: "Despair"
             supports: [Decaying Hex, Heightened Curse, Prolonged Duration II]
           - gem: "Dark Effigy"
@@ -197,7 +197,7 @@ leveling:
           - gem: "Sigil of Power"
             supports: [Magnified Area II, Prolonged Duration II, Rapid Casting II]
           - gem: "Convalescence"
-            supports: [Cooldown Recovery II, Second Wind III, Rapid Casting III]
+            supports: [Cooldown Recovery II, Second Wind III, Shifting Rapid Casting]
     rotations:
       - name: "Clear"
         steps:

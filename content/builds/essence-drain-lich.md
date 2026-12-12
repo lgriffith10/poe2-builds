@@ -32,7 +32,7 @@ skills:
     supports: [Chain III, Zenith II, Swift Affliction II, Considered Casting]
     note: Main damage over time
   - gem: Contagion
-    supports: [Rapid Casting III, Magnified Area II, Unleash]
+    supports: [Shifting Rapid Casting, Magnified Area II, Unleash]
     note: Spreads Essence Drain to nearby enemies on death
   - gem: Chaos Bolt
     supports: [Chaos Mastery, Unleash, Rapid Casting II]
@@ -177,7 +177,7 @@ leveling:
           - gem: "Essence Drain"
             supports: [Chain III, Zenith II, Swift Affliction II, Considered Casting]
           - gem: "Contagion"
-            supports: [Rapid Casting III, Magnified Area II, Unleash]
+            supports: [Shifting Rapid Casting, Magnified Area II, Unleash]
           - gem: "Despair"
             supports: [Decaying Hex, Heightened Curse, Prolonged Duration II]
           - gem: "Dark Effigy"

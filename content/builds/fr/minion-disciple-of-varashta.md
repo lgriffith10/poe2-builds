@@ -11,7 +11,7 @@ cons:
   - Beaucoup de serviteurs à l'écran nuisent à la lisibilité
 skillNotes:
   Kelari, the Tainted Sands: Djinn dont les commandements infligent de gros dégâts physiques de zone
-  Ruzhan, the Blazing Sword: "Djinn de feu ; Ruzhan's Trap crée des tornades de feu"
+  Ruzhan, the Blazing Sword: "Djinn de feu ; Ruzhan's Gambit crée des tornades de feu"
   Frost Bomb: Applique l'exposition et fait attaquer Ruzhan
   Pain Offering: Bonus de dégâts des serviteurs pour les gros packs et les boss
   Elemental Weakness: Maudissez les boss avant le combat
@@ -21,7 +21,7 @@ skillNotes:
 
 ## Fonctionnement
 
-La Disciple of Varashta lie des djinns à son service. Barya of Kelari et Kelari's Deception débloquent les compétences de commandement de [[Kelari, the Tainted Sands]], qui inflige de grosses salves physiques de zone. Barya of Ruzhan apporte [[Ruzhan, the Blazing Sword]], qui attaque chaque fois que vous lancez un sort offensif comme [[Frost Bomb]], et dont le commandement Ruzhan's Trap pose des pièges qui font apparaître des tornades de feu. Une armée de squelettes et [[Wolf Pack]] complètent les rangs et occupent les ennemis.
+La Disciple of Varashta lie des djinns à son service. Barya of Kelari et Kelari's Deception débloquent les compétences de commandement de [[Kelari, the Tainted Sands]], qui inflige de grosses salves physiques de zone. Barya of Ruzhan apporte [[Ruzhan, the Blazing Sword]], qui attaque chaque fois que vous lancez un sort offensif comme [[Frost Bomb]], et dont le commandement Ruzhan's Gambit pose des pièges qui font apparaître des tornades de feu. Une armée de squelettes et [[Wolf Pack]] complètent les rangs et occupent les ennemis.
 
 Côté défense, le build repose sur le bouclier d'énergie : The Fourth Teaching améliore sa recharge et Sacred Rituals réduit les dégâts physiques subis. Le guide source passe ensuite à Chaos Inoculation vers le niveau 83, une fois qu'on a environ 5 000 à 6 000 de bouclier d'énergie.
 
@@ -29,7 +29,7 @@ Côté défense, le build repose sur le bouclier d'énergie : The Fourth Teachin
 
 **En carte.**
 
-1. Commandez Ruzhan's Trap pour disperser des pièges à tornades de feu devant vous.
+1. Commandez Ruzhan's Gambit pour disperser des pièges à tornades de feu devant vous.
 2. Lancez [[Frost Bomb]] sur les packs pour l'exposition et pour faire frapper Ruzhan.
 3. Commandez Kelari's Deception sur les rares (les lancers consécutifs infligent plus de dégâts), et Kelari's Brutality quand les autres sont en recharge.
 4. Utilisez [[Pain Offering]] sur les très gros packs.

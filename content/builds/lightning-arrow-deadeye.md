@@ -42,13 +42,13 @@ skills:
     supports: [Magnified Area I, Pinpoint Critical, Elemental Focus, Lightning Attunement, Elemental Armament II]
     note: "Lightning bolts when shocked enemies die"
   - gem: "Wind Dancer"
-    supports: [Blind I, Magnified Area I]
+    supports: [Surprise Attack, Magnified Area I]
     note: "Evasion buff"
   - gem: "Ghost Dance"
     supports: [Cooldown Recovery II, Uhtred's Omen]
     note: "Energy shield recovery when hit"
   - gem: "Barrage"
-    supports: [Rapid Casting III, Cooldown Recovery II, Prolonged Duration II]
+    supports: [Shifting Rapid Casting, Cooldown Recovery II, Prolonged Duration II]
     note: "Empowers the next Lightning Arrow or Lightning Rod; use on cooldown"
   - gem: "Tornado Shot"
     supports: [Prolonged Duration II, Rapid Attacks II, Overabundance II, Elemental Armament II]
@@ -57,7 +57,7 @@ skills:
     supports: [Prolonged Duration I]
     note: "Better shocks against bosses"
   - gem: "Rhoa Mount"
-    supports: [Blind I, Minion Mastery]
+    supports: [Surprise Attack, Minion Mastery]
     note: "No movement speed penalty while shooting"
 gemPriority:
   skills:
@@ -122,7 +122,7 @@ leveling:
           - gem: "Barrage"
             supports: [Rapid Casting I, Cooldown Recovery I]
           - gem: "Wind Dancer"
-            supports: [Blind I, Magnified Area I]
+            supports: [Surprise Attack, Magnified Area I]
           - gem: "Tornado Shot"
             supports: [Overabundance I, Prolonged Duration I, Elemental Armament II]
           - gem: "Voltaic Mark"
@@ -142,7 +142,7 @@ leveling:
           - gem: "Barrage"
             supports: [Cooldown Recovery I, Rapid Casting II]
           - gem: "Wind Dancer"
-            supports: [Blind I, Magnified Area I]
+            supports: [Surprise Attack, Magnified Area I]
           - gem: "Tornado Shot"
             supports: [Elemental Armament II, Prolonged Duration II, Overabundance II]
           - gem: "Voltaic Mark"

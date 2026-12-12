@@ -27,7 +27,7 @@ cons:
   - "The reference gear includes Headhunter"
 skills:
   - gem: Twister
-    supports: [Projectile Acceleration III, Elemental Armament II, Rakiata's Flow, Execute III, Stoicism II]
+    supports: [Projectile Acceleration, Elemental Armament II, Rakiata's Flow, Execute III, Stoicism II]
   - gem: Spear Throw
     supports: [Multishot I, Pierce III, Potent Exposure, Perpetual Charge, Ricochet I]
   - gem: Barrage
@@ -37,7 +37,7 @@ skills:
   - gem: Purity of Fire
     supports: [Warm Blooded, Herbalism II, Clarity II, Strong Hearted]
   - gem: Whirling Slash
-    supports: [Rapid Attacks III, Rage III, Magnified Area II, Knockback]
+    supports: [Frantic Rapid Attacks, Rage III, Magnified Area II, Knockback]
   - gem: Herald of Thunder
     supports: [Elemental Armament II, Culling Strike II, Blinding Potency, Maim]
   - gem: Impurity
@@ -158,7 +158,7 @@ leveling:
           - gem: "Essence Drain"
             supports: [Chain III, Zenith II, Swift Affliction II, Considered Casting]
           - gem: "Contagion"
-            supports: [Rapid Casting III, Magnified Area II, Unleash]
+            supports: [Shifting Rapid Casting, Magnified Area II, Unleash]
           - gem: "Despair"
             supports: [Decaying Hex, Heightened Curse, Prolonged Duration II]
           - gem: "Dark Effigy"
@@ -176,7 +176,7 @@ leveling:
           - gem: "Essence Drain"
             supports: [Chain III, Zenith II, Swift Affliction II, Considered Casting]
           - gem: "Contagion"
-            supports: [Rapid Casting III, Magnified Area II, Unleash]
+            supports: [Shifting Rapid Casting, Magnified Area II, Unleash]
           - gem: "Despair"
             supports: [Decaying Hex, Heightened Curse, Prolonged Duration II]
           - gem: "Dark Effigy"
@@ -188,7 +188,7 @@ leveling:
           - gem: "Sigil of Power"
             supports: [Magnified Area II, Prolonged Duration II, Rapid Casting II]
           - gem: "Convalescence"
-            supports: [Cooldown Recovery II, Second Wind III, Rapid Casting III]
+            supports: [Cooldown Recovery II, Second Wind III, Shifting Rapid Casting]
     rotations:
       - name: "Clear"
         steps:

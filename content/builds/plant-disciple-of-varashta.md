@@ -34,7 +34,7 @@ skills:
   - gem: "Kelari, the Tainted Sands"
     supports: [Bidding I, Magnified Area II, Armour Break II, Kurgal's Leash]
   - gem: "Thunderstorm"
-    supports: [Prolonged Duration II, Shock Conduction, Shock]
+    supports: [Prolonged Duration II, Shock Conduction I, Shock]
   - gem: "Mana Tempest"
     supports: []
   - gem: "Entangle"
@@ -66,7 +66,7 @@ gemPriority:
     - label: "Act I"
       gems: [Rapid Casting I, Controlled Destruction, Considered Casting, Burgeon I]
     - label: "Act Ii"
-      gems: [Accelerated Growth, Living Lightning]
+      gems: [Accelerated Growth, Living Lightning I]
 leveling:
   - name: "Early Campaign"
     steps:
@@ -89,7 +89,7 @@ leveling:
             supports: [Bidding I, Magnified Area II, Armour Break II]
           - gem: "Sigil of Power"
           - gem: "Thunderstorm"
-            supports: [Prolonged Duration I, Shock Conduction, Shock]
+            supports: [Prolonged Duration I, Shock Conduction I, Shock]
           - gem: "Arctic Armour"
           - gem: "Mana Tempest"
           - gem: "Thrashing Vines"
@@ -106,7 +106,7 @@ leveling:
             supports: [Bidding I, Magnified Area II, Armour Break II]
           - gem: "Arctic Armour"
           - gem: "Thunderstorm"
-            supports: [Prolonged Duration II, Shock Conduction, Shock]
+            supports: [Prolonged Duration II, Shock Conduction I, Shock]
           - gem: "Attrition"
           - gem: "Mana Tempest"
           - gem: "Entangle"
@@ -123,14 +123,14 @@ leveling:
           - gem: "Ruzhan, the Blazing Sword"
             supports: [Fiery Death, Ignite III, Magnified Area II]
           - gem: "Kelari, the Tainted Sands"
-            supports: [Bidding III, Magnified Area II, Kurgal's Leash, Physical Mastery, Rapid Casting II]
+            supports: [Master's Will, Magnified Area II, Kurgal's Leash, Physical Mastery, Rapid Casting II]
           - gem: "Sigil of Power"
-            supports: [Cooldown Recovery II, Magnified Area II, Prolonged Duration II, Rapid Casting III]
+            supports: [Cooldown Recovery II, Magnified Area II, Prolonged Duration II, Shifting Rapid Casting]
           - gem: "Attrition"
           - gem: "Thunderstorm"
-            supports: [Magnified Area II, Prolonged Duration II, Shock Conduction, Living Lightning II, Shock]
+            supports: [Magnified Area II, Prolonged Duration II, Shock Conduction I, Living Lightning II, Shock]
           - gem: "Entangle"
-            supports: [Accelerated Growth II, Uruk's Smelting, Heft, Branching Fissures II, Zenith II]
+            supports: [Malignant Growth, Uruk's Smelting, Heft, Branching Fissures II, Zenith II]
           - gem: "Mana Remnants"
             supports: [Harmonic Remnants II, Clarity I, Remnant Potency III]
           - gem: "Mana Tempest"
@@ -144,11 +144,11 @@ leveling:
           - gem: "Ruzhan, the Blazing Sword"
             supports: [Fiery Death, Ignite III, Magnified Area II, Potent Exposure]
           - gem: "Kelari, the Tainted Sands"
-            supports: [Bidding III, Magnified Area II, Kurgal's Leash, Rapid Casting II, Pin II]
+            supports: [Master's Will, Magnified Area II, Kurgal's Leash, Rapid Casting II, Pin II]
           - gem: "Unleash"
             supports: [Prolonged Duration II, Cooldown Recovery II, Second Wind II, Rapid Casting II]
           - gem: "Sigil of Power"
-            supports: [Cooldown Recovery II, Magnified Area II, Prolonged Duration II, Rapid Casting III]
+            supports: [Cooldown Recovery II, Magnified Area II, Prolonged Duration II, Shifting Rapid Casting]
           - gem: "Blasphemy"
             supports: [Temporal Chains, Ritualistic Curse]
           - gem: "Thrashing Vines"
@@ -156,11 +156,11 @@ leveling:
           - gem: "Convalescence"
             supports: [Prolonged Duration II, Cooldown Recovery II, Second Wind II]
           - gem: "Thunderstorm"
-            supports: [Magnified Area II, Prolonged Duration II, Shock Conduction, Living Lightning II, Shock]
+            supports: [Magnified Area II, Prolonged Duration II, Shock Conduction I, Living Lightning II, Shock]
           - gem: "Mana Remnants"
             supports: [Harmonic Remnants II, Clarity I]
           - gem: "Entangle"
-            supports: [Accelerated Growth II, Branching Fissures II, Uruk's Smelting, Mobility, Dialla's Desire]
+            supports: [Malignant Growth, Branching Fissures II, Uruk's Smelting, Mobility, Dialla's Desire]
           - gem: "Mana Tempest"
             supports: [Lightning Mastery, Rapid Casting II, Cooldown Recovery II]
     rotations:
@@ -188,7 +188,7 @@ leveling:
           - gem: "Thrashing Vines"
             supports: [Heft, Considered Casting, Concentrated Area]
           - gem: "Entangle"
-            supports: [Accelerated Growth II, Branching Fissures II, Considered Casting]
+            supports: [Malignant Growth, Branching Fissures II, Considered Casting]
           - gem: "Blasphemy"
             supports: [Temporal Chains, Ritualistic Curse, Magnified Area II]
           - gem: "Bonestorm"
@@ -202,7 +202,7 @@ leveling:
           - gem: "Kelari, the Tainted Sands"
             supports: [Bidding I, Magnified Area II, Armour Break II, Kurgal's Leash]
           - gem: "Thunderstorm"
-            supports: [Prolonged Duration II, Shock Conduction, Shock]
+            supports: [Prolonged Duration II, Shock Conduction I, Shock]
           - gem: "Mana Tempest"
           - gem: "Entangle"
             supports: [Rapid Casting II, Malignant Growth, Branching Fissures II, Heft]
@@ -488,7 +488,7 @@ Early on you play a life and energy shield hybrid with armour. Later the source 
 
 **Can I level with Entangle?** Not on its own before level 14: it needs the Accelerated Growth support and [[Thunderstorm]] to deal enough damage. Until then, play [[Essence Drain]] and [[Contagion]], with [[Bonestorm]] for single target.
 
-**Why is my damage low in the campaign?** For a spellcaster it is almost always missing +skill levels, so keep checking vendors as you progress. Once you have tier 3 support gems, [[Malignant Growth]] on [[Entangle]] is a big upgrade, and [[Living Lightning]] can add a lot of early damage through its impale chance.
+**Why is my damage low in the campaign?** For a spellcaster it is almost always missing +skill levels, so keep checking vendors as you progress. Once you have tier 3 support gems, [[Malignant Growth]] on [[Entangle]] is a big upgrade, and [[Living Lightning I]] can add a lot of early damage through its impale chance.
 
 **When do my Djinns get more supports and levels?** They grow with your character level. Support slots: 3 at level 40, 4 at level 65 and 5 at level 90. The key gem level breakpoints are level 17 at character level 72, 18 at 78, 19 at 84 and 20 at 90.
 

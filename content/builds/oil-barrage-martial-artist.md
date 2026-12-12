@@ -31,7 +31,7 @@ skills:
   - gem: "Hollow Focus"
     supports: [Cooldown Recovery II, Living Lightning II, Culmination II, Ailith's Chimes, Charge Profusion II]
   - gem: "Oil Barrage"
-    supports: [Ricochet II, Fork, Salvo, Nova Projectiles I, Elemental Armament II]
+    supports: [Ricochet II, Fork, Salvo, Nova Projectiles, Elemental Armament II]
   - gem: "Devour"
     supports: [Blazing Critical, Thrill of the Kill II, Charge Profusion II, Rage III, Prolonged Duration II]
   - gem: "Tempest Bell"
@@ -188,7 +188,7 @@ leveling:
           - gem: "Hollow Focus"
             supports: [Cooldown Recovery II, Magnified Area II, Overabundance II]
           - gem: "Oil Barrage"
-            supports: [Ricochet II, Fork, Salvo, Nova Projectiles I]
+            supports: [Ricochet II, Fork, Salvo, Nova Projectiles]
           - gem: "Devour"
             supports: [Blazing Critical, Thrill of the Kill II, Charge Profusion II, Rage III]
           - gem: "Tempest Bell"
@@ -334,7 +334,7 @@ gearStages:
       mods: [Energy Shield, +Maximum Life]
       runes: ["Greater Desert Rune: +18% to Fire Resistance"]
     body:
-      base: Torment Jacket
+      base: Sleek Jacket
       mods: [Evasion Rating, Energy Shield, Evasion and Energy Shield]
       runes: ["2× Greater Iron Rune: 18% increased Armour, Evasion and Energy Shield"]
     gloves:

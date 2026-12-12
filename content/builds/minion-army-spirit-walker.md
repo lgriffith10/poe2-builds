@@ -65,7 +65,7 @@ gemPriority:
     - label: "Act I"
       gems: [Multishot I, Lightning Attunement, Elemental Armament I, Rapid Attacks I, Prolonged Duration I, Last Gasp]
     - label: "Act Ii"
-      gems: [Short Fuse I, Minion Splash I, Upwelling I, Mark for Death, Danse Macabre, Meat Shield I, Maim, Last Gasp]
+      gems: [Short Fuse I, Minion Splash I, Upwelling I, Mark for Death I, Danse Macabre, Meat Shield I, Maim, Last Gasp]
 leveling:
   - name: "Campaign Crossbow"
     steps:
@@ -210,7 +210,7 @@ leveling:
           - gem: "Pain Offering"
             supports: [Meat Shield I, Danse Macabre]
           - gem: "Freezing Mark"
-            supports: [Mark for Death]
+            supports: [Mark for Death I]
           - gem: "Skeletal Sniper"
             supports: [Last Gasp]
           - gem: "Withering Presence"
@@ -224,7 +224,7 @@ leveling:
           - gem: "Pain Offering"
             supports: [Meat Shield I, Danse Macabre, Prolonged Duration I]
           - gem: "Freezing Mark"
-            supports: [Mark for Death, Prolonged Duration I]
+            supports: [Mark for Death I, Prolonged Duration I]
           - gem: "Skeletal Sniper"
             supports: [Last Gasp, Maim]
           - gem: "Withering Presence"
@@ -239,7 +239,7 @@ leveling:
           - gem: "Pain Offering"
             supports: [Meat Shield I, Danse Macabre, Prolonged Duration I]
           - gem: "Sniper's Mark"
-            supports: [Mark for Death, Eternal Mark]
+            supports: [Mark for Death I, Eternal Mark]
           - gem: "Skeletal Sniper"
             supports: [Last Gasp, Maim]
           - gem: "Withering Presence"
@@ -254,7 +254,7 @@ leveling:
           - gem: "Pain Offering"
             supports: [Meat Shield I, Danse Macabre, Prolonged Duration I]
           - gem: "Sniper's Mark"
-            supports: [Mark for Death, Eternal Mark, Second Wind I]
+            supports: [Mark for Death I, Eternal Mark, Second Wind I]
           - gem: "Skeletal Sniper"
             supports: [Last Gasp, Maim]
           - gem: "Withering Presence"
@@ -271,7 +271,7 @@ leveling:
           - gem: "Pain Offering"
             supports: [Meat Shield II, Danse Macabre, Prolonged Duration I]
           - gem: "Sniper's Mark"
-            supports: [Mark for Death, Eternal Mark, Second Wind II]
+            supports: [Mark for Death I, Eternal Mark, Second Wind II]
           - gem: "Withering Presence"
             supports: [Upwelling I, Prolonged Duration II]
           - gem: "Skeletal Warrior"
@@ -291,7 +291,7 @@ leveling:
           - gem: "Pain Offering"
             supports: [Meat Shield II, Danse Macabre, Prolonged Duration II, Elemental Army]
           - gem: "Sniper's Mark"
-            supports: [Mark for Death, Eternal Mark, Charged Mark, Second Wind II]
+            supports: [Mark for Death I, Eternal Mark, Charged Mark, Second Wind II]
           - gem: "Withering Presence"
             supports: [Prolonged Duration II, Upwelling I]
           - gem: "Skeletal Warrior"

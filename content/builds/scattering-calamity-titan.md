@@ -58,11 +58,11 @@ skills:
   - gem: Explosive Transmutation
     supports: [Lightning Mastery, Spell Cascade, Magnified Area II]
   - gem: Siphon Elements
-    supports: [Lightning Mastery, Harmonic Remnants II, Remnant Potency I]
+    supports: [Lightning Mastery, Harmonic Remnants II, Remnant Potency]
   - gem: Mana Remnants
-    supports: [Harmonic Remnants II, Remnant Potency I, Cannibalism I]
+    supports: [Harmonic Remnants II, Remnant Potency, Cannibalism I]
   - gem: Remnants of Kalguur
-    supports: [Harmonic Remnants II, Remnant Potency I]
+    supports: [Harmonic Remnants II, Remnant Potency]
 gemPriority:
   skills:
     - label: "Act I"
@@ -123,7 +123,7 @@ leveling:
       - name: "Act 3+"
         skills:
           - gem: "Mace Strike"
-            supports: [Rapid Attacks I, Armour Break I, Armour Demolisher I]
+            supports: [Rapid Attacks I, Armour Break, Armour Demolisher I]
           - gem: "Boneshatter"
             supports: [Impact Shockwave, Magnified Area I]
           - gem: "Forge Hammer"

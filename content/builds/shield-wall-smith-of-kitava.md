@@ -44,7 +44,7 @@ skills:
     supports: [Fire Attunement, Stun II, Fire Mastery, Enduring Impact II, Elemental Armament II]
     note: Defensive buff
   - gem: Raise Shield
-    supports: [Blind II, Vanguard II, Mobility, Stoicism II]
+    supports: [Blinding Potency, Vanguard II, Mobility, Stoicism II]
     note: Block heavy hits
   - gem: Mace Strike
     supports: [Magnified Area II, Elemental Focus, Ice Bite I]
@@ -115,7 +115,7 @@ leveling:
       - name: "Act 3+"
         skills:
           - gem: "Mace Strike"
-            supports: [Rapid Attacks I, Armour Break I, Armour Demolisher I]
+            supports: [Rapid Attacks I, Armour Break, Armour Demolisher I]
           - gem: "Boneshatter"
             supports: [Impact Shockwave, Magnified Area I]
           - gem: "Forge Hammer"

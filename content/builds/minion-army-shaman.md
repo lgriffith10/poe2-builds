@@ -40,7 +40,7 @@ skills:
   - gem: "Despair"
     supports: [Heightened Curse, Cursed Ground, Efficiency II, Prolonged Duration II, Ritualistic Curse]
   - gem: "Skeletal Brute"
-    supports: [Bidding III, Prolonged Duration II, Magnified Area II, Last Gasp, Efficiency II]
+    supports: [Master's Will, Prolonged Duration II, Magnified Area II, Last Gasp, Efficiency II]
   - gem: "Wolf Pack"
     supports: [Muster, Feeding Frenzy II, Loyalty, Tecrod's Revenge, Rapid Attacks II]
   - gem: "Convalescence"

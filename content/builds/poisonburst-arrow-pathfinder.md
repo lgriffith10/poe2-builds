@@ -41,7 +41,7 @@ skills:
   - gem: "Ghost Dance"
     supports: [Uhtred's Omen, Cooldown Recovery II]
   - gem: "Wind Dancer"
-    supports: [Blind II, Maim, Poison III, Life Leech III]
+    supports: [Blinding Potency, Maim, Poison III, Life Leech III]
   - gem: "Herald of Plague"
     supports: [Chaos Mastery, Clarity II]
   - gem: "Withering Presence"
@@ -97,7 +97,7 @@ leveling:
             supports: [Heightened Curse, Focused Curse]
           - gem: "Herald of Plague"
           - gem: "Wind Dancer"
-            supports: [Blind I, Maim]
+            supports: [Surprise Attack, Maim]
           - gem: "Withering Presence"
             supports: [Prolonged Duration II]
       - name: "Early Maps"
@@ -115,7 +115,7 @@ leveling:
           - gem: "Ghost Dance"
             supports: [Uhtred's Omen, Cooldown Recovery II]
           - gem: "Wind Dancer"
-            supports: [Blind II, Maim, Poison III, Life Leech III]
+            supports: [Blinding Potency, Maim, Poison III, Life Leech III]
           - gem: "Herald of Plague"
             supports: [Chaos Mastery, Clarity II]
           - gem: "Withering Presence"

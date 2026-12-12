@@ -33,7 +33,7 @@ skills:
     supports: []
     note: Holds Ice Shot
   - gem: Mana Remnants
-    supports: [Atziri's Communion, Dialla's Desire, Harmonic Remnants II, Khatal's Rejuvenation, Remnant Potency I]
+    supports: [Atziri's Communion, Dialla's Desire, Harmonic Remnants II, Khatal's Rejuvenation, Remnant Potency]
   - gem: Freezing Mark
     supports: [Charged Mark, Eternal Mark, Rapid Attacks II, Prolonged Duration II]
     note: Socketed in Pounce
@@ -45,7 +45,7 @@ skills:
   - gem: Barrage
     supports: [Rapid Casting II, Cooldown Recovery II, Perpetual Charge, Efficiency II, Olroth's Conviction]
   - gem: Tornado Shot
-    supports: [Prolonged Duration II, Durability, Blinding Potency, Overabundance II]
+    supports: [Prolonged Duration II, Durability I, Blinding Potency, Overabundance II]
   - gem: Cackling Companions
     supports: [Brutus' Brain, Maim, Blinding Potency]
   - gem: Wind Dancer
@@ -85,7 +85,7 @@ leveling:
           - gem: "Freezing Salvo"
             supports: [Hourglass, Innervate]
           - gem: "Voltaic Mark"
-            supports: [Prolonged Duration I, Mark for Death]
+            supports: [Prolonged Duration I, Mark for Death I]
       - name: "Act 3"
         skills:
           - gem: "Lightning Arrow"
@@ -100,9 +100,9 @@ leveling:
           - gem: "Freezing Salvo"
             supports: [Hourglass, Innervate]
           - gem: "Voltaic Mark"
-            supports: [Prolonged Duration I, Mark for Death]
+            supports: [Prolonged Duration I, Mark for Death I]
           - gem: "Wind Dancer"
-            supports: [Blind I]
+            supports: [Surprise Attack]
           - gem: "Tornado Shot"
             supports: [Overabundance I, Maim]
       - name: "Act 4"
@@ -120,9 +120,9 @@ leveling:
           - gem: "Freezing Salvo"
             supports: [Hourglass, Innervate]
           - gem: "Voltaic Mark"
-            supports: [Prolonged Duration I, Mark for Death]
+            supports: [Prolonged Duration I, Mark for Death I]
           - gem: "Wind Dancer"
-            supports: [Blind I]
+            supports: [Surprise Attack]
           - gem: "Tornado Shot"
             supports: [Overabundance II, Maim, Prolonged Duration II]
       - name: "Act 5 / End of Campaign"
@@ -142,7 +142,7 @@ leveling:
           - gem: "Voltaic Mark"
             supports: [Prolonged Duration II, Mark for Death II]
           - gem: "Wind Dancer"
-            supports: [Blind II, Cannibalism I]
+            supports: [Blinding Potency, Cannibalism I]
           - gem: "Tornado Shot"
             supports: [Overabundance II, Maim, Prolonged Duration II]
     rotations:

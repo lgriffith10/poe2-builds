@@ -27,7 +27,7 @@ cons:
   - "Pinnacle bosses need investment"
 skills:
   - gem: "Entangle"
-    supports: [Accelerated Growth II, Branching Fissures II, Atalui's Bloodletting, Uruk's Smelting, Rapid Casting II]
+    supports: [Malignant Growth, Branching Fissures II, Atalui's Bloodletting, Uruk's Smelting, Rapid Casting II]
   - gem: "Thrashing Vines"
     supports: [Lifetap, Malignant Growth, Blindside, Exploit Weakness, Prolonged Duration II]
   - gem: "Thunderstorm"
@@ -37,7 +37,7 @@ skills:
   - gem: "Archmage"
     supports: [Lightning Mastery, Vitality II, Clarity II]
   - gem: "Mana Remnants"
-    supports: [Harmonic Remnants II, Remnant Potency I]
+    supports: [Harmonic Remnants II, Remnant Potency]
 gemPriority:
   skills:
     - label: "Act I"
@@ -53,7 +53,7 @@ gemPriority:
     - label: "Act I"
       gems: [Unleash, Burgeon I, Concentrated Area]
     - label: "Act Ii"
-      gems: [Accelerated Growth, Armour Break I, Considered Casting, Shock Conduction, Living Lightning]
+      gems: [Accelerated Growth, Armour Break, Considered Casting, Shock Conduction I, Living Lightning I]
     - label: "Act Iii"
       gems: [Branching Fissures I]
     - label: "Act Iv"
@@ -73,21 +73,21 @@ leveling:
       - name: "Act 2"
         skills:
           - gem: "Entangle"
-            supports: [Accelerated Growth, Armour Break I]
+            supports: [Accelerated Growth, Armour Break]
           - gem: "Thrashing Vines"
             supports: [Accelerated Growth, Considered Casting]
           - gem: "Thunderstorm"
-            supports: [Shock Conduction, Living Lightning]
+            supports: [Shock Conduction I, Living Lightning I]
           - gem: "Attrition"
           - gem: "Lightning Bolt"
       - name: "Act 3"
         skills:
           - gem: "Entangle"
-            supports: [Accelerated Growth, Armour Break I, Branching Fissures I]
+            supports: [Accelerated Growth, Armour Break, Branching Fissures I]
           - gem: "Thrashing Vines"
             supports: [Accelerated Growth, Considered Casting]
           - gem: "Thunderstorm"
-            supports: [Shock Conduction, Living Lightning]
+            supports: [Shock Conduction I, Living Lightning I]
           - gem: "Attrition"
           - gem: "Arctic Armour"
       - name: "Act 4"
@@ -97,7 +97,7 @@ leveling:
           - gem: "Thrashing Vines"
             supports: [Accelerated Growth, Considered Casting, Prolonged Duration II]
           - gem: "Thunderstorm"
-            supports: [Shock Conduction, Living Lightning, Prolonged Duration II]
+            supports: [Shock Conduction I, Living Lightning I, Prolonged Duration II]
           - gem: "Attrition"
           - gem: "Arctic Armour"
       - name: "Act 5-7"
@@ -107,13 +107,13 @@ leveling:
           - gem: "Thrashing Vines"
             supports: [Heft, Concentrated Area, Prolonged Duration II, Physical Mastery]
           - gem: "Thunderstorm"
-            supports: [Shock Conduction, Living Lightning, Prolonged Duration II]
+            supports: [Shock Conduction I, Living Lightning I, Prolonged Duration II]
           - gem: "Attrition"
           - gem: "Arctic Armour"
       - name: "Endgame"
         skills:
           - gem: "Entangle"
-            supports: [Accelerated Growth II, Branching Fissures II, Atalui's Bloodletting, Physical Mastery, Rapid Casting II]
+            supports: [Malignant Growth, Branching Fissures II, Atalui's Bloodletting, Physical Mastery, Rapid Casting II]
           - gem: "Thrashing Vines"
             supports: [Prolonged Duration II, Concentrated Area, Physical Mastery, Blindside, Efficiency II]
           - gem: "Thunderstorm"
@@ -121,7 +121,7 @@ leveling:
           - gem: "Attrition"
             supports: [Vitality II, Clarity II]
           - gem: "Mana Remnants"
-            supports: [Harmonic Remnants II, Remnant Potency I]
+            supports: [Harmonic Remnants II, Remnant Potency]
     rotations:
       - name: "Clear"
         steps:

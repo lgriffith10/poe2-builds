@@ -65,7 +65,7 @@ gemPriority:
       gems: [Charge Regulation]
   supports:
     - label: "Act I"
-      gems: [Fist of War I, Rapid Attacks I, Crater, Armour Break I]
+      gems: [Fist of War I, Rapid Attacks I, Crater, Armour Break]
     - label: "Act Ii"
       gems: [Aftershock I, Fist of War II, Elemental Armament II, Rapid Attacks II]
     - label: "Act Iii"
@@ -84,7 +84,7 @@ leveling:
           - gem: "Volcano"
             supports: [Controlled Destruction, Prolonged Duration I]
           - gem: "Pounce"
-            supports: [Rapid Attacks I, Mark of Siphoning]
+            supports: [Rapid Attacks I, Mark of Siphoning I]
           - gem: "Shockwave Totem"
             supports: [Rapid Attacks I]
           - gem: "Frost Bomb"
@@ -104,7 +104,7 @@ leveling:
           - gem: "Volcano"
             supports: [Controlled Destruction, Prolonged Duration I]
           - gem: "Pounce"
-            supports: [Rapid Attacks I, Mark of Siphoning]
+            supports: [Rapid Attacks I, Mark of Siphoning I]
           - gem: "Shockwave Totem"
             supports: [Rapid Attacks I, Urgent Totems I]
           - gem: "Savage Fury"
@@ -122,7 +122,7 @@ leveling:
           - gem: "Volcano"
             supports: [Controlled Destruction, Prolonged Duration I]
           - gem: "Pounce"
-            supports: [Rapid Attacks I, Mark of Siphoning]
+            supports: [Rapid Attacks I, Mark of Siphoning I]
           - gem: "Shockwave Totem"
             supports: [Rapid Attacks I, Urgent Totems II, Overabundance I]
           - gem: "Savage Fury"
@@ -180,7 +180,7 @@ leveling:
       - name: "Endgame"
         skills:
           - gem: "Maul"
-            supports: [Rapid Attacks I, Armour Break I]
+            supports: [Rapid Attacks I, Armour Break]
           - gem: "Furious Slam"
             supports: [Fist of War I, Rapid Attacks I]
           - gem: "Pounce"

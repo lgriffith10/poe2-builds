@@ -68,7 +68,7 @@ gemPriority:
     - label: "Act I"
       gems: [Unleash, Controlled Destruction, Spell Cascade, Swift Affliction I, Rapid Casting I, Burgeon I, Corrosion]
     - label: "Act Ii"
-      gems: [Living Lightning, Magnified Area I, Lightning Attunement, Concentrated Area]
+      gems: [Living Lightning I, Magnified Area I, Lightning Attunement, Concentrated Area]
     - label: "Act Iii"
       gems: [Branching Fissures I]
 leveling:
@@ -96,7 +96,7 @@ leveling:
           - gem: "Bonestorm"
             supports: [Rapid Casting I, Burgeon I, Lightning Attunement]
           - gem: "Thunderstorm"
-            supports: [Living Lightning, Magnified Area I]
+            supports: [Living Lightning I, Magnified Area I]
           - gem: "Ravenous Swarm"
             supports: [Corrosion, Clarity I]
       - name: "Act3"
@@ -106,7 +106,7 @@ leveling:
           - gem: "Bonestorm"
             supports: [Rapid Casting I, Burgeon I, Lightning Attunement]
           - gem: "Thunderstorm"
-            supports: [Living Lightning, Magnified Area I]
+            supports: [Living Lightning I, Magnified Area I]
           - gem: "Ravenous Swarm"
             supports: [Corrosion, Clarity I]
           - gem: "Thrashing Vines"

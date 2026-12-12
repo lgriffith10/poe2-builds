@@ -42,7 +42,7 @@ skills:
     supports: [Cold Mastery, Slow Potency]
     note: "Cold damage buff"
   - gem: "Spark"
-    supports: [Projectile Acceleration III, Dialla's Desire, Pinpoint Critical, Tul's Stillness, Fork]
+    supports: [Projectile Acceleration, Dialla's Desire, Pinpoint Critical, Tul's Stillness, Fork]
     note: "Main skill; Cold Infusions add cold damage, duration and speed"
   - gem: "Convalescence"
     supports: [Prolonged Duration II, Cooldown Recovery II, Efficiency II, Second Wind II]
@@ -51,7 +51,7 @@ skills:
     supports: [Comet, Living Bomb, Efficiency II, Pinpoint Critical, Ixchel's Torment]
     note: "Triggers Comet and Living Bomb on critical hits"
   - gem: "Mana Remnants"
-    supports: [Harmonic Remnants II, Remnant Potency I]
+    supports: [Harmonic Remnants II, Remnant Potency]
     note: "Mana sustain from enemies with ailments"
   - gem: "Siphon Elements"
     supports: [Cold Mastery, Harmonic Remnants II, Khatal's Rejuvenation]
@@ -81,14 +81,14 @@ leveling:
           - gem: "Galvanic Field"
           - gem: "Discipline"
           - gem: "Mana Remnants"
-            supports: [Remnant Potency I, Cannibalism II]
+            supports: [Remnant Potency, Cannibalism II]
           - gem: "Frost Bomb"
             supports: [Short Fuse II, Spell Cascade, Overabundance I, Harmonic Remnants II]
           - gem: "Arctic Armour"
             supports: [Mysticism II, Freeze, Clarity I]
           - gem: "Siphon Elements"
           - gem: "Spark"
-            supports: [Projectile Acceleration I, Rapid Casting I, Fork, Prolonged Duration II, Efficiency II]
+            supports: [Projectile Acceleration, Rapid Casting I, Fork, Prolonged Duration II, Efficiency II]
           - gem: "Orb of Storms"
             supports: [Overabundance II, Unleash, Prolonged Duration II, Living Lightning II]
           - gem: "Flame Wall"
@@ -102,7 +102,7 @@ leveling:
           - gem: "Heart of Ice"
             supports: [Cold Mastery, Slow Potency]
           - gem: "Spark"
-            supports: [Projectile Acceleration III, Prolonged Duration II, Fork, Freeze, Pinpoint Critical]
+            supports: [Projectile Acceleration, Prolonged Duration II, Fork, Freeze, Pinpoint Critical]
           - gem: "Convalescence"
             supports: [Prolonged Duration II, Cooldown Recovery II, Clarity I, Second Wind II]
           - gem: "Cast on Critical"
@@ -110,7 +110,7 @@ leveling:
           - gem: "Elemental Weakness"
             supports: [Rapid Casting II, Cold Mastery, Cursed Ground]
           - gem: "Mana Remnants"
-            supports: [Remnant Potency I, Harmonic Remnants II, Khatal's Rejuvenation]
+            supports: [Remnant Potency, Harmonic Remnants II, Khatal's Rejuvenation]
           - gem: "Frost Bomb"
             supports: [Harmonic Remnants II, Cooldown Recovery II, Short Fuse II, Spell Cascade, Overabundance I]
           - gem: "Siphon Elements"

@@ -35,17 +35,17 @@ skills:
     supports: []
     note: Holds Profane Ritual
   - gem: Falling Thunder
-    supports: [Elemental Armament II, Culmination II, Perpetual Charge, Nova Projectiles I, Heightened Charges]
+    supports: [Elemental Armament II, Culmination II, Perpetual Charge, Nova Projectiles, Heightened Charges]
   - gem: Herald of Thunder
     supports: [Magnified Area II, Armour Explosion, Armour Break III, Heft, Uruk's Smelting]
   - gem: Charged Staff
     supports: [Culling Strike II, Blazing Critical, Heightened Charges, Innervate, Thrill of the Kill II]
   - gem: Wind Dancer
-    supports: [Blind II, Magnified Area II, Maim, Culling Strike II, Elemental Armament II]
+    supports: [Blinding Potency, Magnified Area II, Maim, Culling Strike II, Elemental Armament II]
   - gem: Whirling Assault
     supports: [Efficiency II, Culmination II, Living Lightning II, Ailith's Chimes, Charge Profusion II]
   - gem: Quarterstaff Strike
-    supports: [Rapid Attacks III, Rage III, Perpetual Charge]
+    supports: [Frantic Rapid Attacks, Rage III, Perpetual Charge]
   - gem: Herald of Ash
     supports: [Magnified Area II, Fire Mastery, Armour Demolisher II]
   - gem: Charge Regulation

@@ -27,10 +27,10 @@ cons:
   - Gem Studded asks you to balance support gem colours
 skills:
   - gem: Twister
-    supports: [Elemental Armament II, Projectile Acceleration III, Ice Bite II, Retreat II, Salvo]
+    supports: [Elemental Armament II, Projectile Acceleration, Ice Bite II, Retreat II, Salvo]
     note: Main damage, weapon set 2
   - gem: Whirling Slash
-    supports: [Rapid Attacks III, Rage III, Punch Through, Blinding Potency, Maim]
+    supports: [Frantic Rapid Attacks, Rage III, Punch Through, Blinding Potency, Maim]
     note: Builds up to three stages for multiple Twisters; also your movement. Keep it at gem level 1 and on weapon set 1.
     level: 1
   - gem: Barrage
@@ -48,7 +48,7 @@ skills:
     supports: [Vitality II, Precision II, Cool Headed]
     note: Aura
   - gem: Wind Dancer
-    supports: [Blind II, Freeze, Magnified Area II, Find Weakness]
+    supports: [Blinding Potency, Freeze, Magnified Area II, Find Weakness]
     note: Defensive buff
   - gem: Combat Frenzy
     supports: [Charge Profusion II]
@@ -71,7 +71,7 @@ gemPriority:
       gems: [War Banner, Herald of Ice, Wind Dancer]
   supports:
     - label: "Act I"
-      gems: [Rage I, Rapid Attacks I, Retreat I, Projectile Acceleration I]
+      gems: [Rage I, Rapid Attacks I, Retreat I, Projectile Acceleration]
     - label: "Act Ii"
       gems: [Salvo]
 leveling:
@@ -82,7 +82,7 @@ leveling:
           - gem: "Whirling Slash"
             supports: [Rage I, Rapid Attacks I]
           - gem: "Twister"
-            supports: [Retreat I, Frost Nexus, Projectile Acceleration I, Salvo]
+            supports: [Retreat I, Frost Nexus, Projectile Acceleration, Salvo]
           - gem: "Frost Bomb"
           - gem: "Barrage"
             supports: [Rapid Casting I]
@@ -91,7 +91,7 @@ leveling:
           - gem: "War Banner"
             supports: [Prolonged Duration I]
           - gem: "Freezing Mark"
-            supports: [Mark of Siphoning, Charged Mark]
+            supports: [Mark of Siphoning I, Charged Mark]
           - gem: "Purity of Lightning"
       - name: "Early Maps"
         skills:
@@ -101,15 +101,15 @@ leveling:
           - gem: "Purity of Ice"
             supports: [Vitality II, Precision II, Cool Headed]
           - gem: "Wind Dancer"
-            supports: [Blind II, Freeze, Magnified Area II, Find Weakness]
+            supports: [Blinding Potency, Freeze, Magnified Area II, Find Weakness]
           - gem: "Whirling Slash"
-            supports: [Rapid Attacks III, Rage III, Punch Through, Blinding Potency, Maim]
+            supports: [Frantic Rapid Attacks, Rage III, Punch Through, Blinding Potency, Maim]
           - gem: "Combat Frenzy"
             supports: [Charge Profusion II]
           - gem: "Barrage"
             supports: [Rapid Casting II, Cooldown Recovery II, Prolonged Duration II, Perpetual Charge, Olroth's Conviction]
           - gem: "Twister"
-            supports: [Elemental Armament II, Projectile Acceleration III, Ice Bite II, Retreat II, Salvo]
+            supports: [Elemental Armament II, Projectile Acceleration, Ice Bite II, Retreat II, Salvo]
           - gem: "Herald of Ice"
             supports: [Magnified Area II, Armour Break III, Armour Explosion, Uruk's Smelting]
           - gem: "Sniper's Mark"

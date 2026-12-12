@@ -143,7 +143,7 @@ leveling:
           - gem: "Flash Grenade"
             supports: [Lightning Attunement, Multishot II, Cooldown Recovery I]
           - gem: "Into the Breach"
-            supports: [Remnant Potency II, Harmonic Remnants II]
+            supports: [Remnant Resonance, Harmonic Remnants II]
           - gem: "Elemental Weakness"
             supports: [Heightened Curse, Cursed Ground]
           - gem: "Wolf Pack"

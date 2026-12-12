@@ -38,7 +38,7 @@ skills:
   - gem: "Killing Palm"
     supports: [Rage III, Rapid Attacks II, Charge Profusion II, Ancestral Call II, Thrill of the Kill II]
   - gem: "Pounce"
-    supports: [Prolonged Duration II, Mark for Death, Brutus' Brain, Cooldown Recovery II, Frantic Rapid Attacks]
+    supports: [Prolonged Duration II, Mark for Death I, Brutus' Brain, Cooldown Recovery II, Frantic Rapid Attacks]
   - gem: "Charge Regulation"
     supports: [Uhtred's Exodus]
   - gem: "Wind Dancer"
@@ -60,7 +60,7 @@ gemPriority:
     - label: "Act 1"
       gems: [Rage I, Concentrated Area, Ice Bite I, Elemental Armament I, Magnified Area I]
     - label: "Act 2"
-      gems: [Magnified Area I, Durability, Cold Attunement, Execute I, Elemental Armament II, Prolonged Duration I, Mark of Siphoning]
+      gems: [Magnified Area I, Durability I, Cold Attunement, Execute I, Elemental Armament II, Prolonged Duration I, Mark of Siphoning I]
 leveling:
   - name: "Campaign (1-41)"
     steps:
@@ -81,12 +81,12 @@ leveling:
           - gem: "Frozen Locus"
             supports: [Ice Bite I, Elemental Armament I]
           - gem: "Tempest Bell"
-            supports: [Magnified Area I, Durability, Execute I]
+            supports: [Magnified Area I, Durability I, Execute I]
           - gem: "Herald of Ice"
             supports: [Magnified Area I, Elemental Armament II]
           - gem: "Frost Bomb"
           - gem: "Freezing Mark"
-            supports: [Mark of Siphoning, Prolonged Duration I]
+            supports: [Mark of Siphoning I, Prolonged Duration I]
           - gem: "Hollow Focus"
             supports: [Magnified Area I, Cooldown Recovery I]
     rotations:
@@ -139,7 +139,7 @@ leveling:
           - gem: "Killing Palm"
             supports: [Rage III, Rapid Attacks II, Charge Profusion II, Ancestral Call II, Thrill of the Kill II]
           - gem: "Pounce"
-            supports: [Prolonged Duration II, Mark for Death, Brutus' Brain, Cooldown Recovery II, Frantic Rapid Attacks]
+            supports: [Prolonged Duration II, Mark for Death I, Brutus' Brain, Cooldown Recovery II, Frantic Rapid Attacks]
           - gem: "Charge Regulation"
             supports: [Uhtred's Exodus]
           - gem: "Wind Dancer"
@@ -283,7 +283,7 @@ gearStages:
       base: Wide Belt
       mods: [+Maximum Life, Elemental Resistances, +Strength, +Maximum Mana]
     weapon2:
-      base: Wyrm Quarterstaff
+      base: Sinister Quarterstaff
       mods: [High Physical DPS, Critical Hit Chance, Critical Damage Bonus, +Level of all Melee Skills, +Level of all Attack Skills]
       runes: ["2× Greater Iron Rune: 18% increased Physical Damage"]
   endgame:
@@ -402,6 +402,6 @@ Staff DPS and critical chance, Lochtonial Caress with a high Power Charge roll, 
 
 **How do Hollow Form and Hollow Focus get more sockets?** They are ascendancy skills that level with your character: 5th socket at level 65, 6th at 90. Gemcutter's Prisms do not work on them.
 
-**How do I craft a starter staff?** Take a normal or magic Sinister, Skullcrusher, Razor, Striking, Aegis, Lunar or Wyrm Quarterstaff. Use Greater Transmutation or Augmentation Orbs until you get increased physical damage (100% is enough for about 400 DPS), then a Greater Essence of Abrasion and two Greater Iron Runes. Fill the rest with two Exalted or Greater Exalted Orbs and finish with a Preserved Jawbone.
+**How do I craft a starter staff?** Take a normal or magic Sinister, Skullcrusher, Razor, Striking, Aegis or Lunar Quarterstaff. Use Greater Transmutation or Augmentation Orbs until you get increased physical damage (100% is enough for about 400 DPS), then a Greater Essence of Abrasion and two Greater Iron Runes. Fill the rest with two Exalted or Greater Exalted Orbs and finish with a Preserved Jawbone.
 
 **What amulet do I need?** Any amulet with + Melee levels and some Spirit, rarity, energy shield or critical stats is enough for most content. The source guide also details a full endgame craft around a fractured +3 to Melee Skills on a Gold Amulet.

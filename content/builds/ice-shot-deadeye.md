@@ -32,10 +32,10 @@ skills:
     supports: [Cold Attunement, Ricochet II, Elemental Armament II, Ice Bite II, Stoicism II]
     note: Main clear and single-target skill
   - gem: Snipe
-    supports: [Window of Opportunity II, Concentrated Area, Elemental Armament II, Elemental Focus, Inexorable Critical I]
+    supports: [Window of Opportunity II, Concentrated Area, Elemental Armament II, Elemental Focus, Inexorable Critical]
     note: Burst on frozen bosses; release at the perfect timing window
   - gem: Tornado Shot
-    supports: [Prolonged Duration II, Durability, Overabundance II]
+    supports: [Prolonged Duration II, Durability I, Overabundance II]
     note: Place tornadoes, then shoot through them to split projectiles
   - gem: Barrage
     supports: [Perpetual Charge, Cooldown Recovery II]
@@ -50,10 +50,10 @@ skills:
     supports: [Magnified Area II, Cold Attunement]
     note: Shattering explosions for clear
   - gem: Wind Dancer
-    supports: [Blind II, Pin, Knockback]
+    supports: [Blinding Potency, Pin, Knockback]
     note: Evasion buff and melee knockback
   - gem: Called Shots
-    supports: [Sniper's Mark, Freezing Mark, Charged Mark, Mark of Siphoning, Charge Profusion II]
+    supports: [Sniper's Mark, Freezing Mark, Charged Mark, Mark of Siphoning I, Charge Profusion II]
     note: Deadeye mark package
   - gem: Rhoa Mount
     supports: [Loyalty, Meat Shield II, Elemental Army]
@@ -151,21 +151,21 @@ leveling:
           - gem: "Barrage"
             supports: [Perpetual Charge, Cooldown Recovery II]
           - gem: "Wind Dancer"
-            supports: [Blind I, Pin]
+            supports: [Surprise Attack, Pin]
           - gem: "Called Shots"
-            supports: [Freezing Mark, Mark of Siphoning, Charged Mark]
+            supports: [Freezing Mark, Mark of Siphoning I, Charged Mark]
       - name: "Early Maps"
         skills:
           - gem: "Ice Shot"
             supports: [Cold Attunement, Ricochet II, Elemental Armament II, Ice Bite II, Stoicism II]
           - gem: "Snipe"
-            supports: [Window of Opportunity II, Concentrated Area, Elemental Armament II, Elemental Focus, Inexorable Critical I]
+            supports: [Window of Opportunity II, Concentrated Area, Elemental Armament II, Elemental Focus, Inexorable Critical]
           - gem: "Barrage"
             supports: [Perpetual Charge, Cooldown Recovery II]
           - gem: "Tornado Shot"
-            supports: [Prolonged Duration II, Durability, Overabundance II]
+            supports: [Prolonged Duration II, Durability I, Overabundance II]
           - gem: "Wind Dancer"
-            supports: [Blind II, Pin, Knockback]
+            supports: [Blinding Potency, Pin, Knockback]
           - gem: "Herald of Ice"
             supports: [Magnified Area II, Cold Attunement]
           - gem: "Ice-Tipped Arrows"
@@ -173,7 +173,7 @@ leveling:
           - gem: "Rhoa Mount"
             supports: [Loyalty, Meat Shield II, Elemental Army]
           - gem: "Called Shots"
-            supports: [Sniper's Mark, Freezing Mark, Charged Mark, Mark of Siphoning, Charge Profusion II]
+            supports: [Sniper's Mark, Freezing Mark, Charged Mark, Mark of Siphoning I, Charge Profusion II]
           - gem: "Freezing Salvo"
             supports: [Elemental Armament II, Cold Attunement, Freeze, Ice Bite II]
     rotations:

@@ -87,7 +87,7 @@ leveling:
           - gem: "Herald of Blood"
             supports: [Poison II, Bursting Plague, Bleed I]
           - gem: "Blasphemy"
-            supports: [Repulsion, Magnified Area I, Living Lightning]
+            supports: [Repulsion, Magnified Area I, Living Lightning I]
       - name: "Early Maps"
         skills:
           - gem: "Archon of Chayula"

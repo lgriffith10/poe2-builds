@@ -27,11 +27,11 @@ cons:
   - "Several skills to rotate on bosses"
 skills:
   - gem: "Lightning Spear"
-    supports: [Fork, Elemental Armament II, Longshot II, Deliberation, Lightning Penetration]
+    supports: [Fork, Elemental Armament II, Longshot II, Deliberation, Elemental Penetration]
   - gem: "Storm Lance"
-    supports: [Multishot II, Lightning Attunement, Deliberation, Elemental Armament II, Lightning Penetration]
+    supports: [Multishot II, Lightning Attunement, Deliberation, Elemental Armament II, Elemental Penetration]
   - gem: "Explosive Spear"
-    supports: [Elemental Armament II, Deliberation, Short Fuse II, Overabundance I, Fire Penetration I]
+    supports: [Elemental Armament II, Deliberation, Short Fuse II, Overabundance I, Elemental Penetration]
   - gem: "Purity of Fire"
     supports: [Clarity II, Precision II, Vitality II, Cool Headed]
   - gem: "Sniper's Mark"
@@ -45,7 +45,7 @@ skills:
   - gem: "Herald of Thunder"
     supports: [Eonyr's Thunder, Lightning Attunement, Elemental Focus, Elemental Armament II, Oisín's Oath]
   - gem: "Projected Mirage"
-    supports: [Lightning Spear, Deliberation, Cooldown Recovery II, Elemental Armament II, Lightning Penetration]
+    supports: [Lightning Spear, Deliberation, Cooldown Recovery II, Elemental Armament II, Elemental Penetration]
 gemPriority:
   skills:
     - label: "Act I"
@@ -60,14 +60,14 @@ gemPriority:
     - label: "Act Iii"
       gems: [Wind Dancer]
     - label: "Act Iv"
-      gems: [Mirage Archer]
+      gems: [Projected Mirage]
   supports:
     - label: "Act I"
       gems: [Overabundance I, Elemental Armament I, Rapid Attacks I]
     - label: "Act Ii"
-      gems: [Elemental Armament II, Multishot II, Mark of Siphoning, Charge Profusion I, Magnified Area I]
+      gems: [Elemental Armament II, Multishot II, Mark of Siphoning I, Charge Profusion I, Magnified Area I]
     - label: "Act Iii"
-      gems: [Blind I, Magnified Area I]
+      gems: [Surprise Attack, Magnified Area I]
     - label: "Act Iv"
       gems: [Rapid Attacks II, Elemental Focus, Deliberation, Cooldown Recovery II, Prolonged Duration II]
 leveling:
@@ -99,7 +99,7 @@ leveling:
             supports: [Elemental Armament II, Lightning Attunement]
           - gem: "Disengage"
           - gem: "Sniper's Mark"
-            supports: [Mark of Siphoning, Charge Profusion I]
+            supports: [Mark of Siphoning I, Charge Profusion I]
       - name: "Act 3"
         skills:
           - gem: "Lightning Spear"
@@ -112,7 +112,7 @@ leveling:
             supports: [Elemental Armament II, Lightning Attunement]
           - gem: "Disengage"
           - gem: "Sniper's Mark"
-            supports: [Mark of Siphoning, Charge Profusion I]
+            supports: [Mark of Siphoning I, Charge Profusion I]
           - gem: "Wind Dancer"
             supports: [Magnified Area I, Surprise Attack]
       - name: "Act 4"
@@ -124,7 +124,7 @@ leveling:
           - gem: "Storm Lance"
             supports: [Multishot II, Elemental Armament II, Lightning Attunement]
           - gem: "Sniper's Mark"
-            supports: [Mark of Siphoning, Charge Profusion I]
+            supports: [Mark of Siphoning I, Charge Profusion I]
           - gem: "Wind Dancer"
             supports: [Magnified Area I, Surprise Attack]
           - gem: "Herald of Thunder"
@@ -142,7 +142,7 @@ leveling:
           - gem: "Storm Lance"
             supports: [Multishot II, Elemental Armament II, Lightning Attunement]
           - gem: "Sniper's Mark"
-            supports: [Mark of Siphoning, Charge Profusion I]
+            supports: [Mark of Siphoning I, Charge Profusion I]
           - gem: "Wind Dancer"
             supports: [Magnified Area I, Surprise Attack]
           - gem: "Herald of Thunder"
@@ -154,7 +154,7 @@ leveling:
       - name: "Early Maps"
         skills:
           - gem: "Storm Lance"
-            supports: [Multishot II, Lightning Attunement, Deliberation, Elemental Armament II, Lightning Penetration]
+            supports: [Multishot II, Lightning Attunement, Deliberation, Elemental Armament II, Elemental Penetration]
           - gem: "Lightning Spear"
             supports: [Elemental Armament II, Longshot II, Deliberation, Lightning Attunement, Fork]
           - gem: "Explosive Spear"

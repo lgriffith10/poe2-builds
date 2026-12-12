@@ -41,13 +41,13 @@ skills:
     supports: [Enraged Warcry II, Raging Cry, Tireless, Echoing Cry]
     note: "Empowers attacks and detonates fissures"
   - gem: "Sunder"
-    supports: [Rapid Attacks III, Rigwald's Ferocity, Rage III, Prolonged Duration II]
+    supports: [Frantic Rapid Attacks, Rigwald's Ferocity, Rage III, Prolonged Duration II]
     note: "Extra damage on armour-broken enemies; also detonates fissures"
   - gem: "Leap Slam"
     supports: [Holy Descent, Rage III, Frantic Rapid Attacks, Magnified Area II]
     note: "Movement that detonates fissures"
   - gem: "Shield Charge"
-    supports: [Rapid Attacks III, Rage III, Magnified Area I, Close Combat II]
+    supports: [Frantic Rapid Attacks, Rage III, Magnified Area I, Close Combat II]
     note: "Movement that detonates fissures"
   - gem: "War Banner"
     supports: [Daresso's Passion, Magnified Area II, Prolonged Duration II]
@@ -106,7 +106,7 @@ leveling:
       - name: "Act 3+"
         skills:
           - gem: "Mace Strike"
-            supports: [Rapid Attacks I, Armour Break I, Armour Demolisher I]
+            supports: [Rapid Attacks I, Armour Break, Armour Demolisher I]
           - gem: "Boneshatter"
             supports: [Impact Shockwave, Magnified Area I]
           - gem: "Forge Hammer"
@@ -137,11 +137,11 @@ leveling:
           - gem: "Infernal Cry"
             supports: [Enraged Warcry II, Raging Cry, Tireless, Echoing Cry]
           - gem: "Sunder"
-            supports: [Rapid Attacks III, Rigwald's Ferocity, Rage III, Prolonged Duration II]
+            supports: [Frantic Rapid Attacks, Rigwald's Ferocity, Rage III, Prolonged Duration II]
           - gem: "Leap Slam"
             supports: [Holy Descent, Rage III, Frantic Rapid Attacks, Magnified Area II]
           - gem: "Shield Charge"
-            supports: [Rapid Attacks III, Rage III, Magnified Area I, Close Combat II]
+            supports: [Frantic Rapid Attacks, Rage III, Magnified Area I, Close Combat II]
           - gem: "War Banner"
             supports: [Daresso's Passion, Magnified Area II, Prolonged Duration II]
           - gem: "Scavenged Plating"

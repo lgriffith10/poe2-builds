@@ -35,7 +35,7 @@ skills:
   - gem: "Withering Presence"
     supports: [Prolonged Duration II, Chaos Mastery]
   - gem: "Pounce"
-    supports: [Cold Exposure, Pinpoint Critical, Inexorable Critical II, Prolonged Duration II]
+    supports: [Cold Exposure, Pinpoint Critical, Inexorable Critical, Prolonged Duration II]
   - gem: "Blasphemy"
     supports: [Temporal Chains, Ritualistic Curse, Magnified Area II, Despair, Slow Potency]
   - gem: "Skeletal Arsonist"
@@ -45,7 +45,7 @@ skills:
   - gem: "Skeletal Brute"
     supports: [Last Gasp, Armour Break III, Uruk's Smelting, Muster]
   - gem: "Skeletal Storm Mage"
-    supports: [Overcharge, Shock, Last Gasp, Lightning Penetration]
+    supports: [Overamplification, Shock, Last Gasp, Elemental Penetration]
   - gem: "Skeletal Cleric"
     supports: [Last Gasp, Rapid Casting II, Minion Mastery, Meat Shield II]
   - gem: "Skeletal Sniper"
@@ -140,7 +140,7 @@ leveling:
       - name: "Act 4 + Interlude"
         skills:
           - gem: "Supporting Fire"
-            supports: [Bidding III, Muster, Fire Attunement, Minion Mastery]
+            supports: [Master's Will, Muster, Fire Attunement, Minion Mastery]
           - gem: "Skeletal Sniper"
             supports: [Multishot II, Bidding II, Muster, Fire Attunement]
           - gem: "Wolf Pack"
@@ -160,7 +160,7 @@ leveling:
       - name: "Early Maps"
         skills:
           - gem: "Supporting Fire"
-            supports: [Bidding III, Muster, Fire Attunement, Minion Mastery]
+            supports: [Master's Will, Muster, Fire Attunement, Minion Mastery]
           - gem: "Skeletal Sniper"
             supports: [Multishot II, Bidding II, Muster, Fire Attunement]
           - gem: "Wolf Pack"
@@ -170,7 +170,7 @@ leveling:
           - gem: "Frost Bomb"
             supports: [Potent Exposure, Prolonged Duration II]
           - gem: "Skeletal Arsonist"
-            supports: [Bidding III, Last Gasp, Efficiency II]
+            supports: [Master's Will, Last Gasp, Efficiency II]
           - gem: "Skeletal Brute"
             supports: [Last Gasp, Armour Break III, Armour Demolisher II]
           - gem: "Skeletal Reaver"

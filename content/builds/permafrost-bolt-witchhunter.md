@@ -29,7 +29,7 @@ cons:
   - "Can get overrun with bad positioning"
 skills:
   - gem: "Permafrost Bolts"
-    supports: [Ice Bite II, Elemental Armament II, Close Combat II, Projectile Acceleration III, Rapid Attacks II]
+    supports: [Ice Bite II, Elemental Armament II, Close Combat II, Projectile Acceleration, Rapid Attacks II]
   - gem: "Fragmentation Rounds"
     supports: [Elemental Armament II, Cold Attunement, Concentrated Area, Deliberation, Elemental Focus]
   - gem: "Explosive Grenade"
@@ -41,7 +41,7 @@ skills:
   - gem: "Shard Scavenger"
     supports: [Prolonged Duration II, Physical Mastery]
   - gem: "Wind Dancer"
-    supports: [Blind II, Pin II, Magnified Area II, Knockback]
+    supports: [Blinding Potency, Pin II, Magnified Area II, Knockback]
   - gem: "Freezing Mark"
     supports: [Mark of Siphoning II, Charged Mark, Lightning Exposure, Efficiency II]
   - gem: "Sorcery Ward"
@@ -113,7 +113,7 @@ leveling:
       - name: "Early Maps"
         skills:
           - gem: "Permafrost Bolts"
-            supports: [Ice Bite II, Elemental Armament II, Close Combat II, Projectile Acceleration III, Rapid Attacks II]
+            supports: [Ice Bite II, Elemental Armament II, Close Combat II, Projectile Acceleration, Rapid Attacks II]
           - gem: "Fragmentation Rounds"
             supports: [Elemental Armament II, Cold Attunement, Concentrated Area, Deliberation, Elemental Focus]
           - gem: "Explosive Grenade"
@@ -125,7 +125,7 @@ leveling:
           - gem: "Shard Scavenger"
             supports: [Prolonged Duration II, Physical Mastery]
           - gem: "Wind Dancer"
-            supports: [Blind II, Pin II, Magnified Area II, Knockback]
+            supports: [Blinding Potency, Pin II, Magnified Area II, Knockback]
           - gem: "Freezing Mark"
             supports: [Mark of Siphoning II, Charged Mark, Lightning Exposure, Efficiency II]
           - gem: "Sorcery Ward"

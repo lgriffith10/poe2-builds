@@ -45,7 +45,7 @@ skills:
   - gem: "Lunar Assault"
     supports: [Bhatair's Vengeance, Ancestral Call II, Freeze, Elemental Armament II]
   - gem: "Entangle"
-    supports: [Upheaval II, Pinpoint Critical, Inexorable Critical II, Rapid Casting II]
+    supports: [Seismic Upheaval, Pinpoint Critical, Inexorable Critical, Rapid Casting II]
   - gem: "Scavenged Plating"
     supports: [Prolonged Duration II]
 gemPriority:
@@ -65,11 +65,11 @@ gemPriority:
       gems: [Charge Regulation]
   supports:
     - label: "Act I"
-      gems: [Fist of War I, Rapid Attacks I, Concentrated Area, Magnified Area I, Urgent Totems I, Overabundance I, Upheaval I, Elemental Armament I]
+      gems: [Fist of War I, Rapid Attacks I, Concentrated Area, Magnified Area I, Urgent Totems I, Overabundance I, Upheaval, Elemental Armament I]
     - label: "Act Ii"
-      gems: [Fist of War II, Raging Cry, Armour Break I, Magnified Area I]
+      gems: [Fist of War II, Raging Cry, Armour Break, Magnified Area I]
     - label: "Act Iii+"
-      gems: [Momentum, Burgeon I, Stomping Ground, Fire Penetration I, Prolonged Duration II, Close Combat I]
+      gems: [Momentum, Burgeon I, Stomping Ground, Elemental Penetration, Prolonged Duration II, Close Combat I]
 leveling:
   - steps:
       - name: "Act 1"
@@ -84,12 +84,12 @@ leveling:
           - gem: "Frost Bomb"
           - gem: "Herald of Ash"
           - gem: "Fury of the Mountain"
-            supports: [Upheaval I, Elemental Armament I]
+            supports: [Upheaval, Elemental Armament I]
           - gem: "Volcano"
       - name: "Act 2"
         skills:
           - gem: "Maul"
-            supports: [Rapid Attacks I, Armour Break I]
+            supports: [Rapid Attacks I, Armour Break]
           - gem: "Furious Slam"
             supports: [Fist of War II, Magnified Area I, Aftershock I]
           - gem: "Ferocious Roar"
@@ -101,7 +101,7 @@ leveling:
           - gem: "Herald of Ash"
             supports: [Magnified Area I]
           - gem: "Fury of the Mountain"
-            supports: [Upheaval I, Elemental Armament I]
+            supports: [Upheaval, Elemental Armament I]
       - name: "Act 3+"
         skills:
           - gem: "Rampage"
@@ -109,11 +109,11 @@ leveling:
           - gem: "Walking Calamity"
             supports: [Prolonged Duration II, Elemental Armament II, Close Combat I]
           - gem: "Maul"
-            supports: [Rapid Attacks I, Armour Break I]
+            supports: [Rapid Attacks I, Armour Break]
           - gem: "Furious Slam"
             supports: [Fist of War II, Magnified Area I, Aftershock I]
           - gem: "Fury of the Mountain"
-            supports: [Upheaval I, Fire Penetration I]
+            supports: [Upheaval, Elemental Penetration]
           - gem: "Ferocious Roar"
             supports: [Echoing Cry, Raging Cry, Enraged Warcry II]
           - gem: "Savage Fury"
@@ -131,7 +131,7 @@ leveling:
           - gem: "Ferocious Roar"
             supports: [Echoing Cry, Raging Cry, Enraged Warcry II]
           - gem: "Herald of Ice"
-            supports: [Magnified Area II, Elemental Armament II, Cold Penetration]
+            supports: [Magnified Area II, Elemental Armament II, Elemental Penetration]
           - gem: "Savage Fury"
             supports: [Prolonged Duration II]
           - gem: "Charge Regulation"

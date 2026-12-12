@@ -117,7 +117,7 @@ leveling:
           - gem: "Ice Nova"
             supports: [Astral Projection, Rising Tempest, Magnified Area II]
           - gem: "Frost Darts"
-            supports: [Controlled Destruction, Considered Casting, Cold Penetration]
+            supports: [Controlled Destruction, Considered Casting, Elemental Penetration]
           - gem: "Snap"
             supports: [Magnified Area II, Elemental Focus, Cooldown Recovery I]
           - gem: "Frost Wall"
@@ -134,7 +134,7 @@ leveling:
           - gem: "Ice Nova"
             supports: [Magnified Area II, Astral Projection, Rising Tempest, Controlled Destruction]
           - gem: "Frost Darts"
-            supports: [Elemental Focus, Considered Casting, Cold Penetration, Controlled Destruction]
+            supports: [Elemental Focus, Considered Casting, Elemental Penetration, Controlled Destruction]
           - gem: "Snap"
             supports: [Rising Tempest, Magnified Area II, Elemental Focus, Controlled Destruction]
           - gem: "Frost Wall"
@@ -212,7 +212,7 @@ gearStages:
       mods: [+Level of all Cold Spell Skills, Gain Damage as Extra Cold, Increased Spell Damage, Increased Cold Damage, Increased Cast Speed]
       runes: ["Greater Glacial Rune: Gain 10% of Damage as Extra Cold Damage"]
     offhand:
-      base: Magus Focus
+      base: Druidic Focus
       mods: [+Level of all Spell Skills, Increased Spell Damage, Energy Shield]
     helmet:
       base: Magus Tiara

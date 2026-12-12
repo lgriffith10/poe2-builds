@@ -39,9 +39,9 @@ skills:
   - gem: Herald of Thunder
     supports: [Concussive Runes, Relentless Stun, Elemental Armament II, Freeze, Magnified Area II]
   - gem: Remnants of Kalguur
-    supports: [Khatal's Rejuvenation, Remnant Potency I, Harmonic Remnants II]
+    supports: [Khatal's Rejuvenation, Remnant Potency, Harmonic Remnants II]
   - gem: Mana Remnants
-    supports: [Remnant Potency I, Harmonic Remnants II]
+    supports: [Remnant Potency, Harmonic Remnants II]
   - gem: Charge Regulation
     supports: [Dialla's Desire, Uhtred's Omen]
   - gem: Combat Frenzy

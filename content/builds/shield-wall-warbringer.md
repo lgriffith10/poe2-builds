@@ -36,13 +36,13 @@ skills:
     supports: [Raging Cry, Tireless, Echoing Cry, Magnified Area II]
     note: Empowers attacks, detonates fissures, generates Rage
   - gem: Sunder
-    supports: [Rapid Attacks III, Rigwald's Ferocity, Rage III, Prolonged Duration II]
+    supports: [Frantic Rapid Attacks, Rigwald's Ferocity, Rage III, Prolonged Duration II]
     note: Use after armour is broken
   - gem: Leap Slam
     supports: [Holy Descent, Rage III, Frantic Rapid Attacks, Magnified Area II]
     note: Movement that also detonates fissures
   - gem: Shield Charge
-    supports: [Rapid Attacks III, Rage III, Magnified Area I, Close Combat II]
+    supports: [Frantic Rapid Attacks, Rage III, Magnified Area I, Close Combat II]
     note: Movement that also detonates fissures
   - gem: Mace Strike
     supports: [Rapid Attacks II, Close Combat I]
@@ -134,11 +134,11 @@ leveling:
           - gem: "Infernal Cry"
             supports: [Raging Cry, Tireless, Echoing Cry, Magnified Area II]
           - gem: "Sunder"
-            supports: [Rapid Attacks III, Rigwald's Ferocity, Rage III, Prolonged Duration II]
+            supports: [Frantic Rapid Attacks, Rigwald's Ferocity, Rage III, Prolonged Duration II]
           - gem: "Leap Slam"
             supports: [Holy Descent, Rage III, Frantic Rapid Attacks, Magnified Area II]
           - gem: "Shield Charge"
-            supports: [Rapid Attacks III, Rage III, Magnified Area I, Close Combat II]
+            supports: [Frantic Rapid Attacks, Rage III, Magnified Area I, Close Combat II]
           - gem: "War Banner"
             supports: [Daresso's Passion, Magnified Area II, Prolonged Duration II]
           - gem: "Scavenged Plating"

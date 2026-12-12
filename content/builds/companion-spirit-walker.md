@@ -35,7 +35,7 @@ skills:
   - gem: "Skeletal Reaver"
     supports: []
   - gem: "Sniper's Mark"
-    supports: [Mark for Death, Eternal Mark, Charged Mark]
+    supports: [Mark for Death I, Eternal Mark, Charged Mark]
   - gem: "Pounce"
     supports: [Holy Descent, Blinding Potency]
   - gem: "Refutation"
@@ -105,7 +105,7 @@ leveling:
           - gem: "Skeletal Warrior"
           - gem: "Skeletal Reaver"
           - gem: "Sniper's Mark"
-            supports: [Mark for Death, Eternal Mark, Charged Mark]
+            supports: [Mark for Death I, Eternal Mark, Charged Mark]
           - gem: "Pounce"
             supports: [Holy Descent, Blinding Potency]
           - gem: "Refutation"

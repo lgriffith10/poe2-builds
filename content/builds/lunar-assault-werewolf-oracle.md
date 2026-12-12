@@ -80,7 +80,7 @@ gemPriority:
     - label: "Act 1"
       gems: [Ice Bite I, Rapid Attacks I, Rage I, Fist of War I]
     - label: "Act 2"
-      gems: [Mark for Death, Magnified Area I, Elemental Armament II, Overabundance I, Compressed Duration I, Execute I, Armour Break I, Deep Freeze, Ice Bite I]
+      gems: [Mark for Death I, Magnified Area I, Elemental Armament II, Overabundance I, Compressed Duration I, Execute I, Armour Break, Deep Freeze, Ice Bite I]
     - label: "Act 3"
       gems: [Close Combat I, Ice Bite II, Elemental Armament II, Eternal Mark, Elemental Focus, Magnified Area II, Prolonged Duration II]
     - label: "Act 4"
@@ -117,13 +117,13 @@ leveling:
           - gem: "Lunar Assault"
             supports: [Ice Bite I, Rapid Attacks I]
           - gem: "Pounce"
-            supports: [Fist of War I, Mark for Death]
+            supports: [Fist of War I, Mark for Death I]
           - gem: "Frost Bomb"
             supports: [Overabundance I, Compressed Duration I]
           - gem: "Arctic Howl"
             supports: [Deep Freeze, Ice Bite I]
           - gem: "Cross Slash"
-            supports: [Execute I, Armour Break I]
+            supports: [Execute I, Armour Break]
           - gem: "Herald of Ice"
             supports: [Magnified Area I, Elemental Armament I]
       - name: "Act 3"
@@ -133,13 +133,13 @@ leveling:
           - gem: "Lunar Assault"
             supports: [Rapid Attacks I, Ice Bite II, Elemental Armament II]
           - gem: "Pounce"
-            supports: [Fist of War I, Mark for Death, Eternal Mark]
+            supports: [Fist of War I, Mark for Death I, Eternal Mark]
           - gem: "Frost Bomb"
             supports: [Overabundance I, Compressed Duration I]
           - gem: "Arctic Howl"
             supports: [Deep Freeze, Ice Bite I]
           - gem: "Cross Slash"
-            supports: [Execute I, Armour Break I]
+            supports: [Execute I, Armour Break]
           - gem: "Herald of Ice"
             supports: [Elemental Armament II, Elemental Focus, Magnified Area II]
           - gem: "Savage Fury"
@@ -152,13 +152,13 @@ leveling:
           - gem: "Lunar Assault"
             supports: [Ice Bite II, Rapid Attacks II, Elemental Armament II]
           - gem: "Pounce"
-            supports: [Mark for Death, Eternal Mark, Blazing Critical]
+            supports: [Mark for Death I, Eternal Mark, Blazing Critical]
           - gem: "Frost Bomb"
             supports: [Overabundance I, Compressed Duration I]
           - gem: "Arctic Howl"
             supports: [Deep Freeze, Ice Bite I]
           - gem: "Cross Slash"
-            supports: [Execute I, Armour Break I]
+            supports: [Execute I, Armour Break]
           - gem: "Herald of Ice"
             supports: [Elemental Armament II, Elemental Focus, Magnified Area II]
           - gem: "Savage Fury"
@@ -171,7 +171,7 @@ leveling:
           - gem: "Lunar Assault"
             supports: [Ice Bite II, Rapid Attacks II, Elemental Armament II, Supercritical]
           - gem: "Pounce"
-            supports: [Eternal Mark, Blazing Critical, Mark of Siphoning, Freezing Mark]
+            supports: [Eternal Mark, Blazing Critical, Mark of Siphoning I, Freezing Mark]
           - gem: "Arctic Howl"
             supports: [Deep Freeze, Ice Bite I]
           - gem: "Cross Slash"

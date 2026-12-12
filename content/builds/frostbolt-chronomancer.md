@@ -29,7 +29,7 @@ skills:
   - gem: Frostbolt
     supports: [Vilenta's Propulsion, Sione's Temper, Trickster's Shard, Atalui's Bloodletting, Rakiata's Flow]
   - gem: Powered by Verisium
-    supports: &a1 [Projectile Acceleration III, Zenith II, Esh's Prowess]
+    supports: &a1 [Projectile Acceleration, Zenith II, Esh's Prowess]
     note: Socketed in Spellslinger
   - gem: Spark
     supports: *a1
@@ -66,13 +66,13 @@ skills:
   - gem: Time Freeze
     supports: [Second Wind III, Rapid Casting II, Magnified Area II]
   - gem: Rite of Restoration
-    supports: [Second Wind III, Rapid Casting III, Magnified Area II]
+    supports: [Second Wind III, Shifting Rapid Casting, Magnified Area II]
   - gem: Mana Remnants
-    supports: [Remnant Potency I, Harmonic Remnants II, Khatal's Rejuvenation]
+    supports: [Remnant Potency, Harmonic Remnants II, Khatal's Rejuvenation]
   - gem: Blink
     supports: [Cooldown Recovery II, Rapid Casting II]
   - gem: Remnants of Kalguur
-    supports: [Remnant Potency I, Harmonic Remnants II]
+    supports: [Remnant Potency, Harmonic Remnants II]
   - gem: Trinity
     supports: [Atziri's Communion, Uhtred's Omen]
   - gem: Purity of Fire
@@ -152,7 +152,7 @@ leveling:
           - gem: "Ice Nova"
             supports: [Astral Projection, Rising Tempest, Magnified Area II]
           - gem: "Frost Darts"
-            supports: [Controlled Destruction, Considered Casting, Cold Penetration]
+            supports: [Controlled Destruction, Considered Casting, Elemental Penetration]
           - gem: "Snap"
             supports: [Magnified Area II, Elemental Focus, Cooldown Recovery I]
           - gem: "Frost Wall"

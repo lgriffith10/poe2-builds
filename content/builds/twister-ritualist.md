@@ -27,13 +27,13 @@ cons:
   - "Tornadoes move on their own, which takes some getting used to"
 skills:
   - gem: Twister
-    supports: [Elemental Armament II, Rakiata's Flow, Garukhan's Resolve, Projectile Acceleration III, Execute III]
+    supports: [Elemental Armament II, Rakiata's Flow, Garukhan's Resolve, Projectile Acceleration, Execute III]
   - gem: Whirling Slash
     supports: [Rage III, Frantic Rapid Attacks, Heightened Accuracy II, Rigwald's Ferocity, Knockback]
   - gem: Barrage
     supports: [Perpetual Charge, Efficiency II, Heightened Charges, Olroth's Conviction, Uhtred's Constellation]
   - gem: Herald of Ice
-    supports: [Magnified Area II, Elemental Armament II, Longshot II, Cold Penetration, Execute III]
+    supports: [Magnified Area II, Elemental Armament II, Longshot II, Elemental Penetration, Execute III]
   - gem: Herald of Thunder
     supports: [Elemental Armament II, Magnified Area II, Embitter, Execute III, Eonyr's Thunder]
   - gem: Purity of Fire
@@ -75,7 +75,7 @@ gemPriority:
     - label: "Act Ii"
       gems: [Bloodlust, Magnified Area I, Execute I, Unbreakable, Wind Wave]
     - label: "Act Iii"
-      gems: [Mark for Death, Loyalty, Shocking Leap]
+      gems: [Mark for Death I, Loyalty, Shocking Leap]
 levelingSource:
   title: "The Spear Huntress Leveling Guide"
   url: https://maxroll.gg/poe2/build-guides/spear-huntress-leveling-guide
@@ -101,7 +101,7 @@ leveling:
           - gem: "Parry"
             supports: [Steadfast I]
           - gem: "Pounce"
-            supports: [Mark of Siphoning]
+            supports: [Mark of Siphoning I]
           - gem: "Herald of Blood"
             supports: [Magnified Area I]
       - name: "Act 2"
@@ -125,9 +125,9 @@ leveling:
           - gem: "Rake"
             supports: [Rapid Attacks I, Brutality II, Momentum]
           - gem: "Bloodhound's Mark"
-            supports: [Mark for Death, Mark of Siphoning, Efficiency I]
+            supports: [Mark for Death I, Mark of Siphoning I, Efficiency I]
           - gem: "Spearfield"
-            supports: [Rage I, Incision, Armour Break I]
+            supports: [Rage I, Incision, Armour Break]
           - gem: "Blood Hunt"
             supports: [Heavy Swing, Execute I]
           - gem: "Herald of Blood"
@@ -135,7 +135,7 @@ leveling:
           - gem: "Disengage"
             supports: [Holy Descent, Rage II, Rapid Attacks II]
           - gem: "Thunderous Leap"
-            supports: [Knockback, Jagged Ground I]
+            supports: [Knockback, Jagged Ground]
           - gem: "Parry"
             supports: [Unbreakable, Wind Wave]
       - name: "Endgame"
@@ -145,11 +145,11 @@ leveling:
           - gem: "Spearfield"
             supports: [Incision, Pure Brutality, Rage III, Armour Break III, Rearm II]
           - gem: "Bloodhound's Mark"
-            supports: [Mark for Death II, Mark of Siphoning II, Exploit Weakness, Rupture]
+            supports: [Mark for Death II, Mark of Siphoning II, Exploit Weakness]
           - gem: "Blood Hunt"
             supports: [Rapid Attacks II, Pure Brutality, Physical Mastery, Life Leech III, Magnified Area II]
           - gem: "Herald of Blood"
-            supports: [Blind II, Magnified Area II, Poison III, Bursting Plague]
+            supports: [Blinding Potency, Magnified Area II, Poison III, Bursting Plague]
           - gem: "Wind Dancer"
             supports: [Magnified Area II, Blinding Potency, Life Leech III, Maim]
           - gem: "Disengage"

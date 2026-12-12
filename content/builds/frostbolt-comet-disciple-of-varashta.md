@@ -27,7 +27,7 @@ cons:
   - "Relies on Infusion Remnants during the campaign"
 skills:
   - gem: "Frostbolt"
-    supports: [Projectile Acceleration III, Multishot II, Pinpoint Critical, Ice Bite II]
+    supports: [Projectile Acceleration, Multishot II, Pinpoint Critical, Ice Bite II]
     weaponSet: 1
   - gem: "Cast on Critical"
     supports: [Comet, Living Bomb, Efficiency II, Pinpoint Critical]
@@ -75,7 +75,7 @@ gemPriority:
     - label: "Act Ii"
       gems: [Spell Echo, Considered Casting, Heightened Curse, Efficiency I]
     - label: "Act Iii"
-      gems: [Astral Projection, Icicle, Spell Cascade, Ice Bite II, Elemental Focus, Cold Penetration, Cooldown Recovery I, Magnified Area II, Harmonic Remnants II, Remnant Potency I, Prolonged Duration II]
+      gems: [Astral Projection, Icicle, Spell Cascade, Ice Bite II, Elemental Focus, Elemental Penetration, Cooldown Recovery I, Magnified Area II, Harmonic Remnants II, Remnant Potency, Prolonged Duration II]
     - label: "Maps"
       gems: [Efficiency II, Cooldown Recovery II, Rising Tempest, Potent Exposure, Cold Mastery]
 leveling:
@@ -112,7 +112,7 @@ leveling:
           - gem: "Ice Nova"
             supports: [Considered Casting, Astral Projection, Ice Bite II]
           - gem: "Frost Darts"
-            supports: [Considered Casting, Elemental Focus, Cold Penetration]
+            supports: [Considered Casting, Elemental Focus, Elemental Penetration]
           - gem: "Frost Wall"
             supports: [Icicle, Spell Cascade, Cooldown Recovery I]
           - gem: "Frost Bomb"
@@ -123,14 +123,14 @@ leveling:
             supports: [Heightened Curse, Efficiency I, Prolonged Duration II]
           - gem: "Pounce"
           - gem: "Siphon Elements"
-            supports: [Harmonic Remnants II, Remnant Potency I]
+            supports: [Harmonic Remnants II, Remnant Potency]
           - gem: "Arctic Armour"
       - name: "Early Maps"
         skills:
           - gem: "Ice Nova"
             supports: [Astral Projection, Magnified Area II, Ice Bite II, Rising Tempest]
           - gem: "Frost Darts"
-            supports: [Elemental Focus, Considered Casting, Cold Penetration, Cold Mastery]
+            supports: [Elemental Focus, Considered Casting, Elemental Penetration, Cold Mastery]
           - gem: "Frost Wall"
             supports: [Spell Cascade, Icicle, Fortress I, Cooldown Recovery II]
           - gem: "Frost Bomb"

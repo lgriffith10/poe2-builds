@@ -133,7 +133,7 @@ leveling:
           - gem: "Ice Nova"
             supports: [Astral Projection, Rising Tempest, Magnified Area II]
           - gem: "Frost Darts"
-            supports: [Controlled Destruction, Considered Casting, Cold Penetration]
+            supports: [Controlled Destruction, Considered Casting, Elemental Penetration]
           - gem: "Snap"
             supports: [Magnified Area II, Elemental Focus, Cooldown Recovery I]
           - gem: "Frost Wall"

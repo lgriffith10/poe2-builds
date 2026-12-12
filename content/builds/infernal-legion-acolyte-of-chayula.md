@@ -63,7 +63,7 @@ gemPriority:
     - label: "Act I"
       gems: [Rage I, Elemental Armament I, Magnified Area I]
     - label: "Act Ii"
-      gems: [Ice Bite I, Overabundance I, Harmonic Remnants I, Remnant Potency I]
+      gems: [Ice Bite I, Overabundance I, Harmonic Remnants I, Remnant Potency]
     - label: "Act Iii"
       gems: [Embitter, Cooldown Recovery I, Cannibalism I, Clarity I, Magnified Area II, Harmonic Remnants II]
     - label: "Act Iv"
@@ -92,13 +92,13 @@ leveling:
       - name: "Act 2"
         skills:
           - gem: "Into the Breach"
-            supports: [Remnant Potency I, Harmonic Remnants I]
+            supports: [Remnant Potency, Harmonic Remnants I]
           - gem: "Ice Strike"
             supports: [Rage I, Elemental Armament II]
           - gem: "Herald of Ice"
             supports: [Magnified Area I, Elemental Armament II]
           - gem: "Freezing Mark"
-            supports: [Mark of Siphoning]
+            supports: [Mark of Siphoning I]
           - gem: "Frozen Locus"
             supports: [Ice Bite I, Elemental Armament II]
           - gem: "Frost Bomb"
@@ -108,7 +108,7 @@ leveling:
       - name: "Act 3"
         skills:
           - gem: "Into the Breach"
-            supports: [Remnant Potency II, Harmonic Remnants II]
+            supports: [Remnant Resonance, Harmonic Remnants II]
           - gem: "Ice Strike"
             supports: [Rage I, Elemental Armament II, Embitter]
           - gem: "Herald of Ice"
@@ -116,7 +116,7 @@ leveling:
           - gem: "Tempest Bell"
             supports: [Magnified Area II, Overabundance I, Execute I]
           - gem: "Hand of Chayula"
-            supports: [Elemental Weakness, Freezing Mark, Mark of Siphoning]
+            supports: [Elemental Weakness, Freezing Mark, Mark of Siphoning I]
           - gem: "Shattering Palm"
             supports: [Magnified Area II, Embitter]
           - gem: "Ghost Dance"

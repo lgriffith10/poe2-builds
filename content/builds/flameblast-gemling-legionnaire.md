@@ -33,7 +33,7 @@ skills:
   - gem: Arctic Armour
     supports: [Cold Mastery, Blinding Potency, Knockback, Elemental Focus, Lasting Shock]
   - gem: Wind Dancer
-    supports: [Fire Penetration II, Brutality I, Cooldown Recovery II, Maim, Bounty I]
+    supports: [Fire Penetration II, Brutality I, Cooldown Recovery II, Maim, Bounty]
   - gem: Refutation
     supports: [Boundless Energy II, Efficiency I, Energy Retention, Dialla's Desire]
     note: Socketed in Cast on Dodge
@@ -49,9 +49,9 @@ skills:
     supports: []
     note: Holds Despair
   - gem: Oil Grenade
-    supports: [Multishot II, Short Fuse II, Magnified Area II, Nova Projectiles I, Encroaching Ground]
+    supports: [Multishot II, Short Fuse II, Magnified Area II, Nova Projectiles, Encroaching Ground]
   - gem: Flash Grenade
-    supports: [Brutality III, Fire Penetration II, Fire Attunement, Long Fuse I, Lightning Exposure]
+    supports: [Pure Brutality, Fire Penetration II, Fire Attunement, Long Fuse I, Lightning Exposure]
   - gem: Contagion
     supports: [Efficiency II, Runic Extraction, Magnified Area II, Prolonged Duration II]
     note: Socketed in Cast on Elemental Ailment

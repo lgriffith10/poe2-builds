@@ -30,7 +30,7 @@ skills:
   - gem: "Whirling Assault"
     supports: [Rage III, Magnified Area II, Efficiency II, Ancestral Call II, Heavy Swing]
   - gem: "Falling Thunder"
-    supports: [Elemental Armament II, Pinpoint Critical, Rageforged II, Culmination II, Nova Projectiles I]
+    supports: [Elemental Armament II, Pinpoint Critical, Rageforged II, Culmination II, Nova Projectiles]
   - gem: "Charged Staff"
     supports: [Prolonged Duration II, Oisín's Oath, Innervate, Blinding Potency, Blazing Critical]
   - gem: "Tempest Bell"
@@ -93,7 +93,7 @@ leveling:
           - gem: "Wind Blast"
             supports: [Rage I, Rapid Attacks I]
           - gem: "Killing Palm"
-            supports: [Thrill of the Kill]
+            supports: [Thrill of the Kill I]
           - gem: "Falling Thunder"
           - gem: "Frozen Locus"
           - gem: "Frost Bomb"
@@ -104,7 +104,7 @@ leveling:
           - gem: "Wind Blast"
             supports: [Rage I, Rapid Attacks I]
           - gem: "Killing Palm"
-            supports: [Thrill of the Kill]
+            supports: [Thrill of the Kill I]
           - gem: "Falling Thunder"
             supports: [Elemental Armament I, Lightning Attunement]
           - gem: "Frozen Locus"
@@ -117,7 +117,7 @@ leveling:
           - gem: "Wind Blast"
             supports: [Rage I, Rapid Attacks I]
           - gem: "Killing Palm"
-            supports: [Thrill of the Kill]
+            supports: [Thrill of the Kill I]
           - gem: "Falling Thunder"
             supports: [Elemental Armament I, Lightning Attunement]
           - gem: "Frozen Locus"
@@ -134,7 +134,7 @@ leveling:
           - gem: "Falling Thunder"
             supports: [Elemental Armament I, Lightning Attunement]
           - gem: "Devour"
-            supports: [Thrill of the Kill]
+            supports: [Thrill of the Kill I]
           - gem: "Frozen Locus"
             supports: [Elemental Armament I, Cold Attunement]
           - gem: "Frost Bomb"
@@ -153,7 +153,7 @@ leveling:
           - gem: "Frozen Locus"
             supports: [Elemental Armament I, Cold Attunement]
           - gem: "Devour"
-            supports: [Thrill of the Kill]
+            supports: [Thrill of the Kill I]
           - gem: "Rend"
           - gem: "Herald of Ice"
             supports: [Magnified Area I, Cold Attunement]
@@ -168,7 +168,7 @@ leveling:
           - gem: "Frozen Locus"
             supports: [Elemental Armament I, Cold Attunement, Ice Bite I]
           - gem: "Devour"
-            supports: [Thrill of the Kill, Rapid Attacks II]
+            supports: [Thrill of the Kill I, Rapid Attacks II]
           - gem: "Rend"
             supports: [Prolonged Duration I, Rapid Attacks II]
           - gem: "Herald of Ice"

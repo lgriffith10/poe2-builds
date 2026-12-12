@@ -46,7 +46,7 @@ skills:
   - gem: "Skeletal Sniper"
     supports: [Muster, Last Gasp, Maim, Chain III, Feeding Frenzy II]
   - gem: "Skeletal Brute"
-    supports: [Bidding III, Last Gasp, Prolonged Duration II, Magnified Area II, Efficiency II]
+    supports: [Master's Will, Last Gasp, Prolonged Duration II, Magnified Area II, Efficiency II]
   - gem: "Refutation"
     supports: [Prolonged Duration II, Cooldown Recovery II, Rapid Casting II, Mobility, Efficiency II]
 gemPriority:

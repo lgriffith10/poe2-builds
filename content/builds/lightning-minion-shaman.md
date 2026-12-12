@@ -40,7 +40,7 @@ skills:
   - gem: "Sigil of Power"
     supports: [Prolonged Duration II, Magnified Area II]
   - gem: "Skeletal Brute"
-    supports: [Bidding III, Prolonged Duration II, Magnified Area II, Last Gasp, Efficiency II]
+    supports: [Master's Will, Prolonged Duration II, Magnified Area II, Last Gasp, Efficiency II]
   - gem: "Skeletal Frost Mage"
     supports: [Last Gasp, Master's Will, Magnified Area II, Prolonged Duration II, Efficiency II]
   - gem: "Convalescence"
@@ -213,7 +213,7 @@ leveling:
           - gem: "Unearth"
             supports: [Feeding Frenzy II, Muster, Pure Brutality, Pin II]
           - gem: "Skeletal Brute"
-            supports: [Bidding III, Last Gasp, Prolonged Duration II, Efficiency II]
+            supports: [Master's Will, Last Gasp, Prolonged Duration II, Efficiency II]
           - gem: "Wolf Pack"
             supports: [Muster, Loyalty, Last Gasp, Feeding Frenzy II, Rage III]
     rotations:
@@ -546,7 +546,7 @@ Energy shield, energy shield recovery and block, then Chaos Inoculation in the e
 
 ## FAQ
 
-**How do I get the right spectres?** At the end of Act 3, in Utzaal, use [[Bind Spectre]] on a Vaal Guard. Three monsters share that name: a melee one (50 Spirit), a ranged one (60 Spirit) and the one you want, which throws bombs (50 Spirit). In the Interludes, start with Doryani's Contingency: in its second to last area, Etched Ravine, three kinds of Powered Zealot appear, and only the one casting lightning balls (Spark) is worth binding, for 55 Spirit. Wait until you have cut [[Wildshards II]] and [[Pierce III]] before replacing your Vaal Guards. Disenchanting the Vaal Guard spectre gem at the NPC gives back a clean [[Bind Spectre]] with the same level and sockets. Do not link [[Projectile Acceleration III]]: it lowers the Zealots' damage.
+**How do I get the right spectres?** At the end of Act 3, in Utzaal, use [[Bind Spectre]] on a Vaal Guard. Three monsters share that name: a melee one (50 Spirit), a ranged one (60 Spirit) and the one you want, which throws bombs (50 Spirit). In the Interludes, start with Doryani's Contingency: in its second to last area, Etched Ravine, three kinds of Powered Zealot appear, and only the one casting lightning balls (Spark) is worth binding, for 55 Spirit. Wait until you have cut [[Wildshards II]] and [[Pierce III]] before replacing your Vaal Guards. Disenchanting the Vaal Guard spectre gem at the NPC gives back a clean [[Bind Spectre]] with the same level and sockets. Do not link [[Projectile Acceleration]]: it lowers the Zealots' damage.
 
 **How do I fix mana problems in the campaign?** Support [[Volcano]] with [[Arcane Surge]] and [[Elemental Weakness]] with [[Efficiency I]]. [[Pain Offering]] can take [[Efficiency I]] too.
 

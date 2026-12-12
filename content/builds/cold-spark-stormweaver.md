@@ -53,7 +53,7 @@ skills:
   - gem: Unleash
     supports: []
   - gem: Mana Remnants
-    supports: [Harmonic Remnants II, Remnant Potency I]
+    supports: [Harmonic Remnants II, Remnant Potency]
   - gem: Siphon Elements
     supports: [Harmonic Remnants II]
   - gem: Frost Bomb

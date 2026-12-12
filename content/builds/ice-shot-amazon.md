@@ -34,15 +34,15 @@ skills:
   - gem: "Herald of Ice"
     supports: [Cold Attunement, Overreach, Longshot II, Elemental Armament II]
   - gem: "Tornado Shot"
-    supports: [Prolonged Duration II, Durability, Blinding Potency, Overabundance II]
+    supports: [Prolonged Duration II, Durability I, Blinding Potency, Overabundance II]
   - gem: "Snipe"
-    supports: [Window of Opportunity II, Elemental Armament II, Concentrated Area, Inexorable Critical I, Blindside]
+    supports: [Window of Opportunity II, Elemental Armament II, Concentrated Area, Inexorable Critical, Blindside]
   - gem: "Barrage"
     supports: [Perpetual Charge, Cooldown Recovery II, Heightened Charges, Rapid Casting II]
   - gem: "Freezing Mark"
     supports: [Charged Mark, Prolonged Duration II, Eternal Mark, Rapid Casting II]
   - gem: "Wind Dancer"
-    supports: [Blind I, Pin, Knockback]
+    supports: [Surprise Attack, Pin, Knockback]
   - gem: "Ghost Dance"
     supports: [Compressed Duration II]
   - gem: "Rhoa Mount"
@@ -146,7 +146,7 @@ leveling:
           - gem: "Herald of Ice"
             supports: [Cold Attunement, Overreach, Longshot II]
           - gem: "Tornado Shot"
-            supports: [Overabundance I, Prolonged Duration II, Durability]
+            supports: [Overabundance I, Prolonged Duration II, Durability I]
           - gem: "Snipe"
             supports: [Window of Opportunity I, Concentrated Area, Elemental Armament II]
           - gem: "Barrage"
@@ -154,7 +154,7 @@ leveling:
           - gem: "Combat Frenzy"
             supports: [Charge Profusion I]
           - gem: "Wind Dancer"
-            supports: [Blind I, Pin]
+            supports: [Surprise Attack, Pin]
           - gem: "Freezing Mark"
             supports: [Charged Mark, Prolonged Duration II, Eternal Mark]
           - gem: "Ice-Tipped Arrows"
@@ -166,15 +166,15 @@ leveling:
           - gem: "Herald of Ice"
             supports: [Cold Attunement, Overreach, Longshot II, Elemental Armament II]
           - gem: "Tornado Shot"
-            supports: [Prolonged Duration II, Durability, Blinding Potency, Overabundance II]
+            supports: [Prolonged Duration II, Durability I, Blinding Potency, Overabundance II]
           - gem: "Snipe"
-            supports: [Window of Opportunity II, Elemental Armament II, Concentrated Area, Inexorable Critical I, Blindside]
+            supports: [Window of Opportunity II, Elemental Armament II, Concentrated Area, Inexorable Critical, Blindside]
           - gem: "Barrage"
             supports: [Perpetual Charge, Cooldown Recovery II, Heightened Charges, Rapid Casting II]
           - gem: "Freezing Mark"
             supports: [Charged Mark, Prolonged Duration II, Eternal Mark, Rapid Casting II]
           - gem: "Wind Dancer"
-            supports: [Blind I, Pin, Knockback]
+            supports: [Surprise Attack, Pin, Knockback]
           - gem: "Ghost Dance"
             supports: [Compressed Duration II]
           - gem: "Rhoa Mount"

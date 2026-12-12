@@ -32,7 +32,7 @@ skills:
     supports: [Rapid Attacks II]
     note: "Consumes Engulfed in Darkness to create a Shade that backstabs (late campaign)"
   - gem: "Electrocution Trap"
-    supports: [Living Lightning, Elemental Armament II, Innervate]
+    supports: [Living Lightning I, Elemental Armament II, Innervate]
     note: "Empowers Impales with lightning damage and Electrocution"
   - gem: "Shroud"
     supports: [Second Wind I]
@@ -83,7 +83,7 @@ leveling:
           - gem: "Shadow Extraction"
             supports: [Rapid Attacks II]
           - gem: "Electrocution Trap"
-            supports: [Living Lightning, Elemental Armament II, Innervate]
+            supports: [Living Lightning I, Elemental Armament II, Innervate]
           - gem: "Shroud"
             supports: [Second Wind I]
           - gem: "Viper Strike"
@@ -129,7 +129,8 @@ gear:
     base: Linen Belt
     mods: [+Maximum Life, Fire Resistance, Cold Resistance, Lightning Resistance, Energy Shield, +Strength]
   weapon2:
-    mods: [Increased Physical Damage, Adds Physical Damage]
+    base: Clamping Trap
+    mods: [Increased Physical Damage, Adds Physical Damage, +Level of all Trap Skills]
 passives:
   attribute: str
   path:

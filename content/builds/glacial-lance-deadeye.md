@@ -35,7 +35,7 @@ skills:
   - gem: "Called Shots"
     supports: [Sniper's Mark, Charged Mark, Charge Profusion II, Mark of Siphoning II, Eternal Mark]
   - gem: "Mana Remnants"
-    supports: [Harmonic Remnants II, Remnant Potency I, Khatal's Rejuvenation]
+    supports: [Harmonic Remnants II, Remnant Potency, Khatal's Rejuvenation]
   - gem: "Combat Frenzy"
     supports: [Charge Profusion II]
   - gem: "Ghost Dance"
@@ -62,7 +62,7 @@ gemPriority:
     - label: "Act I"
       gems: [War Banner]
     - label: "Act Ii"
-      gems: [Mirage Archer, Herald of Ice, Wind Dancer]
+      gems: [Projected Mirage, Herald of Ice, Wind Dancer]
     - label: "Act Iii"
       gems: [Combat Frenzy]
   supports:
@@ -158,7 +158,7 @@ leveling:
           - gem: "Called Shots"
             supports: [Sniper's Mark, Charged Mark, Charge Profusion II, Mark of Siphoning II, Eternal Mark]
           - gem: "Mana Remnants"
-            supports: [Harmonic Remnants II, Remnant Potency I, Khatal's Rejuvenation]
+            supports: [Harmonic Remnants II, Remnant Potency, Khatal's Rejuvenation]
           - gem: "Combat Frenzy"
             supports: [Charge Profusion II]
           - gem: "Ghost Dance"

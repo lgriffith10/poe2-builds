@@ -41,7 +41,7 @@ skills:
   - gem: "Despair"
     supports: [Heightened Curse, Chaos Mastery, Ritualistic Curse, Focused Curse]
   - gem: "Wind Dancer"
-    supports: [Blind II, Maim, Poison III, Life Leech III]
+    supports: [Blinding Potency, Maim, Poison III, Life Leech III]
   - gem: "Herald of Plague"
     supports: [Chaos Mastery]
   - gem: "Withering Presence"
@@ -101,7 +101,7 @@ leveling:
             supports: [Heightened Curse, Focused Curse]
           - gem: "Herald of Plague"
           - gem: "Wind Dancer"
-            supports: [Blind I, Maim]
+            supports: [Surprise Attack, Maim]
           - gem: "Withering Presence"
             supports: [Prolonged Duration II]
       - name: "Early Maps"
@@ -119,7 +119,7 @@ leveling:
           - gem: "Despair"
             supports: [Heightened Curse, Chaos Mastery, Ritualistic Curse, Focused Curse]
           - gem: "Wind Dancer"
-            supports: [Blind II, Maim, Poison III, Life Leech III]
+            supports: [Blinding Potency, Maim, Poison III, Life Leech III]
           - gem: "Herald of Plague"
             supports: [Chaos Mastery]
           - gem: "Withering Presence"

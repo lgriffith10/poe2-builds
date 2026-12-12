@@ -35,7 +35,7 @@ skills:
   - gem: "Ghost Dance"
     supports: [Cooldown Recovery II]
   - gem: "Spearfield"
-    supports: [Bleed III, Rearm II, Frantic Rapid Attacks, Pinpoint Critical, Inexorable Critical II]
+    supports: [Bleed III, Rearm II, Frantic Rapid Attacks, Pinpoint Critical, Inexorable Critical]
   - gem: "Sniper's Mark"
     supports: [Charged Mark, Stormfire, Overamplification, Commiserate, Magnified Area II]
   - gem: "Skeletal Cleric"
@@ -71,7 +71,7 @@ gemPriority:
     - label: "Act Ii"
       gems: [Minion Splash I, Multishot II, Spell Cascade, Efficiency I]
     - label: "Act Iii"
-      gems: [Rage I, Feeding Frenzy I, Muster, Sacrificial Lamb I, Deathmarch, Shock, Prolonged Duration II, Meat Shield II, Mark for Death]
+      gems: [Rage I, Feeding Frenzy I, Muster, Sacrificial Lamb I, Deathmarch, Shock, Prolonged Duration II, Meat Shield II, Mark for Death I]
     - label: "Act Iv"
       gems: [Rage II, Feeding Frenzy II, Opening Move]
     - label: "Interlude"
@@ -124,7 +124,7 @@ leveling:
           - gem: "Pain Offering"
             supports: [Prolonged Duration II, Meat Shield II]
           - gem: "Pounce"
-            supports: [Prolonged Duration II, Mark for Death]
+            supports: [Prolonged Duration II, Mark for Death I]
           - gem: "Purity of Fire"
             supports: [Upwelling I, Clarity I, Vitality I]
       - name: "Act 4"
@@ -140,7 +140,7 @@ leveling:
           - gem: "Pain Offering"
             supports: [Prolonged Duration II, Meat Shield II, Magnified Area II]
           - gem: "Pounce"
-            supports: [Prolonged Duration II, Mark for Death, Opening Move]
+            supports: [Prolonged Duration II, Mark for Death I, Opening Move]
           - gem: "Skeletal Cleric"
             supports: [Rapid Casting II, Meat Shield II]
           - gem: "Purity of Fire"

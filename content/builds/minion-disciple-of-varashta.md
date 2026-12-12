@@ -32,7 +32,7 @@ skills:
     note: Djinn whose commands deal high physical area damage
   - gem: Ruzhan, the Blazing Sword
     supports: [Muster, Long Fuse II, Bidding II, Magnified Area II, Fire Attunement]
-    note: Fire djinn; Ruzhan's Trap creates fire tornadoes
+    note: Fire djinn; Ruzhan's Gambit creates fire tornadoes
   - gem: Frost Bomb
     supports: [Long Fuse II, Spell Echo, Overabundance II, Potent Exposure]
     note: Applies exposure and makes Ruzhan attack
@@ -79,7 +79,7 @@ gemPriority:
     - label: "Act I"
       gems: [Multishot I, Fire Attunement, Ignite I, Last Gasp, Arcane Surge, Lightning Attunement, Rapid Casting I]
     - label: "Act II"
-      gems: [Multishot II, Bidding I, Elemental Armament II, Mark for Death, Armour Demolisher I, Fire Attunement, Last Gasp]
+      gems: [Multishot II, Bidding I, Elemental Armament II, Mark for Death I, Armour Demolisher I, Fire Attunement, Last Gasp]
     - label: "Act Iii"
       gems: [Muster, Bidding I, Loyalty, Last Gasp]
     - label: ""
@@ -150,7 +150,7 @@ leveling:
             supports: [Bidding I, Lightning Attunement]
           - gem: "Frost Bomb"
           - gem: "Freezing Mark"
-            supports: [Mark for Death, Armour Demolisher I]
+            supports: [Mark for Death I, Armour Demolisher I]
       - name: "Act 3 & New Supports"
         skills:
           - gem: "Volcano"
@@ -170,7 +170,7 @@ leveling:
           - gem: "Skeletal Reaver"
             supports: [Last Gasp]
           - gem: "Freezing Mark"
-            supports: [Mark for Death, Armour Demolisher I]
+            supports: [Mark for Death I, Armour Demolisher I]
           - gem: "Skeletal Storm Mage"
             supports: [Last Gasp]
           - gem: "Pain Offering"
@@ -192,7 +192,7 @@ leveling:
           - gem: "Skeletal Reaver"
             supports: [Last Gasp, Muster]
           - gem: "Freezing Mark"
-            supports: [Mark for Death, Armour Demolisher I]
+            supports: [Mark for Death I, Armour Demolisher I]
           - gem: "Skeletal Storm Mage"
             supports: [Last Gasp]
           - gem: "Pain Offering"
@@ -216,7 +216,7 @@ leveling:
           - gem: "Skeletal Reaver"
             supports: [Last Gasp, Muster, Feeding Frenzy II]
           - gem: "Freezing Mark"
-            supports: [Mark for Death, Armour Demolisher I]
+            supports: [Mark for Death I, Armour Demolisher I]
           - gem: "Pain Offering"
             supports: [Elemental Army, Meat Shield II, Danse Macabre]
           - gem: "Skeletal Cleric"
@@ -275,14 +275,14 @@ leveling:
         steps:
           - gem: "Kelari's Deception"
             label: "Clearing djinn skills"
-          - gem: "Ruzhan's Trap"
+          - gem: "Ruzhan's Gambit"
           - gem: "Kelari, the Tainted Sands"
           - gem: "Volcano"
             label: "Ruzhan attack"
           - gem: "Ruzhan, the Blazing Sword"
       - name: "Djinns Bossing"
         steps:
-          - gem: "Ruzhan's Trap"
+          - gem: "Ruzhan's Gambit"
             label: "Pre-cast before fight starts"
           - gem: "Pain Offering"
           - gem: "Freezing Mark"
@@ -294,11 +294,11 @@ leveling:
             label: "Keep casting"
           - gem: "Kelari, the Tainted Sands"
           - gem: "Kelari's Deception"
-          - gem: "Ruzhan's Trap"
+          - gem: "Ruzhan's Gambit"
 rotations:
   - name: "Clearing"
     steps:
-      - gem: "Ruzhan's Trap"
+      - gem: "Ruzhan's Gambit"
         label: "Main clearing skills"
       - gem: "Kelari's Deception"
       - gem: "Frost Bomb"
@@ -312,7 +312,7 @@ rotations:
       - gem: "Elemental Weakness"
         label: "Pre-cast before fight & Keep up at all times"
       - gem: "Pain Offering"
-      - gem: "Ruzhan's Trap"
+      - gem: "Ruzhan's Gambit"
       - gem: "Frost Bomb"
       - gem: "Kelari, the Tainted Sands"
         label: "Cast Brutality at the start of the fight"
@@ -320,7 +320,7 @@ rotations:
         label: "Skills to cast during fight"
       - gem: "Kelari, the Tainted Sands"
       - gem: "Frost Bomb"
-      - gem: "Ruzhan's Trap"
+      - gem: "Ruzhan's Gambit"
 gear:
   weapon:
     base: Rattling Sceptre

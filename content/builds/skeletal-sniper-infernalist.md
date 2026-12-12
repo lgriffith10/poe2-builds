@@ -41,7 +41,7 @@ skills:
   - gem: "Skeletal Storm Mage"
     supports: [Shock, Muster, Overamplification, Feeding Frenzy II, Esh's Radiance]
   - gem: "Skeletal Brute"
-    supports: [Bidding III, Prolonged Duration II, Magnified Area II, Last Gasp, Physical Mastery]
+    supports: [Master's Will, Prolonged Duration II, Magnified Area II, Last Gasp, Physical Mastery]
   - gem: "Skeletal Sniper"
     supports: [Muster, Feeding Frenzy II, Dialla's Desire, Rapid Attacks II, Last Gasp]
   - gem: "Despair"
@@ -190,7 +190,7 @@ leveling:
           - gem: "Summon Infernal Hound"
             supports: [Loyalty, Meat Shield II, Last Gasp, Elemental Army, Fire Mastery]
           - gem: "Skeletal Reaver"
-            supports: [Brutality III, Muster, Last Gasp, Feeding Frenzy II, Minion Splash II]
+            supports: [Pure Brutality, Muster, Last Gasp, Feeding Frenzy II, Minion Splash II]
           - gem: "Pain Offering"
             supports: [Danse Macabre, Meat Shield II, Elemental Army, Sacrificial Offering]
           - gem: "Skeletal Cleric"
@@ -198,7 +198,7 @@ leveling:
           - gem: "Skeletal Storm Mage"
             supports: [Shock, Muster, Feeding Frenzy II, Overamplification]
           - gem: "Skeletal Brute"
-            supports: [Bidding III, Prolonged Duration II, Last Gasp, Magnified Area II]
+            supports: [Master's Will, Prolonged Duration II, Last Gasp, Magnified Area II]
           - gem: "Skeletal Sniper"
             supports: [Muster, Feeding Frenzy II, Gambleshot, Pure Brutality, Rapid Attacks II]
           - gem: "Vulnerability"

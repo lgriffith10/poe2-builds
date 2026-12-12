@@ -28,7 +28,7 @@ skills:
     supports: [Burgeon II, Concentrated Area, Considered Casting, Searing Flame II, Ignite III]
     weaponSet: 1
   - gem: "Oil Grenade"
-    supports: [Short Fuse II, Nova Projectiles I, Encroaching Ground, Multishot I, Phasing]
+    supports: [Short Fuse II, Nova Projectiles, Encroaching Ground, Multishot I, Phasing]
     weaponSet: 2
   - gem: "Cast on Dodge"
     supports: [Tornado, Morgana's Tempest, Boundless Energy II, Magnified Area II, Acrimony]
@@ -116,7 +116,7 @@ leveling:
           - gem: "Flameblast"
             supports: [Burgeon II, Concentrated Area, Considered Casting, Searing Flame II, Ignite III]
           - gem: "Oil Grenade"
-            supports: [Short Fuse II, Nova Projectiles I, Encroaching Ground, Multishot I, Phasing]
+            supports: [Short Fuse II, Nova Projectiles, Encroaching Ground, Multishot I, Phasing]
           - gem: "Cast on Dodge"
             supports: [Tornado, Morgana's Tempest, Boundless Energy II, Magnified Area II, Acrimony]
           - gem: "Tornado"

@@ -111,7 +111,7 @@ leveling:
       - name: "Act 3+"
         skills:
           - gem: "Mace Strike"
-            supports: [Rapid Attacks I, Armour Break I, Armour Demolisher I]
+            supports: [Rapid Attacks I, Armour Break, Armour Demolisher I]
           - gem: "Boneshatter"
             supports: [Impact Shockwave, Magnified Area I]
           - gem: "Forge Hammer"

@@ -32,7 +32,7 @@ skills:
   - gem: Mace Strike
     supports: [Rage I, Fire Attunement, Rapid Attacks I, Stoicism II, Close Combat I]
   - gem: Harbinger of Madness
-    supports: [Heft, Uruk's Smelting, Armour Break III, Cold Attunement, Cold Penetration]
+    supports: [Heft, Uruk's Smelting, Armour Break III, Cold Attunement, Elemental Penetration]
   - gem: Herald of Ice
     supports: [Elemental Armament II, Magnified Area II, Cold Mastery, Cold Attunement, Freeze]
     note: Shatters frozen enemies for clear
@@ -40,13 +40,13 @@ skills:
     supports: [Prolonged Duration II, Magnified Area II, Expanse, Daresso's Passion]
     note: Extra damage for bosses
   - gem: Leap Slam
-    supports: [Rapid Attacks III, Rage III, Heightened Accuracy I, Close Combat I]
+    supports: [Frantic Rapid Attacks, Rage III, Heightened Accuracy I, Close Combat I]
     note: Movement
   - gem: Magma Barrier
     supports: [Charge Profusion II, Fire Mastery, Vitality II, Cannibalism I]
     note: Defensive buff
   - gem: Boneshatter
-    supports: [Rapid Attacks III, Rage III, Rigwald's Ferocity]
+    supports: [Frantic Rapid Attacks, Rage III, Rigwald's Ferocity]
     note: Second slam for packs; used by half of these players
   - gem: Herald of Ash
     supports: [Magnified Area II, Fire Mastery, Concentrated Area]
@@ -119,7 +119,7 @@ leveling:
       - name: "Act 3+"
         skills:
           - gem: "Mace Strike"
-            supports: [Rapid Attacks I, Armour Break I, Armour Demolisher I]
+            supports: [Rapid Attacks I, Armour Break, Armour Demolisher I]
           - gem: "Boneshatter"
             supports: [Impact Shockwave, Magnified Area I]
           - gem: "Forge Hammer"

@@ -42,7 +42,7 @@ skills:
   - gem: "Skeletal Storm Mage"
     supports: [Shock, Muster, Overamplification, Feeding Frenzy II, Esh's Radiance]
   - gem: "Skeletal Brute"
-    supports: [Bidding III, Prolonged Duration II, Last Gasp, Efficiency II, Magnified Area II]
+    supports: [Master's Will, Prolonged Duration II, Last Gasp, Efficiency II, Magnified Area II]
   - gem: "Despair"
     supports: [Cursed Ground, Heightened Curse, Efficiency II, Prolonged Duration II, Ritualistic Curse]
   - gem: "Convalescence"

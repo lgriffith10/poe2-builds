@@ -15,7 +15,7 @@ export interface ItemOption {
 /** Item classes that fit each equipment slot. */
 const WEAPONS = [
   "Bow", "Crossbow", "Spear", "Warstaff", "Wand", "Staff", "Sceptre", "Talisman", "Mace", "One Hand Mace",
-  "Two Hand Mace", "One Hand Sword", "Two Hand Sword", "One Hand Axe", "Two Hand Axe", "Dagger", "Claw", "Flail",
+  "Two Hand Mace", "One Hand Sword", "Two Hand Sword", "One Hand Axe", "Two Hand Axe", "Dagger", "Claw", "Flail", "Trap",
 ];
 const OFFHANDS = ["Shield", "Buckler", "Focus", "Focii", "Quiver", "Sceptre", "Wand"];
 

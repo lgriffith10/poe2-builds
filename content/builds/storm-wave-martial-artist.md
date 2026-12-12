@@ -31,7 +31,7 @@ skills:
   - gem: "Fragments Of The Past"
     supports: [Cold Exposure, Freeze, Magnified Area II, Ice Bite II, Elemental Armament II]
   - gem: "Wind Dancer"
-    supports: [Pin I, Maim, Life Leech III, Magnified Area II]
+    supports: [Pin, Maim, Life Leech III, Magnified Area II]
   - gem: "Ghost Dance"
     supports: [Cooldown Recovery II, Her Declaration, Precision II, Cool Headed]
   - gem: "Tempest Bell"
@@ -57,7 +57,7 @@ gemPriority:
       gems: [War Banner, Herald of Ice, Wind Dancer]
   supports:
     - label: "Act I"
-      gems: [Rage I, Rapid Attacks I, Retreat I, Projectile Acceleration I]
+      gems: [Rage I, Rapid Attacks I, Retreat I, Projectile Acceleration]
     - label: "Act Ii"
       gems: [Salvo]
 leveling:
@@ -68,7 +68,7 @@ leveling:
           - gem: "Whirling Slash"
             supports: [Rage I, Rapid Attacks I]
           - gem: "Twister"
-            supports: [Retreat I, Frost Nexus, Projectile Acceleration I, Salvo]
+            supports: [Retreat I, Frost Nexus, Projectile Acceleration, Salvo]
           - gem: "Frost Bomb"
           - gem: "Barrage"
             supports: [Rapid Casting I]
@@ -77,7 +77,7 @@ leveling:
           - gem: "War Banner"
             supports: [Prolonged Duration I]
           - gem: "Freezing Mark"
-            supports: [Mark of Siphoning, Charged Mark]
+            supports: [Mark of Siphoning I, Charged Mark]
           - gem: "Spear Throw"
           - gem: "Purity of Lightning"
       - name: "Early Maps"

@@ -27,14 +27,14 @@ cons:
   - "Frenzy Charge generation needs a bow with physical damage"
 skills:
   - gem: "Spiral Volley"
-    supports: [Armour Break III, Enduring Impact II, Ambrosia, Find Weakness, Projectile Acceleration III]
+    supports: [Armour Break III, Enduring Impact II, Ambrosia I, Find Weakness, Projectile Acceleration]
   - gem: "Lightning Arrow"
-    supports: [Rapid Attacks III, Chain II, Spectral Volley, Rigwald's Ferocity, Mobility]
+    supports: [Frantic Rapid Attacks, Chain II, Spectral Volley, Rigwald's Ferocity, Mobility]
     level: 1
   - gem: "Lightning Rod"
-    supports: [Elemental Armament II, Execute II, Rakiata's Flow, Garukhan's Resolve, Projectile Acceleration III]
+    supports: [Elemental Armament II, Execute II, Rakiata's Flow, Garukhan's Resolve, Projectile Acceleration]
   - gem: "Herald of Thunder"
-    supports: [Elemental Armament II, Exploit Weakness, Elemental Focus, Find Weakness, Lightning Penetration]
+    supports: [Elemental Armament II, Exploit Weakness, Elemental Focus, Find Weakness, Elemental Penetration]
   - gem: "Barrage"
     supports: [Cooldown Recovery I, Heightened Charges, Perpetual Charge, Rapid Casting II]
   - gem: "Wind Dancer"
@@ -47,7 +47,7 @@ skills:
   - gem: "Charge Regulation"
     supports: [Precision I]
   - gem: "Called Shots"
-    supports: [Sniper's Mark, Mark for Death, Cooldown Recovery II, Charge Profusion II, Magnified Area II]
+    supports: [Sniper's Mark, Mark for Death I, Cooldown Recovery II, Charge Profusion II, Magnified Area II]
 gemPriority:
   skills:
     - label: "Act I"
@@ -97,7 +97,7 @@ leveling:
       - name: "Level 54 Spiral Volley no crit"
         skills:
           - gem: "Spiral Volley"
-            supports: [Armour Break III, Enduring Impact II, Ambrosia, Longshot II]
+            supports: [Armour Break III, Enduring Impact II, Ambrosia I, Longshot II]
           - gem: "Lightning Arrow"
             supports: [Rapid Attacks II, Chain II, Spectral Volley]
           - gem: "Lightning Rod"
@@ -116,11 +116,11 @@ leveling:
       - name: "Endgame"
         skills:
           - gem: "Spiral Volley"
-            supports: [Armour Break III, Enduring Impact II, Ambrosia, Find Weakness, Pinpoint Critical]
+            supports: [Armour Break III, Enduring Impact II, Ambrosia I, Find Weakness, Pinpoint Critical]
           - gem: "Lightning Arrow"
-            supports: [Rapid Attacks III, Chain II, Spectral Volley, Rigwald's Ferocity]
+            supports: [Frantic Rapid Attacks, Chain II, Spectral Volley, Rigwald's Ferocity]
           - gem: "Lightning Rod"
-            supports: [Elemental Armament II, Execute II, Pinpoint Critical, Efficiency II, Lightning Penetration]
+            supports: [Elemental Armament II, Execute II, Pinpoint Critical, Efficiency II, Elemental Penetration]
           - gem: "Herald of Thunder"
             supports: [Elemental Armament II, Exploit Weakness, Elemental Focus, Find Weakness]
           - gem: "Barrage"
@@ -134,7 +134,7 @@ leveling:
           - gem: "Charge Regulation"
             supports: [Precision I]
           - gem: "Called Shots"
-            supports: [Sniper's Mark, Mark for Death, Cooldown Recovery II, Charge Profusion II, Magnified Area II]
+            supports: [Sniper's Mark, Mark for Death I, Cooldown Recovery II, Charge Profusion II, Magnified Area II]
 rotations:
   - name: "Clear Early"
     steps:

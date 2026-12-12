@@ -36,10 +36,10 @@ skills:
     supports: [Momentum, Heft, Deep Cuts II, Close Combat II, Pure Brutality]
     note: "Dash that deals more bleed the farther you travel"
   - gem: "Blood Hunt"
-    supports: [Rapid Attacks III, Magnified Area I, Life Leech III, Armour Break III]
+    supports: [Frantic Rapid Attacks, Magnified Area I, Life Leech III, Armour Break III]
     note: "Finisher scaled by the bleed damage the target has taken"
   - gem: "Bloodhound's Mark"
-    supports: [Mark for Death, Rupture, Stun I, Close Combat II]
+    supports: [Mark for Death I, Stun I, Close Combat II]
     note: "Bleeding builds up heavy stun on the marked target"
   - gem: "Spearfield"
     supports: [Incision, Pure Brutality, Rage III, Heft, Rearm II]
@@ -80,7 +80,7 @@ leveling:
           - gem: "Blood Hunt"
             supports: [Rapid Attacks I, Magnified Area I]
           - gem: "Bloodhound's Mark"
-            supports: [Mark for Death, Rupture]
+            supports: [Mark for Death I]
           - gem: "Spearfield"
             supports: [Rapid Attacks I, Rage I, Incision]
           - gem: "Disengage"
@@ -98,7 +98,7 @@ leveling:
           - gem: "Blood Hunt"
             supports: [Rapid Attacks II, Magnified Area I]
           - gem: "Bloodhound's Mark"
-            supports: [Mark for Death, Rupture, Stun I, Close Combat II]
+            supports: [Mark for Death I, Stun I, Close Combat II]
           - gem: "Spearfield"
             supports: [Incision, Rage III, Knockback, Pure Brutality, Heft]
           - gem: "Disengage"

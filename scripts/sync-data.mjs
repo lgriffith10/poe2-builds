@@ -326,14 +326,18 @@ const EQUIPMENT_CLASSES = new Set([
   "Body Armour", "Helmet", "Gloves", "Boots", "Shield", "Focus", "Buckler", "Quiver", "Amulet", "Ring",
   "Belt", "One Hand Mace", "Two Hand Mace", "Warstaff", "Wand", "Staff", "Bow", "Crossbow", "Sceptre",
   "Spear", "Talisman", "Life Flask", "Mana Flask", "Charm", "Jewel", "One Hand Sword", "Two Hand Sword",
-  "One Hand Axe", "Two Hand Axe", "Dagger", "Claw", "Flail",
+  "One Hand Axe", "Two Hand Axe", "Dagger", "Claw", "Flail", "Trap",
 ]);
+
+/** RePoE 1.0 splits shields into tower shields, crest shields and targes; the site keeps one Shield class. Trap weapons (TrapTool) are new in 1.0. */
+const CLASS_ALIASES = { TowerShield: "Shield", CrestShield: "Shield", Targe: "Shield", TrapTool: "Trap" };
+const itemClass = (c) => CLASS_ALIASES[c] ?? c;
 
 function buildBases(baseItems) {
   const bases = [];
   const seen = new Set();
   for (const b of Object.values(baseItems)) {
-    if (b.release_state !== "released" || b.domain !== "item" || !EQUIPMENT_CLASSES.has(b.item_class)) continue;
+    if (b.release_state !== "released" || b.domain !== "item" || !EQUIPMENT_CLASSES.has(itemClass(b.item_class))) continue;
     if (seen.has(b.name) || b.name.startsWith("[")) continue;
     seen.add(b.name);
     const p = b.properties ?? {};
@@ -347,7 +351,7 @@ function buildBases(baseItems) {
     bases.push({
       id: slugify(b.name),
       name: b.name,
-      class: b.item_class,
+      class: itemClass(b.item_class),
       level: r.level ?? b.drop_level ?? 1,
       req: { str: r.strength ?? 0, dex: r.dexterity ?? 0, int: r.intelligence ?? 0 },
       props,
@@ -425,7 +429,7 @@ async function buildUniques(repoeUniques, bases) {
   for (const u of Object.values(repoeUniques)) {
     if (u.is_alternate_art) continue;
     artByName[u.name] ??= ddsToUrl(u.visual_identity?.dds_file);
-    classByName[u.name] ??= u.item_class;
+    classByName[u.name] ??= itemClass(u.item_class);
   }
   const baseClass = Object.fromEntries(bases.map((b) => [b.name, b.class]));
   const uniques = [];
