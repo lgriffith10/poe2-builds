@@ -7,10 +7,13 @@ import { getBuilds } from "@/lib/builds";
 import { getGuides } from "@/lib/guides";
 import { MECHANICS } from "@/lib/farming";
 import { getMechanics } from "@/lib/mechanics";
-import { tree } from "@/lib/data";
+import { bases, tree } from "@/lib/data";
+import { filterTargets } from "@/lib/loot-filter";
+import { DEFAULT_SETTINGS, FILTER_CLASSES, filterValues, standaloneFilter, TOP_CURRENCY } from "@/lib/loot-filter-core";
 import { MAX_ASCENDANCY_POINTS, MAX_PASSIVE_POINTS, MAX_WEAPON_SET_POINTS } from "@/lib/tree";
 
 let warnings = 0;
+const KNOWN_BASE_TYPES = new Set([...bases.map((x) => x.name), ...TOP_CURRENCY]);
 for (const b of getBuilds(DEFAULT_LOCALE, true)) {
   const asc = b.planner.nodes.filter((id) => tree.nodes[id].a && tree.nodes[id].t !== "ascStart").length;
   const sets = Object.values(b.planner.weaponSets ?? {});
@@ -20,6 +23,14 @@ for (const b of getBuilds(DEFAULT_LOCALE, true)) {
   console.log(`✓ ${b.slug}: ${b.pointsUsed}/${MAX_PASSIVE_POINTS} passive, ${asc}/${MAX_ASCENDANCY_POINTS} ascendancy${setInfo}${b.treeVariants.length ? `, ${b.treeVariants.length} source trees` : ""}`);
   if (b.pointsUsed > MAX_PASSIVE_POINTS || asc > MAX_ASCENDANCY_POINTS || set1 > MAX_WEAPON_SET_POINTS || set2 > MAX_WEAPON_SET_POINTS) {
     console.warn(`  ⚠ ${b.slug} exceeds the point budget`);
+    warnings++;
+  }
+  // The game refuses to load a filter with one Class or BaseType value that matches no item.
+  const filter = standaloneFilter(filterTargets(b, "https://example.invalid"), { ...DEFAULT_SETTINGS, strict: true });
+  const { classes, baseTypes } = filterValues(filter);
+  const badValues = [...classes.filter((c) => !FILTER_CLASSES.has(c)), ...baseTypes.filter((n) => !KNOWN_BASE_TYPES.has(n))];
+  if (badValues.length) {
+    console.warn(`  ⚠ ${b.slug}: item filter names values the game does not know: ${[...new Set(badValues)].join(", ")}`);
     warnings++;
   }
   if (!b.farming) {

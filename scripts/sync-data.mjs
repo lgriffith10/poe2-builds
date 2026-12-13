@@ -332,6 +332,8 @@ const EQUIPMENT_CLASSES = new Set([
 /** RePoE 1.0 splits shields into tower shields, crest shields and targes; the site keeps one Shield class. Trap weapons (TrapTool) are new in 1.0. */
 const CLASS_ALIASES = { TowerShield: "Shield", CrestShield: "Shield", Targe: "Shield", TrapTool: "Trap" };
 const itemClass = (c) => CLASS_ALIASES[c] ?? c;
+/** In-game item class names (item filters' `Class`) of the aliased classes: a filter fails to load on a class that does not exist. */
+const FILTER_CLASS_NAMES = { TowerShield: "Tower Shields", CrestShield: "Crest Shields", Targe: "Targes", TrapTool: "Traps" };
 
 function buildBases(baseItems) {
   const bases = [];
@@ -352,6 +354,7 @@ function buildBases(baseItems) {
       id: slugify(b.name),
       name: b.name,
       class: itemClass(b.item_class),
+      ...(FILTER_CLASS_NAMES[b.item_class] ? { filterClass: FILTER_CLASS_NAMES[b.item_class] } : {}),
       level: r.level ?? b.drop_level ?? 1,
       req: { str: r.strength ?? 0, dex: r.dexterity ?? 0, int: r.intelligence ?? 0 },
       props,
@@ -371,12 +374,39 @@ function parseUniqueBlock(block, category) {
     .map((l) => l.trim())
     .filter(Boolean);
   if (lines.length < 2) return null;
-  const [name, base] = lines;
+  const name = lines[0];
+  // The base follows the name, possibly after "Variant:" lines, or as one "{variant:n}Base" line per variant.
+  const variantCount = lines.filter((l) => l.startsWith("Variant:")).length;
+  const selected = Number(lines.find((l) => l.startsWith("Selected Variant:"))?.split(":")[1]) || variantCount;
+  const baseLines = new Set();
+  let base;
+  let lastTagged;
+  for (let i = 1; i < lines.length; i++) {
+    const l = lines[i];
+    if (/^(Variant|Version|Selected Variant|League|Source):/.test(l)) {
+      if (baseLines.size) break;
+      continue;
+    }
+    const tagged = l.match(/^\{variant:([\d,]+)\}(.+)$/);
+    if (tagged) {
+      baseLines.add(i);
+      if (!selected || tagged[1].split(",").map(Number).includes(selected)) base ??= tagged[2].trim();
+      lastTagged = tagged[2].trim();
+      continue;
+    }
+    if (baseLines.size) break;
+    baseLines.add(i);
+    base = l;
+    break;
+  }
+  base ??= lastTagged;
+  if (!base) return null;
   const meta = {};
   const variants = [];
   let implicitCount = 0;
   const mods = [];
-  for (const line of lines.slice(2)) {
+  for (const [i, line] of lines.entries()) {
+    if (i === 0 || baseLines.has(i)) continue;
     const lvl = line.match(/^Requires Level (\d+)/);
     if (lvl) {
       meta.level = Number(lvl[1]);
@@ -386,6 +416,7 @@ function parseUniqueBlock(block, category) {
     if (m && !line.startsWith("{")) {
       const key = m[1].trim();
       if (key === "Variant") variants.push(m[2]);
+      else if (key === "Version") continue; // a typo for "Variant" in a few Path of Building entries
       else if (key === "Implicits") implicitCount = Number(m[2]) || 0;
       else if (["Source", "League", "Requires", "Requires Level", "LevelReq", "Selected Variant", "Sockets",
         "Radius", "Limited to", "Has Alt Variant", "Selected Alt Variant", "Item Level", "Quality",

@@ -132,6 +132,8 @@ export interface BaseItem {
     damage?: string;
   };
   icon: string | null;
+  /** In-game item class name for item filters when it differs from `class` (shields are split into three in game). */
+  filterClass?: string;
 }
 
 // ---------------------------------------------------------------------------

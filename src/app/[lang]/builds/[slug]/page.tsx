@@ -10,7 +10,7 @@ import { FarmingRanking } from "@/components/farming-ranking";
 import { rankMechanics } from "@/lib/farming";
 import { StatPriority } from "@/components/stat-priority";
 import { statPriority } from "@/lib/stat-priority";
-import { filterTargets, lootFilter } from "@/lib/loot-filter";
+import { filterTargets } from "@/lib/loot-filter";
 import { localePath } from "@/i18n/config";
 import { absoluteUrl } from "@/lib/site";
 import { LevelingTimeline, type TimelinePath } from "@/components/leveling-timeline";
@@ -524,11 +524,8 @@ export default async function BuildPage({ params }: PageProps<"/[lang]/builds/[s
             <h3 id="loot-filter" className="mt-6 scroll-mt-32 font-semibold">{tr.build.lootFilter.title}</h3>
             <div className="mt-2">
               <LootFilterPanel
-                {...lootFilter(build, absoluteUrl(localePath(lang, `/builds/${build.slug}`)))}
-                summary={(() => {
-                  const f = filterTargets(build);
-                  return [...f.uniques, ...f.bases, ...f.weaponClasses.map((c) => fmt(tr.build.lootFilter.rareClass, { c }))];
-                })()}
+                fileName={`ExileCodex-${build.slug}`}
+                targets={filterTargets(build, absoluteUrl(localePath(lang, `/builds/${build.slug}`)))}
                 labels={tr.build.lootFilter}
               />
             </div>
