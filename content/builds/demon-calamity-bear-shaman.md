@@ -280,6 +280,13 @@ rotations:
       - gem: "Molten Crash"
         count: 3
       - gem: "Ferocious Roar"
+campaignChoices:
+  relics: duration
+  venom: mana
+  tawhoa: dexterity
+  tasalio: intelligence
+  ngamahu: strength
+  justice: life
 gear:
   weapon:
     unique: "The Whispering Ice"

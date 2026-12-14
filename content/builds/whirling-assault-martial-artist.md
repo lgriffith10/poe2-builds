@@ -260,6 +260,14 @@ rotations:
       - gem: "Tempest Bell"
       - gem: "Whirling Assault"
         label: "Dps"
+campaignChoices:
+  relics: duration
+  venom: stun
+  tawhoa: dexterity
+  tasalio: intelligence
+  ngamahu: strength
+  justice: life
+  kaimana: defences
 gear:
   weapon:
     base: Sinister Quarterstaff

@@ -195,6 +195,14 @@ rotations:
       - gem: "Ice Shot"
       - gem: "Barrage"
       - gem: "Snipe"
+campaignChoices:
+  relics: duration
+  venom: stun
+  tawhoa: lightning
+  tasalio: cold
+  ngamahu: fire
+  justice: life
+  kaimana: conversion
 gear:
   weapon:
     base: Twin Bow

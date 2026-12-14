@@ -169,6 +169,15 @@ rotations:
       - gem: "Entangle"
       - gem: "Thrashing Vines"
       - gem: "Thunderstorm"
+campaignChoices:
+  relics: charges
+  venom: stun
+  tawhoa: lightning
+  tasalio: cold
+  ngamahu: fire
+  justice: mana
+  kaimana: defences
+  maps: { justice: life }
 gear:
   weapon:
     base: Attuned Wand

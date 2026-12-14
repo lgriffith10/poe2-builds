@@ -280,6 +280,14 @@ rotations:
         label: "Rebuild Power Charges"
       - gem: "Falling Thunder"
         label: "Repeat"
+campaignChoices:
+  relics: duration
+  venom: stun
+  tawhoa: lightning
+  tasalio: cold
+  ngamahu: fire
+  justice: life
+  kaimana: defences
 gear:
   weapon:
     base: Sinister Quarterstaff

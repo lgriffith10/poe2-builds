@@ -152,6 +152,14 @@ rotations:
     steps:
       - gem: "Permafrost Bolts"
       - gem: "Fragmentation Rounds"
+campaignChoices:
+  relics: duration
+  venom: stun
+  tawhoa: lightning
+  tasalio: cold
+  ngamahu: fire
+  justice: life
+  kaimana: conversion
 gear:
   weapon:
     base: Desolate Crossbow

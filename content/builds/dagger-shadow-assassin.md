@@ -97,6 +97,14 @@ leveling:
           - gem: "Grim Bargain"
           - gem: "Ghost Dance"
           - gem: "Eclipse"
+campaignChoices:
+  relics: charges
+  venom: mana
+  tawhoa: lightning
+  tasalio: cold
+  ngamahu: strength
+  justice: life
+  kaimana: defences
 gear:
   weapon:
     base: Simple Dagger

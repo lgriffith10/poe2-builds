@@ -144,6 +144,14 @@ rotations:
     steps:
       - gem: "Pain Offering"
       - gem: "Sniper's Mark"
+campaignChoices:
+  relics: charges
+  venom: stun
+  tawhoa: lightning
+  tasalio: cold
+  ngamahu: fire
+  justice: life
+  kaimana: defences
 gear:
   weapon:
     unique: "Tyranny's Grip"

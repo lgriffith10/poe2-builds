@@ -194,6 +194,14 @@ rotations:
       - gem: "War Banner"
       - gem: "Barrage"
       - gem: "Glacial Lance"
+campaignChoices:
+  relics: duration
+  venom: ailment
+  tawhoa: lightning
+  tasalio: cold
+  ngamahu: fire
+  justice: life
+  kaimana: defences
 gear:
   weapon:
     base: Akoyan Spear

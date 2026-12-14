@@ -169,6 +169,14 @@ rotations:
       - gem: "Barrage"
         label: "Spam"
       - gem: "Lightning Arrow"
+campaignChoices:
+  relics: duration
+  venom: stun
+  tawhoa: lightning
+  tasalio: cold
+  ngamahu: fire
+  justice: mana
+  kaimana: defences
 gear:
   weapon:
     base: Gemini Bow

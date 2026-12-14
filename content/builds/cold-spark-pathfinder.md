@@ -153,6 +153,13 @@ rotations:
       - gem: "Elemental Weakness"
       - gem: "Frost Bomb"
       - gem: "Spark"
+campaignChoices:
+  relics: charges
+  venom: mana
+  tawhoa: dexterity
+  tasalio: intelligence
+  ngamahu: strength
+  justice: mana
 gear:
   weapon:
     base: Dueling Wand

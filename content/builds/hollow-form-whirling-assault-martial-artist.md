@@ -184,6 +184,14 @@ rotations:
         label: "debuff the boss"
       - gem: "Hollow Form"
         label: "Dps"
+campaignChoices:
+  relics: charges
+  venom: stun
+  tawhoa: lightning
+  tasalio: cold
+  ngamahu: fire
+  justice: mana
+  kaimana: defences
 gear:
   weapon:
     unique: "Amor Mandragora"

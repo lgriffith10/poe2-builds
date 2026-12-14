@@ -18,6 +18,7 @@
     "runes:maxroll": "node scripts/runes-from-maxroll.cjs",
     "runes:names": "node scripts/rune-names.mjs",
     "leveling:maxroll": "node scripts/leveling-from-maxroll.cjs",
+    "choices:maxroll": "node scripts/choices-from-maxroll.cjs",
     "ladder:sync": "node scripts/sync-ninja.mjs",
     "meta:history": "node scripts/sync-meta-history.mjs",
     "prices:sync": "node scripts/sync-prices.mjs",

@@ -136,6 +136,14 @@ rotations:
       - gem: "Poisonburst Arrow"
       - gem: "Toxic Growth"
         label: "On tanky rares"
+campaignChoices:
+  relics: charges
+  venom: stun
+  tawhoa: lightning
+  tasalio: cold
+  ngamahu: fire
+  justice: mana
+  kaimana: defences
 gear:
   weapon:
     base: Fanatic Bow

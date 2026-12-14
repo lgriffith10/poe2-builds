@@ -218,6 +218,14 @@ leveling:
             label: "Freeze Enemies"
           - gem: "Glacial Cascade"
             label: "Consume Freeze"
+campaignChoices:
+  relics: duration
+  venom: stun
+  tawhoa: dexterity
+  tasalio: intelligence
+  ngamahu: strength
+  justice: life
+  kaimana: defences
 gear:
   body:
     unique: Morior Invictus

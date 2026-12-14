@@ -285,6 +285,15 @@ rotations:
         label: "Debuff"
       - gem: "Refutation"
         label: "Use on cooldown"
+campaignChoices:
+  relics: charges
+  venom: mana
+  tawhoa: dexterity
+  tasalio: intelligence
+  ngamahu: strength
+  justice: life
+  kaimana: defences
+  maps: { justice: mana }
 gear:
   weapon:
     base: Rattling Sceptre

@@ -208,6 +208,14 @@ rotations:
       - gem: "Skeletal Brute"
       - gem: "Supporting Fire"
         label: "Archon of Undeath"
+campaignChoices:
+  relics: duration
+  venom: stun
+  tawhoa: dexterity
+  tasalio: intelligence
+  ngamahu: strength
+  justice: mana
+  kaimana: defences
 gear:
   weapon:
     base: Omen Sceptre

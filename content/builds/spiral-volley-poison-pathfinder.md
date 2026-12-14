@@ -141,6 +141,13 @@ rotations:
         label: "Generates Frenzies"
       - gem: "Toxic Growth"
         label: "On tanky rares"
+campaignChoices:
+  relics: charges
+  venom: stun
+  tawhoa: lightning
+  tasalio: cold
+  ngamahu: fire
+  justice: mana
 gear:
   weapon:
     base: Fanatic Bow

@@ -294,6 +294,15 @@ rotations:
       - gem: "Flash Grenade"
       - gem: "Explosive Grenade"
       - gem: "Crossbow Shot"
+campaignChoices:
+  relics: charges
+  venom: mana
+  tawhoa: dexterity
+  tasalio: intelligence
+  ngamahu: strength
+  justice: life
+  kaimana: defences
+  maps: { justice: mana }
 gear:
   weapon:
     base: Rattling Sceptre

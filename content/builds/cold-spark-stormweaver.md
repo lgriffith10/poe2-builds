@@ -214,6 +214,14 @@ leveling:
           - gem: "Orb of Storms"
           - gem: "Mana Tempest"
             label: "Bonus Damage after Mana Remnant Ramp"
+campaignChoices:
+  relics: duration
+  venom: mana
+  tawhoa: dexterity
+  tasalio: intelligence
+  ngamahu: strength
+  justice: mana
+  kaimana: defences
 gear:
   weapon:
     base: Dueling Wand

@@ -168,6 +168,13 @@ rotations:
       - gem: "Elemental Weakness"
       - gem: "Frost Wall"
       - gem: "Frostbolt"
+campaignChoices:
+  relics: charges
+  venom: stun
+  tawhoa: lightning
+  tasalio: cold
+  ngamahu: fire
+  justice: mana
 gear:
   weapon:
     base: Siphoning Wand

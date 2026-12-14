@@ -224,6 +224,14 @@ rotations:
       - gem: "Contagion"
       - gem: "Chaos Bolt"
         label: "Max Wither"
+campaignChoices:
+  relics: duration
+  venom: stun
+  tawhoa: lightning
+  tasalio: cold
+  ngamahu: fire
+  justice: mana
+  kaimana: defences
 gear:
   weapon:
     base: Withered Wand

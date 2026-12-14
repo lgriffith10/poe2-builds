@@ -90,6 +90,14 @@ leveling:
             supports: [Thornskin I, Pure Brutality, Swift Affliction II, Magnified Area II]
           - gem: "Mace Strike"
             supports: [Exploit Weakness]
+campaignChoices:
+  relics: charges
+  venom: ailment
+  tawhoa: lightning
+  tasalio: cold
+  ngamahu: fire
+  justice: life
+  kaimana: defences
 gear:
   weapon:
     unique: "Sculpted Suffering"

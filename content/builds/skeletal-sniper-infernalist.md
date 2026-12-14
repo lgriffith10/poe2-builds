@@ -329,6 +329,14 @@ rotations:
       - gem: "Despair"
       - gem: "Skeletal Reaver"
         label: "Use on CD"
+campaignChoices:
+  relics: charges
+  venom: mana
+  tawhoa: dexterity
+  tasalio: intelligence
+  ngamahu: strength
+  justice: life
+  kaimana: defences
 gear:
   weapon:
     base: Rattling Sceptre

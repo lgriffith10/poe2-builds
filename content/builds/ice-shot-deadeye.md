@@ -208,6 +208,14 @@ rotations:
       - gem: "Ice-Tipped Arrows"
       - gem: "Tornado Shot"
       - gem: "Ice Shot"
+campaignChoices:
+  relics: charges
+  venom: stun
+  tawhoa: lightning
+  tasalio: cold
+  ngamahu: fire
+  justice: life
+  kaimana: conversion
 gear:
   weapon:
     base: Guardian Bow

@@ -90,6 +90,14 @@ rotations:
       - gem: "Comet"
         label: "Triggers"
       - gem: "Arc"
+campaignChoices:
+  relics: charges
+  venom: stun
+  tawhoa: lightning
+  tasalio: cold
+  ngamahu: fire
+  justice: mana
+  kaimana: defences
 gear:
   weapon:
     unique: "Adonia's Ego"

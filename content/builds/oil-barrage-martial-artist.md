@@ -260,6 +260,15 @@ rotations:
       - gem: "Tempest Bell"
       - gem: "Oil Barrage"
         label: "Dps"
+campaignChoices:
+  relics: duration
+  venom: mana
+  tawhoa: dexterity
+  tasalio: intelligence
+  ngamahu: strength
+  justice: mana
+  kaimana: defences
+  maps: { justice: life }
 gear:
   weapon:
     base: Spiny Talisman

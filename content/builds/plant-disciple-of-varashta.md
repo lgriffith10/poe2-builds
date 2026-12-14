@@ -237,6 +237,14 @@ rotations:
       - gem: "Thrashing Vines"
       - gem: "Thunderstorm"
       - gem: "Entangle"
+campaignChoices:
+  relics: charges
+  venom: mana
+  tawhoa: dexterity
+  tasalio: intelligence
+  ngamahu: strength
+  justice: mana
+  kaimana: defences
 gear:
   weapon:
     base: Reaping Staff

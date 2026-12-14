@@ -189,6 +189,14 @@ rotations:
       - gem: "Ice Nova"
       - gem: "Frost Darts"
         label: "Filler"
+campaignChoices:
+  relics: charges
+  venom: stun
+  tawhoa: lightning
+  tasalio: cold
+  ngamahu: fire
+  justice: mana
+  kaimana: defences
 gear:
   weapon:
     base: Gelid Staff

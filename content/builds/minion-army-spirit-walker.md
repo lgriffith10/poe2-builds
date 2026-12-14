@@ -347,6 +347,14 @@ rotations:
         label: "Debuff"
       - gem: "Refutation"
         label: "Defensive skill"
+campaignChoices:
+  relics: charges
+  venom: stun
+  tawhoa: dexterity
+  tasalio: intelligence
+  ngamahu: strength
+  justice: mana
+  kaimana: defences
 gear:
   weapon:
     unique: "Tyranny's Grip"

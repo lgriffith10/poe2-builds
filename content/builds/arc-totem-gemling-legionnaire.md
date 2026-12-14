@@ -151,6 +151,14 @@ leveling:
             label: "Use in Act 1 when Grenade recharging"
           - gem: "Frost Bomb"
             label: "Maintain 25% Exposure"
+campaignChoices:
+  relics: charges
+  venom: stun
+  tawhoa: lightning
+  tasalio: cold
+  ngamahu: fire
+  justice: life
+  kaimana: conversion
 gear:
   weapon:
     base: Attuned Wand

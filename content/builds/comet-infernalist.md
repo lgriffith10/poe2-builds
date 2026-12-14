@@ -214,6 +214,14 @@ leveling:
           - gem: "Contagion"
           - gem: "Chaos Bolt"
             label: "Max Wither"
+campaignChoices:
+  relics: charges
+  venom: stun
+  tawhoa: lightning
+  tasalio: cold
+  ngamahu: fire
+  justice: mana
+  kaimana: defences
 gear:
   belt:
     unique: Mageblood

@@ -1,9 +1,9 @@
 // Permanent rewards hidden in the campaign (passive points, Spirit, resistances, choices), per act, shown as reminders
-// in the in-game view. Facts from Maxroll's "Permanent Stats From The Campaign" (updated June 2026, patch 0.5) and the
-// site's ascendancy trials guide; the wording is ours.
+// in the in-game view. Facts from Maxroll's "Permanent Stats From The Campaign" (updated December 12, 2026, patch 1.0:
+// acts 5 and 6 replace the interludes) and the site's ascendancy trials guide; the wording is ours.
 
-/** 1 to 4: the acts; 5: the three interludes. */
-export type CampaignPart = 1 | 2 | 3 | 4 | 5;
+/** The six acts of the 1.0 campaign. */
+export type CampaignPart = 1 | 2 | 3 | 4 | 5 | 6;
 
 export type RewardKind = "points" | "spirit" | "res" | "life" | "choice" | "ascend";
 
@@ -96,44 +96,41 @@ export const CAMPAIGN_REWARDS: CampaignReward[] = [
     "Trouvez la Goddess of Justice et choisissez un bonus. Il peut être changé plus tard.",
   ]),
   r("great-white", 4, "choice", "Whakapanu Island", ["A defence bonus", "Un bonus de défense"], [
-    "Kill the Great White One and bring the Shark Fin to Kaimana.",
-    "Tuez le Great White One et rapportez le Shark Fin à Kaimana.",
+    "Kill the Great White One and bring the Shark Fin to Kaimana, then pick 30% more defences or the hybrid defence bonus.",
+    "Tuez le Great White One et rapportez le Shark Fin à Kaimana, puis choisissez 30 % de défenses ou le bonus de défense hybride.",
   ]),
-  // Interludes
-  r("oswin", 5, "points", "Wolvenhold", ["+2 passive points", "+2 points de passif"], ["Kill Oswin, the Dread Warden.", "Tuez Oswin, the Dread Warden."]),
-  r("risu", 5, "points", "Clearing the Way", ["+2 passive points", "+2 points de passif"], [
-    "Kill Akthi and Anundr, then speak to Risu.",
-    "Tuez Akthi et Anundr, puis parlez à Risu.",
+  // Act 5
+  r("cisterns", 5, "life", "The Cisterns", ["+5% maximum life", "+5 % de vie maximum"], [
+    "Finish Restoring the Supply: destroy the Roach Nests on the Waterwheel, then use the Mysterious Vial.",
+    "Terminez Restoring the Supply : détruisez les Roach Nests sur la Waterwheel, puis utilisez la Mysterious Vial.",
   ]),
-  r("molten-gift", 5, "life", "Khari Crossing", ["+5% maximum life", "+5 % de vie maximum"], [
-    "In the Skullmaw Stairway, use the Molten One's Gift at the Molten Shrine.",
-    "Dans le Skullmaw Stairway, utilisez le Molten One's Gift sur le Molten Shrine.",
+  r("thrax", 5, "points", "The Grand Arena", ["+2 passive points", "+2 points de passif"], [
+    "Finish Dear Veronica by killing Thrax, Cyclops of Thrarthus.",
+    "Terminez Dear Veronica en tuant Thrax, Cyclops of Thrarthus.",
   ]),
-  r("seven-pillars", 5, "choice", "Qimah", ["A bonus of your choice", "Un bonus au choix"], [
-    "At the Seven Pillars, pick a bonus (attributes, resistances, movement speed…). You can swap it later; avoid the experience one, it reverses the others.",
-    "Aux Seven Pillars, choisissez un bonus (attributs, résistances, vitesse de déplacement…). Il peut être changé plus tard ; évitez celui d'expérience, il inverse les autres.",
+  r("gemcrust-skull", 5, "spirit", "Blighted Crypt", ["+40 Spirit", "+40 d'Esprit"], [
+    "Finish The Blighted: destroy the Heart of the Blight, then consume the Gemcrust Skull it leaves.",
+    "Terminez The Blighted : détruisez le Heart of the Blight, puis consommez le Gemcrust Skull obtenu.",
   ]),
-  r("lythara", 5, "spirit", "Kriar Village", ["+40 Spirit", "+40 d'Esprit"], ["Kill Lythara, the Wayward Spear.", "Tuez Lythara, the Wayward Spear."]),
-  r("madox", 5, "choice", "Kriar Peaks", ["A free unique item", "Un objet unique gratuit"], [
-    "Talk to Elder Madox and pick one of the uniques he offers.",
-    "Parlez à Elder Madox et choisissez un des uniques proposés.",
-  ]),
-  r("yeti", 5, "points", "Howling Caves", ["+2 passive points", "+2 points de passif"], ["Kill the Abominable Yeti.", "Tuez l'Abominable Yeti."]),
-  r("hooded-one", 5, "points", "Kingsmarch", ["+2 passive points", "+2 points de passif"], [
-    "After the interludes, talk to the Hooded One to finish Siege of Oriath.",
-    "Après les interludes, parlez au Hooded One pour terminer Siege of Oriath.",
+  r("armando", 5, "points", "Den of Pleasure", ["+2 passive points", "+2 points de passif"], ["Kill Armando, the Showman.", "Tuez Armando, the Showman."]),
+  // Act 6
+  r("oriana", 6, "points", "Oriana's Dream", ["+2 passive points", "+2 points de passif"], ["Kill Oriana, the Fractured.", "Tuez Oriana, the Fractured."]),
+  r("doryani", 6, "points", "The Ziggurat Refuge", ["+2 passive points", "+2 points de passif"], [
+    "Once the campaign is done, speak to Doryani.",
+    "Une fois la campagne terminée, parlez à Doryani.",
   ]),
 ];
 
 const ACT1_PLACES = /\b(beach|clearfell|grelwood|grim tangle|ogham|freythorn|devourer|areagne)\b/i;
 
 /** Campaign part a character level falls in, roughly (where leveling guides usually are at that level). */
-const partOfLevel = (level: number): CampaignPart => (level < 16 ? 1 : level < 30 ? 2 : level < 44 ? 3 : level < 54 ? 4 : 5);
+const partOfLevel = (level: number): CampaignPart => (level < 16 ? 1 : level < 30 ? 2 : level < 44 ? 3 : level < 54 ? 4 : level < 63 ? 5 : 6);
 
 /** Where a step starts: a campaign part, null once past the campaign (maps), undefined when the name says nothing. */
 function startOf(name: string): CampaignPart | null | undefined {
   const act = name.match(/\bact\s*(\d)/i);
-  if (act) return Math.min(5, Math.max(1, Number(act[1]))) as CampaignPart;
+  if (act) return Math.min(6, Math.max(1, Number(act[1]))) as CampaignPart;
+  // Guides written before 1.0 end the campaign with the interludes, which acts 5 and 6 replaced.
   if (/interlude/i.test(name)) return 5;
   if (/\b(maps?|mapping|endgame|optional)\b/i.test(name)) return null;
   if (/end of campaign|late campaign/i.test(name)) return 5;
@@ -159,7 +156,7 @@ export function stepParts(names: string[]): CampaignPart[][] {
   }
   return starts.map((s, i) => {
     if (s === null) return [];
-    let end: number = 5;
+    let end: number = 6;
     for (const next of starts.slice(i + 1)) {
       if (next === null) break;
       if (next > s) {
@@ -170,3 +167,78 @@ export function stepParts(names: string[]): CampaignPart[][] {
     return Array.from({ length: end - s + 1 }, (_, k) => (s + k) as CampaignPart);
   });
 }
+
+/** Campaign rewards that offer a choice, as set in a build guide's planner (see scripts/choices-from-maxroll.cjs). */
+export type ChoiceId = "relics" | "venom" | "tawhoa" | "tasalio" | "ngamahu" | "justice" | "kaimana";
+
+export interface CampaignChoice {
+  id: ChoiceId;
+  /** The reward of CAMPAIGN_REWARDS it is made at. */
+  reward: string;
+  part: CampaignPart;
+  zone: string;
+  name: { en: string; fr: string };
+  /** False when the pick is final. */
+  swappable: boolean;
+  options: Record<string, { en: string; fr: string }>;
+}
+
+const o = (en: string, fr: string) => ({ en, fr });
+
+/** In game order. Option wording from Path of Building's Data/QuestRewards.lua and Maxroll's 1.0 list. */
+export const CAMPAIGN_CHOICES: CampaignChoice[] = [
+  {
+    id: "relics", reward: "relics", part: 2, zone: "Valley of the Titans", swappable: true,
+    name: o("Clan relics", "Reliques des clans"),
+    options: {
+      charges: o("30% increased charm charges gained", "30 % de charges de charme gagnées en plus"),
+      duration: o("30% increased charm effect duration", "30 % de durée d'effet des charmes en plus"),
+    },
+  },
+  {
+    id: "venom", reward: "servi", part: 3, zone: "Venom Crypts", swappable: false,
+    name: o("Servi's draught", "Breuvage de Servi"),
+    options: {
+      stun: o("25% increased stun threshold", "25 % de seuil d'étourdissement en plus"),
+      ailment: o("30% increased elemental ailment threshold", "30 % de seuil d'altérations élémentaires en plus"),
+      mana: o("25% increased mana regeneration rate", "25 % de régénération de mana en plus"),
+    },
+  },
+  {
+    id: "tawhoa", reward: "tattoos", part: 4, zone: "Halls of the Dead", swappable: false,
+    name: o("Tawhoa's tattoo", "Tatouage de Tawhoa"),
+    options: { dexterity: o("+5 dexterity", "+5 en dextérité"), lightning: o("+5% lightning resistance", "+5 % de résistance à la foudre") },
+  },
+  {
+    id: "tasalio", reward: "tattoos", part: 4, zone: "Halls of the Dead", swappable: false,
+    name: o("Tasalio's tattoo", "Tatouage de Tasalio"),
+    options: { intelligence: o("+5 intelligence", "+5 en intelligence"), cold: o("+5% cold resistance", "+5 % de résistance au froid") },
+  },
+  {
+    id: "ngamahu", reward: "tattoos", part: 4, zone: "Halls of the Dead", swappable: false,
+    name: o("Ngamahu's tattoo", "Tatouage de Ngamahu"),
+    options: { strength: o("+5 strength", "+5 en force"), fire: o("+5% fire resistance", "+5 % de résistance au feu") },
+  },
+  {
+    id: "justice", reward: "justice", part: 4, zone: "Abandoned Prison", swappable: true,
+    name: o("Goddess of Justice", "Déesse de la Justice"),
+    options: {
+      life: o("30% increased life recovery from flasks", "30 % de récupération de vie des flacons en plus"),
+      mana: o("30% increased mana recovery from flasks", "30 % de récupération de mana des flacons en plus"),
+    },
+  },
+  {
+    id: "kaimana", reward: "great-white", part: 4, zone: "Whakapanu Island", swappable: false,
+    name: o("Kaimana's medicine", "Remède de Kaimana"),
+    options: {
+      defences: o("30% increased armour, evasion and energy shield", "30 % d'armure, d'évasion et de bouclier d'énergie en plus"),
+      conversion: o(
+        "15% of armour also applies to elemental damage, deflection equal to 12% of evasion, 12% faster start of energy shield recharge",
+        "15 % de l'armure s'applique aussi aux dégâts élémentaires, déviation égale à 12 % de l'évasion, recharge du bouclier d'énergie 12 % plus tôt",
+      ),
+    },
+  },
+];
+
+/** A build's picks: the option at each choice, and the swappable ones it changes once in maps. */
+export type CampaignChoices = Partial<Record<ChoiceId, string>> & { maps?: Partial<Record<ChoiceId, string>> };

@@ -14,6 +14,7 @@ import { encodeBuild } from "./build-code";
 import { buildRatings, type Ratings } from "./ratings";
 import { MECHANICS, parseFarming, type FarmingProfile, type MechanicId } from "./farming";
 import { linkGlossary, type GlossaryTerm } from "./glossary";
+import { CAMPAIGN_CHOICES, type CampaignChoices, type ChoiceId } from "./campaign-rewards";
 import { DEFAULT_LOCALE, localePath, type Locale } from "@/i18n/config";
 import {
   DIFFICULTIES,
@@ -95,6 +96,8 @@ export interface Build {
   rotations: SkillRotation[];
   /** Which gems to engrave first, act by act, per category (from the source planner). */
   gemPriority: GemPriority | null;
+  /** Option the guide takes at each campaign reward that offers a choice (from the leveling planner); null when unknown. */
+  campaignChoices: CampaignChoices | null;
   /** Reference gear (used by the planner and character comparison). */
   gear: GearSet;
   /** Optional gear progression; `gear` is shown when empty. */
@@ -121,6 +124,24 @@ export interface Build {
   farmingNotes: Partial<Record<MechanicId, string>>;
   html: string;
   toc: { id: string; text: string }[];
+}
+
+/** Validates `campaignChoices`: known choices, each set to one of its options. */
+function readChoices(raw: unknown, fail: (m: string) => never): CampaignChoices | null {
+  if (raw == null) return null;
+  const read = (obj: Record<string, unknown>, where: string) => {
+    const out: Partial<Record<ChoiceId, string>> = {};
+    for (const [k, v] of Object.entries(obj)) {
+      if (k === "maps" && where === "campaignChoices") continue;
+      const c = CAMPAIGN_CHOICES.find((x) => x.id === k) ?? fail(`${where}: unknown choice "${k}"`);
+      if (typeof v !== "string" || !(v in c.options)) fail(`${where}.${k}: "${v}" is not one of ${Object.keys(c.options).join(", ")}`);
+      out[c.id] = v;
+    }
+    return out;
+  };
+  const obj = raw as Record<string, unknown>;
+  const maps = obj.maps ? read(obj.maps as Record<string, unknown>, "campaignChoices.maps") : undefined;
+  return { ...read(obj, "campaignChoices"), ...(maps && { maps }) };
 }
 
 class BuildError extends Error {
@@ -498,6 +519,7 @@ function parseBuild(file: string): { build: Build; markdown: string } {
       : null,
     rotations,
     gemPriority,
+    campaignChoices: readChoices(fm.campaignChoices, fail),
     gear,
     gearStages,
     ascendancyOrder,

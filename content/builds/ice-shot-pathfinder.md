@@ -173,6 +173,14 @@ leveling:
           - gem: "Barrage"
             label: "Spam LA into LR/TS"
           - gem: "Lightning Arrow"
+campaignChoices:
+  relics: charges
+  venom: stun
+  tawhoa: lightning
+  tasalio: cold
+  ngamahu: fire
+  justice: life
+  kaimana: defences
 gear:
   weapon:
     base: Warmonger Bow

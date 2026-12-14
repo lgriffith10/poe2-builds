@@ -214,6 +214,14 @@ rotations:
       - gem: "Barrage"
         label: "if 4+ Salvo Seals"
       - gem: "Twister"
+campaignChoices:
+  relics: charges
+  venom: stun
+  tawhoa: lightning
+  tasalio: cold
+  ngamahu: fire
+  justice: life
+  kaimana: defences
 gear:
   weapon:
     base: Soaring Spear

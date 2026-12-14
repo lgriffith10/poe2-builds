@@ -10,7 +10,15 @@ import type { PassiveStep, PlannerState, TreeVariant, WeaponSet } from "@/lib/ty
 import { BuildTreeViewer } from "./build-tree-viewer";
 import { CampaignTimer } from "./campaign-timer";
 import { supportKey } from "@/lib/gem-checklist";
-import { CAMPAIGN_REWARDS, CAMPAIGN_REWARDS_SOURCE, stepParts, type CampaignPart, type RewardKind } from "@/lib/campaign-rewards";
+import {
+  CAMPAIGN_CHOICES,
+  CAMPAIGN_REWARDS,
+  CAMPAIGN_REWARDS_SOURCE,
+  stepParts,
+  type CampaignChoices,
+  type CampaignPart,
+  type RewardKind,
+} from "@/lib/campaign-rewards";
 import { Check, useObtained, type TimelineGem, type TimelinePath } from "./leveling-timeline";
 import { TipScope } from "./ref-tooltips";
 import type { RotationGem, RotationView } from "./rotation-strip";
@@ -73,6 +81,8 @@ export interface PlayViewProps {
   /** Gear stages after the campaign (maps, endgame, min-max); the campaign one is shown with the leveling steps. */
   gear: PlayGearStage[];
   campaign: PlayGearStage | null;
+  /** Option the guide takes at each campaign reward that offers a choice. */
+  choices: CampaignChoices | null;
   ascendancy: { name: string; stats: string[] }[];
   links: { id: string; text: string }[];
   plannerHref: string;
@@ -250,6 +260,7 @@ function Panel({
   rotations,
   gear,
   campaign,
+  choices,
   ascendancy,
   links,
   plannerHref,
@@ -373,7 +384,7 @@ function Panel({
               (step ? (
                 <>
                   <StepGems step={step} next={route!.steps[stop!.index + 1]} obtained={obtained} toggle={toggle} info={gemInfo} finals={skills} />
-                  <CampaignRewards slug={slug} parts={parts[stop!.index] ?? []} />
+                  <CampaignRewards slug={slug} parts={parts[stop!.index] ?? []} choices={choices} />
                 </>
               ) : (
                 <FinalGems skills={skills} obtained={obtained} toggle={toggle} />
@@ -878,7 +889,7 @@ const KIND_COLOR: Record<RewardKind, string> = {
 };
 
 /** Permanent campaign bonuses of the acts a leveling step covers, each ticked once taken. */
-function CampaignRewards({ slug, parts }: { slug: string; parts: CampaignPart[] }) {
+function CampaignRewards({ slug, parts, choices }: { slug: string; parts: CampaignPart[]; choices: CampaignChoices | null }) {
   const { t, fmt, lang } = useI18n();
   const tp = t.build.play;
   const { obtained, toggle } = useObtained(`campaign:${slug}`);
@@ -901,7 +912,7 @@ function CampaignRewards({ slug, parts }: { slug: string; parts: CampaignPart[] 
           <div key={part} className="mb-3">
             {parts.length > 1 && (
               <p className="mb-1.5 text-xs font-semibold uppercase tracking-wide text-faint">
-                {part === 5 ? tp.interludes : fmt(tp.act, { n: part })}
+                {fmt(tp.act, { n: part })}
               </p>
             )}
             <ul className="space-y-2">
@@ -916,6 +927,7 @@ function CampaignRewards({ slug, parts }: { slug: string; parts: CampaignPart[] 
                       <span className={`font-semibold ${KIND_COLOR[r.kind]}`}>{r.reward[lang]}</span>
                       <span className="text-faint"> · {r.zone}</span>
                       <span className="block text-xs text-muted">{r.how[lang]}</span>
+                      {choices && <BuildPick reward={r.id} choices={choices} />}
                     </span>
                   </li>
                 );
@@ -928,6 +940,22 @@ function CampaignRewards({ slug, parts }: { slug: string; parts: CampaignPart[] 
         {tp.rewardsSource} ↗
       </a>
     </section>
+  );
+}
+
+/** The guide's pick at a reward that offers a choice (the three tattoos are one reward). */
+function BuildPick({ reward, choices }: { reward: string; choices: CampaignChoices }) {
+  const { t, fmt, lang } = useI18n();
+  const tp = t.build.play;
+  const set = CAMPAIGN_CHOICES.filter((c) => c.reward === reward && choices[c.id]);
+  if (!set.length) return null;
+  const label = (c: (typeof set)[number], k: string) => c.options[k][lang];
+  const later = set.flatMap((c) => (choices.maps?.[c.id] ? [label(c, choices.maps[c.id]!)] : []));
+  return (
+    <span className="mt-0.5 block text-xs font-semibold text-gold">
+      {fmt(tp.buildPick, { option: set.map((c) => label(c, choices[c.id]!)).join(" · ") })}
+      {later.length > 0 && <span className="font-normal text-sky-300"> ({fmt(tp.buildPickMaps, { option: later.join(" · ") })})</span>}
+    </span>
   );
 }
 

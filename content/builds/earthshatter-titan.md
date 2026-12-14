@@ -138,6 +138,14 @@ leveling:
             supports: [Fist of War I, Heavy Swing]
           - gem: "Seismic Cry"
             supports: [Raging Cry]
+campaignChoices:
+  relics: charges
+  venom: stun
+  tawhoa: lightning
+  tasalio: cold
+  ngamahu: fire
+  justice: life
+  kaimana: conversion
 gear:
   gloves:
     base: Massive Mitts

@@ -179,6 +179,15 @@ rotations:
       - gem: "Flash Grenade"
       - gem: "Oil Grenade"
       - gem: "Cluster Grenade"
+campaignChoices:
+  relics: charges
+  venom: ailment
+  tawhoa: lightning
+  tasalio: cold
+  ngamahu: fire
+  justice: life
+  kaimana: defences
+  maps: { relics: duration, justice: mana }
 gear:
   weapon:
     base: Siege Crossbow

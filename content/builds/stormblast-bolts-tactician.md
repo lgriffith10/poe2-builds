@@ -174,6 +174,14 @@ rotations:
         label: "Hell Yeah"
       - gem: "Shockburst Shards"
         label: "Pew Pew Pew"
+campaignChoices:
+  relics: charges
+  venom: stun
+  tawhoa: lightning
+  tasalio: cold
+  ngamahu: fire
+  justice: life
+  kaimana: conversion
 gear:
   weapon:
     base: Runemastered Tense Crossbow

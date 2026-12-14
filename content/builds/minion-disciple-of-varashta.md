@@ -321,6 +321,14 @@ rotations:
       - gem: "Kelari, the Tainted Sands"
       - gem: "Frost Bomb"
       - gem: "Ruzhan's Gambit"
+campaignChoices:
+  relics: charges
+  venom: mana
+  tawhoa: dexterity
+  tasalio: intelligence
+  ngamahu: strength
+  justice: life
+  kaimana: defences
 gear:
   weapon:
     base: Rattling Sceptre

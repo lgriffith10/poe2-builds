@@ -153,6 +153,14 @@ rotations:
       - gem: "Shield Wall"
       - gem: "Fortifying Cry"
       - gem: "Shield Wall"
+campaignChoices:
+  relics: charges
+  venom: stun
+  tawhoa: lightning
+  tasalio: cold
+  ngamahu: fire
+  justice: life
+  kaimana: conversion
 gear:
   weapon:
     base: Fortified Hammer

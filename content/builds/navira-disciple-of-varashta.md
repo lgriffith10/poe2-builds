@@ -145,6 +145,13 @@ leveling:
           - gem: "Siphon Elements"
             supports: [Harmonic Remnants II]
           - gem: "Arctic Armour"
+campaignChoices:
+  relics: charges
+  venom: stun
+  tawhoa: lightning
+  tasalio: cold
+  ngamahu: fire
+  justice: mana
 gear:
   boots:
     base: Sekhema Sandals

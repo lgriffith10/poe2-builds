@@ -206,6 +206,14 @@ leveling:
             label: "Spearfield Spam"
           - gem: "Rake"
             label: "Reapply Bleed after 4s"
+campaignChoices:
+  relics: duration
+  venom: stun
+  tawhoa: lightning
+  tasalio: cold
+  ngamahu: fire
+  justice: life
+  kaimana: conversion
 gear:
   body:
     base: Sleek Jacket

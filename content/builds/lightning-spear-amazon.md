@@ -194,6 +194,14 @@ rotations:
       - gem: "Storm Lance"
       - gem: "Explosive Spear"
         count: 3
+campaignChoices:
+  relics: duration
+  venom: ailment
+  tawhoa: lightning
+  tasalio: cold
+  ngamahu: fire
+  justice: mana
+  kaimana: defences
 gear:
   weapon:
     base: Akoyan Spear

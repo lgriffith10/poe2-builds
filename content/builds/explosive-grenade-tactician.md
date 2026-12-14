@@ -73,6 +73,14 @@ rotations:
       - gem: "Flash Grenade"
         label: "Supplement"
       - gem: "Cluster Grenade"
+campaignChoices:
+  relics: duration
+  venom: mana
+  tawhoa: lightning
+  tasalio: cold
+  ngamahu: fire
+  justice: life
+  kaimana: conversion
 gear:
   weapon:
     base: Cannonade Crossbow

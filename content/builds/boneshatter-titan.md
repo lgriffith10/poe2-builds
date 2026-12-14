@@ -204,6 +204,14 @@ rotations:
       - gem: "Infernal Cry"
         label: "Hammertime"
       - gem: "Hammer of the Gods"
+campaignChoices:
+  relics: charges
+  venom: stun
+  tawhoa: lightning
+  tasalio: cold
+  ngamahu: fire
+  justice: life
+  kaimana: conversion
 gear:
   weapon:
     base: Sacred Maul

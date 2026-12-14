@@ -193,6 +193,14 @@ rotations:
         label: "Rampage on tanky mobs"
       - gem: "Savage Fury"
         label: "Maintain"
+campaignChoices:
+  relics: charges
+  venom: stun
+  tawhoa: lightning
+  tasalio: cold
+  ngamahu: fire
+  justice: life
+  kaimana: conversion
 gear:
   weapon:
     base: Maji Talisman

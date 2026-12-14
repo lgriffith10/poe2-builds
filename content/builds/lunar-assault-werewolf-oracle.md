@@ -228,6 +228,13 @@ rotations:
       - gem: "Shred"
         label: "During Freeze"
       - gem: "Cross Slash"
+campaignChoices:
+  relics: duration
+  venom: stun
+  tawhoa: lightning
+  tasalio: cold
+  ngamahu: fire
+  justice: life
 gear:
   weapon:
     base: Fungal Talisman

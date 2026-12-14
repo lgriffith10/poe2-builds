@@ -208,6 +208,14 @@ rotations:
       - gem: "Whirling Slash"
         count: 3
       - gem: "Twister"
+campaignChoices:
+  relics: duration
+  venom: stun
+  tawhoa: lightning
+  tasalio: cold
+  ngamahu: fire
+  justice: life
+  kaimana: conversion
 gear:
   weapon:
     base: Akoyan Spear

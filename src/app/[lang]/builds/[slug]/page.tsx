@@ -27,6 +27,7 @@ import { stepFr } from "@/lib/step-labels";
 import { ClassEmblem, GemIcon, Pill, SectionTitle, TierBadge } from "@/components/ui";
 import { gemTip } from "@/lib/tips";
 import { getBuild, getBuilds, type GemPriority } from "@/lib/builds";
+import { CAMPAIGN_CHOICES, type CampaignChoices } from "@/lib/campaign-rewards";
 import { getClass, getGem, tree } from "@/lib/data";
 import { inventoryStages } from "@/lib/inventory";
 import { skillSources, type SkillSource } from "@/lib/skill-source";
@@ -350,6 +351,7 @@ export default async function BuildPage({ params }: PageProps<"/[lang]/builds/[s
             rotations={build.rotations.map((r) => rotationView(r))}
             gear={playGear}
             campaign={leveling.length && campaignIndex >= 0 ? playStage(campaignIndex) : null}
+            choices={build.campaignChoices}
             ascendancy={ascNotables.map((n) => ({ name: n.n, stats: n.s ?? [] }))}
             links={playLinks}
             plannerHref={path(`/planner#${build.plannerCode}`)}
@@ -490,6 +492,7 @@ export default async function BuildPage({ params }: PageProps<"/[lang]/builds/[s
                   label={(l) => (lang === "fr" ? stepFr(l) : l)}
                 />
               )}
+              {build.campaignChoices && <ChoiceList choices={build.campaignChoices} tr={tr} lang={lang} />}
             </section>
           )}
 
@@ -612,6 +615,50 @@ function stepOf(name: string): number | null {
 }
 const localizeRotation = (r: RotationView, lang: string): RotationView =>
   lang === "fr" ? { ...r, name: stepFr(r.name), steps: r.steps.map((st) => ({ ...st, label: st.label && stepFr(st.label) })) } : r;
+
+/** The option the guide takes at each campaign reward that offers a choice, act by act. */
+function ChoiceList({ choices, tr, lang }: { choices: CampaignChoices; tr: Dictionary; lang: "en" | "fr" }) {
+  const rows = CAMPAIGN_CHOICES.filter((c) => choices[c.id]);
+  return (
+    <div className="mt-6">
+      <h3 className="font-semibold">{tr.build.choices}</h3>
+      <p className="text-sm text-muted">{tr.build.choicesSub}</p>
+      <ol className="mt-3 divide-y divide-line rounded-xl border border-line bg-surface">
+        {rows.map((c) => {
+          const pick = choices[c.id]!;
+          const later = choices.maps?.[c.id];
+          const others = Object.keys(c.options).filter((k) => k !== pick && k !== later);
+          return (
+            <li key={c.id} className="grid gap-x-4 gap-y-1 p-3 sm:grid-cols-[11rem_1fr]">
+              <div className="min-w-0">
+                <p className="text-sm font-semibold">{c.name[lang]}</p>
+                <p className="text-xs text-faint">
+                  {fmt(tr.build.play.act, { n: c.part })} · {c.zone}
+                </p>
+              </div>
+              <div className="min-w-0 text-sm">
+                <p>
+                  <span className="font-semibold text-gold">{c.options[pick][lang]}</span>{" "}
+                  <span className={`ml-1 rounded px-1.5 py-0.5 text-xs ${c.swappable ? "bg-surface-2 text-muted" : "bg-amber-950/60 text-amber-200"}`}>
+                    {c.swappable ? tr.build.choiceSwap : tr.build.choiceFinal}
+                  </span>
+                </p>
+                {later && <p className="text-sky-300">{fmt(tr.build.choiceMaps, { option: c.options[later][lang] })}</p>}
+                {others.length > 0 && (
+                  <p className="text-xs text-faint">
+                    {fmt(others.length > 1 ? tr.build.choiceOthers : tr.build.choiceOther, {
+                      options: others.map((k) => c.options[k][lang]).join(" · "),
+                    })}
+                  </p>
+                )}
+              </div>
+            </li>
+          );
+        })}
+      </ol>
+    </div>
+  );
+}
 
 /** Engraving priority per category: each stage (usually an act) lists its gems in the order to engrave them. */
 function GemPriorityTable({

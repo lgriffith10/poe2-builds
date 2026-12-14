@@ -175,6 +175,14 @@ rotations:
         label: "Debuff"
       - gem: "Spearfield"
         label: "Aggravate"
+campaignChoices:
+  relics: charges
+  venom: ailment
+  tawhoa: dexterity
+  tasalio: intelligence
+  ngamahu: strength
+  justice: mana
+  kaimana: defences
 gear:
   weapon:
     unique: "Trenchtimbre"

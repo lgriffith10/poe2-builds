@@ -276,6 +276,14 @@ rotations:
       - gem: "Elemental Weakness"
       - gem: "Unearth"
         label: "Corpses"
+campaignChoices:
+  relics: charges
+  venom: mana
+  tawhoa: dexterity
+  tasalio: intelligence
+  ngamahu: strength
+  justice: life
+  kaimana: defences
 gear:
   weapon:
     base: Rattling Sceptre
