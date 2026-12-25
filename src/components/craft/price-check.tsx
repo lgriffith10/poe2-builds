@@ -1,7 +1,9 @@
 "use client";
 
+import { AffixMark } from "../affix-mark";
+import { NewTab } from "@/components/ui";
 import { useMemo, useState } from "react";
-import type { useI18n } from "@/i18n/client";
+import { useI18n } from "@/i18n/client";
 import type { Crafter, Item } from "@/lib/craft";
 import { itemText, lineMin, readItem, StatIndex, tradeUrl, type PricedItem, type PriceLine, type StatList } from "@/lib/price-check";
 
@@ -15,7 +17,7 @@ let statIndex: Promise<StatIndex> | null = null;
 const loadStats = () => (statIndex ??= import("@/data/generated/trade-stats.json").then((m) => new StatIndex(m.default as StatList)));
 
 function tierColor(tier: number) {
-  return tier <= 2 ? "border-emerald-400/60 text-emerald-300" : tier <= 4 ? "border-gold-soft text-gold" : "border-line text-faint";
+  return tier <= 2 ? "border-emerald-400/60 text-emerald-300" : tier <= 4 ? "border-accent-soft text-accent" : "border-line text-faint";
 }
 
 /** Price check of a pasted item (or the workbench's): a prefilled trade site search, plus poe.ninja for uniques. */
@@ -39,6 +41,7 @@ export function PriceCheck({
   baseName: (b: string) => string;
 }) {
   const t = tc.priceCheck;
+  const { common } = useI18n().t;
   const [text, setText] = useState("");
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -102,8 +105,8 @@ export function PriceCheck({
   };
 
   return (
-    <section className="rounded-xl border border-line bg-surface p-4 xl:col-span-2" id="price-check">
-      <h2 className="font-display text-xl font-semibold text-gold">{t.title}</h2>
+    <section className="rounded-xl bg-surface p-4 xl:col-span-2" id="price-check">
+      <h2 className="font-display text-xl font-bold">{t.title}</h2>
       <p className="mt-1 max-w-3xl text-sm text-muted">{t.intro}</p>
       <div className="mt-4 grid gap-5 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.3fr)]">
         <div className="space-y-2">
@@ -114,14 +117,14 @@ export function PriceCheck({
             rows={9}
             aria-label={t.title}
             placeholder={"Item Class: Rings\nRarity: Rare\n…"}
-            className="w-full rounded-lg border border-line bg-surface-2 px-3 py-2 font-mono text-xs placeholder:text-faint focus:border-gold-soft focus:outline-none"
+            className="w-full rounded-lg border border-line bg-surface-2 px-3 py-2 font-mono text-xs placeholder:text-faint focus:border-accent-soft"
           />
           <div className="flex flex-wrap gap-2">
             <button
               type="button"
               onClick={() => check(text)}
               disabled={!text.trim() || busy}
-              className="rounded-md bg-gold px-3 py-1.5 text-sm font-semibold text-black hover:brightness-110 disabled:opacity-40"
+              className="rounded-md bg-accent px-3 py-1.5 text-sm font-semibold text-black hover:brightness-110 disabled:opacity-40"
             >
               {busy ? t.loadingStats : t.analyse}
             </button>
@@ -129,7 +132,7 @@ export function PriceCheck({
               type="button"
               onClick={fromWorkbench}
               disabled={busy}
-              className="rounded-md border border-line px-3 py-1.5 text-sm hover:border-gold-soft disabled:opacity-40"
+              className="rounded-md border border-line px-3 py-1.5 text-sm hover:border-accent-soft disabled:opacity-40"
             >
               {t.useWorkbench}
             </button>
@@ -161,11 +164,11 @@ export function PriceCheck({
             </div>
 
             {item.rarity === "unique" && (
-              <div className="rounded-lg border border-gold-soft/50 bg-gold/5 p-3 text-sm">
+              <div className="rounded-lg border border-accent-soft/50 bg-accent/5 p-3 text-sm">
                 {unique ? (
                   <p className="flex flex-wrap items-center gap-2">
                     <span className="text-muted">{t.ninja}</span>
-                    <span className="flex items-center gap-1 text-lg font-semibold text-gold">
+                    <span className="flex items-center gap-1 text-lg font-semibold text-accent">
                       {unique.listings < 10 && "≈ "}
                       {price(unique.div).n}
                       <img src={price(unique.div).icon} alt={price(unique.div).alt} width={20} height={20} className="h-5 w-5" />
@@ -186,7 +189,7 @@ export function PriceCheck({
                   return (
                     <li
                       key={l.key}
-                      className={`grid grid-cols-[auto_1fr_auto] items-center gap-2 rounded-md border px-2 py-1.5 text-sm ${active ? "border-gold-soft/60 bg-surface-2" : "border-line"} ${l.id ? "" : "opacity-50"}`}
+                      className={`grid grid-cols-[auto_1fr_auto] items-center gap-2 rounded-md border px-2 py-1.5 text-sm ${active ? "border-accent-soft/60 bg-surface-2" : "border-line"} ${l.id ? "" : "opacity-50"}`}
                     >
                       <input
                         type="checkbox"
@@ -194,30 +197,31 @@ export function PriceCheck({
                         disabled={!l.id}
                         onChange={() => toggle(l.key)}
                         aria-label={label(l)}
-                        className="accent-[var(--color-gold)]"
+                        className="accent-[var(--color-accent)]"
                       />
                       <span className="min-w-0">
                         <span className={l.source === "pseudo" || l.source === "property" ? "font-semibold" : ""}>{label(l)}</span>
                         {(l.source === "pseudo" || l.source === "property") && l.value !== null && <span className="text-muted"> : {l.value}</span>}
+                        <AffixMark side={l.affix} className="ml-2" />
                         {l.tier && l.tiers && (
-                          <span title={fmt(t.tierTitle, { t: l.tier, n: l.tiers })} className={`ml-2 rounded border px-1 text-[10px] font-semibold ${tierColor(l.tier)}`}>
+                          <span title={fmt(t.tierTitle, { t: l.tier, n: l.tiers })} className={`ml-2 rounded border px-1 text-xs font-semibold ${tierColor(l.tier)}`}>
                             T{l.tier}
                           </span>
                         )}
                         {l.source !== "explicit" && l.source !== "pseudo" && l.source !== "property" && (
-                          <span className="ml-2 text-[10px] uppercase tracking-wider text-faint">{t.sources[l.source]}</span>
+                          <span className="ml-2 text-xs text-faint">{t.sources[l.source]}</span>
                         )}
-                        {!l.id && <span className="ml-2 text-[10px] text-faint">({t.noStat})</span>}
-                        {l.inPseudo && <span className="ml-2 text-[10px] text-faint">({t.inPseudo})</span>}
+                        {!l.id && <span className="ml-2 text-xs text-faint">({t.noStat})</span>}
+                        {l.inPseudo && <span className="ml-2 text-xs text-faint">({t.inPseudo})</span>}
                       </span>
                       {l.id && l.value !== null && l.value > 0 ? (
-                        <label className="flex items-center gap-1 text-[11px] text-faint">
+                        <label className="flex items-center gap-1 text-xs text-faint">
                           {t.min}
                           <input
                             type="number"
                             value={min ?? ""}
                             onChange={(e) => setMins((m) => ({ ...m, [l.key]: e.target.value === "" ? null : Number(e.target.value) }))}
-                            className="w-16 rounded border border-line bg-surface px-1.5 py-0.5 text-right text-xs text-ink focus:border-gold-soft focus:outline-none"
+                            className="w-16 rounded border border-line bg-surface px-1.5 py-0.5 text-right text-xs text-ink focus:border-accent-soft"
                           />
                         </label>
                       ) : (
@@ -232,7 +236,7 @@ export function PriceCheck({
             {item.rarity !== "unique" && (
               <div className="space-y-2 rounded-lg border border-line p-3 text-sm">
                 <label className="flex flex-wrap items-center gap-3">
-                  <span className="text-xs uppercase tracking-wider text-faint">{t.tolerance}</span>
+                  <span className="text-xs text-faint">{t.tolerance}</span>
                   <input
                     type="range"
                     min={0.5}
@@ -243,14 +247,14 @@ export function PriceCheck({
                       setTolerance(Number(e.target.value));
                       setMins({});
                     }}
-                    className="flex-1 accent-[var(--color-gold)]"
+                    className="flex-1 accent-[var(--color-accent)]"
                   />
-                  <span className="w-10 text-right font-semibold text-gold">{Math.round(tolerance * 100)}%</span>
+                  <span className="w-10 text-right font-semibold text-accent">{Math.round(tolerance * 100)}%</span>
                 </label>
                 <p className="text-xs text-faint">{fmt(t.toleranceHint, { n: Math.round(tolerance * 100) })}</p>
                 {item.ilvl && (
                   <label className="flex items-center gap-2 text-xs text-muted">
-                    <input type="checkbox" checked={ilvl} onChange={(e) => setIlvl(e.target.checked)} className="accent-[var(--color-gold)]" />
+                    <input type="checkbox" checked={ilvl} onChange={(e) => setIlvl(e.target.checked)} className="accent-[var(--color-accent)]" />
                     {t.ilvlFilter} ({item.ilvl}+)
                   </label>
                 )}
@@ -263,11 +267,12 @@ export function PriceCheck({
                   href={url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="rounded-md bg-gold px-4 py-2 text-sm font-semibold text-black hover:brightness-110"
+                  className="rounded-md bg-accent px-4 py-2 text-sm font-semibold text-black hover:brightness-110"
                 >
-                  {t.search} ↗
+                  {t.search}
+                  <NewTab label={common.newTab} />
                 </a>
-                <button type="button" onClick={copy} className="rounded-md border border-line px-3 py-2 text-sm hover:border-gold-soft">
+                <button type="button" onClick={copy} className="rounded-md border border-line px-3 py-2 text-sm hover:border-accent-soft">
                   {copied ? `✓ ${t.copied}` : t.copy}
                 </button>
               </div>

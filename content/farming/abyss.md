@@ -98,7 +98,7 @@ items:
 
 Abyss pays in volume and in Rares with Abyssal modifiers. Start with the pit nodes (more pits per Abyss), then Lord of the Pit for extra Abysses and Sprawling Rupture for more monsters. Unholy Influence makes Abyssal Rares deadlier and richer, so take it once your build handles them. Armaments of Evil improves the Tier 5 Rare equipment they drop, with one option to pick since 1.0.1. The branch through Rotting Bones steers the loot: Ancient bones, Omens, and Ulaman's currency chests. Abyssal Depths and Overrun nodes come last. In maps, follow the cracks out of the Well of Souls first, since those maps earn your Abyss points.
 
-How to read the tree: the numbers give the order to take the notables in as your points come in, and the gold path marks the small nodes on the way. Hover a node for its exact effect; keystones (dashed rings) make you pick one option, given by the arrow in the list. This order is our own reading of the tree, built around the strategy above.
+How to read the tree: the numbers give the order to take the notables in as your points come in, and the gold path marks the small nodes on the way. Hover a node for its exact effect; keystones (the largest rings) make you pick one option, given by the arrow in the list. This order is our own reading of the tree, built around the strategy above.
 
 ```atlas
 tree: Abyss

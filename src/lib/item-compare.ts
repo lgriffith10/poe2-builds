@@ -3,6 +3,7 @@
 // helmet) are compared. The score is a weighted share per stat, not a damage or survival simulation: each stat both
 // items can have is split between them by value, then weighted by the importance the player gives its group.
 
+import type { AffixSide } from "./affix";
 import { statKey } from "./craft-import";
 import { CASTER_WEAPONS } from "./trade-categories";
 import type { PricedItem, PriceLine } from "./price-check";
@@ -22,6 +23,8 @@ export interface CompareRow {
   b: number | null;
   tierA: string | null;
   tierB: string | null;
+  /** Prefix or suffix, for modifier lines. */
+  affix?: AffixSide | null;
   /** Counted in the score (lines already summed in a pseudo total are shown only). */
   scored: boolean;
 }
@@ -96,7 +99,7 @@ function rowsOf(item: PricedItem, raw: string, dps: DpsSettings) {
       const en = l.en ?? l.text;
       put(
         `line-${statKey(en)}`,
-        { kind: "line", label: template(l.text), group: groupOf(en), scored: !l.inPseudo && !(attackWeapon && IN_DPS.test(template(en).replace(/^\+/, ""))) },
+        { kind: "line", affix: l.affix, label: template(l.text), group: groupOf(en), scored: !l.inPseudo && !(attackWeapon && IN_DPS.test(template(en).replace(/^\+/, ""))) },
         l.value ?? 1,
         tierText(l),
       );
@@ -144,6 +147,7 @@ export function compareItems(a: PricedItem, rawA: string, b: PricedItem, rawB: s
       group: base.group,
       kind: base.kind,
       label: base.label,
+      affix: base.affix,
       a: x ? x.v : null,
       b: y ? y.v : null,
       tierA: x?.tier ?? null,

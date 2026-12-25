@@ -68,7 +68,7 @@ items:
 
 Voici l'ordre de Maxroll. Commencez par les nœuds qui rendent les monstres ressuscités plus souvent magiques ou rares et qui ajoutent un boss à certains autels. Prenez ensuite la jauge du King et les nœuds du Rite of the Nameless : Hour of the Nameless permet au Rite de proposer un [[Mageblood]]. Viennent ensuite Traveller's Woe et Spreading Darkness, qui orientent les uniques, puis les nœuds de Tribute et de relance en dernier. Maxroll laisse Royal Lenience de côté. En carte, ajoutez de la taille de pack partout où vous le pouvez (Waystones, tablettes, Liquid Emotions) et lancez Delirium en parallèle, puisque les autels ressuscitent tout ce qui est mort dans le cercle.
 
-Lire l'arbre : les numéros donnent l'ordre de prise des notables au fil de vos points, et le chemin doré marque les petits nœuds à prendre en route. Survolez un nœud pour son effet exact ; les keystones (cercles en pointillés) imposent de choisir une option, donnée par la flèche dans la liste.
+Lire l'arbre : les numéros donnent l'ordre de prise des notables au fil de vos points, et le chemin doré marque les petits nœuds à prendre en route. Survolez un nœud pour son effet exact ; les keystones (les plus grands cercles) imposent de choisir une option, donnée par la flèche dans la liste.
 
 ```atlas
 tree: Ritual

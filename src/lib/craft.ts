@@ -23,6 +23,8 @@ export interface CraftData {
   bases: Record<string, [string, number, string | null, number]>;
   /** Currency / omen / essence name -> icon (Greater and Perfect orbs share the base orb's art). */
   icons: Record<string, string>;
+  /** Side of the modifiers that are in no pool (essence-only and other special ones): stat key -> side. */
+  sides?: Record<string, Affix>;
   /** French stat key -> English stat text, French base name -> English base name (from the trade site). */
   fr?: { stats: Record<string, string>; bases: Record<string, string>; text: Record<string, string> };
 }

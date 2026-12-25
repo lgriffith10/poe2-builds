@@ -1,5 +1,6 @@
 "use client";
 
+import { pickWithArrows } from "@/lib/a11y";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 
 /**
@@ -7,7 +8,7 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
  * see it); CSS shows the active one. The URL hash picks the tab: a tab id (#leveling) or any anchor inside a panel
  * (#loot-filter, #guide-faq), which opens that panel and scrolls to the anchor.
  */
-export function BuildTabs({ tabs, children }: { tabs: { id: string; text: string }[]; children: ReactNode }) {
+export function BuildTabs({ tabs, label, children }: { tabs: { id: string; text: string }[]; label: string; children: ReactNode }) {
   const [active, setActive] = useState(tabs[0].id);
   const bar = useRef<HTMLDivElement>(null);
   const sentinel = useRef<HTMLDivElement>(null);
@@ -38,6 +39,13 @@ export function BuildTabs({ tabs, children }: { tabs: { id: string; text: string
     return () => window.removeEventListener("hashchange", sync);
   }, [tabs]);
 
+  // On a narrow screen the bar scrolls sideways: keep the open tab in sight.
+  useEffect(() => {
+    const tab = document.getElementById(`tab-${active}`);
+    const list = tab?.parentElement;
+    if (tab && list) list.scrollLeft = tab.offsetLeft - (list.clientWidth - tab.offsetWidth) / 2;
+  }, [active]);
+
   const pick = (id: string) => {
     setActive(id);
     history.replaceState(null, "", `#${id}`);
@@ -57,19 +65,28 @@ export function BuildTabs({ tabs, children }: { tabs: { id: string; text: string
           stuck ? "border-b border-line-strong shadow-[0_0_0_100vmax_var(--color-bg),0_10px_20px_-8px_rgb(0_0_0/0.8)]" : "border-b border-line"
         }`}
       >
-        <div role="tablist" className="flex gap-1 overflow-x-auto [scrollbar-width:none]">
+        <div role="tablist" aria-label={label} onKeyDown={pickWithArrows} className="flex gap-1 overflow-x-auto [scrollbar-width:none]">
           {tabs.map((t) => (
             <a
               key={t.id}
               href={`#${t.id}`}
               role="tab"
+              id={`tab-${t.id}`}
+              aria-controls={t.id}
+              tabIndex={active === t.id ? 0 : -1}
+              onKeyDown={(e) => {
+                // A tab is a link here (it works before the page is interactive): Space must pick it too.
+                if (e.key !== " ") return;
+                e.preventDefault();
+                pick(t.id);
+              }}
               aria-selected={active === t.id}
               onClick={(e) => {
                 e.preventDefault();
                 pick(t.id);
               }}
-              className={`-mb-px whitespace-nowrap border-b-2 px-3 py-3 text-sm transition-colors ${
-                active === t.id ? "border-gold font-semibold text-gold" : "border-transparent text-muted hover:text-ink"
+              className={`-mb-px whitespace-nowrap border-b-2 px-3 py-3 text-base font-medium transition-colors focus-visible:-outline-offset-4 ${
+                active === t.id ? "border-accent text-accent" : "border-transparent text-muted hover:text-ink"
               }`}
             >
               {t.text}

@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState, useId } from "react";
 import { useI18n } from "@/i18n/client";
 import { belongsToAscendancy, nodeStats, treeForClass, type WeaponSetMap } from "@/lib/tree";
 import type { TreeData, TreeNode, WeaponSet } from "@/lib/types";
@@ -66,16 +66,16 @@ const RADIUS: Record<TreeNode["t"], number> = {
 };
 
 const COLORS = {
-  edge: "#3a3227",
-  edgeAlloc: "#d4a64f",
+  edge: "#3d4852",
+  edgeAlloc: "#ffd98a",
   edgeAdd: "#7fbf6a",
   edgeRemove: "#d0503f",
-  node: "#2a241c",
-  nodeStroke: "#6f6656",
-  notableStroke: "#a8946c",
-  keystoneStroke: "#c9b48a",
+  node: "#252d34",
+  nodeStroke: "#77848e",
+  notableStroke: "#a7b2ba",
+  keystoneStroke: "#ccd4da",
   jewelStroke: "#4fb3a9",
-  alloc: "#d4a64f",
+  alloc: "#ffd98a",
   allocStroke: "#ffe2a3",
   highlight: "#5be0f0",
 };
@@ -192,7 +192,7 @@ export function PassiveTree({
   previewFor,
   className = "h-[600px]",
 }: Props) {
-  const { t } = useI18n();
+  const { t, fmt } = useI18n();
   // Names and stats as the selected class sees them (1.0 class variants).
   const tree = useMemo(() => treeForClass(rawTree, rawTree.classes[classIndex]?.name), [rawTree, classIndex]);
   const wrapRef = useRef<HTMLDivElement>(null);
@@ -200,6 +200,9 @@ export function PassiveTree({
   const camera = useRef({ x: 0, y: 0, scale: 0.05 });
   const frame = useRef(0);
   const [hover, setHover] = useState<{ id: number; sx: number; sy: number } | null>(null);
+  /** The cursor was last moved with the keyboard: it is drawn, and read out. */
+  const [byKeys, setByKeys] = useState(false);
+  const helpId = useId();
   const [size, setSize] = useState({ w: 0, h: 0 });
   // The icon atlas (~1 MB) is only fetched once nodes are drawn large enough to show icons.
   const [atlasWanted, setAtlasWanted] = useState(false);
@@ -316,13 +319,13 @@ export function PassiveTree({
           ctx.drawImage(frames, art.frames.keys.indexOf("start") * cell, 0, cell, cell, p.x - fs, p.y - fs, fs * 2, fs * 2);
           ctx.globalAlpha = 1;
         } else {
-          ctx.fillStyle = mine ? "#3b2f1a" : "#1a1612";
+          ctx.fillStyle = mine ? "#3a3a36" : "#14191d";
           ctx.fill();
         }
         ctx.beginPath();
         ctx.arc(p.x, p.y, r * (frames ? 1.25 : 1), 0, Math.PI * 2);
         ctx.lineWidth = Math.max(8, 1.5 * px);
-        ctx.strokeStyle = mine ? COLORS.alloc : "#4a4032";
+        ctx.strokeStyle = mine ? COLORS.alloc : "#46525c";
         ctx.stroke();
         continue;
       }
@@ -330,7 +333,7 @@ export function PassiveTree({
       let framed = false;
       if (atlas && icons && n.i !== undefined && r * scale >= 4) {
         // Real game icon, clipped to the node circle; dimmed until allocated.
-        ctx.fillStyle = "#0d0b09";
+        ctx.fillStyle = "#0f1316";
         ctx.fill();
         ctx.save();
         ctx.clip();
@@ -399,7 +402,7 @@ export function PassiveTree({
         ctx.textAlign = "center";
         ctx.textBaseline = "middle";
         ctx.lineWidth = r * 0.25;
-        ctx.strokeStyle = "#1a1612";
+        ctx.strokeStyle = "#14191d";
         ctx.strokeText(letter, p.x, p.y + r * 0.05);
         ctx.fillStyle = ["#f08070", "#90e080", "#90b8ff"][attributes[id]];
         ctx.fillText(letter, p.x, p.y + r * 0.05);
@@ -428,12 +431,12 @@ export function PassiveTree({
         const on = allocated.has(id);
         ctx.beginPath();
         ctx.arc(bx, by, br, 0, Math.PI * 2);
-        ctx.fillStyle = on ? COLORS.alloc : "#3a3227";
+        ctx.fillStyle = on ? COLORS.alloc : "#3d4852";
         ctx.fill();
         ctx.lineWidth = 1.5 * px;
-        ctx.strokeStyle = "#1a1612";
+        ctx.strokeStyle = "#14191d";
         ctx.stroke();
-        ctx.fillStyle = on ? "#1a1612" : "#b8ad98";
+        ctx.fillStyle = on ? "#14191d" : "#b8c1c8";
         ctx.fillText(String(num), bx, by + 0.5 * px);
       }
     }
@@ -448,7 +451,7 @@ export function PassiveTree({
         const p = geo.pos.get(id)!;
         if (Math.abs(p.x - x) > halfW || Math.abs(p.y - y) > halfH) continue;
         const labelSet = allocated.has(id) ? weaponSets[id] : undefined;
-        ctx.fillStyle = labelSet ? WEAPON_SET_COLORS[labelSet].light : allocated.has(id) ? "#ffe2a3" : "#b8ad98";
+        ctx.fillStyle = labelSet ? WEAPON_SET_COLORS[labelSet].light : allocated.has(id) ? "#ffe2a3" : "#b8c1c8";
         ctx.fillText(n.n, p.x, p.y + RADIUS[n.t] + 6 * px);
       }
     }
@@ -566,6 +569,7 @@ export function PassiveTree({
   };
 
   const onPointerDown = (e: React.PointerEvent) => {
+    setByKeys(false);
     canvasRef.current!.setPointerCapture(e.pointerId);
     pointers.current.set(e.pointerId, local(e));
     drag.current.moved = 0;
@@ -625,7 +629,75 @@ export function PassiveTree({
     onNodeClick?.(id, { shift: e.shiftKey });
   };
 
+  // --- Keyboard: a cursor going from passive to passive -------------------------
+  /** Puts the cursor on a passive, bringing it into view, at a scale where its neighbours can be told apart. */
+  const point = (id: number) => {
+    const p = geo.pos.get(id)!;
+    const cam = camera.current;
+    if (cam.scale < 0.12) Object.assign(cam, { scale: 0.18, x: p.x, y: p.y });
+    let sx = (p.x - cam.x) * cam.scale + size.w / 2;
+    let sy = (p.y - cam.y) * cam.scale + size.h / 2;
+    if (sx < 60 || sy < 60 || sx > size.w - 60 || sy > size.h - 60) {
+      Object.assign(cam, { x: p.x, y: p.y });
+      sx = size.w / 2;
+      sy = size.h / 2;
+    }
+    requestDraw();
+    setHover({ id, sx, sy });
+  };
+
+  /** The closest passive in a direction, those straight ahead first; with no cursor yet, the closest to the centre. */
+  const neighbour = (dx: number, dy: number) => {
+    const from = hover ? geo.pos.get(hover.id)! : camera.current;
+    let best: number | null = null;
+    let bestCost = Infinity;
+    for (const id of geo.ids) {
+      if (id === hover?.id || tree.nodes[id].t === "start") continue;
+      const p = geo.pos.get(id)!;
+      const x = p.x - from.x;
+      const y = p.y - from.y;
+      const ahead = x * dx + y * dy;
+      const aside = Math.abs(x * dy - y * dx);
+      if (hover && (ahead <= 0 || aside > ahead * 1.2)) continue;
+      const cost = hover ? ahead + 2 * aside : Math.hypot(x, y);
+      if (cost < bestCost) {
+        best = id;
+        bestCost = cost;
+      }
+    }
+    return best;
+  };
+
+  const onKeyDown = (e: React.KeyboardEvent) => {
+    if (e.ctrlKey || e.metaKey || e.altKey) return;
+    const dir = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] }[e.key];
+    if (dir) {
+      const id = neighbour(dir[0], dir[1]);
+      if (id !== null) point(id);
+    } else if (e.key === "+" || e.key === "=" || e.key === "-") {
+      zoomAt(size.w / 2, size.h / 2, e.key === "-" ? 1 / 1.4 : 1.4);
+      if (hover) point(hover.id);
+    } else if ((e.key === "Enter" || e.key === " ") && hover) onNodeClick?.(hover.id, { shift: e.shiftKey });
+    else if (e.key === "Escape" && hover) setHover(null);
+    else return;
+    setByKeys(true);
+    e.preventDefault();
+    // The in-game view also listens to these keys (step change, close).
+    e.stopPropagation();
+  };
+
   const hovered = hover ? tree.nodes[hover.id] : null;
+  const spoken =
+    byKeys && hover && hovered
+      ? [
+          hovered.n,
+          allocated.has(hover.id) ? t.tree.allocated : t.tree.notAllocated,
+          ...nodeStats(hovered, attributes[hover.id]),
+          preview?.add.length ? fmt(t.tree.clickAllocate, { n: preview.add.length }) : preview?.remove.length ? fmt(t.tree.clickRefund, { n: preview.remove.length }) : "",
+        ]
+          .filter(Boolean)
+          .join(". ")
+      : "";
   const setsShown = useMemo(
     () => ([1, 2] as const).filter((set) => [...allocated].some((id) => weaponSets[id] === set)),
     [allocated, weaponSets],
@@ -671,17 +743,42 @@ export function PassiveTree({
       className={`relative touch-none select-none overflow-hidden ${
         full ? "fixed inset-0 z-[60] h-[100dvh] w-screen" : `rounded-xl border border-line ${className}`
       }`}
-      style={{ background: "radial-gradient(ellipse at center, #1c1610 0%, #110e0a 45%, #070605 100%)" }}
+      style={{ background: "radial-gradient(ellipse at center, #20272d 0%, #171c21 45%, #101417 100%)" }}
     >
       <canvas
         ref={canvasRef}
-        className={`absolute inset-0 h-full w-full ${hovered && onNodeClick ? "cursor-pointer" : "cursor-grab active:cursor-grabbing"}`}
+        tabIndex={0}
+        role="application"
+        aria-label={fmt(t.tree.label, { n: allocated.size })}
+        aria-describedby={helpId}
+        onKeyDown={onKeyDown}
+        onBlur={() => {
+          if (byKeys) setHover(null);
+          setByKeys(false);
+        }}
+        className={`peer absolute inset-0 focus-visible:-outline-offset-2 h-full w-full ${hovered && onNodeClick ? "cursor-pointer" : "cursor-grab active:cursor-grabbing"}`}
         onPointerDown={onPointerDown}
         onPointerMove={onPointerMove}
         onPointerUp={onPointerUp}
         onPointerCancel={(e) => pointers.current.delete(e.pointerId)}
-        onPointerLeave={(e) => e.pointerType === "mouse" && setHover(null)}
+        onPointerLeave={(e) => e.pointerType === "mouse" && !byKeys && setHover(null)}
       />
+      <p
+        id={helpId}
+        className="pointer-events-none absolute left-3 top-3 hidden max-w-[60%] rounded-md border border-line-strong bg-surface px-2.5 py-1.5 text-xs text-ink peer-focus-visible:block"
+      >
+        {t.tree.keys} {onNodeClick && t.tree.keysAct}
+      </p>
+      <p role="status" className="sr-only">
+        {spoken}
+      </p>
+      {byKeys && hover && (
+        <span
+          aria-hidden
+          className="pointer-events-none absolute h-9 w-9 -translate-x-1/2 -translate-y-1/2 rounded-full border-2 border-white shadow-[0_0_0_2px_#000]"
+          style={{ left: hover.sx, top: hover.sy }}
+        />
+      )}
       <button
         type="button"
         onClick={toggleFullscreen}
@@ -689,7 +786,7 @@ export function PassiveTree({
         aria-label={full ? t.tree.exitFullscreen : t.tree.fullscreen}
         title={full ? t.tree.exitFullscreenEsc : t.tree.fullscreen}
       >
-        <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
+        <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden>
           {full ? (
             <path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5" />
           ) : (
@@ -781,12 +878,12 @@ function NodeTooltip({
       style={{ left: Math.max(8, left), top }}
     >
       <div className="flex items-baseline justify-between gap-2">
-        <span className={`font-semibold ${node.t === "keystone" || node.t === "notable" ? "text-gold" : "text-ink"}`}>
+        <span className={`font-semibold ${node.t === "keystone" || node.t === "notable" ? "text-accent" : "text-ink"}`}>
           {node.n}
         </span>
         <span className="text-xs text-faint">{kind}</span>
       </div>
-      <ul className="mt-1.5 space-y-0.5 text-[#8fb6f0]">
+      <ul lang="en" className="mt-1.5 space-y-0.5 text-mod">
         {nodeStats(node, attribute).map((s, i) => (
           <li key={i}>{s}</li>
         ))}

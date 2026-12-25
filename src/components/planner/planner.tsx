@@ -20,7 +20,7 @@ import {
 import type { PlannerState, SkillGroup, TreeData, WeaponSet } from "@/lib/types";
 import { WEAPON_SET_COLORS } from "@/lib/weapon-sets";
 import { PassiveTree, type NodePreview } from "../passive-tree";
-import { ClassEmblem } from "../ui";
+import { ClassDot } from "../ui";
 import { useCatalog } from "@/lib/catalog";
 import { useI18n } from "@/i18n/client";
 import { GearEditor } from "./gear-editor";
@@ -252,10 +252,10 @@ function PlannerInner({ tree: baseTree, initial }: { tree: TreeData; initial: Pl
             onClick={() => selectClass(i)}
             aria-pressed={i === classIndex}
             className={`flex items-center gap-2 rounded-lg border py-1.5 pl-1.5 pr-3 text-sm ${
-              i === classIndex ? "border-gold-soft bg-surface-2 text-ink" : "border-line text-muted hover:text-ink"
+              i === classIndex ? "border-accent-soft bg-surface-2 text-ink" : "border-line text-muted hover:text-ink"
             }`}
           >
-            <ClassEmblem name={c.name} size={26} />
+            <ClassDot name={c.name} />
             {c.name}
           </button>
         ))}
@@ -268,7 +268,7 @@ function PlannerInner({ tree: baseTree, initial }: { tree: TreeData; initial: Pl
             type="button"
             onClick={() => selectAscendancy(i)}
             className={`rounded-md border px-3 py-1 text-sm ${
-              i === ascIndex ? "border-gold-soft bg-surface-2 text-gold" : "border-line text-muted hover:text-ink"
+              i === ascIndex ? "border-accent-soft bg-surface-2 text-accent" : "border-line text-muted hover:text-ink"
             }`}
           >
             {i < 0 ? tr.planner.none : cls.ascendancies[i].name}
@@ -277,12 +277,12 @@ function PlannerInner({ tree: baseTree, initial }: { tree: TreeData; initial: Pl
       </div>
 
       {/* Toolbar */}
-      <div className="mt-4 flex flex-wrap items-center gap-3 rounded-xl border border-line bg-surface p-3">
+      <div className="mt-4 flex flex-wrap items-center gap-3 rounded-xl bg-surface p-3">
         <Counter label={tr.planner.passive} value={points.main} max={MAX_PASSIVE_POINTS} />
         <Counter label={tr.common.ascendancy} value={points.ascendancy} max={MAX_ASCENDANCY_POINTS} />
         <div className="flex flex-wrap items-center gap-2 text-sm text-muted">
           {tr.planner.allocateInto}
-          <div className="inline-flex rounded-lg border border-line p-0.5" role="group" aria-label={tr.planner.allocateInto}>
+          <div className="inline-flex flex-wrap rounded-lg border border-line p-0.5" role="group" aria-label={tr.planner.allocateInto}>
             {([0, 1, 2] as const).map((set) => (
               <button
                 key={set}
@@ -327,13 +327,14 @@ function PlannerInner({ tree: baseTree, initial }: { tree: TreeData; initial: Pl
             type="search"
             value={search}
             onChange={(e) => setSearch(e.target.value)}
+            aria-label={tr.planner.searchPassives}
             placeholder={tr.planner.searchPassives}
-            className="w-44 rounded-md border border-line bg-surface-2 px-3 py-1.5 text-sm placeholder:text-faint focus:border-gold-soft focus:outline-none"
+            className="w-44 rounded-md border border-line bg-surface-2 px-3 py-1.5 text-sm placeholder:text-faint focus:border-accent-soft"
           />
           <button type="button" onClick={reset} className="rounded-md border border-line px-3 py-1.5 text-sm text-muted hover:text-ink">
             {tr.planner.resetTree}
           </button>
-          <button type="button" onClick={share} className="rounded-md bg-gold px-3 py-1.5 text-sm font-semibold text-black hover:bg-[#e2b964]">
+          <button type="button" onClick={share} className="rounded-md bg-accent px-3 py-1.5 text-sm font-semibold text-black hover:bg-[#fff0cc]">
             {copied ? tr.planner.linkCopied : tr.planner.share}
           </button>
         </div>
@@ -355,7 +356,7 @@ function PlannerInner({ tree: baseTree, initial }: { tree: TreeData; initial: Pl
             type="button"
             onClick={() => setTab(key)}
             className={`-mb-px whitespace-nowrap border-b-2 px-4 py-2 text-sm ${
-              tab === key ? "border-gold text-gold" : "border-transparent text-muted hover:text-ink"
+              tab === key ? "border-accent text-accent" : "border-transparent text-muted hover:text-ink"
             }`}
           >
             {label}
@@ -367,7 +368,7 @@ function PlannerInner({ tree: baseTree, initial }: { tree: TreeData; initial: Pl
         <div className="min-w-0">
           {(tab === "tree" || tab === "ascendancy") &&
             (tab === "ascendancy" && !ascendancy ? (
-              <p className="rounded-xl border border-line bg-surface p-8 text-center text-muted">
+              <p className="rounded-xl bg-surface p-8 text-center text-muted">
                 {tr.planner.pickAscendancy}
               </p>
             ) : (
@@ -392,15 +393,15 @@ function PlannerInner({ tree: baseTree, initial }: { tree: TreeData; initial: Pl
               </>
             ))}
           {(tab === "skills" || tab === "gear") && !catalog && (
-            <p className="rounded-xl border border-line bg-surface p-8 text-center text-muted">{tr.planner.loadingCatalog}</p>
+            <p className="rounded-xl bg-surface p-8 text-center text-muted">{tr.planner.loadingCatalog}</p>
           )}
           {tab === "skills" && catalog && <SkillsEditor gems={catalog.gems} skills={skills} onChange={setSkills} />}
           {tab === "gear" && catalog && <GearEditor items={catalog.items} gear={gear} onChange={setGear} />}
           {tab === "stats" && <StatsList stats={stats} />}
         </div>
         <aside className="hidden lg:block">
-          <div className="sticky top-20 rounded-xl border border-line bg-surface p-4">
-            <h3 className="font-display text-sm font-semibold uppercase tracking-wider text-gold">{tr.planner.statSummary}</h3>
+          <div className="sticky top-20 rounded-xl bg-surface p-4">
+            <h2 className="text-sm font-semibold text-accent">{tr.planner.statSummary}</h2>
             <StatsList stats={stats} compact />
           </div>
         </aside>
@@ -414,7 +415,7 @@ function Counter({ label, value, max }: { label: string; value: number; max: num
   return (
     <div className="text-sm">
       <span className="text-muted">{label} </span>
-      <b className={over ? "text-red-400" : "text-gold"}>{value}</b>
+      <b className={over ? "text-red-400" : "text-accent"}>{value}</b>
       <span className="text-faint"> / {max}</span>
     </div>
   );
@@ -431,10 +432,11 @@ function StatsList({ stats, compact = false }: { stats: { text: string; count: n
         type="search"
         value={filter}
         onChange={(e) => setFilter(e.target.value)}
+        aria-label={tr.planner.filterStats}
         placeholder={tr.planner.filterStats}
-        className="w-full rounded-md border border-line bg-surface-2 px-3 py-1.5 text-sm placeholder:text-faint focus:border-gold-soft focus:outline-none"
+        className="w-full rounded-md border border-line bg-surface-2 px-3 py-1.5 text-sm placeholder:text-faint focus:border-accent-soft"
       />
-      <ul className={`mt-3 space-y-1 overflow-y-auto pr-1 text-sm text-[#8fb6f0] ${compact ? "max-h-[60vh]" : ""}`}>
+      <ul className={`mt-3 space-y-1 overflow-y-auto pr-1 text-sm text-mod ${compact ? "max-h-[60vh]" : ""}`}>
         {shown.map((s) => (
           <li key={s.text}>{s.text}</li>
         ))}

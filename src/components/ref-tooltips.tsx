@@ -3,7 +3,7 @@
 // Game-style hover cards for gems, uniques and crafting currencies.
 // The server embeds each link's data in a `data-tip` attribute (see lib/tips.ts); TipScope listens for hover/focus
 // on those links anywhere inside it and shows one positioned card.
-import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from "react";
+import { useEffect, useId, useLayoutEffect, useRef, useState, type ReactNode } from "react";
 import type { RefTip } from "@/lib/types";
 
 const GAP = 10;
@@ -24,19 +24,30 @@ export function RefTooltips({ html, className }: { html: string; className?: str
   );
 }
 
-/** Shows a hover card for every `a[data-tip]` link inside it. Do not nest scopes. */
+/** Shows a hover card for every `[data-tip]` link or Atlas node inside it. Do not nest scopes. */
 export function TipScope({ children, className }: { children: ReactNode; className?: string }) {
   const root = useRef<HTMLDivElement>(null);
   const card = useRef<HTMLDivElement>(null);
+  const id = useId();
   const [tip, setTip] = useState<{ data: RefTip; anchor: HTMLElement } | null>(null);
   const [pos, setPos] = useState<{ left: number; top: number } | null>(null);
 
   useEffect(() => {
     const el = root.current;
     if (!el) return;
+    // Holds the scope and its card.
+    const holder = el.parentElement!;
+    // The card stays while the pointer goes to it, so it can be read zoomed in or selected.
+    let leaving = 0;
+    const later = () => {
+      window.clearTimeout(leaving);
+      leaving = window.setTimeout(() => setTip(null), 120);
+    };
     const show = (e: Event) => {
-      const a = (e.target as HTMLElement).closest<HTMLElement>("a[data-tip]");
+      if (card.current?.contains(e.target as Node)) return window.clearTimeout(leaving);
+      const a = (e.target as HTMLElement).closest<HTMLElement>("[data-tip]");
       if (!a || !el.contains(a)) return;
+      window.clearTimeout(leaving);
       try {
         setTip({ data: JSON.parse(a.dataset.tip!) as RefTip, anchor: a });
       } catch {
@@ -44,24 +55,40 @@ export function TipScope({ children, className }: { children: ReactNode; classNa
       }
     };
     const hide = (e: Event) => {
-      const a = (e.target as HTMLElement).closest("a[data-tip]");
+      const a = (e.target as HTMLElement).closest("[data-tip]");
       const next = (e as MouseEvent).relatedTarget as Node | null;
-      if (a && (!next || !a.contains(next))) setTip(null);
+      if (card.current?.contains(e.target as Node) ? !card.current.contains(next) : a && !a.contains(next)) later();
     };
-    el.addEventListener("mouseover", show);
-    el.addEventListener("mouseout", hide);
+    // Escape closes the card first; a second one reaches what is under it (the in-game view).
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== "Escape" || !card.current) return;
+      e.stopPropagation();
+      setTip(null);
+    };
+    window.addEventListener("keydown", onKey, true);
+    holder.addEventListener("mouseover", show);
+    holder.addEventListener("mouseout", hide);
     el.addEventListener("focusin", show);
     el.addEventListener("focusout", hide);
-    const clear = () => setTip(null);
+    // Focusing a link can scroll the page: its card follows it. A card opened by the pointer closes.
+    const clear = () => setTip((t) => (t && t.anchor === document.activeElement ? { ...t } : null));
     window.addEventListener("scroll", clear, { passive: true });
     return () => {
-      el.removeEventListener("mouseover", show);
-      el.removeEventListener("mouseout", hide);
+      window.clearTimeout(leaving);
+      window.removeEventListener("keydown", onKey, true);
+      holder.removeEventListener("mouseover", show);
+      holder.removeEventListener("mouseout", hide);
       el.removeEventListener("focusin", show);
       el.removeEventListener("focusout", hide);
       window.removeEventListener("scroll", clear);
     };
   }, []);
+
+  useEffect(() => {
+    if (!tip) return;
+    tip.anchor.setAttribute("aria-describedby", id);
+    return () => tip.anchor.removeAttribute("aria-describedby");
+  }, [tip, id]);
 
   // Place the card above the link, or below it when there is no room; keep it inside the viewport.
   useLayoutEffect(() => {
@@ -82,14 +109,19 @@ export function TipScope({ children, className }: { children: ReactNode; classNa
       {tip && (
         <div
           ref={card}
+          id={id}
           role="tooltip"
-          className="poe-tip pointer-events-none fixed z-50 w-80 max-w-[calc(100vw-1.5rem)]"
+          // Game text is in English on every page; glossary terms are translated.
+          lang={tip.data.kind === "term" ? undefined : "en"}
+          className="poe-tip fixed z-50 w-80 max-w-[calc(100vw-1.5rem)]"
           style={pos ? { left: pos.left, top: pos.top } : { left: 0, top: 0, visibility: "hidden" }}
         >
           {tip.data.kind === "gem" ? (
             <GemCard gem={tip.data} />
           ) : tip.data.kind === "unique" ? (
             <UniqueCard item={tip.data} />
+          ) : tip.data.kind === "atlas" ? (
+            <AtlasCard node={tip.data} />
           ) : tip.data.kind === "term" ? (
             <TermCard term={tip.data} />
           ) : (
@@ -97,6 +129,39 @@ export function TipScope({ children, className }: { children: ReactNode; classNa
           )}
         </div>
       )}
+    </>
+  );
+}
+
+function AtlasCard({ node }: { node: Extract<RefTip, { kind: "atlas" }> }) {
+  return (
+    <>
+      <div className="poe-tip-head poe-tip-head-currency">
+        <span className="poe-tip-name">{node.name}</span>
+      </div>
+      <div className="poe-tip-body">
+        {node.requires && <p className="poe-tip-prop">Requires {node.requires.replace(/\.$/, "")}</p>}
+        {node.level && <p className="poe-tip-prop">Applies to level {node.level}+ areas</p>}
+        {(node.requires || node.level) && <hr className="poe-tip-sep poe-tip-sep-currency" />}
+        {node.stats.map((l) => (
+          <p key={l} className="poe-tip-mod mb-1">
+            {l}
+          </p>
+        ))}
+        {node.options && (
+          <>
+            <hr className="poe-tip-sep poe-tip-sep-currency" />
+            <p className="poe-tip-prop">Choose one</p>
+            <ul className="mt-1 space-y-1.5">
+              {node.options.map((o) => (
+                <li key={o} className="poe-tip-desc whitespace-pre-line">
+                  {o}
+                </li>
+              ))}
+            </ul>
+          </>
+        )}
+      </div>
     </>
   );
 }

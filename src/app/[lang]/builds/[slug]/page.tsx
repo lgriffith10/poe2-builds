@@ -1,3 +1,4 @@
+import type { CSSProperties } from "react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -5,6 +6,7 @@ import { TipScope } from "@/components/ref-tooltips";
 import { BuildTreeViewer } from "@/components/build-tree-viewer";
 import { FavoriteButton } from "@/components/favorite-button";
 import { GearInventory } from "@/components/gear-inventory";
+import { GearStageProvider } from "@/components/gear-stage";
 import { LootFilterPanel } from "@/components/loot-filter-panel";
 import { FarmingRanking } from "@/components/farming-ranking";
 import { rankMechanics } from "@/lib/farming";
@@ -19,12 +21,12 @@ import { BuildTabs } from "@/components/build-tabs";
 import { ReleaseBanner } from "@/components/release-banner";
 import { isBefore, LATEST_PATCH, RELEASE } from "@/lib/release";
 import { buildChanges } from "@/lib/release-builds";
-import { classStyle } from "@/lib/classes";
-import { GemCheck, SkillGroupDone, SkillsProgress } from "@/components/gem-checklist";
+import { artUrl, classStyle } from "@/lib/classes";
+import { GemCheck, SkillGroupDone, SkillsChecklist } from "@/components/gem-checklist";
 import { supportKey } from "@/lib/gem-checklist";
 import { RotationStrip, type RotationGem, type RotationView } from "@/components/rotation-strip";
 import { stepFr } from "@/lib/step-labels";
-import { ClassEmblem, GemIcon, Pill, SectionTitle, TierBadge } from "@/components/ui";
+import { GemIcon, Portrait, SectionTitle, TierBadge } from "@/components/ui";
 import { gemTip } from "@/lib/tips";
 import { getBuild, getBuilds, type GemPriority } from "@/lib/builds";
 import { CAMPAIGN_CHOICES, type CampaignChoices } from "@/lib/campaign-rewards";
@@ -33,6 +35,7 @@ import { inventoryStages } from "@/lib/inventory";
 import { skillSources, type SkillSource } from "@/lib/skill-source";
 import { ladderPopularity } from "@/lib/ladder";
 import { prices } from "@/lib/prices";
+import { PriceNote } from "@/components/live-prices";
 
 const pctText = (share: number, lang: string) =>
   new Intl.NumberFormat(lang === "fr" ? "fr-FR" : "en-US", { style: "percent", maximumFractionDigits: share >= 0.1 ? 0 : 1 }).format(share);
@@ -157,6 +160,8 @@ export default async function BuildPage({ params }: PageProps<"/[lang]/builds/[s
       kind: it.kind,
       icon: it.icon,
       mods: it.mods,
+      affixes: it.affixes,
+      baseHref: it.baseHref,
       ranked: it.ranked,
       grantsUsed: it.grantsUsed,
       runes: it.runes.map((r) => ({ count: r.count, name: r.name, effect: r.effect, icon: r.icon })),
@@ -180,10 +185,10 @@ export default async function BuildPage({ params }: PageProps<"/[lang]/builds/[s
   ];
 
   // Prefix guide heading ids so they never collide with the fixed sections above.
-  const html = build.html.replace(/<h([23]) id="/g, '<h$1 id="guide-');
+  const html = foldFaq(build.html.replace(/<h([23]) id="/g, '<h$1 id="guide-'));
 
   return (
-    <article>
+    <article style={{ "--accent": classStyle(build.className).color } as CSSProperties}>
       <JsonLd
         data={[
           articleLd({
@@ -199,106 +204,71 @@ export default async function BuildPage({ params }: PageProps<"/[lang]/builds/[s
           ]),
         ]}
       />
-      <header className="relative overflow-hidden border-b border-line">
-        {/* The class colour lights the header from behind the emblem. */}
-        <div
-          aria-hidden
-          className="pointer-events-none absolute inset-0"
-          style={{ background: `radial-gradient(700px 320px at 8% 30%, ${classStyle(build.className).color}26, transparent 70%)` }}
-        />
-        <div className="relative mx-auto max-w-7xl px-4 pb-6 pt-5">
-          <div className="flex flex-wrap items-center justify-between gap-2">
-            <Link href={path("/builds")} className="text-sm text-muted hover:text-gold">
+      <header className="relative overflow-hidden">
+        <div className="mx-auto grid max-w-7xl gap-x-10 px-4 pb-6 pt-6 lg:grid-cols-[minmax(0,1fr)_20rem]">
+          <div className="min-w-0">
+            <Link href={path("/builds")} className="text-sm text-muted hover:text-accent">
               {tr.build.allBuilds}
             </Link>
-            <div className="flex flex-wrap items-center gap-2">
+            <h1 className="mt-3 font-display text-4xl font-bold leading-[1.05] text-accent sm:text-6xl">{build.title}</h1>
+            <p className="mt-3 flex items-center gap-3 text-lg">
+              <Portrait name={build.ascendancy} size={56} className="lg:hidden" />
+              {build.ascendancy}, {build.className}
+            </p>
+            <p className="mt-1 text-muted">
+              {capitalize(tr.common.plays[build.difficulty])}, {tr.common.budgets[build.budget]}.{" "}
+              {build.patch && `${fmt(tr.build.patch, { v: build.patch })}. `}
+              {popularity &&
+                `${
+                  popularity.skill
+                    ? fmt(tr.ladderMeta.popularity, { p: pctText(popularity.skill.share, lang), asc: build.ascendancy, skill: popularity.skill.name })
+                    : fmt(tr.ladderMeta.popularityAsc, { p: pctText(popularity.ascendancyShare, lang), asc: build.ascendancy })
+                }.`}
+            </p>
+            {build.source && (
+              <p className="mt-1 text-sm text-faint">
+                {build.origin === "guide" ? tr.build.basedOn : tr.build.drawnFrom}{" "}
+                <a href={build.source.url} className="text-muted underline underline-offset-2 hover:text-accent" rel="noopener">
+                  {build.source.title}
+                </a>{" "}
+                {tr.build.by} {build.source.author}
+                {build.source.updated && ` ${fmt(tr.build.updatedParen, { date: build.source.updated })}`}.
+              </p>
+            )}
+
+            <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-3">
+              {/* Opens the in-game view (PlayView listens to the hash). */}
+              <a href="#play" className="button text-lg">
+                {tr.build.play.start}
+              </a>
               <FavoriteButton slug={build.slug} title={build.title} labeled />
-              <Link
-                href={path(`/compare?a=${build.slug}`)}
-                className="rounded-lg border border-line px-3 py-1 text-sm text-muted hover:border-gold-soft hover:text-gold"
-              >
+              <Link href={path(`/compare?a=${build.slug}`)} className="text-sm font-medium text-muted hover:text-accent">
                 {tr.build.compareWith}
               </Link>
             </div>
-          </div>
 
-          <div className="mt-5 grid gap-6 md:grid-cols-[1fr_auto] md:items-end">
-            <div className="flex gap-5">
-              <span className="hidden sm:block">
-                <ClassEmblem name={build.className} size={84} />
-              </span>
-              <div className="min-w-0">
-                <h1 className="font-display text-3xl font-bold tracking-wide sm:text-[2.6rem] sm:leading-tight">{build.title}</h1>
-                <p className="mt-1 text-muted">
-                  <span className="text-ink">{build.ascendancy}</span>, {build.className}
-                  <span className="text-faint">
-                    {" "}
-                    — {build.patch && `${fmt(tr.build.patch, { v: build.patch })}, `}
-                    {fmt(tr.build.updatedBy, { date: build.updated, author: build.author })}
-                  </span>
-                </p>
-                {/* The build's identity is its skills: the main ones, as the game shows them. */}
-                <ul className="mt-4 flex flex-wrap items-center gap-2">
-                  {build.skills.slice(0, 5).map((s, i) => {
-                    const g = getGem(s.gem)!;
-                    return (
-                      <li key={s.gem}>
-                        <Link
-                          href={path(`/database/gems#${g.id}`)}
-                          data-tip={gemTip(g.name)}
-                          className={`flex items-center gap-2 rounded-lg border bg-surface/80 p-1 text-sm sm:pr-3 ${i === 0 ? "pr-3" : ""} hover:border-gold-soft ${i === 0 ? "border-gold-soft font-semibold text-ink" : "border-line text-muted"}`}
-                        >
-                          <GemIcon gem={g} size={i === 0 ? 34 : 28} />
-                          <span className={i === 0 ? undefined : "sr-only sm:not-sr-only"}>{g.name}</span>
-                        </Link>
-                      </li>
-                    );
-                  })}
-                </ul>
-              </div>
-            </div>
-
-            <dl className="flex gap-3 md:justify-end">
-              {TIER_CATEGORIES.map((c) => {
-                const r = build.ratings[c];
-                return r ? (
-                  <div key={c} className="flex w-20 flex-col items-center gap-1.5 text-center">
-                    <dd>
-                      <TierBadge
-                        tier={r.tier}
-                        size="lg"
-                        estimated={r.estimated}
-                        title={r.estimated ? fmt(tr.common.estimatedTier, { tier: r.tier }) : undefined}
-                      />
-                    </dd>
-                    <dt className="text-xs leading-tight text-muted">
-                      {tr.categories[c]}
-                      {r.estimated && <span className="block text-[10px] text-faint">{tr.common.estimated}</span>}
-                    </dt>
-                  </div>
-                ) : null;
-              })}
-            </dl>
-          </div>
-
-          <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm">
-            <Pill tone="gold">{fmt(tr.common.difficulty, { v: tr.levels[build.difficulty] })}</Pill>
-            <Pill tone="gold">{fmt(tr.common.budget, { v: tr.levels[build.budget] })}</Pill>
-            {popularity && (
-              <span className="text-muted">
-                {popularity.skill
-                  ? fmt(tr.ladderMeta.popularity, {
-                      p: pctText(popularity.skill.share, lang),
-                      asc: build.ascendancy,
-                      skill: popularity.skill.name,
-                    })
-                  : fmt(tr.ladderMeta.popularityAsc, { p: pctText(popularity.ascendancyShare, lang), asc: build.ascendancy })}{" "}
-                <Link href={path("/meta")} className="text-gold hover:underline">
-                  {tr.nav.meta}
-                </Link>
-              </span>
+            {TIER_CATEGORIES.some((c) => build.ratings[c]) && (
+              <dl className="mt-7 flex flex-wrap gap-x-5 gap-y-3 sm:gap-x-8">
+                {TIER_CATEGORIES.map((c) => {
+                  const r = build.ratings[c];
+                  return r ? (
+                    <div key={c} className="flex items-center gap-2.5">
+                      <dd>
+                        <TierBadge tier={r.tier} estimated={r.estimated} title={r.estimated ? fmt(tr.common.estimatedTier, { tier: r.tier }) : undefined} />
+                      </dd>
+                      <dt className="text-sm leading-tight">
+                        {tr.categories[c]}
+                        {r.estimated && <span className="block text-xs text-faint">{tr.common.estimated}</span>}
+                      </dt>
+                    </div>
+                  ) : null;
+                })}
+              </dl>
             )}
           </div>
+          <img src={artUrl(build.ascendancy)} alt="" width={900} height={900} className="art-fade -my-6 hidden w-full self-center lg:block" />
+        </div>
+        <div className="mx-auto max-w-7xl px-4 pb-4 empty:hidden">
           {/* A 1.0 guide untouched by a later patch is still right: no banner. */}
           {(build.legacy || isBefore(build.patch, RELEASE.version) || changed.length > 0) && (
             <ReleaseBanner
@@ -315,17 +285,6 @@ export default async function BuildPage({ params }: PageProps<"/[lang]/builds/[s
               {tr.build.sampleNotice}
             </p>
           )}
-          {build.source && (
-            <p className="mt-4 max-w-4xl text-xs leading-relaxed text-faint">
-              {build.origin === "guide" ? tr.build.basedOn : tr.build.drawnFrom}{" "}
-              <a href={build.source.url} className="text-gold-soft underline-offset-2 hover:text-gold hover:underline" rel="noopener">
-                {build.source.title}
-              </a>{" "}
-              {tr.build.by} {build.source.author}
-              {build.source.updated && ` ${fmt(tr.build.updatedParen, { date: build.source.updated })}`}.{" "}
-              {build.origin === "ladder" ? tr.build.ladderNote : build.origin === "creator" ? tr.build.creatorNote : tr.build.sourceNote}
-            </p>
-          )}
         </div>
       </header>
 
@@ -334,13 +293,9 @@ export default async function BuildPage({ params }: PageProps<"/[lang]/builds/[s
           <PlayView
             slug={build.slug}
             title={build.title}
+            ascendancyName={build.ascendancy}
+            accent={classStyle(build.className).color}
             leveling={leveling}
-            gemInfo={Object.fromEntries(
-              [...new Set(build.leveling.flatMap((p) => p.steps.flatMap((st) => st.skills.map((k) => k.gem))))].flatMap((name) => {
-                const g = getGem(name);
-                return g ? [[name, { tags: g.tags.filter((x) => !ATTRIBUTE_TAGS.has(x)), tier: g.tier }]] : [];
-              }),
-            )}
             skills={build.skills.map((s) => {
               const src = sources.get(s.gem)!;
               return {
@@ -367,107 +322,113 @@ export default async function BuildPage({ params }: PageProps<"/[lang]/builds/[s
               variantsSource: build.treeVariantsSource,
             }}
           />
-          <BuildTabs tabs={tabs}>
-          <section id="overview" data-panel="overview" className="scroll-mt-32">
-            <p className="text-lg leading-relaxed">{build.summary}</p>
-            <div className="mt-6 grid gap-4 sm:grid-cols-2">
+          <BuildTabs tabs={tabs} label={build.title}>
+          <section id="overview" role="tabpanel" aria-labelledby="tab-overview" data-panel="overview" className="scroll-mt-32">
+            <p className="max-w-[65ch] text-xl leading-relaxed">{build.summary}</p>
+            <div className="mt-8 grid max-w-5xl gap-x-12 gap-y-6 sm:grid-cols-2">
               <ProsCons title={tr.build.strengths} items={build.pros} tone="pro" />
               <ProsCons title={tr.build.weaknesses} items={build.cons} tone="con" />
             </div>
-            {guideToc.length > 0 && (
-              <nav aria-label={tr.build.guideContents} className="mt-10 flex flex-wrap gap-x-5 gap-y-2 border-y border-line py-3 text-sm">
-                {guideToc.map((x) => (
-                  <a key={x.id} href={`#${x.id}`} className="text-muted hover:text-gold">
-                    {x.text}
-                  </a>
-                ))}
-              </nav>
-            )}
-            <div className="prose-guide mt-8" dangerouslySetInnerHTML={{ __html: html }} />
+            <div className="mt-12 gap-x-16 lg:grid lg:grid-cols-[minmax(0,1fr)_13rem]">
+              {guideToc.length > 0 && (
+                <nav aria-label={tr.build.guideContents} className="lg:order-2">
+                  <div className="lg:sticky lg:top-36">
+                    <p className="font-semibold">{tr.build.guideContents}</p>
+                    <ul className="mt-2 flex flex-wrap gap-x-5 lg:block">
+                      {guideToc.map((x) => (
+                        <li key={x.id}>
+                          <a href={`#${x.id}`} className="block py-1.5 text-muted underline-offset-4 hover:text-accent hover:underline">
+                            {x.text}
+                          </a>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                </nav>
+              )}
+              <div className="min-w-0">
+                <div className="prose-guide build-guide mt-8 lg:mt-0" dangerouslySetInnerHTML={{ __html: html }} />
+                {build.source && (
+                  <p className="mt-12 max-w-[72ch] border-t border-line pt-4 text-sm leading-relaxed text-faint">
+                    {build.origin === "ladder" ? tr.build.ladderNote : build.origin === "creator" ? tr.build.creatorNote : tr.build.sourceNote}
+                  </p>
+                )}
+              </div>
+            </div>
           </section>
 
-          <section id="skills" data-panel="skills" className="scroll-mt-32">
-            <SectionTitle sub={tr.build.skillsSub}>{tr.common.skills}</SectionTitle>
-            <p className="-mt-3 mb-4 text-xs text-faint">{tr.build.skillFromHint}</p>
-            <SkillsProgress slug={build.slug} gems={build.skills.flatMap((s) => [s.gem, ...s.supports.map((x) => supportKey(s.gem, x))])} />
-            <div className="grid gap-3 lg:grid-cols-2">
-              {build.skills.map((s) => {
-                const gem = getGem(s.gem)!;
-                const src = sources.get(s.gem)!;
-                return (
-                  <div key={s.gem} className="rounded-xl border border-line bg-surface p-3">
-                    <div className="flex items-start gap-3">
-                      <span className="mt-3">
-                        <GemCheck slug={build.slug} gem={gem.name} />
-                      </span>
-                      <GemIcon gem={gem} size={44} />
-                      <div className="min-w-0 flex-1">
-                        <Link
-                          href={path(`/database/gems#${gem.id}`)}
-                          data-tip={gemTip(gem.name)}
-                          className="font-semibold hover:text-gold"
-                        >
-                          {gem.name}
-                        </Link>
-                        <div className="mt-1 flex flex-wrap items-center gap-1.5">
-                          <SourceChip kind={src.kind} label={sourceLabel(src)} />
-                          {s.weaponSet && (
-                            <span
-                              className="whitespace-nowrap rounded-full border px-2 py-0.5 text-xs"
-                              style={{ color: WEAPON_SET_COLORS[s.weaponSet].light, borderColor: WEAPON_SET_COLORS[s.weaponSet].main }}
-                              title={tr.build.weaponSetSkillHint}
-                            >
-                              {s.weaponSet === 1 ? tr.tree.weaponSet1 : tr.tree.weaponSet2}
-                            </span>
-                          )}
-                          <SkillGroupDone slug={build.slug} gems={[s.gem, ...s.supports.map((x) => supportKey(s.gem, x))]} />
-                          {s.level && (
-                            <span className="whitespace-nowrap rounded-full border border-sky-400/60 px-2 py-0.5 text-xs text-sky-300" title={tr.build.gemLevelHint}>
-                              {fmt(tr.build.gemLevel, { level: s.level })}
-                            </span>
-                          )}
-                        </div>
-                        {s.note && <p className="mt-1.5 text-sm text-muted">{s.note}</p>}
-                      </div>
-                    </div>
-                    {s.supports.length > 0 && (
-                      <div className="mt-3 flex flex-wrap gap-1.5 border-t border-line pt-3">
-                        {s.supports.map((name) => {
-                          const sup = getGem(name)!;
-                          return (
-                            <span
-                              key={name}
-                              className="flex items-center gap-1 rounded-md border border-line bg-surface-2 py-0.5 pl-1 pr-2 text-xs text-muted"
-                            >
-                              <GemCheck slug={build.slug} gem={sup.name} skill={s.gem} size="sm" />
-                              <Link href={path(`/database/gems#${sup.id}`)} data-tip={gemTip(sup.name)} className="flex items-center gap-1.5 hover:text-ink">
-                                <GemIcon gem={sup} size={22} />
-                                {sup.name}
-                              </Link>
-                            </span>
-                          );
-                        })}
-                      </div>
-                    )}
-                  </div>
-                );
-              })}
-            </div>
+          <section id="skills" role="tabpanel" aria-labelledby="tab-skills" data-panel="skills" className="scroll-mt-32">
             {build.rotations.length > 0 && (
-              <div className="mt-6">
-                <h3 className="font-semibold">{tr.build.rotation}</h3>
-                <p className="text-sm text-muted">{tr.build.rotationSub}</p>
-                <div className="mt-3 grid gap-3 lg:grid-cols-2">
+              <div className="mb-14">
+                <SectionTitle sub={tr.build.rotationSub}>{tr.build.rotation}</SectionTitle>
+                <div className="grid gap-x-10 gap-y-8 lg:grid-cols-2">
                   {build.rotations.map((r) => (
                     <RotationStrip key={r.name} rotation={localizeRotation(rotationView(r), lang)} gemsHref={path("/database/gems")} />
                   ))}
                 </div>
               </div>
             )}
+            <SectionTitle sub={tr.build.skillsSub}>{tr.common.skills}</SectionTitle>
+            <SkillsChecklist slug={build.slug} gems={build.skills.flatMap((s) => [s.gem, ...s.supports.map((x) => supportKey(s.gem, x))])}>
+              <ul className="divide-y divide-line border-y border-line">
+                {build.skills.map((s) => {
+                  const gem = getGem(s.gem)!;
+                  const src = sources.get(s.gem)!;
+                  return (
+                    <li key={s.gem} className="grid gap-x-10 gap-y-4 py-5 lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)]">
+                      <div className="flex items-start gap-3.5">
+                        <GemCheck slug={build.slug} gem={gem.name} className="mt-3.5" />
+                        <GemIcon gem={gem} size={48} />
+                        <div className="min-w-0 flex-1">
+                          <p className="flex flex-wrap items-baseline gap-x-3">
+                            <Link href={path(`/database/gems#${gem.id}`)} data-tip={gemTip(gem.name)} className="text-lg font-semibold hover:text-accent">
+                              {gem.name}
+                            </Link>
+                            {s.weaponSet && (
+                              <span className="whitespace-nowrap text-sm" style={{ color: WEAPON_SET_COLORS[s.weaponSet].light }} title={tr.build.weaponSetSkillHint}>
+                                {s.weaponSet === 1 ? tr.tree.weaponSet1 : tr.tree.weaponSet2}
+                              </span>
+                            )}
+                            <SkillGroupDone slug={build.slug} gems={[s.gem, ...s.supports.map((x) => supportKey(s.gem, x))]} />
+                          </p>
+                          {s.note && <p className="mt-0.5 max-w-[60ch] text-muted">{s.note}</p>}
+                          {(src.kind !== "gem" || s.level) && (
+                            <div className="mt-2 flex flex-wrap items-center gap-1.5">
+                              {src.kind !== "gem" && <SourceChip kind={src.kind} label={sourceLabel(src)} />}
+                              {s.level && (
+                                <span className="whitespace-nowrap rounded-md border border-sky-400/60 px-2 py-0.5 text-xs text-sky-300" title={tr.build.gemLevelHint}>
+                                  {fmt(tr.build.gemLevel, { level: s.level })}
+                                </span>
+                              )}
+                            </div>
+                          )}
+                        </div>
+                      </div>
+                      {s.supports.length > 0 && (
+                        <ul className="grid content-start gap-x-6 gap-y-2.5 pl-[3.875rem] sm:grid-cols-2 lg:pl-0">
+                          {s.supports.map((name) => {
+                            const sup = getGem(name)!;
+                            return (
+                              <li key={name} className="flex items-center gap-2.5">
+                                <GemCheck slug={build.slug} gem={sup.name} skill={s.gem} size="sm" />
+                                <Link href={path(`/database/gems#${sup.id}`)} data-tip={gemTip(sup.name)} className="flex min-w-0 items-center gap-2.5 text-muted hover:text-ink">
+                                  <GemIcon gem={sup} size={28} />
+                                  {sup.name}
+                                </Link>
+                              </li>
+                            );
+                          })}
+                        </ul>
+                      )}
+                    </li>
+                  );
+                })}
+              </ul>
+            </SkillsChecklist>
           </section>
 
           {leveling.length > 0 && (
-            <section id="leveling" data-panel="leveling" className="scroll-mt-32">
+            <section id="leveling" role="tabpanel" aria-labelledby="tab-leveling" data-panel="leveling" className="scroll-mt-32">
               <SectionTitle
                 sub={
                   <>
@@ -476,7 +437,7 @@ export default async function BuildPage({ params }: PageProps<"/[lang]/builds/[s
                       <>
                         {" "}
                         {tr.build.levelingFrom}{" "}
-                        <a href={build.levelingSource.url} rel="noopener" className="text-gold hover:underline">
+                        <a href={build.levelingSource.url} rel="noopener" className="text-accent underline underline-offset-4 hover:no-underline">
                           {build.levelingSource.title}
                         </a>
                         .
@@ -500,36 +461,38 @@ export default async function BuildPage({ params }: PageProps<"/[lang]/builds/[s
             </section>
           )}
 
-          <section id="stats" data-panel="gear" className="scroll-mt-32">
-            <SectionTitle sub={tr.build.statPriority.sub}>{tr.build.statPriority.title}</SectionTitle>
-            <StatPriority stages={statStages} initialStage={inventory.initial}
-              ordered={build.origin === "guide"}
-              labels={tr.build.statPriority}
-             />
-          </section>
-
-          <section id="gear" data-panel="gear" className="mt-14 scroll-mt-32">
+          <GearStageProvider initial={inventory.initial}>
+          <section id="gear" role="tabpanel" aria-labelledby="tab-gear" data-panel="gear" className="scroll-mt-32">
             <SectionTitle sub={tr.build.gearSub}>{tr.common.gear}</SectionTitle>
-            <Link href={path(`/items?build=${build.slug}`)} className="-mt-3 mb-4 inline-block text-sm text-gold-soft hover:text-gold">
+            <Link href={path(`/items?build=${build.slug}`)} className="-mt-3 mb-4 inline-block text-sm text-accent hover:text-accent">
               {tr.build.compareItemsLink}
             </Link>
             <GearInventory
               stages={inventory.stages}
-              initialStage={inventory.initial}
               slotLabels={tr.slots}
               weaponSetsLabel={tr.tree.weaponSets}
-              weaponLabels={{ title: tr.build.weapons, set1: tr.tree.weaponSet1, set2: tr.tree.weaponSet2 }}
+              weaponLabels={{ set1: tr.tree.weaponSet1, set2: tr.tree.weaponSet2 }}
               labels={{ runes: tr.build.socketed, ladder: tr.build.ladderSlot, craft: tr.build.craftThis, trade: tr.build.tradeSearch, tradeLevel: tr.build.tradeLevel, close: tr.build.closeCard, ...tr.build.modPriority }}
               hint={`${tr.build.inventoryHint} ${tr.build.modHint}`}
               priceLabels={{
-                divine: "Divine Orb",
-                exalted: "Exalted Orb",
                 stageTotal: tr.build.stageTotal,
-                note: fmt(tr.build.priceNote, { league: prices.league, date: prices.fetchedAt }),
+                note: <PriceNote text={tr.build.priceNote} league={prices.league} date={prices.fetchedAt} />,
               }}
             />
-            <h3 id="loot-filter" className="mt-6 scroll-mt-32 font-semibold">{tr.build.lootFilter.title}</h3>
-            <div className="mt-2">
+          </section>
+
+          <section id="stats" role="tabpanel" aria-labelledby="tab-gear" data-panel="gear" className="mt-16 scroll-mt-32">
+            <SectionTitle sub={tr.build.statPriority.sub}>{tr.build.statPriority.title}</SectionTitle>
+            <StatPriority stages={statStages}
+              ordered={build.origin === "guide"}
+              labels={tr.build.statPriority}
+             />
+          </section>
+          </GearStageProvider>
+
+          <section id="loot-filter" aria-label={tr.build.lootFilter.title} data-panel="gear" className="mt-16 scroll-mt-32">
+            <SectionTitle sub={tr.build.lootFilter.intro}>{tr.build.lootFilter.title}</SectionTitle>
+            <div>
               <LootFilterPanel
                 fileName={`ExileCodex-${build.slug}`}
                 targets={filterTargets(build, absoluteUrl(localePath(lang, `/builds/${build.slug}`)))}
@@ -538,10 +501,26 @@ export default async function BuildPage({ params }: PageProps<"/[lang]/builds/[s
             </div>
           </section>
 
-          <section id="passives" data-panel="passives" className="scroll-mt-32">
+          <section id="passives" role="tabpanel" aria-labelledby="tab-passives" data-panel="passives" className="scroll-mt-32">
+            <SectionTitle>{tr.build.ascendancyOrder}</SectionTitle>
+            <ol className="mb-14 grid gap-x-8 gap-y-6 sm:grid-cols-2 lg:grid-cols-4">
+              {ascNotables.map((n, i) => (
+                <li key={n.n} className="border-t-2 border-accent-soft pt-3">
+                  <p className="font-semibold">
+                    <span className="mr-2 text-accent">{i + 1}</span>
+                    {n.n}
+                  </p>
+                  <ul lang="en" className="mt-1 space-y-1 text-sm text-mod">
+                    {n.s?.map((s) => (
+                      <li key={s}>{s}</li>
+                    ))}
+                  </ul>
+                </li>
+              ))}
+            </ol>
             <SectionTitle sub={fmt(tr.build.pointsAllocated, { n: build.pointsUsed })}>{tr.common.passiveTree}</SectionTitle>
             {build.startFrom && (
-              <p className="mb-4 rounded-lg border border-line bg-surface px-4 py-3 text-sm text-muted">
+              <p className="mb-4 rounded-lg bg-surface px-4 py-3 text-sm text-muted">
                 {fmt(tr.build.startFromNote, { cls: build.startFrom })}
               </p>
             )}
@@ -552,30 +531,10 @@ export default async function BuildPage({ params }: PageProps<"/[lang]/builds/[s
               variants={build.treeVariants}
               variantsSource={build.treeVariantsSource}
             />
-            <div className="mt-6">
-              <div>
-                <h3 className="font-semibold">{tr.build.ascendancyOrder}</h3>
-                <ol className="mt-2 space-y-2">
-                  {ascNotables.map((n, i) => (
-                    <li key={n.n} className="flex gap-3 rounded-lg border border-line bg-surface p-3">
-                      <span className="font-display text-lg text-gold">{i + 1}</span>
-                      <div>
-                        <p className="font-semibold">{n.n}</p>
-                        <ul className="text-sm text-[#8fb6f0]">
-                          {n.s?.map((s) => (
-                            <li key={s}>{s}</li>
-                          ))}
-                        </ul>
-                      </div>
-                    </li>
-                  ))}
-                </ol>
-              </div>
-            </div>
           </section>
 
           {farming && (
-            <section id="farming" data-panel="farming" className="scroll-mt-32">
+            <section id="farming" role="tabpanel" aria-labelledby="tab-farming" data-panel="farming" className="scroll-mt-32">
               <SectionTitle sub={tr.build.farming.sub}>{tr.build.farming.title}</SectionTitle>
               <FarmingRanking ranking={farming} labels={tr.build.farming} path={path} />
             </section>
@@ -588,14 +547,26 @@ export default async function BuildPage({ params }: PageProps<"/[lang]/builds/[s
   );
 }
 
+/** FAQ paragraphs ("<strong>Question</strong> answer") become questions that open on their answer. */
+function foldFaq(html: string): string {
+  const at = html.indexOf('<h2 id="guide-faq"');
+  if (at < 0) return html;
+  const next = html.indexOf("<h2 ", at + 1);
+  const end = next < 0 ? html.length : next;
+  const faq = html
+    .slice(at, end)
+    .replace(/<p><strong>((?:(?!<\/strong>)[\s\S])+)<\/strong>\s*((?:(?!<\/p>)[\s\S])+)<\/p>/g, "<details><summary>$1</summary><p>$2</p></details>");
+  return html.slice(0, at) + faq + html.slice(end);
+}
+
 function ProsCons({ title, items, tone }: { title: string; items: string[]; tone: "pro" | "con" }) {
   return (
-    <div className="rounded-xl border border-line bg-surface p-4">
-      <h3 className={`font-semibold ${tone === "pro" ? "text-[#7fbf6a]" : "text-[#e07a6a]"}`}>{title}</h3>
-      <ul className="mt-2 space-y-1.5 text-sm">
+    <div>
+      <h2 className={`font-display text-xl font-bold ${tone === "pro" ? "text-gem-g" : "text-gem-r"}`}>{title}</h2>
+      <ul className="mt-3 space-y-2">
         {items.map((i) => (
           <li key={i} className="flex gap-2">
-            <span className={tone === "pro" ? "text-[#7fbf6a]" : "text-[#e07a6a]"}>{tone === "pro" ? "+" : "−"}</span>
+            <span className={tone === "pro" ? "text-gem-g" : "text-gem-r"}>{tone === "pro" ? "+" : "−"}</span>
             {i}
           </li>
         ))}
@@ -604,7 +575,7 @@ function ProsCons({ title, items, tone }: { title: string; items: string[]; tone
   );
 }
 
-const ATTRIBUTE_TAGS = new Set(["strength", "dexterity", "intelligence"]);
+const capitalize = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 const ROMAN: Record<string, number> = { i: 1, ii: 2, iii: 3, iv: 4 };
 /** Act number in a step or rotation name ("Act 2", "Act1 Step 3", "ACT I"), or null. */
 function actOf(name: string): number | null {
@@ -624,16 +595,16 @@ const localizeRotation = (r: RotationView, lang: string): RotationView =>
 function ChoiceList({ choices, tr, lang }: { choices: CampaignChoices; tr: Dictionary; lang: "en" | "fr" }) {
   const rows = CAMPAIGN_CHOICES.filter((c) => choices[c.id]);
   return (
-    <div className="mt-6">
-      <h3 className="font-semibold">{tr.build.choices}</h3>
+    <div className="mt-14">
+      <h3 className="text-xl font-bold">{tr.build.choices}</h3>
       <p className="text-sm text-muted">{tr.build.choicesSub}</p>
-      <ol className="mt-3 divide-y divide-line rounded-xl border border-line bg-surface">
+      <ol className="mt-4 divide-y divide-line border-y border-line">
         {rows.map((c) => {
           const pick = choices[c.id]!;
           const later = choices.maps?.[c.id];
           const others = Object.keys(c.options).filter((k) => k !== pick && k !== later);
           return (
-            <li key={c.id} className="grid gap-x-4 gap-y-1 p-3 sm:grid-cols-[11rem_1fr]">
+            <li key={c.id} className="grid gap-x-4 gap-y-1 py-4 sm:grid-cols-[14rem_1fr]">
               <div className="min-w-0">
                 <p className="text-sm font-semibold">{c.name[lang]}</p>
                 <p className="text-xs text-faint">
@@ -642,8 +613,8 @@ function ChoiceList({ choices, tr, lang }: { choices: CampaignChoices; tr: Dicti
               </div>
               <div className="min-w-0 text-sm">
                 <p>
-                  <span className="font-semibold text-gold">{c.options[pick][lang]}</span>{" "}
-                  <span className={`ml-1 rounded px-1.5 py-0.5 text-xs ${c.swappable ? "bg-surface-2 text-muted" : "bg-amber-950/60 text-amber-200"}`}>
+                  <span className="font-semibold">{c.options[pick][lang]}</span>{" "}
+                  <span className={`ml-1 text-sm ${c.swappable ? "text-faint" : "text-amber-200"}`}>
                     {c.swappable ? tr.build.choiceSwap : tr.build.choiceFinal}
                   </span>
                 </p>
@@ -679,18 +650,18 @@ function GemPriorityTable({
 }) {
   const cats = (["skills", "spirit", "supports"] as const).filter((c) => priority[c]?.length);
   return (
-    <div className="mt-6">
-      <h3 className="font-semibold">{tr.build.gemPriority}</h3>
+    <div className="mt-14">
+      <h3 className="text-xl font-bold">{tr.build.gemPriority}</h3>
       <p className="text-sm text-muted">{tr.build.gemPrioritySub}</p>
       <div className={`mt-3 grid gap-3 ${cats.length > 2 ? "lg:grid-cols-3" : "md:grid-cols-2"}`}>
         {cats.map((cat) => (
-          <div key={cat} className="rounded-xl border border-line bg-surface p-3">
-            <p className="font-display text-sm font-semibold uppercase tracking-wider text-gold">{tr.build.gemPriorityCats[cat]}</p>
+          <div key={cat} className="rounded-xl bg-surface p-3">
+            <p className="text-sm font-semibold text-accent">{tr.build.gemPriorityCats[cat]}</p>
             <ol className="mt-2 space-y-3">
               {/* Stage labels are often empty, so the position is part of the key. */}
               {priority[cat]!.map((st, si) => (
                 <li key={`${si}-${st.label}`}>
-                  <p className="text-xs uppercase tracking-wider text-faint">{label(st.label)}</p>
+                  <p className="text-xs text-faint">{label(st.label)}</p>
                   <ol className="mt-1 space-y-1">
                     {st.gems.map((name, i) => {
                       const gem = getGem(name)!;
@@ -698,7 +669,7 @@ function GemPriorityTable({
                         <li key={name} className="flex items-center gap-2 text-sm">
                           <span className="w-4 text-right text-xs tabular-nums text-faint">{i + 1}</span>
                           <GemIcon gem={gem} size={22} />
-                          <Link href={path(`/database/gems#${gem.id}`)} data-tip={gemTip(gem.name)} className="hover:text-gold">
+                          <Link href={path(`/database/gems#${gem.id}`)} data-tip={gemTip(gem.name)} className="hover:text-accent">
                             {gem.name}
                           </Link>
                         </li>

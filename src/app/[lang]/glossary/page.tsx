@@ -18,19 +18,19 @@ export default async function GlossaryPage({ params }: PageProps<"/[lang]/glossa
       <PageHeader title={t.glossary.title} sub={t.glossary.intro}>
         <nav className="mt-5 flex flex-wrap gap-2 text-sm">
           {GLOSSARY_GROUPS.map((g) => (
-            <a key={g} href={`#${g}`} className="rounded-lg border border-line px-3 py-1.5 text-muted hover:border-gold-soft hover:text-gold">
+            <a key={g} href={`#${g}`} className="rounded-lg border border-line px-3 py-1.5 text-muted hover:border-accent-soft hover:text-accent">
               {t.glossary.groups[g]}
             </a>
           ))}
         </nav>
       </PageHeader>
-      <div className="mx-auto max-w-4xl space-y-10 px-4 py-8">
+      <div className="page-narrow space-y-10 py-8">
         {GLOSSARY_GROUPS.map((g) => (
           <section key={g} id={g} className="scroll-mt-24">
-            <h2 className="mb-4 font-display text-xl font-semibold text-gold">{t.glossary.groups[g]}</h2>
-            <dl className="divide-y divide-line rounded-xl border border-line bg-surface">
+            <h2 className="mb-4 font-display text-xl font-bold">{t.glossary.groups[g]}</h2>
+            <dl className="divide-y divide-line rounded-xl bg-surface">
               {sorted(g).map((x) => (
-                <div key={x.id} id={x.id} className="scroll-mt-24 px-4 py-3 target:bg-gold/5">
+                <div key={x.id} id={x.id} className="scroll-mt-24 px-4 py-3 target:bg-accent/5">
                   <dt className="font-semibold">{x.name[lang]}</dt>
                   <dd className="mt-1 text-sm text-muted">{x.text[lang]}</dd>
                 </div>

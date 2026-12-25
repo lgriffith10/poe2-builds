@@ -87,6 +87,7 @@ export type RefTip =
   | ({ kind: "gem" } & Pick<Gem, "name" | "icon" | "color" | "type" | "tier" | "tags" | "text"> & GemDetails)
   | ({ kind: "unique" } & Pick<UniqueItem, "name" | "icon" | "base" | "category" | "level" | "implicits" | "mods">)
   | ({ kind: "currency" } & Pick<CurrencyItem, "name" | "icon" | "description" | "directions" | "essence" | "socket">)
+  | { kind: "atlas"; name: string; type: "small" | "notable" | "keystone"; stats: string[]; options?: string[]; requires?: string; level?: number }
   | { kind: "term"; name: string; text: string };
 
 /** Crafting consumable of the currency wiki (scripts/currency-data.mjs). */

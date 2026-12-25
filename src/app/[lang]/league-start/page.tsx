@@ -33,7 +33,7 @@ export default async function LeagueStartPage({ params }: PageProps<"/[lang]/lea
   return (
     <>
       <PageHeader title={tl.title} sub={tl.intro} />
-      <div className="mx-auto max-w-4xl space-y-10 px-4 py-8">
+      <div className="page-narrow space-y-10 py-8">
         <LeagueChecklist groups={groups} />
         <p className="text-xs text-faint">{tl.note}</p>
         <BeginnerPicks lang={lang} />

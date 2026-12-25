@@ -105,7 +105,7 @@ items:
 
 Expedition money comes from Remnants: more of them, more Runic modifiers on them, and more loot for each modifier. Take Expanding Territory for the extra Remnant first, then Gaining Traction and Calculated Investment, which turn every modifier into more and better loot. Logbooks come next, then the explosive and Grand Expedition nodes. Double or Nothing raises the stakes: take its extra modifier only if your build survives dangerous Remnants. Cultivate the Sea, a biome choice for ocean maps, is left out. In maps, run Ocean maps and Grand Expeditions and unearth every Runic monster on the way: they drop Logbooks.
 
-How to read the tree: the numbers give the order to take the notables in as your points come in, and the gold path marks the small nodes on the way. Hover a node for its exact effect; keystones (dashed rings) make you pick one option, given by the arrow in the list. This order is our own reading of the tree, built around the strategy above.
+How to read the tree: the numbers give the order to take the notables in as your points come in, and the gold path marks the small nodes on the way. Hover a node for its exact effect; keystones (the largest rings) make you pick one option, given by the arrow in the list. This order is our own reading of the tree, built around the strategy above.
 
 ```atlas
 tree: Expedition

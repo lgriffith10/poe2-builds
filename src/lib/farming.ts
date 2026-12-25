@@ -12,16 +12,19 @@ import type { Tier } from "./types";
 export const MECHANICS = ["breach", "ritual", "delirium", "expedition", "abyss", "temple", "sekhemas", "chaos"] as const;
 export type MechanicId = (typeof MECHANICS)[number];
 
-/** Display name and page (/farming/<slug>, content/farming/<id>.md) of each mechanic. */
-export const MECHANIC_INFO: Record<MechanicId, { name: string; slug: string }> = {
-  breach: { name: "Breach", slug: "breach" },
-  ritual: { name: "Ritual", slug: "ritual" },
-  delirium: { name: "Delirium", slug: "delirium" },
-  expedition: { name: "Expedition", slug: "expedition" },
-  abyss: { name: "Abyss", slug: "abyss" },
-  temple: { name: "Vaal Temple", slug: "temple" },
-  sekhemas: { name: "Trial of the Sekhemas", slug: "sekhemas" },
-  chaos: { name: "Trial of Chaos", slug: "chaos" },
+/**
+ * Display name and page (/farming/<slug>, content/farming/<id>.md) of each mechanic, the colour its pages take
+ * (--accent) and its Atlas sub-tree (lib/atlas-tree.ts); the two trials have none.
+ */
+export const MECHANIC_INFO: Record<MechanicId, { name: string; slug: string; color: string; atlas: string | null }> = {
+  breach: { name: "Breach", slug: "breach", color: "#c39bff", atlas: "Breach" },
+  ritual: { name: "Ritual", slug: "ritual", color: "#ff8a75", atlas: "Ritual" },
+  delirium: { name: "Delirium", slug: "delirium", color: "#b7c6e4", atlas: "Delirium" },
+  expedition: { name: "Expedition", slug: "expedition", color: "#6cb4f7", atlas: "Expedition" },
+  abyss: { name: "Abyss", slug: "abyss", color: "#7ddb83", atlas: "Abyss" },
+  temple: { name: "Vaal Temple", slug: "temple", color: "#f2b34c", atlas: "Incursion" },
+  sekhemas: { name: "Trial of the Sekhemas", slug: "sekhemas", color: "#58d1c5", atlas: null },
+  chaos: { name: "Trial of Chaos", slug: "chaos", color: "#f28cc6", atlas: null },
 };
 /** Page of one mechanic. */
 export const mechanicHref = (id: MechanicId) => `/farming/${MECHANIC_INFO[id].slug}`;

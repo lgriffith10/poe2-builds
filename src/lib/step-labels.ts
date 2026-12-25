@@ -1,5 +1,7 @@
 // Source planners label leveling steps and rotations in English; this translates the common words for the French site.
 const FR_WORDS: [RegExp, string][] = [
+  [/\bEarly Clear(?:ing)?\b/gi, "Nettoyage en début de campagne"],
+  [/\bEarly Single Target\b/gi, "Cible unique en début de campagne"],
   [/\bPre-buff before boss fight\b/gi, "buffs avant le combat de boss"],
   [/\bSingle Target\b/gi, "Cible unique"],
   [/\b(?:Pack|Map) Clear(?:ing)?\b/gi, "Nettoyage"],

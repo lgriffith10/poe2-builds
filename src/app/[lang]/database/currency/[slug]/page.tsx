@@ -9,13 +9,13 @@ import { alternates, pageI18n, resolveLang } from "@/i18n/server";
 import {
   currencies,
   currencyFamily,
-  currencyPrice,
   currencyPriceTag,
   currencySummary,
   getCurrencyBySlug,
   simulatorNames,
 } from "@/lib/currency";
 import { prices } from "@/lib/prices";
+import { PriceAmount, PriceNote } from "@/components/live-prices";
 import type { CurrencyItem } from "@/lib/types";
 
 export function generateStaticParams() {
@@ -41,8 +41,7 @@ export default async function CurrencyItemPage({ params }: PageProps<"/[lang]/da
   const c = getCurrencyBySlug((await params).slug);
   if (!c) notFound();
   const tp = t.database.currencyPage;
-  const div = currencyPrice(c.name);
-  const price = div == null ? null : currencyPriceTag(div, lang);
+  const price = currencyPriceTag(c.name, lang);
   const family = currencyFamily(c);
   const familySet = new Set(family);
   const more = currencies.filter((x) => x.category === c.category && x !== c && !familySet.has(x)).slice(0, 12);
@@ -57,7 +56,7 @@ export default async function CurrencyItemPage({ params }: PageProps<"/[lang]/da
           [c.name, href(c)],
         ])}
       />
-      <Link href={path("/database/currency")} className="text-sm text-muted hover:text-gold">
+      <Link href={path("/database/currency")} className="text-sm text-muted hover:text-accent">
         ← {tp.back}
       </Link>
       <div className="mt-4 grid gap-8 lg:grid-cols-[340px_1fr]">
@@ -75,11 +74,10 @@ export default async function CurrencyItemPage({ params }: PageProps<"/[lang]/da
               {price && (
                 <Fact label={tp.price}>
                   <span className="inline-flex items-center gap-1">
-                    ≈ {price.amount}
-                    <img src={price.icon} alt={price.unit} width={18} height={18} className="h-[18px] w-[18px]" />
+                    ≈ <PriceAmount tag={price} size={18} />
                   </span>
-                  <span className="mt-0.5 block text-[11px] font-normal text-faint">
-                    {fmt(tp.priceSource, { league: prices.league, date: prices.fetchedAt })}
+                  <span className="mt-0.5 block text-xs font-normal text-faint">
+                    <PriceNote text={tp.priceSource} league={prices.league} date={prices.fetchedAt} />
                   </span>
                 </Fact>
               )}
@@ -90,14 +88,14 @@ export default async function CurrencyItemPage({ params }: PageProps<"/[lang]/da
 
           {c.essence && (
             <section>
-              <h2 className="mb-2 font-display text-lg text-gold">{tp.essenceEffects}</h2>
+              <h2 className="mb-2 font-display text-xl text-accent">{tp.essenceEffects}</h2>
               <Table head={[tp.essenceClass, tp.essenceEffects]} rows={c.essence.map((e) => [e.classes.join(", "), e.text])} />
             </section>
           )}
 
           {c.socket && (
             <section>
-              <h2 className="mb-2 font-display text-lg text-gold">{tp.socketEffects}</h2>
+              <h2 className="mb-2 font-display text-xl text-accent">{tp.socketEffects}</h2>
               <Table
                 head={[tp.socketSlot, tp.socketEffects]}
                 rows={c.socket.map((s) => [
@@ -109,10 +107,10 @@ export default async function CurrencyItemPage({ params }: PageProps<"/[lang]/da
           )}
 
           {simulatorNames.has(c.name) && (
-            <section className="rounded-xl border border-gold-soft/50 bg-gold/5 p-4">
-              <h2 className="font-display text-lg text-gold">{tp.inSimulator}</h2>
-              <Link href={path("/craft")} className="mt-1 inline-block text-sm text-gold hover:underline">
-                {tp.openSimulator} →
+            <section className="rounded-xl border border-accent-soft/50 bg-accent/5 p-4">
+              <h2 className="font-display text-xl text-accent">{tp.inSimulator}</h2>
+              <Link href={path("/craft")} className="mt-1 inline-block text-sm text-accent hover:underline">
+                {tp.openSimulator}
               </Link>
             </section>
           )}
@@ -133,8 +131,8 @@ export default async function CurrencyItemPage({ params }: PageProps<"/[lang]/da
 
 function Fact({ label, children }: { label: string; children: React.ReactNode }) {
   return (
-    <div className="rounded-lg border border-line bg-surface px-3 py-2">
-      <dt className="text-[11px] uppercase tracking-wider text-faint">{label}</dt>
+    <div className="rounded-lg bg-surface px-3 py-2">
+      <dt className="text-xs text-faint">{label}</dt>
       <dd className="mt-0.5 font-semibold tabular-nums text-ink">{children}</dd>
     </div>
   );
@@ -144,7 +142,7 @@ function Table({ head, rows }: { head: [string, string]; rows: [string, string][
   return (
     <div className="overflow-x-auto rounded-lg border border-line">
       <table className="w-full text-left text-sm">
-        <thead className="bg-surface-2 text-xs uppercase tracking-wider text-faint">
+        <thead className="bg-surface-2 text-xs text-faint">
           <tr>
             {head.map((h) => (
               <th key={h} className="px-3 py-2 font-medium">
@@ -157,7 +155,7 @@ function Table({ head, rows }: { head: [string, string]; rows: [string, string][
           {rows.map(([a, b]) => (
             <tr key={a} className="border-t border-line">
               <td className="px-3 py-2 align-top text-muted">{a}</td>
-              <td className="whitespace-pre-line px-3 py-2 text-[#8fb6f0]">{b}</td>
+              <td lang="en" className="whitespace-pre-line px-3 py-2 text-mod">{b}</td>
             </tr>
           ))}
         </tbody>
@@ -169,13 +167,13 @@ function Table({ head, rows }: { head: [string, string]; rows: [string, string][
 function Related({ title, items, href }: { title: string; items: CurrencyItem[]; href: (c: CurrencyItem) => string }) {
   return (
     <section>
-      <h2 className="mb-2 font-display text-lg text-gold">{title}</h2>
+      <h2 className="mb-2 font-display text-xl text-accent">{title}</h2>
       <div className="flex flex-wrap gap-2">
         {items.map((x) => (
           <Link
             key={x.slug}
             href={href(x)}
-            className="inline-flex items-center gap-2 rounded-lg border border-line bg-surface py-1 pl-1 pr-3 text-sm text-[#c9b37e] hover:border-gold-soft"
+            className="inline-flex items-center gap-2 rounded-lg bg-surface py-1 pl-1 pr-3 text-sm text-[#c9b37e] hover:border-accent-soft"
           >
             <ItemIcon src={x.icon} alt="" size={32} />
             {x.name}

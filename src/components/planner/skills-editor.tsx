@@ -43,15 +43,16 @@ export function SkillsEditor({
       {skills.map((group, i) => {
         const gem = byName.get(group.gem.toLowerCase());
         return (
-          <div key={i} className="rounded-xl border border-line bg-surface p-4">
+          <div key={i} className="rounded-xl bg-surface p-4">
             <div className="flex items-center gap-3">
               {gem ? <GemIcon gem={gem} size={44} /> : <span className="h-11 w-11 rounded-md border border-dashed border-line-strong" />}
               <input
                 list={activeId}
                 value={group.gem}
                 onChange={(e) => update(i, { ...group, gem: e.target.value })}
+                aria-label={t.planner.skillGem}
                 placeholder={t.planner.skillGem}
-                className="min-w-0 flex-1 rounded-md border border-line bg-surface-2 px-3 py-2 text-sm focus:border-gold-soft focus:outline-none"
+                className="min-w-0 flex-1 rounded-md border border-line bg-surface-2 px-3 py-2 text-sm focus:border-accent-soft"
               />
               <button
                 type="button"
@@ -77,8 +78,9 @@ export function SkillsEditor({
                         next[k] = e.target.value;
                         update(i, { ...group, supports: next.map((s) => s ?? "") });
                       }}
+                      aria-label={fmt(t.planner.support, { n: k + 1 })}
                       placeholder={fmt(t.planner.support, { n: k + 1 })}
-                      className="min-w-0 flex-1 rounded-md border border-line bg-surface-2 px-2 py-1.5 text-sm focus:border-gold-soft focus:outline-none"
+                      className="min-w-0 flex-1 rounded-md border border-line bg-surface-2 px-2 py-1.5 text-sm focus:border-accent-soft"
                     />
                   </div>
                 );
@@ -90,7 +92,7 @@ export function SkillsEditor({
       <button
         type="button"
         onClick={() => onChange([...skills, { gem: "", supports: [] }])}
-        className="w-full rounded-xl border border-dashed border-line-strong py-3 text-sm text-muted hover:border-gold-soft hover:text-gold"
+        className="w-full rounded-xl border border-dashed border-line-strong py-3 text-sm text-muted hover:border-accent-soft hover:text-accent"
       >
         {t.planner.addSkill}
       </button>

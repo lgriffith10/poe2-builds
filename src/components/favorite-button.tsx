@@ -21,22 +21,12 @@ export function FavoriteButton({
     <button
       type="button"
       onClick={() => toggle(slug)}
-      aria-pressed={on}
-      aria-label={label}
+      // The name says what a click does, and starts with the visible text when there is one.
+      aria-label={labeled ? `${on ? t.favorites.saved : t.favorites.save} : ${label}` : label}
       title={label}
-      className={
-        labeled
-          ? `inline-flex items-center gap-1.5 rounded-lg border px-3 py-1 text-sm ${
-              on
-                ? "border-gold-soft bg-gold/10 text-gold"
-                : "border-line-strong text-muted hover:border-gold-soft hover:text-gold"
-            }`
-          : `inline-flex h-8 w-8 items-center justify-center rounded-md border bg-surface/80 ${
-              on
-                ? "border-gold-soft text-gold"
-                : "border-line text-faint hover:border-gold-soft hover:text-gold"
-            }`
-      }
+      className={`inline-flex items-center gap-1.5 text-sm font-medium ${labeled ? "py-2" : "h-9 w-9 justify-center"} ${
+        on ? "text-accent" : labeled ? "text-muted hover:text-accent" : "text-faint hover:text-accent"
+      }`}
     >
       <Star filled={on} />
       {labeled && <span>{on ? t.favorites.saved : t.favorites.save}</span>}

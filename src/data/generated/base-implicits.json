@@ -1,0 +1,1338 @@
+{
+ "crimson-amulet": [
+  "(2-4) Life Regeneration per second"
+ ],
+ "azure-amulet": [
+  "(20-30)% increased Mana Regeneration Rate"
+ ],
+ "dusk-amulet": [
+  "+1 Prefix Modifier allowed",
+  "-1 Suffix Modifier allowed"
+ ],
+ "gloam-amulet": [
+  "-1 Prefix Modifier allowed",
+  "+1 Suffix Modifier allowed"
+ ],
+ "penumbra-amulet": [
+  "+2 Prefix Modifiers allowed",
+  "-2 Suffix Modifiers allowed"
+ ],
+ "tenebrous-amulet": [
+  "-2 Prefix Modifiers allowed",
+  "+2 Suffix Modifiers allowed"
+ ],
+ "twisted-amulet": [
+  "-1 Prefix Modifier allowed"
+ ],
+ "distorted-amulet": [
+  "-1 Suffix Modifier allowed"
+ ],
+ "amber-amulet": [
+  "+(10-15) to Strength"
+ ],
+ "jade-amulet": [
+  "+(10-15) to Dexterity"
+ ],
+ "lapis-amulet": [
+  "+(10-15) to Intelligence"
+ ],
+ "pearlescent-amulet": [
+  "+(7-10)% to all Elemental Resistances"
+ ],
+ "lunar-amulet": [
+  "+(20-30) to maximum Energy Shield"
+ ],
+ "bloodstone-amulet": [
+  "+(30-40) to maximum Life"
+ ],
+ "stellar-amulet": [
+  "+(5-7) to all Attributes"
+ ],
+ "solar-amulet": [
+  "+(10-15) to Spirit"
+ ],
+ "gold-amulet": [
+  "(12-20)% increased Rarity of Items found"
+ ],
+ "corona-amulet": [
+  "This item gains bonuses from Socketed Items as though it was a Helmet"
+ ],
+ "lament-amulet": [
+  "-1 Prefix Modifier allowed"
+ ],
+ "portent-amulet": [
+  "-1 Suffix Modifier allowed"
+ ],
+ "absent-amulet": [
+  "-1 Prefix Modifier allowed",
+  "-1 Suffix Modifier allowed"
+ ],
+ "veridical-chain": [
+  "+(30-40) to maximum Runic Ward"
+ ],
+ "scarlet-pendant": [
+  "(15-25)% of Skill Mana Costs Converted to Life Costs"
+ ],
+ "runemastered-veridical-chain": [
+  "(15-20)% increased maximum Runic Ward"
+ ],
+ "enriched-crimson-amulet": [
+  "Regenerate (1.5-3)% of maximum Life per second"
+ ],
+ "enriched-bloodstone-amulet": [
+  "(5-7)% increased maximum Life"
+ ],
+ "rawhide-belt": [
+  "(30-40)% increased Life Recovery from Flasks"
+ ],
+ "linen-belt": [
+  "(30-40)% increased Mana Recovery from Flasks"
+ ],
+ "wide-belt": [
+  "(20-30)% increased Flask Charges gained"
+ ],
+ "long-belt": [
+  "(15-20)% increased Charm Effect Duration"
+ ],
+ "plate-belt": [
+  "+(140-180) to Armour"
+ ],
+ "ornate-belt": [
+  "(15-10)% reduced Charm Charges used"
+ ],
+ "invoking-belt": [
+  "Has 1 Charm Slot",
+  "(8-12)% increased Cast Speed"
+ ],
+ "sinew-belt": [
+  "Has 1 Charm Slot",
+  "+(15-20) to Strength"
+ ],
+ "forking-belt": [
+  "Has 1 Charm Slot",
+  "Adds 1 to (20-30) Lightning damage to Attacks"
+ ],
+ "mail-belt": [
+  "(15-10)% reduced Flask Charges used"
+ ],
+ "double-belt": [
+  "(20-30)% increased Charm Charges gained"
+ ],
+ "heavy-belt": [
+  "(20-30)% increased Stun Threshold"
+ ],
+ "stalking-belt": [
+  "Has 1 Charm Slot",
+  "This item gains bonuses from Socketed Items as though it was Boots"
+ ],
+ "utility-belt": [
+  "20% of Flask Recovery applied Instantly"
+ ],
+ "loaded-belt": [
+  "Grenade Skills have +1 Cooldown Use",
+  "Ammunition Skills load (100-150)% increased number of Bolts"
+ ],
+ "fine-belt": [
+  "Flasks gain (0.25-0.33) charges per Second"
+ ],
+ "runemastered-heavy-belt": [
+  "(20-30)% increased Stun Threshold",
+  "Flasks gain (0.5-1) charges per Second"
+ ],
+ "colosseum-plate": [
+  "Cannot be Light Stunned"
+ ],
+ "strider-vest": [
+  "(15-20)% increased Effect of your Mark Skills"
+ ],
+ "lamellar-mail": [
+  "(15-20)% increased Cooldown Recovery Rate"
+ ],
+ "runeforged-colosseum-plate": [
+  "Cannot be Light Stunned"
+ ],
+ "runeforged-strider-vest": [
+  "(15-20)% increased Effect of your Mark Skills"
+ ],
+ "runeforged-lamellar-mail": [
+  "(15-20)% increased Cooldown Recovery Rate"
+ ],
+ "champion-cuirass": [
+  "Grants (10-15)% of this item's Armour to Allies in your Presence"
+ ],
+ "hardleather-coat": [
+  "Gain Deflection Rating equal to (15-20)% of Evasion Rating"
+ ],
+ "gladiator-armour": [
+  "Generate 1 Glory when Hit by an Enemy"
+ ],
+ "runeforged-champion-cuirass": [
+  "Grants (10-15)% of this item's Armour to Allies in your Presence"
+ ],
+ "runeforged-hardleather-coat": [
+  "Gain Deflection Rating equal to (15-20)% of Evasion Rating"
+ ],
+ "runeforged-gladiator-armour": [
+  "Generate 1 Glory when Hit by an Enemy"
+ ],
+ "glorious-plate": [
+  "Skills generate (3-5) Glory when you Warcry"
+ ],
+ "exquisite-vest": [
+  "Ignore all Movement Penalties from Armour"
+ ],
+ "havoc-raiment": [
+  "Offering Skills have (20-30)% increased Buff effect"
+ ],
+ "heroic-armour": [
+  "Banner Skills have (12-20)% increased Aura Magnitudes"
+ ],
+ "revered-vestments": [
+  "Immune to Curses"
+ ],
+ "reckoner-jacket": [
+  "Gain 1 Tailwind when you enter Stealth"
+ ],
+ "runeforged-glorious-plate": [
+  "Skills generate (3-5) Glory when you Warcry"
+ ],
+ "runeforged-exquisite-vest": [
+  "Ignore all Movement Penalties from Armour"
+ ],
+ "runeforged-havoc-raiment": [
+  "Offering Skills have (20-30)% increased Buff effect"
+ ],
+ "runeforged-heroic-armour": [
+  "Banner Skills have (12-20)% increased Aura Magnitudes"
+ ],
+ "runeforged-revered-vestments": [
+  "Immune to Curses"
+ ],
+ "runeforged-reckoner-jacket": [
+  "Gain 1 Tailwind when you enter Stealth"
+ ],
+ "sacrificial-regalia": [
+  "+1 to Level of all Corrupted Skill Gems"
+ ],
+ "grasping-mail": [
+  "Can roll Ring Modifiers",
+  "Catalysts can be applied to this item"
+ ],
+ "runeforged-grasping-mail": [
+  "Can roll Ring Modifiers",
+  "Catalysts can be applied to this item"
+ ],
+ "runemastered-grasping-mail": [
+  "Can roll Ring Modifiers",
+  "Catalysts can be applied to this item"
+ ],
+ "runefathers-grasping-mail": [
+  "Can roll Ring Modifiers",
+  "Catalysts can be applied to this item"
+ ],
+ "swiftstalker-coat": [
+  "(30-20)% reduced Slowing Potency of Debuffs on You"
+ ],
+ "dastard-armour": [
+  "+(60-80) to maximum Life"
+ ],
+ "runeforged-sacrificial-regalia": [
+  "+1 to Level of all Corrupted Skill Gems",
+  "(2-4)% increased Chaos Damage for each Corrupted Item Equipped"
+ ],
+ "runeforged-swiftstalker-coat": [
+  "(30-20)% reduced Slowing Potency of Debuffs on You"
+ ],
+ "runeforged-dastard-armour": [
+  "+(60-80) to maximum Life"
+ ],
+ "runemastered-heroic-armour": [
+  "+(60-80) to maximum Life"
+ ],
+ "runemastered-reckoner-jacket": [
+  "Gain 1 Tailwind when you enter Stealth"
+ ],
+ "runemastered-sacrificial-regalia": [
+  "+1 to Level of all Corrupted Skill Gems"
+ ],
+ "runemastered-chieftain-cuirass": [
+  "+20 to Spirit"
+ ],
+ "runemastered-lamellar-mail": [
+  "(15-20)% increased Cooldown Recovery Rate"
+ ],
+ "runemastered-gladiator-armour": [
+  "Generate 1 Glory when Hit by an Enemy"
+ ],
+ "conqueror-plate": [
+  "Intimidate enemies when they Hit you"
+ ],
+ "belted-coat": [
+  "Charms applied to you have (15-25)% increased Effect"
+ ],
+ "arcane-raiment": [
+  "+1 to maximum number of Elemental Infusions"
+ ],
+ "tournament-mail": [
+  "+(20-25)% to Lightning Resistance"
+ ],
+ "corvus-mantle": [
+  "Temporary Minion Skills have +(1-2) to Limit of Minions summoned"
+ ],
+ "umbral-garb": [
+  "Gain Accuracy Rating equal to your Intelligence"
+ ],
+ "runeforged-conqueror-plate": [
+  "Intimidate enemies when they Hit you"
+ ],
+ "runeforged-belted-coat": [
+  "Charms applied to you have (15-25)% increased Effect"
+ ],
+ "runeforged-arcane-raiment": [
+  "+1 to maximum number of Elemental Infusions"
+ ],
+ "runeforged-tournament-mail": [
+  "+(20-25)% to Lightning Resistance"
+ ],
+ "runeforged-corvus-mantle": [
+  "Temporary Minion Skills have +(1-2) to Limit of Minions summoned"
+ ],
+ "runeforged-umbral-garb": [
+  "Gain Accuracy Rating equal to your Intelligence"
+ ],
+ "ornate-plate": [
+  "Regenerate (1.5-2.5)% of maximum Life per second"
+ ],
+ "flowing-raiment": [
+  "(40-50)% increased Mana Regeneration Rate"
+ ],
+ "shrouded-mail": [
+  "+(20-25)% to Lightning Resistance"
+ ],
+ "conjurer-mantle": [
+  "+(20-30) to Spirit"
+ ],
+ "rambler-jacket": [
+  "+(7-13)% to Chaos Resistance"
+ ],
+ "runeforged-ornate-plate": [
+  "Regenerate (1.5-2.5)% of maximum Life per second"
+ ],
+ "runeforged-flowing-raiment": [
+  "(30-40)% increased Runic Ward Regeneration Rate"
+ ],
+ "runeforged-shrouded-mail": [
+  "+(20-25)% to Lightning Resistance"
+ ],
+ "runeforged-conjurer-mantle": [
+  "+(20-30) to Spirit"
+ ],
+ "runeforged-rambler-jacket": [
+  "+(7-13)% to Chaos Resistance"
+ ],
+ "runemastered-revered-vestments": [
+  "Immune to Curses"
+ ],
+ "runemastered-corvus-mantle": [
+  "+(20-30) to Spirit"
+ ],
+ "adorned-coat": [
+  "You are Immune to Bleeding"
+ ],
+ "enlightened-robe": [
+  "(25-35)% increased effect of Arcane Surge on you"
+ ],
+ "overclad-armour": [
+  "Gain (5-8)% of Evasion Rating as extra Armour"
+ ],
+ "runeforged-adorned-coat": [
+  "You are Immune to Bleeding"
+ ],
+ "runeforged-enlightened-robe": [
+  "(25-35)% increased effect of Arcane Surge on you"
+ ],
+ "runeforged-overclad-armour": [
+  "Gain (5-8)% of Evasion Rating as extra Armour"
+ ],
+ "runemastered-assassin-garb": [
+  "5% increased Movement Speed"
+ ],
+ "utzaal-cuirass": [
+  "(30-40)% increased Stun Threshold"
+ ],
+ "wyrmscale-coat": [
+  "(30-40)% increased Elemental Ailment Threshold"
+ ],
+ "sacramental-robe": [
+  "(20-25)% increased Energy Shield Recharge Rate"
+ ],
+ "death-mantle": [
+  "+1% to all Maximum Elemental Resistances"
+ ],
+ "falconers-jacket": [
+  "5% increased Movement Speed"
+ ],
+ "runeforged-utzaal-cuirass": [
+  "(30-40)% increased Stun Threshold"
+ ],
+ "runeforged-wyrmscale-coat": [
+  "(30-40)% increased Elemental Ailment Threshold"
+ ],
+ "runeforged-sacramental-robe": [
+  "(20-25)% increased Energy Shield Recharge Rate"
+ ],
+ "runeforged-death-mantle": [
+  "+1% to all Maximum Elemental Resistances"
+ ],
+ "runeforged-falconers-jacket": [
+  "5% increased Movement Speed"
+ ],
+ "runemastered-arcane-raiment": [
+  "(40-50)% increased Mana Regeneration Rate"
+ ],
+ "warlord-cuirass": [
+  "+(15-25)% of Armour also applies to Elemental Damage"
+ ],
+ "corsair-coat": [
+  "5% increased Movement Speed"
+ ],
+ "feathered-raiment": [
+  "(5-10)% of Damage is taken from Mana before Life"
+ ],
+ "thane-mail": [
+  "Hits against you have (15-25)% reduced Critical Damage Bonus"
+ ],
+ "seastorm-mantle": [
+  "(8-14)% of Damage taken Recouped as Life"
+ ],
+ "austere-garb": [
+  "(10-15)% reduced Elemental Ailment Duration on you"
+ ],
+ "runeforged-warlord-cuirass": [
+  "+(15-25)% of Armour also applies to Elemental Damage"
+ ],
+ "runeforged-corsair-coat": [
+  "5% increased Movement Speed"
+ ],
+ "runeforged-feathered-raiment": [
+  "(5-10)% of Damage is taken from Mana before Life"
+ ],
+ "runeforged-thane-mail": [
+  "Hits against you have (15-25)% reduced Critical Damage Bonus"
+ ],
+ "runeforged-seastorm-mantle": [
+  "(8-14)% of Damage taken Recouped as Life"
+ ],
+ "runeforged-austere-garb": [
+  "(10-15)% reduced Elemental Ailment Duration on you"
+ ],
+ "runemastered-adorned-coat": [
+  "(30-40)% increased Elemental Ailment Threshold"
+ ],
+ "runemastered-rough-greaves": [
+  "10% increased Movement Speed"
+ ],
+ "runemastered-iron-greaves": [
+  "5% increased Movement Speed"
+ ],
+ "runemastered-bronze-greaves": [
+  "5% increased Movement Speed"
+ ],
+ "runemastered-laced-boots": [
+  "5% increased Movement Speed"
+ ],
+ "runemastered-embossed-boots": [
+  "5% increased Movement Speed"
+ ],
+ "runemastered-straw-sandals": [
+  "5% increased Movement Speed"
+ ],
+ "runemastered-wrapped-sandals": [
+  "5% increased Movement Speed"
+ ],
+ "runemastered-lattice-sandals": [
+  "5% increased Movement Speed"
+ ],
+ "runemastered-mail-sabatons": [
+  "5% increased Movement Speed"
+ ],
+ "runemastered-braced-sabatons": [
+  "5% increased Movement Speed"
+ ],
+ "runemastered-secured-leggings": [
+  "5% increased Movement Speed"
+ ],
+ "runemastered-threaded-shoes": [
+  "5% increased Movement Speed"
+ ],
+ "runemastered-trimmed-greaves": [
+  "5% increased Movement Speed"
+ ],
+ "runemastered-stacked-sabatons": [
+  "10% increased Movement Speed"
+ ],
+ "runemastered-frayed-shoes": [
+  "5% increased Movement Speed"
+ ],
+ "warden-bow": [
+  "Projectile Attacks have (25-35)% chance to Chain"
+ ],
+ "dualstring-bow": [
+  "Bow Attacks have +50% Surpassing chance to fire an additional Projectile"
+ ],
+ "runeforged-shortbow": [
+  "Projectiles have 50% chance for an additional Projectile when Forking"
+ ],
+ "runeforged-warden-bow": [
+  "Projectile Attacks have (25-35)% chance to Chain"
+ ],
+ "artillery-bow": [
+  "Bow Rain Skills fire 50% increased number of Projectiles"
+ ],
+ "protector-bow": [
+  "Projectile Attacks have (25-35)% chance to Chain"
+ ],
+ "tribal-bow": [
+  "Targets can be affected by +1 of your Poisons at the same time"
+ ],
+ "double-limb-bow": [
+  "Repeatable Attacks have (20-25)% chance to Repeat an additional time"
+ ],
+ "twin-bow": [
+  "Bow Attacks have +50% Surpassing chance to fire an additional Projectile"
+ ],
+ "runeforged-dualstring-bow": [
+  "Bow Attacks have +50% Surpassing chance to fire an additional Projectile"
+ ],
+ "greatbow": [
+  "50% reduced Projectile Range",
+  "+20% to Maximum Quality"
+ ],
+ "heavy-bow": [
+  "Mark Skills have +1 to Limit"
+ ],
+ "warbow": [
+  "50% reduced Projectile Range",
+  "+20% to Maximum Quality"
+ ],
+ "chieftain-bow": [
+  "Targets can be affected by +1 of your Poisons at the same time"
+ ],
+ "guardian-bow": [
+  "Projectile Attacks have (25-35)% chance to Chain"
+ ],
+ "gemini-bow": [
+  "Bow Attacks have +50% Surpassing chance to fire an additional Projectile"
+ ],
+ "obliterator-bow": [
+  "Bow Rain Skills fire 50% increased number of Projectiles"
+ ],
+ "wolfbone-claw": [
+  "Grants 8 Life per Enemy Hit"
+ ],
+ "edged-claw": [
+  "(15-25)% chance to Blind Enemies on hit"
+ ],
+ "tense-crossbow": [
+  "(20-30)% increased Bolt Speed"
+ ],
+ "varnished-crossbow": [
+  "Loads an additional bolt"
+ ],
+ "dyad-crossbow": [
+  "Rain Skills fire an additional Projectile"
+ ],
+ "alloy-crossbow": [
+  "(15-10)% reduced Movement Speed Penalty from using Skills while moving"
+ ],
+ "bombard-crossbow": [
+  "Grenade Skills Fire an additional Projectile"
+ ],
+ "construct-crossbow": [
+  "(15-25)% increased Cooldown Recovery Rate"
+ ],
+ "runeforged-tense-crossbow": [
+  "(20-30)% increased Bolt Speed"
+ ],
+ "runeforged-dyad-crossbow": [
+  "Rain Skills fire an additional Projectile"
+ ],
+ "blackfire-crossbow": [
+  "20% more Ignite duration"
+ ],
+ "taut-crossbow": [
+  "(20-30)% increased Bolt Speed"
+ ],
+ "piercing-crossbow": [
+  "Bolts Pierce 1 additional target"
+ ],
+ "cumbrous-crossbow": [
+  "+1 to Ballista Totem Limit"
+ ],
+ "twin-crossbow": [
+  "Rain Skills fire an additional Projectile"
+ ],
+ "runemastered-tense-crossbow": [
+  "(20-30)% increased Bolt Speed"
+ ],
+ "runeforged-bombard-crossbow": [
+  "Grenade Skills Fire an additional Projectile"
+ ],
+ "dedalian-crossbow": [
+  "Aimed Shot"
+ ],
+ "cannonade-crossbow": [
+  "Grenade Skills Fire an additional Projectile"
+ ],
+ "esoteric-crossbow": [
+  "(15-20)% chance to double Projectiles of Merging Skills"
+ ],
+ "bleak-crossbow": [
+  "Loads an additional bolt"
+ ],
+ "runemastered-dyad-crossbow": [
+  "Rain Skills fire an additional Projectile"
+ ],
+ "runeforged-piercing-crossbow": [
+  "Bolts Pierce 1 additional target"
+ ],
+ "trarthan-cannon": [
+  "Cannot load or fire Ammunition",
+  "(25-35)% increased Cooldown Recovery Rate for Grenade Skills"
+ ],
+ "flexed-crossbow": [
+  "(20-30)% increased Bolt Speed"
+ ],
+ "engraved-crossbow": [
+  "Loads an additional bolt"
+ ],
+ "intricate-crossbow": [
+  "(15-10)% reduced Movement Speed Penalty from using Skills while moving"
+ ],
+ "desolate-crossbow": [
+  "(15-25)% increased Cooldown Recovery Rate"
+ ],
+ "infernal-crossbow": [
+  "20% more Ignite duration"
+ ],
+ "gemini-crossbow": [
+  "Rain Skills fire an additional Projectile"
+ ],
+ "elegant-crossbow": [
+  "Bolts Pierce 1 additional target"
+ ],
+ "siege-crossbow": [
+  "Grenade Skills Fire an additional Projectile"
+ ],
+ "extravagant-crossbow": [
+  "(15-20)% chance to double Projectiles of Merging Skills"
+ ],
+ "skinning-knife": [
+  "Gain (8-12) Life per enemy killed"
+ ],
+ "moon-dagger": [
+  "Ambushing Strikes are Lunaris Boosted"
+ ],
+ "engraved-knife": [
+  "Damage of Ambushing Hits with this weapon is Lucky"
+ ],
+ "obsidian-dagger": [
+  "Ambushing Hits with this weapon inflict Bleeding"
+ ],
+ "bloodletting-dagger": [
+  "Ambushing Hits with this Weapon inflict Corrupted Blood on",
+  "Hit equal to (21-37)% of Damage dealt"
+ ],
+ "mail-breaker": [
+  "Ambushing Hits with this weapon Break (400-500) Armour"
+ ],
+ "phantom-kris": [
+  "+(5-7) to Maximum Darkness"
+ ],
+ "runeforged-bloodletting-dagger": [
+  "Ambushing Hits with this Weapon inflict Corrupted Blood on",
+  "Hit equal to (21-37)% of Damage dealt"
+ ],
+ "charged-dirk": [
+  "Impales inflicted with this Weapon are Electrified"
+ ],
+ "cinquedea": [
+  "Extracts an additional Impale on Hit"
+ ],
+ "winged-dagger": [
+  "Projectile Attacks Chain an additional time"
+ ],
+ "midnight-dirk": [
+  "Ambushing Hits with this weapon inflict Bleeding"
+ ],
+ "plate-piercer": [
+  "Ambushing Hits with this weapon Break (1500-2000) Armour"
+ ],
+ "spectral-kris": [
+  "+(5-7) to Maximum Darkness"
+ ],
+ "ornate-knife": [
+  "Damage of Ambushing Hits with this weapon is Lucky"
+ ],
+ "storm-dagger": [
+  "Impales inflicted with this Weapon are Electrified"
+ ],
+ "ritual-dagger": [
+  "Ambushing Hits with this Weapon inflict Corrupted Blood on",
+  "Hit equal to (21-37)% of Damage dealt"
+ ],
+ "crescent-dagger": [
+  "Ambushing Strikes are Lunaris Boosted"
+ ],
+ "twin-flail": [
+  "Bifurcates Critical Hits"
+ ],
+ "stone-flail": [
+  "Unblockable"
+ ],
+ "fists-of-stone": [
+  "Has +3 to Evasion Rating per 2 player levels",
+  "Has +1 to maximum Energy Shield per 2 player levels"
+ ],
+ "runeforged-fists-of-stone": [
+  "Has +2 to Evasion Rating per 2 player levels",
+  "Has +1 to maximum Energy Shield per 2 player levels",
+  "Has +1 to maximum Runic Ward per 2 player levels"
+ ],
+ "runemastered-spiritbone-crown": [
+  "Every 5 seconds, gain a Verisium Infusion"
+ ],
+ "hook-axe": [
+  "Grants 1 Rage on Hit"
+ ],
+ "extended-cleaver": [
+  "Has no Accuracy Penalty from Range"
+ ],
+ "sacrificial-axe": [
+  "Gain (28-35) Mana per enemy killed"
+ ],
+ "fury-cleaver": [
+  "10% increased Damage taken"
+ ],
+ "spiked-club": [
+  "25% increased Melee Strike Range with this weapon"
+ ],
+ "warpick": [
+  "+(5-10)% to Critical Damage Bonus"
+ ],
+ "plated-mace": [
+  "(20-25)% Surpassing chance for Empowered Slams to cause an Aftershock"
+ ],
+ "brigand-mace": [
+  "Breaks (15-25) Armour on Hit"
+ ],
+ "construct-hammer": [
+  "25% chance for Slam Skills to create Jagged Ground"
+ ],
+ "runeforged-wooden-club": [
+  "(20-30)% increased Area of Effect for Attacks"
+ ],
+ "runeforged-warpick": [
+  "+(5-10)% to Critical Damage Bonus",
+  "(30-40)% increased effect of Fully Broken Armour"
+ ],
+ "runeforged-spiked-club": [
+  "25% increased Melee Strike Range with this weapon"
+ ],
+ "morning-star": [
+  "(15-20)% chance to Sunder Fully Broken Armour on hit"
+ ],
+ "kalguuran-forgehammer": [
+  "Has 3 Sockets"
+ ],
+ "jade-club": [
+  "Generate 1 Glory when you kill an enemy"
+ ],
+ "battle-pick": [
+  "+(5-10)% to Critical Damage Bonus"
+ ],
+ "lumen-mace": [
+  "Your Strikes are Holyflame Boosted once every 8 seconds"
+ ],
+ "marching-mace": [
+  "(20-25)% Surpassing chance for Empowered Slams to cause an Aftershock"
+ ],
+ "runemastered-wooden-club": [
+  "(20-30)% increased Area of Effect for Attacks"
+ ],
+ "execratus-hammer": [
+  "Gain 1 Reckoning when Hit by an Enemy"
+ ],
+ "structured-hammer": [
+  "40% chance to Daze on Hit"
+ ],
+ "runeforged-marching-mace": [
+  "(20-25)% Surpassing chance for Empowered Slams to cause an Aftershock"
+ ],
+ "runeforged-kalguuran-forgehammer": [
+  "Has 3 Sockets",
+  "+(100-150) to maximum Runic Ward"
+ ],
+ "crown-mace": [
+  "(20-25)% Surpassing chance for Empowered Slams to cause an Aftershock"
+ ],
+ "marauding-mace": [
+  "Breaks (150-250) Armour on Hit"
+ ],
+ "strife-pick": [
+  "+(5-10)% to Critical Damage Bonus"
+ ],
+ "akoyan-club": [
+  "Generate 1 Glory when you kill an enemy"
+ ],
+ "fortified-hammer": [
+  "25% chance for Slam Skills to create Jagged Ground"
+ ],
+ "sanctuary-sword": [
+  "Parried Debuff lasts for an additional +1 second"
+ ],
+ "charred-shortsword": [
+  "Ignites you inflict deal Damage (15-25)% faster"
+ ],
+ "sickle-sword": [
+  "25% increased Melee Strike Range with this weapon"
+ ],
+ "treasured-blade": [
+  "(15-20)% increased Rarity of Items found"
+ ],
+ "cutlass": [
+  "Ready Stance has 25% less Movement Speed Penalty"
+ ],
+ "runic-shortsword": [
+  "+1 to maximum Sockets"
+ ],
+ "commander-sword": [
+  "Rallies for (10-12)% of Weapon Damage"
+ ],
+ "gothic-sword": [
+  "Your Strikes are Vampirically Boosted once every 6 seconds"
+ ],
+ "dark-blade": [
+  "Grants (2-3) Rage on Hit",
+  "Gains 1 to 2 Added Chaos damage per Rage"
+ ],
+ "mortuary-sword": [
+  "Parried Debuff lasts for an additional +1 second"
+ ],
+ "kalguuran-shortsword": [
+  "+1 to maximum Sockets"
+ ],
+ "vampiric-sword": [
+  "Your Strikes are Vampirically Boosted once every 6 seconds"
+ ],
+ "temporal-blade": [
+  "(8-12)% increased Skill Speed"
+ ],
+ "messer": [
+  "Ready Stance has 25% less Movement Speed Penalty"
+ ],
+ "imperial-sword": [
+  "Rallies for (10-12)% of Weapon Damage"
+ ],
+ "molten-shortsword": [
+  "Ignites you inflict deal Damage (15-25)% faster"
+ ],
+ "broadhead-quiver": [
+  "Adds 1 to 3 Physical Damage to Attacks"
+ ],
+ "fire-quiver": [
+  "Adds 3 to 5 Fire damage to Attacks"
+ ],
+ "sacral-quiver": [
+  "Gain (2-3) Life per Enemy Hit with Attacks"
+ ],
+ "two-point-quiver": [
+  "(20-30)% increased Accuracy Rating"
+ ],
+ "blunt-quiver": [
+  "(25-40)% increased Stun Buildup"
+ ],
+ "toxic-quiver": [
+  "(15-25)% increased Magnitude of Poison you inflict"
+ ],
+ "serrated-quiver": [
+  "Attacks have (15-20)% chance to Maim on Hit"
+ ],
+ "primed-quiver": [
+  "(7-10)% increased Attack Speed"
+ ],
+ "penetrating-quiver": [
+  "+100% Surpassing chance to Pierce a target"
+ ],
+ "volant-quiver": [
+  "(20-30)% increased Arrow Speed"
+ ],
+ "visceral-quiver": [
+  "(20-30)% increased Critical Hit Chance for Attacks"
+ ],
+ "iron-ring": [
+  "Adds 1 to 4 Physical Damage to Attacks"
+ ],
+ "lazuli-ring": [
+  "+(20-30) to maximum Mana"
+ ],
+ "dusk-ring": [
+  "+1 Prefix Modifier allowed",
+  "-1 Suffix Modifier allowed"
+ ],
+ "gloam-ring": [
+  "-1 Prefix Modifier allowed",
+  "+1 Suffix Modifier allowed"
+ ],
+ "penumbra-ring": [
+  "+2 Prefix Modifiers allowed",
+  "-2 Suffix Modifiers allowed"
+ ],
+ "tenebrous-ring": [
+  "-2 Prefix Modifiers allowed",
+  "+2 Suffix Modifiers allowed"
+ ],
+ "ruby-ring": [
+  "+(20-30)% to Fire Resistance"
+ ],
+ "sapphire-ring": [
+  "+(20-30)% to Cold Resistance"
+ ],
+ "topaz-ring": [
+  "+(20-30)% to Lightning Resistance"
+ ],
+ "amethyst-ring": [
+  "+(7-13)% to Chaos Resistance"
+ ],
+ "emerald-ring": [
+  "+(120-160) to Accuracy Rating"
+ ],
+ "pearl-ring": [
+  "(7-10)% increased Cast Speed"
+ ],
+ "prismatic-ring": [
+  "+(7-10)% to all Elemental Resistances"
+ ],
+ "two-stone-ring": [
+  "+(12-16)% to Cold and Lightning Resistances"
+ ],
+ "gold-ring": [
+  "(6-15)% increased Rarity of Items found"
+ ],
+ "abyssal-signet": [
+  "Inflict Abyssal Wasting on Hit"
+ ],
+ "vitalic-ring": [
+  "(4-6)% increased maximum Life"
+ ],
+ "mnemonic-ring": [
+  "(4-6)% increased maximum Mana"
+ ],
+ "kinetic-ring": [
+  "Adds (6-9) to (11-15) Physical Damage to Attacks"
+ ],
+ "grasping-ring": [
+  "This item gains bonuses from Socketed Items as though it was Gloves"
+ ],
+ "breach-ring": [
+  "+20% to Maximum Quality"
+ ],
+ "refined-breach-ring": [
+  "+25% to Maximum Quality"
+ ],
+ "unset-ring": [
+  "Grants 1 additional Skill Slot"
+ ],
+ "oneiric-ring": [
+  "(11-23)% increased Chaos Damage"
+ ],
+ "biostatic-ring": [
+  "+1% to all maximum Resistances"
+ ],
+ "runemastered-crucible-tower-shield": [
+  "(15-25)% of Damage is taken from Mana before Life"
+ ],
+ "runeforged-soaring-targe": [
+  "Maintain Ready Stance when you Parry"
+ ],
+ "hunting-spear": [
+  "(15-25)% chance to Maim on Hit"
+ ],
+ "war-spear": [
+  "(25-35)% increased Projectile Speed with this Weapon"
+ ],
+ "forked-spear": [
+  "Final Strikes can be performed twice in succession"
+ ],
+ "barbed-spear": [
+  "Bleeding you inflict deals damage (10-20)% faster"
+ ],
+ "runeforged-hunting-spear": [
+  "(15-25)% chance to Maim on Hit"
+ ],
+ "broad-spear": [
+  "25% increased Melee Strike Range with this weapon"
+ ],
+ "runeforged-war-spear": [
+  "(25-35)% increased Projectile Speed with this Weapon"
+ ],
+ "crossblade-spear": [
+  "Prevent +(3-7)% of Damage from Deflected Hits"
+ ],
+ "coursing-spear": [
+  "(15-25)% chance to Maim on Hit"
+ ],
+ "seaglass-spear": [
+  "Strikes are Ancestrally Boosted, no more than once every 6 seconds"
+ ],
+ "swift-spear": [
+  "(25-35)% increased Projectile Speed with this Weapon"
+ ],
+ "bladed-spear": [
+  "(15-20)% of Blood Loss on enemies Leeched as Life on Killing Blow"
+ ],
+ "runeforged-barbed-spear": [
+  "Bleeding you inflict deals damage (10-20)% faster"
+ ],
+ "striking-spear": [
+  "+20 to Spirit"
+ ],
+ "jagged-spear": [
+  "Bleeding you inflict deals damage (10-20)% faster"
+ ],
+ "helix-spear": [
+  "Physical Damage with Hits is Lucky"
+ ],
+ "massive-spear": [
+  "25% increased Melee Strike Range with this weapon"
+ ],
+ "pronged-spear": [
+  "Final Strikes can be performed twice in succession"
+ ],
+ "guardian-spear": [
+  "Prevent +(3-7)% of Damage from Deflected Hits"
+ ],
+ "temple-spear": [
+  "+20 to Spirit"
+ ],
+ "stalking-spear": [
+  "(15-25)% chance to Maim on Hit"
+ ],
+ "spiked-spear": [
+  "Bleeding you inflict deals damage (10-20)% faster"
+ ],
+ "flying-spear": [
+  "(25-35)% increased Projectile Speed with this Weapon"
+ ],
+ "akoyan-spear": [
+  "Strikes are Ancestrally Boosted, no more than once every 6 seconds"
+ ],
+ "grand-spear": [
+  "25% increased Melee Strike Range with this weapon"
+ ],
+ "cinderbark-talisman": [
+  "(50-80)% increased Flammability Magnitude"
+ ],
+ "familial-talisman": [
+  "Minions deal (30-50)% increased Damage"
+ ],
+ "primal-talisman": [
+  "+(14-18)% to Block chance"
+ ],
+ "rabid-talisman": [
+  "+(7-10) to Maximum Rage"
+ ],
+ "runeforged-familial-talisman": [
+  "Minions deal (30-50)% increased Damage"
+ ],
+ "voltfang-talisman": [
+  "(20-30)% increased Magnitude of Shock you inflict"
+ ],
+ "roaring-talisman": [
+  "Warcries grant (1-2) Rage per 5 Power of Enemies in range"
+ ],
+ "howling-talisman": [
+  "+(14-18)% to Block chance"
+ ],
+ "runemastered-familial-talisman": [
+  "Minions deal (51-100)% increased Damage"
+ ],
+ "fury-talisman": [
+  "+(7-10) to Maximum Rage"
+ ],
+ "condemned-talisman": [
+  "(10-20)% increased Effect of your Mark Skills"
+ ],
+ "ashbark-talisman": [
+  "(50-80)% increased Flammability Magnitude"
+ ],
+ "alpha-talisman": [
+  "+(14-18)% to Block chance"
+ ],
+ "fang-talisman": [
+  "Minions deal (30-50)% increased Damage"
+ ],
+ "thunder-talisman": [
+  "(20-30)% increased Magnitude of Shock you inflict"
+ ],
+ "maji-talisman": [
+  "+(7-10) to Maximum Rage"
+ ],
+ "clamping-trap": [
+  "Physical Damage is Pinning"
+ ],
+ "brazier-trap": [
+  "Ignites you inflict spread to other Enemies that",
+  "stay within 1.5 metres for 0.5 seconds"
+ ],
+ "spike-trap": [
+  "Impaling Hits with this Weapon Impale +1 time"
+ ],
+ "snare-trap": [
+  "Snares targets Hit"
+ ],
+ "lead-trap": [
+  "Traps have 100% Surpassing Chance to Rearm",
+  "Trap Rearm time is 4 seconds"
+ ],
+ "clockwork-trap": [
+  "Skills which Throw Traps have +1 Cooldown use"
+ ],
+ "refined-trap": [
+  "+1 to Trap Limit"
+ ],
+ "jaw-trap": [
+  "Physical Damage is Pinning"
+ ],
+ "arsonists-trap": [
+  "Ignites you inflict spread to other Enemies that",
+  "stay within 1.5 metres for 0.5 seconds"
+ ],
+ "hook-trap": [
+  "Snares targets Hit"
+ ],
+ "heavy-trap": [
+  "Traps have 100% Surpassing Chance to Rearm",
+  "Trap Rearm time is 4 seconds"
+ ],
+ "masterwork-trap": [
+  "+1 to Trap Limit"
+ ],
+ "mechanised-trap": [
+  "Skills which Throw Traps have +1 Cooldown use"
+ ],
+ "executioner-greataxe": [
+  "Culling Strike"
+ ],
+ "savage-greataxe": [
+  "Gain (34-43) Life per enemy killed"
+ ],
+ "jagged-greataxe": [
+  "(15-25)% chance to inflict Bleeding on Hit"
+ ],
+ "ceremonial-halberd": [
+  "Cannot use Projectile Attacks"
+ ],
+ "oak-greathammer": [
+  "Causes (20-40)% increased Stun Buildup"
+ ],
+ "forge-maul": [
+  "Crushes Enemies on Hit"
+ ],
+ "cultist-greathammer": [
+  "Strikes deal Splash Damage"
+ ],
+ "crumbling-maul": [
+  "Causes Enemies to Explode on Critical kill, for 10% of their Life as Physical Damage"
+ ],
+ "runeforged-oak-greathammer": [
+  "Causes (20-40)% increased Stun Buildup"
+ ],
+ "runeforged-forge-maul": [
+  "Crushes Enemies on Hit"
+ ],
+ "runeforged-cultist-greathammer": [
+  "Strikes deal Splash Damage",
+  "(20-30)% increased Bleeding Duration"
+ ],
+ "snakewood-greathammer": [
+  "Causes (20-40)% increased Stun Buildup"
+ ],
+ "blacksmith-maul": [
+  "Crushes Enemies on Hit"
+ ],
+ "totemic-greatclub": [
+  "Warcries Empower an additional Attack"
+ ],
+ "zealot-greathammer": [
+  "Strikes deal Splash Damage"
+ ],
+ "runemastered-oak-greathammer": [
+  "Causes (20-40)% increased Stun Buildup"
+ ],
+ "runeforged-crumbling-maul": [
+  "Causes Enemies to Explode on Critical kill, for 10% of their Life as Physical Damage"
+ ],
+ "disintegrating-maul": [
+  "Causes Enemies to Explode on Critical kill, for 10% of their Life as Physical Damage"
+ ],
+ "runeforged-pointed-maul": [
+  "Strikes deal Splash Damage"
+ ],
+ "anvil-maul": [
+  "Crushes Enemies on Hit"
+ ],
+ "ironwood-greathammer": [
+  "Causes (30-50)% increased Stun Buildup"
+ ],
+ "fanatic-greathammer": [
+  "Strikes deal Splash Damage"
+ ],
+ "tawhoan-greatclub": [
+  "Warcries Empower an additional Attack"
+ ],
+ "ruination-maul": [
+  "Causes Enemies to Explode on Critical kill, for 10% of their Life as Physical Damage"
+ ],
+ "vampiric-longsword": [
+  "Leeches (8-12)% of Physical Damage as Life"
+ ],
+ "rippled-longsword": [
+  "Hits have (10-15)% chance to refresh Bleeding Duration"
+ ],
+ "ritual-sword": [
+  "Breaks (10-15) Armour on Hit"
+ ],
+ "saw-blade": [
+  "Skills used while Readied have (20-25)% increased Area of Effect"
+ ],
+ "chieftain-sword": [
+  "Buried Blades are Ancestrally Boosted"
+ ],
+ "claymore": [
+  "Culling Strike against Unique Enemies"
+ ],
+ "twilight-longsword": [
+  "Bejewelled"
+ ],
+ "montante": [
+  "Bejewelled"
+ ],
+ "regalia-longsword": [
+  "Purifies on Killing Blow"
+ ],
+ "dread-longsword": [
+  "Intimidate enemies in your Presence on kill"
+ ],
+ "covetous-blade": [
+  "Leeches (15-20)% of Physical Damage as Life"
+ ],
+ "cursed-blade": [
+  "(10-20)% increased Parried Debuff Magnitude"
+ ],
+ "runemastered-vampiric-longsword": [
+  "Leeches (8-12)% of Physical Damage as Life"
+ ],
+ "hungering-longsword": [
+  "Leeches (10-15)% of Physical Damage as Life"
+ ],
+ "flamberge": [
+  "Hits have (10-15)% chance to refresh Bleeding Duration"
+ ],
+ "greatsword": [
+  "25% increased Melee Strike Range with this weapon"
+ ],
+ "ornate-longsword": [
+  "Bejewelled"
+ ],
+ "holy-longsword": [
+  "Purifies on Killing Blow"
+ ],
+ "ancestral-sword": [
+  "Buried Blades are Ancestrally Boosted"
+ ],
+ "khanda": [
+  "Breaks (100-150) Armour on Hit"
+ ],
+ "tyrant-blade": [
+  "Intimidate enemies in your Presence on kill"
+ ],
+ "primordial-blade": [
+  "Bejewelled"
+ ],
+ "runemastered-runic-fork": [
+  "+300 to maximum Runic Ward"
+ ],
+ "long-quarterstaff": [
+  "16% increased Melee Strike Range with this weapon"
+ ],
+ "crescent-quarterstaff": [
+  "Freeze you inflict can be Consumed +1 times before being removed"
+ ],
+ "slicing-quarterstaff": [
+  "Fissures Branch an additional time"
+ ],
+ "barrier-quarterstaff": [
+  "+(12-18)% to Block chance"
+ ],
+ "runeforged-wrapped-quarterstaff": [
+  "50% increased Magnitude of Bleeding you inflict"
+ ],
+ "runeforged-long-quarterstaff": [
+  "16% increased Melee Strike Range with this weapon"
+ ],
+ "hefty-quarterstaff": [
+  "(20-50)% chance to Daze on Hit"
+ ],
+ "reaching-quarterstaff": [
+  "16% increased Melee Strike Range with this weapon"
+ ],
+ "smooth-quarterstaff": [
+  "50% increased Broken Stance Magnitude"
+ ],
+ "anima-quarterstaff": [
+  "(10-12)% increased Spirit"
+ ],
+ "runemastered-long-quarterstaff": [
+  "16% increased Melee Strike Range with this weapon"
+ ],
+ "runemastered-gothic-quarterstaff": [
+  "Ignites you inflict deal Damage (30-40)% faster"
+ ],
+ "graceful-quarterstaff": [
+  "Gain 1 Tailwind after expending a total of 10 Combo"
+ ],
+ "aeonic-quarterstaff": [
+  "You can apply an additional Curse"
+ ],
+ "guardian-quarterstaff": [
+  "+(12-18)% to Block chance"
+ ],
+ "warding-quarterstaff": [
+  "+(30-50) to maximum Runic Ward"
+ ],
+ "runemastered-warding-quarterstaff": [
+  "+(30-50) to maximum Runic Ward"
+ ],
+ "lunar-quarterstaff": [
+  "Freeze you inflict can be Consumed +1 times before being removed"
+ ],
+ "skullcrusher-quarterstaff": [
+  "(20-50)% chance to Daze on Hit"
+ ],
+ "pious-quarterstaff": [
+  "(10-12)% increased Spirit"
+ ],
+ "striking-quarterstaff": [
+  "16% increased Melee Strike Range with this weapon"
+ ],
+ "razor-quarterstaff": [
+  "Fissures Branch an additional time"
+ ],
+ "dreaming-quarterstaff": [
+  "50% increased Broken Stance Magnitude"
+ ],
+ "aegis-quarterstaff": [
+  "+(12-18)% to Block chance"
+ ]
+}

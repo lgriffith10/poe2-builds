@@ -55,10 +55,10 @@ export function GearEditor({
         const item = byName.get(value.toLowerCase());
         const options = items.filter((i) => SLOT_CLASSES[slot].includes(i.class));
         return (
-          <div key={slot} className="flex items-center gap-3 rounded-xl border border-line bg-surface p-3">
+          <div key={slot} className="flex items-center gap-3 rounded-xl bg-surface p-3">
             <ItemIcon src={item?.icon ?? null} alt={value} size={52} />
             <div className="min-w-0 flex-1">
-              <label htmlFor={`${listId}-input`} className="text-xs uppercase tracking-wider text-faint">
+              <label htmlFor={`${listId}-input`} className="text-xs text-faint">
                 {t.slots[slot]}
               </label>
               <input
@@ -67,7 +67,7 @@ export function GearEditor({
                 value={value}
                 onChange={(e) => onChange({ ...gear, [slot]: e.target.value })}
                 placeholder={t.planner.itemPlaceholder}
-                className={`mt-1 w-full rounded-md border border-line bg-surface-2 px-2 py-1.5 text-sm focus:border-gold-soft focus:outline-none ${
+                className={`mt-1 w-full rounded-md border border-line bg-surface-2 px-2 py-1.5 text-sm focus:border-accent-soft ${
                   item?.unique ? "text-unique" : ""
                 }`}
               />

@@ -98,7 +98,7 @@ items:
 
 The temple pays when a long chain of upgraded rooms survives from run to run. So the first nodes go to Medallions, since Juatalotli's is what locks rooms, and to room strength, up to tier 4 rooms. Then take Atziri's vault and the duplication of Temple currency, then the restricted rooms. The beacon nodes only change Vaal Beacons in your maps: take them last, or earlier if you collect a lot of crystals in maps.
 
-How to read the tree: the numbers give the order to take the notables in as your points come in, and the gold path marks the small nodes on the way. Hover a node for its exact effect; keystones (dashed rings) make you pick one option, given by the arrow in the list. This order is our own reading of the tree, built around the strategy above.
+How to read the tree: the numbers give the order to take the notables in as your points come in, and the gold path marks the small nodes on the way. Hover a node for its exact effect; keystones (the largest rings) make you pick one option, given by the arrow in the list. This order is our own reading of the tree, built around the strategy above.
 
 ```atlas
 tree: Incursion

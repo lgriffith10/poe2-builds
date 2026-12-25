@@ -91,7 +91,7 @@ items:
 
 This is Maxroll's order. Start with the nodes that make revived monsters Magic or Rare more often and add a boss to some altars. Then take the King's bar and the Rite of the Nameless nodes: Hour of the Nameless is what lets the Rite offer a [[Mageblood]]. Next come Traveller's Woe and Spreading Darkness, which steer unique drops, and the Tribute and reroll nodes come last. Maxroll leaves Royal Lenience out. In maps, add pack size wherever you can (Waystones, Tablets, Liquid Emotions) and run Delirium alongside, since the altars revive everything that died in the circle.
 
-How to read the tree: the numbers give the order to take the notables in as your points come in, and the gold path marks the small nodes on the way. Hover a node for its exact effect; keystones (dashed rings) make you pick one option, given by the arrow in the list.
+How to read the tree: the numbers give the order to take the notables in as your points come in, and the gold path marks the small nodes on the way. Hover a node for its exact effect; keystones (the largest rings) make you pick one option, given by the arrow in the list.
 
 ```atlas
 tree: Ritual

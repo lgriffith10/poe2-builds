@@ -71,7 +71,7 @@ items:
 
 Abyss rapporte par le volume et par les rares aux modificateurs abyssaux. Commencez par les nœuds de puits (plus de puits par Abyss), puis Lord of the Pit pour des Abyss supplémentaires et Sprawling Rupture pour plus de monstres. Unholy Influence rend les rares abyssaux plus mortels et plus rentables : prenez-le quand votre build les encaisse. Armaments of Evil améliore l'équipement rare de palier 5 qu'ils lâchent, avec une option à choisir depuis la 1.0.1. La branche de Rotting Bones oriente le butin : os Ancient, Omens et coffres de monnaie d'Ulaman. Les nœuds d'Abyssal Depths et d'Overrun viennent en dernier. En carte, suivez d'abord les failles qui partent du Well of Souls, puisque ces cartes rapportent vos points Abyss.
 
-Lire l'arbre : les numéros donnent l'ordre de prise des notables au fil de vos points, et le chemin doré marque les petits nœuds à prendre en route. Survolez un nœud pour son effet exact ; les keystones (cercles en pointillés) imposent de choisir une option, donnée par la flèche dans la liste. Cet ordre est notre propre lecture de l'arbre, construite autour de la stratégie ci-dessus.
+Lire l'arbre : les numéros donnent l'ordre de prise des notables au fil de vos points, et le chemin doré marque les petits nœuds à prendre en route. Survolez un nœud pour son effet exact ; les keystones (les plus grands cercles) imposent de choisir une option, donnée par la flèche dans la liste. Cet ordre est notre propre lecture de l'arbre, construite autour de la stratégie ci-dessus.
 
 ```atlas
 tree: Abyss

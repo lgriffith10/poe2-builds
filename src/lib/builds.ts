@@ -197,7 +197,7 @@ export function renderBody(markdown: string, file: string, lang: Locale = DEFAUL
   const code = renderer.code.bind(renderer);
   renderer.code = (token) =>
     token.lang === "items"
-      ? renderItemCards(token.text, file)
+      ? renderItemCards(token.text, file, lang)
       : token.lang === "atlas"
         ? renderAtlasTree(token.text, file)
         : token.lang === "flow"
@@ -210,7 +210,7 @@ export function renderBody(markdown: string, file: string, lang: Locale = DEFAUL
   const termTip = (g: GlossaryTerm) => tipAttr(JSON.stringify({ kind: "term", name: g.name[lang], text: g.text[lang] } satisfies RefTip));
   const html = linkGlossary(parsed, lang, termTip)
     // Site-relative links follow the page language.
-    .replace(/href="(\/[^"]*)"/g, (_, href: string) => `href="${localePath(lang, href)}"`);
+    .replace(/(<a [^>]*?href=")(\/[^"]*)"/g, (_, start: string, href: string) => `${start}${localePath(lang, href)}"`);
   return { html, toc };
 }
 

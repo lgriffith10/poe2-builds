@@ -98,7 +98,7 @@ items:
 
 Maxroll's priorities are "You can't scare me anymore!" for Potent emotions, "Is this about me... or you?" for Simulacrum Splinters, "I see your true nature now!" for an extra Map Boss and more Grand Mirrors, and Recurring Nightmares set to the steady spread. Its planner reaches them through the nodes in between, then fills in the rest. In maps, spread the fog fast: when a Grand Mirror spawns, search "Grand Mirror" on the Atlas and run that map. Push the area to 100% deliriousness, run the Simulacrum, then start again. Put three Liquid Paranoia on your best Waystones for more Rares.
 
-How to read the tree: the numbers give the order to take the notables in as your points come in, and the gold path marks the small nodes on the way. Hover a node for its exact effect; keystones (dashed rings) make you pick one option, given by the arrow in the list.
+How to read the tree: the numbers give the order to take the notables in as your points come in, and the gold path marks the small nodes on the way. Hover a node for its exact effect; keystones (the largest rings) make you pick one option, given by the arrow in the list.
 
 ```atlas
 tree: Delirium

@@ -13,8 +13,8 @@ export function ReleaseBanner({ t, href, patch, latest, legacy, changed }: { t: 
       }`}
     >
       <span>{fmt(text, { patch, latest, names })}</span>
-      <Link href={href} className={`hover:underline ${legacy ? "text-gold" : "text-sky-300"}`}>
-        {legacy ? t.release.bannerLegacyLink : fmt(t.release.bannerLink, { latest })} →
+      <Link href={href} className={`hover:underline ${legacy ? "text-accent" : "text-sky-300"}`}>
+        {legacy ? t.release.bannerLegacyLink : fmt(t.release.bannerLink, { latest })}
       </Link>
     </p>
   );

@@ -81,7 +81,7 @@ items:
 
 L'argent d'Expedition vient des Remnants : en avoir plus, avec plus de modificateurs runiques, et plus de butin par modificateur. Prenez d'abord Expanding Territory pour le Remnant supplémentaire, puis Gaining Traction et Calculated Investment, qui transforment chaque modificateur en butin plus abondant et meilleur. Les Logbooks viennent ensuite, puis les nœuds d'explosifs et de Grand Expedition. Double or Nothing fait monter les enjeux : ne prenez son modificateur supplémentaire que si votre build survit aux Remnants dangereux. Cultivate the Sea, un choix de biome pour les cartes océan, est laissé de côté. En carte, faites les cartes Ocean et les Grand Expeditions, et déterrez chaque monstre runique en chemin : ils lâchent des Logbooks.
 
-Lire l'arbre : les numéros donnent l'ordre de prise des notables au fil de vos points, et le chemin doré marque les petits nœuds à prendre en route. Survolez un nœud pour son effet exact ; les keystones (cercles en pointillés) imposent de choisir une option, donnée par la flèche dans la liste. Cet ordre est notre propre lecture de l'arbre, construite autour de la stratégie ci-dessus.
+Lire l'arbre : les numéros donnent l'ordre de prise des notables au fil de vos points, et le chemin doré marque les petits nœuds à prendre en route. Survolez un nœud pour son effet exact ; les keystones (les plus grands cercles) imposent de choisir une option, donnée par la flèche dans la liste. Cet ordre est notre propre lecture de l'arbre, construite autour de la stratégie ci-dessus.
 
 ```atlas
 tree: Expedition

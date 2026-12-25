@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
+import { PriceNote } from "@/components/live-prices";
 import { LootValue } from "@/components/loot-value";
 import { PageHeader } from "@/components/ui";
-import { fmt, getDictionary, localePath } from "@/i18n";
+import { getDictionary, localePath } from "@/i18n";
 import { alternates, pageI18n, resolveLang } from "@/i18n/server";
 import { currencies, currencyHref } from "@/lib/currency";
 import { uniques } from "@/lib/data";
@@ -32,9 +33,9 @@ export default async function LootValuePage({ params }: PageProps<"/[lang]/loot-
   return (
     <>
       <PageHeader title={t.loot.title} sub={t.loot.intro} />
-      <div className="mx-auto max-w-5xl px-4 py-8">
+      <div className="page-narrow py-8">
         <LootValue names={names} exaltedPerDivine={prices.rates.exalted} />
-        <p className="mt-6 text-xs text-faint">{fmt(t.loot.source, { league: prices.league, date: prices.fetchedAt })}</p>
+        <p className="mt-6 text-xs text-faint"><PriceNote text={t.loot.source} league={prices.league} date={prices.fetchedAt} /></p>
       </div>
     </>
   );

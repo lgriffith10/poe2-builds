@@ -1,37 +1,36 @@
 import type { Dictionary } from "@/i18n/dictionaries/en";
 
-type NavKey = Exclude<keyof Dictionary["nav"], "toggleMenu" | "language" | "groups" | "allBuilds" | "allGuides" | "overview">;
+type NavKey = Exclude<keyof Dictionary["nav"], "toggleMenu" | "language" | "groups" | "more" | "resume" | "overview">;
 type GroupKey = keyof Dictionary["nav"]["groups"];
 
-export type NavItem = {
-  href: string;
-  /** Label and blurb key (`t.nav[key]`, `t.home.tools[key]`). */
-  key: NavKey;
-  /** Label shown in the menu instead of `t.nav[key]` (e.g. "All builds" under the Builds heading). */
-  menuLabel?: "allBuilds" | "allGuides";
-};
+/** Label key (`t.nav[key]`). */
+export type NavItem = { href: string; key: NavKey };
 
 export type NavGroup = { key: GroupKey; items: NavItem[] };
 
-/** Main navigation: top-level headings, each opening a sub-menu. The Database group lists DB_SECTIONS. */
+/** Always visible in the header. */
+export const NAV_MAIN: NavItem[] = [
+  { href: "/builds", key: "builds" },
+  { href: "/tier-list", key: "tierList" },
+  { href: "/guides", key: "guides" },
+];
+
+/** Everything else, by what the player is doing: the header's single menu and the footer. */
 export const NAV_GROUPS: NavGroup[] = [
   {
-    key: "builds",
+    key: "choose",
     items: [
-      { href: "/builds", key: "builds", menuLabel: "allBuilds" },
-      { href: "/tier-list", key: "tierList" },
-      { href: "/meta", key: "meta" },
-      { href: "/compare", key: "compare" },
       { href: "/quiz", key: "quiz" },
+      { href: "/compare", key: "compare" },
+      { href: "/meta", key: "meta" },
     ],
   },
   {
-    key: "guides",
+    key: "play",
     items: [
-      { href: "/guides", key: "guides", menuLabel: "allGuides" },
+      { href: "/league-start", key: "leagueStart" },
       { href: "/season", key: "season" },
       { href: "/release", key: "release" },
-      { href: "/league-start", key: "leagueStart" },
       { href: "/farming", key: "farming" },
       { href: "/farming/planner", key: "atlasPlanner" },
       { href: "/glossary", key: "glossary" },
@@ -40,8 +39,8 @@ export const NAV_GROUPS: NavGroup[] = [
   {
     key: "tools",
     items: [
-      { href: "/items", key: "items" },
       { href: "/planner", key: "planner" },
+      { href: "/items", key: "items" },
       { href: "/craft", key: "craft" },
       { href: "/loot-value", key: "lootValue" },
       { href: "/character", key: "character" },
@@ -50,8 +49,8 @@ export const NAV_GROUPS: NavGroup[] = [
   { key: "database", items: [{ href: "/database", key: "database" }] },
 ];
 
-/** Every top-level page, flat (home tool grid, search index, sitemap). */
-export const NAV: NavItem[] = NAV_GROUPS.flatMap((g) => g.items);
+/** Every top-level page, flat (search index, sitemap). */
+export const NAV: NavItem[] = [...NAV_MAIN, ...NAV_GROUPS.flatMap((g) => g.items)];
 
 type DatabaseKey = "gems" | "uniques" | "bases" | "ascendancies" | "currency";
 
@@ -63,3 +62,15 @@ export const DB_SECTIONS: { href: string; key: DatabaseKey; blurb: `${DatabaseKe
   { href: "/database/ascendancies", key: "ascendancies", blurb: "ascendanciesBlurb" },
   { href: "/database/currency", key: "currency", blurb: "currencyBlurb" },
 ];
+
+/** The groups with their labels; the Database group lists its sections. */
+export function navGroups(t: Dictionary): { key: GroupKey; label: string; links: { href: string; label: string }[] }[] {
+  return NAV_GROUPS.map((g) => ({
+    key: g.key,
+    label: t.nav.groups[g.key],
+    links:
+      g.key === "database"
+        ? DB_SECTIONS.map((s) => ({ href: s.href, label: t.database[s.key] }))
+        : g.items.map((i) => ({ href: i.href, label: t.nav[i.key] })),
+  }));
+}

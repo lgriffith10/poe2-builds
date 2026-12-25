@@ -1,5 +1,5 @@
 // Loot value: reads a pasted list of drops (free lines like "12x Divine Orb", or items copied in game with Ctrl+C)
-// and prices each one with the poe.ninja snapshot (prices.json). Client-safe: the price table is passed in.
+// and prices each one at poe.ninja prices. Client-safe: the price table is passed in.
 
 export interface PricedName {
   name: string;

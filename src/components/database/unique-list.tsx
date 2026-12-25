@@ -47,7 +47,7 @@ export function UniqueList({ uniques }: { uniques: UniqueItem[] }) {
           <div
             key={u.id}
             id={u.id}
-            className="flex scroll-mt-32 gap-3 rounded-xl border border-line bg-surface p-3 target:border-gold target:ring-1 target:ring-gold"
+            className="flex scroll-mt-32 gap-3 rounded-xl bg-surface p-3 target:border-accent target:ring-1 target:ring-accent"
           >
             <ItemIcon src={u.icon} alt={u.name} size={72} />
             <div className="min-w-0 flex-1">
@@ -57,13 +57,13 @@ export function UniqueList({ uniques }: { uniques: UniqueItem[] }) {
                 {u.level ? ` · ${fmt(t.database.level, { n: u.level })}` : ""}
               </p>
               {u.implicits.length > 0 && (
-                <ul className="mt-2 border-b border-line pb-1.5 text-sm text-[#8fb6f0]">
+                <ul lang="en" className="mt-2 border-b border-line pb-1.5 text-sm text-mod">
                   {u.implicits.map((m, i) => (
                     <li key={i}>{m}</li>
                   ))}
                 </ul>
               )}
-              <ul className="mt-1.5 space-y-0.5 text-sm text-[#8fb6f0]">
+              <ul lang="en" className="mt-1.5 space-y-0.5 text-sm text-mod">
                 {u.mods.map((m, i) => (
                   <li key={i}>{m}</li>
                 ))}

@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { BuildsBrowser } from "@/components/builds-browser";
-import { PageHeader } from "@/components/ui";
 import { getDictionary } from "@/i18n";
 import { alternates, pageI18n, resolveLang } from "@/i18n/server";
 import { summarize } from "@/lib/build-summary";
@@ -18,8 +17,11 @@ export default async function BuildsPage({ params }: PageProps<"/[lang]/builds">
   const builds = getBuilds(lang).map(summarize);
   return (
     <>
-      <PageHeader title={t.buildsPage.title} sub={t.buildsPage.intro} />
-      <div className="mx-auto max-w-7xl px-4 py-8">
+      <div className="mx-auto max-w-7xl px-4 pb-8 pt-8 sm:pt-10">
+        <div className="mb-6 gap-x-12 lg:flex lg:items-end lg:justify-between">
+          <h1 className="shrink-0 font-display text-3xl font-bold leading-none sm:text-5xl">{t.buildsPage.title}</h1>
+          <p className="mt-3 max-w-[72ch] text-pretty text-muted lg:mt-0">{t.buildsPage.intro}</p>
+        </div>
         <BuildsBrowser builds={builds} classes={classes.map((c) => c.name)} />
       </div>
     </>

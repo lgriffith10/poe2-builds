@@ -72,7 +72,7 @@ items:
 
 Breach rapporte surtout par ses rares : prenez d'abord les nœuds qui ajoutent des rares et gardent les Breaches ouvertes plus longtemps. Faites ensuite de l'arbre Genesis une source de monnaie : réglez Breeding Program sur les Lavish Wombgifts, qui donnent de la monnaie à l'éclosion, et mettez les points Genesis supplémentaires dans la matrice Currency. Les nœuds de Vruun viennent après, pour le jackpot des Lineage Supports. Gardez les nœuds de Hive pour la fin, sauf si vous jouez sbires ou totems : ils se plaisent à défendre Ailith depuis une position fixe.
 
-Lire l'arbre : les numéros donnent l'ordre de prise des notables au fil de vos points, et le chemin doré marque les petits nœuds à prendre en route. Survolez un nœud pour son effet exact ; les keystones (cercles en pointillés) imposent de choisir une option, donnée par la flèche dans la liste. Cet ordre est notre propre lecture de l'arbre, construite autour de la stratégie ci-dessus.
+Lire l'arbre : les numéros donnent l'ordre de prise des notables au fil de vos points, et le chemin doré marque les petits nœuds à prendre en route. Survolez un nœud pour son effet exact ; les keystones (les plus grands cercles) imposent de choisir une option, donnée par la flèche dans la liste. Cet ordre est notre propre lecture de l'arbre, construite autour de la stratégie ci-dessus.
 
 ```atlas
 tree: Breach

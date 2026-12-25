@@ -15,7 +15,7 @@ export default async function PlannerPage({ params }: PageProps<"/[lang]/planner
     <>
       <div className="border-b border-line">
         <div className="mx-auto max-w-[1600px] px-4 py-6">
-          <h1 className="font-display text-3xl font-bold tracking-wide">{t.planner.title}</h1>
+          <h1 className="font-display text-2xl font-bold">{t.planner.title}</h1>
           <p className="mt-1 text-sm text-muted">{t.planner.intro}</p>
         </div>
       </div>

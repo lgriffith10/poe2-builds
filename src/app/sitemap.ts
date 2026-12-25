@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { DEFAULT_LOCALE, LOCALES, localePath } from "@/i18n/config";
 import { getBuilds } from "@/lib/builds";
+import { basePages, basePath } from "@/lib/craft-server";
 import { currencies } from "@/lib/currency";
 import { getGuides } from "@/lib/guides";
 import { mechanicHref } from "@/lib/farming";
@@ -32,5 +33,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...getGuides().flatMap((g) => entry(`/guides/${g.slug}`, 0.7, g.updated)),
     ...getMechanics().flatMap((m) => entry(mechanicHref(m.id), 0.7, m.updated)),
     ...currencies.flatMap((c) => entry(`/database/currency/${c.slug}`, 0.5)),
+    ...basePages.flatMap((b) => entry(basePath(b), 0.5)),
   ];
 }

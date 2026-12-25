@@ -40,7 +40,7 @@ export function MetaTrendChart({ title, labels, series, tableLabel }: { title: s
   };
 
   return (
-    <figure className="rounded-xl border border-line bg-surface p-4">
+    <figure className="rounded-xl bg-surface p-4">
       <figcaption className="text-sm font-semibold">{title}</figcaption>
       <ul className="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-xs text-muted" aria-hidden>
         {series.map((s, k) => (

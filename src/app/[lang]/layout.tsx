@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
-import { Cinzel, Inter } from "next/font/google";
+import { Commissioner } from "next/font/google";
 import { SiteFooter } from "@/components/site-footer";
+import { TipDismiss } from "@/components/tip-dismiss";
 import { SiteHeader } from "@/components/site-header";
 import { NavProgress } from "@/components/nav-progress";
 import type { SearchEntry } from "@/components/search-dialog";
+import { portraitUrl } from "@/lib/classes";
 import { getBuilds } from "@/lib/builds";
 import { getGuides } from "@/lib/guides";
 import { DB_SECTIONS, NAV } from "@/lib/nav";
@@ -13,8 +15,8 @@ import { alternates, resolveLang } from "@/i18n/server";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 import "./globals.css";
 
-const inter = Inter({ variable: "--font-inter", subsets: ["latin"] });
-const cinzel = Cinzel({ variable: "--font-cinzel", subsets: ["latin"], weight: ["600", "700"] });
+// One family: headings use its flared, carved-looking cut (FLAR and VOLM axes, set in globals.css).
+const commissioner = Commissioner({ variable: "--font-commissioner", subsets: ["latin"], axes: ["FLAR", "VOLM"] });
 
 export function generateStaticParams() {
   return LOCALES.map((lang) => ({ lang }));
@@ -48,19 +50,24 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
     ...getBuilds(lang).map((b) => ({
       kind: "build" as const,
       title: b.title,
-      sub: `${b.ascendancy} · ${b.className}`,
+      sub: `${b.ascendancy}, ${b.className}`,
+      icon: portraitUrl(b.ascendancy),
       href: path(`/builds/${b.slug}`),
       keywords: [b.damage, b.playstyle, ...b.tags, ...b.skills.map((s) => s.gem)].join(" "),
     })),
     ...getGuides(lang).map((g) => ({ kind: "guide" as const, title: g.title, sub: g.summary, href: path(`/guides/${g.slug}`) })),
   ];
   return (
-    <html lang={lang} className={`${inter.variable} ${cinzel.variable} h-full antialiased`}>
+    <html lang={lang} className={`${commissioner.variable} h-full antialiased`}>
       <body className="flex min-h-full flex-col font-sans">
         <I18nProvider lang={lang} t={t}>
+          <a href="#main" className="skip-link">
+            {t.nav.skip}
+          </a>
+          <TipDismiss />
           <NavProgress />
           <SiteHeader search={search} />
-          <main className="flex-1">{children}</main>
+          <main id="main" tabIndex={-1} className="flex-1 outline-none">{children}</main>
           <SiteFooter lang={lang} />
         </I18nProvider>
       </body>

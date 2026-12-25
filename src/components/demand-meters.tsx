@@ -24,7 +24,7 @@ export function DemandMeters({
           </div>
           <div className="mt-1 flex gap-1" role="img" aria-label={`${labels[d]}: ${levels[demands[d]]}`}>
             {[1, 2, 3].map((i) => (
-              <span key={i} className={`h-1.5 flex-1 rounded-full ${i <= demands[d] ? "bg-gold" : "bg-line"}`} />
+              <span key={i} className={`h-1.5 flex-1 rounded-full ${i <= demands[d] ? "bg-accent" : "bg-line"}`} />
             ))}
           </div>
         </li>

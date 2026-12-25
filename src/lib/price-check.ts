@@ -2,6 +2,7 @@
 // comparable items. Prices of rares are not public data, so the estimate is the trade site's own listings, reached
 // through a prefilled search (`?q=`, see src/lib/trade-query.ts); uniques also get their poe.ninja price.
 
+import { AffixFinder, type AffixSide } from "./affix";
 import { LIMITS, rolledText, type Crafter, type Item } from "./craft";
 import { parseItemText, statKey, translateLine } from "./craft-import";
 import { CASTER_WEAPONS, CLASS_CATEGORY } from "./trade-categories";
@@ -29,6 +30,8 @@ export interface PriceLine {
   on: boolean;
   /** English text of a mod line (translated from a French client). */
   en?: string;
+  /** Prefix or suffix, for the item's own modifiers. */
+  affix?: AffixSide | null;
   /** Explicit lines folded into a pseudo total. */
   inPseudo?: boolean;
 }
@@ -69,6 +72,9 @@ const cleanLine = (s: string) =>
     .replace(/\s+—\s+Unscalable Value$/i, "")
     .trim();
 const numbers = (s: string) => [...s.replace(/(\d),(\d)/g, "$1.$2").matchAll(/-?\d+(?:\.\d+)?/g)].map((m) => Number(m[0]));
+
+let finders: AffixFinder | null = null;
+const finderFor = (c: Crafter) => (finders?.c === c ? finders : (finders = new AffixFinder(c)));
 
 /** Explicit trade stats by text key, with their "(Local)" variant when the trade site has one. */
 export class StatIndex {
@@ -232,6 +238,7 @@ export function readItem(c: Crafter, raw: string, stats: StatIndex): PricedItem 
   if (base && rarity !== "unique") {
     const parsed = parseItemText(c, raw, base);
     const table = tierTable(c, base);
+    const finder = finderFor(c);
     const tierByKey = new Map<string, [number, number]>();
     for (const m of parsed.item?.mods ?? []) {
       const t = table.get(m.i);
@@ -241,6 +248,7 @@ export function readItem(c: Crafter, raw: string, stats: StatIndex): PricedItem 
       const en = l.en;
       const t = en && (l.source === "explicit" || l.source === "desecrated" || l.source === "fractured") ? tierByKey.get(statKey(en)) : undefined;
       if (t) [l.tier, l.tiers] = t;
+      if (en && (l.source === "explicit" || l.source === "desecrated" || l.source === "fractured")) l.affix = finder.side(base, en);
     }
   }
 

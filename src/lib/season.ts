@@ -22,6 +22,8 @@ export interface Challenge {
   /** Sub-objectives, ticked one by one. `need` is how many count when fewer than all are required. */
   steps?: { name: string; where?: string }[];
   need?: number;
+  /** The objectives come one after the other: shown as a path. */
+  ordered?: true;
   tips: Text[];
   links?: { href: string; label: Text }[];
 }
@@ -90,6 +92,7 @@ export const CHALLENGES: Challenge[] = [
       { name: "Raider Village", where: "Act 4" },
       { name: "Heretical Temple", where: "Act 5" },
     ],
+    ordered: true,
     tips: [
       {
         en: "Bring the supplies you find in each area back to Varric: they pay for launching the missions.",
@@ -144,6 +147,7 @@ export const CHALLENGES: Challenge[] = [
       { name: "Third Trial" },
       { name: "Final Trial" },
     ],
+    ordered: true,
     tips: [],
   },
   {

@@ -1,5 +1,6 @@
 "use client";
 
+import { AffixMark } from "./affix-mark";
 import { useSearchParams } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
 import { useI18n } from "@/i18n/client";
@@ -99,17 +100,17 @@ export function ItemCompare({ targets }: { targets: PackedTargets }) {
 
   return (
     <div className="space-y-6">
-      <section className="rounded-xl border border-line bg-surface p-4">
+      <section className="rounded-xl bg-surface p-4">
         <div className="flex flex-wrap items-end gap-x-6 gap-y-3">
           <label className="min-w-0 flex-1 basis-64">
-            <span className="block text-[11px] uppercase tracking-wider text-faint">{ti.forBuild}</span>
+            <span className="block text-xs text-faint">{ti.forBuild}</span>
             <select
               value={buildSlug}
               onChange={(e) => {
                 setBuildSlug(e.target.value);
                 setStageId(null);
               }}
-              className="mt-1 w-full rounded-lg border border-line bg-surface-2 px-3 py-2 text-sm focus:border-gold-soft focus:outline-none"
+              className="mt-1 w-full rounded-lg border border-line bg-surface-2 px-3 py-2 text-sm focus:border-accent-soft"
             >
               <option value="">{ti.noBuild}</option>
               {builds.map((b) => (
@@ -121,7 +122,7 @@ export function ItemCompare({ targets }: { targets: PackedTargets }) {
           </label>
           {build && build.stages.length > 1 && (
             <div>
-              <span className="block text-[11px] uppercase tracking-wider text-faint">{ti.stage}</span>
+              <span className="block text-xs text-faint">{ti.stage}</span>
               <div className="mt-1 flex flex-wrap overflow-hidden rounded-lg border border-line">
                 {build.stages.map((st) => (
                   <button
@@ -129,7 +130,7 @@ export function ItemCompare({ targets }: { targets: PackedTargets }) {
                     type="button"
                     aria-pressed={stage?.id === st.id}
                     onClick={() => setStageId(st.id)}
-                    className={`px-3 py-2 text-sm ${stage?.id === st.id ? "bg-gold/20 text-gold" : "text-muted hover:text-ink"}`}
+                    className={`px-3 py-2 text-sm ${stage?.id === st.id ? "bg-accent/20 text-accent" : "text-muted hover:text-ink"}`}
                   >
                     {st.label}
                   </button>
@@ -147,7 +148,7 @@ export function ItemCompare({ targets }: { targets: PackedTargets }) {
           return (
             <div key={k} className="min-w-0 rounded-xl border bg-surface p-4" style={{ borderColor: `${SIDE[k]}55` }}>
               <div className="flex items-center justify-between gap-2">
-                <h2 className="font-display text-lg" style={{ color: SIDE[k] }}>
+                <h2 className="font-display text-xl" style={{ color: SIDE[k] }}>
                   {k === 0 ? ti.itemA : ti.itemB}
                 </h2>
                 {texts[k] && (
@@ -162,7 +163,7 @@ export function ItemCompare({ targets }: { targets: PackedTargets }) {
                 rows={7}
                 aria-label={k === 0 ? ti.itemA : ti.itemB}
                 placeholder={ti.placeholder}
-                className="mt-2 w-full rounded-lg border border-line bg-surface-2 px-3 py-2 font-mono text-xs placeholder:text-faint focus:border-gold-soft focus:outline-none"
+                className="mt-2 w-full rounded-lg border border-line bg-surface-2 px-3 py-2 font-mono text-xs placeholder:text-faint focus:border-accent-soft"
               />
               {texts[k].trim() && !loaded && <p className="mt-2 text-xs text-faint">{ti.loading}</p>}
               {it && "error" in it && <p className="mt-2 text-xs text-red-300">{tp.errors[it.error]}</p>}
@@ -176,7 +177,7 @@ export function ItemCompare({ targets }: { targets: PackedTargets }) {
           <button
             type="button"
             onClick={() => setTexts(([a, b]) => [b, a])}
-            className="rounded-full border border-line px-3 py-1 text-xs text-muted hover:border-gold-soft hover:text-gold"
+            className="rounded-full border border-line px-3 py-1 text-xs text-muted hover:border-accent-soft hover:text-accent"
           >
             ⇄ {ti.swap}
           </button>
@@ -192,12 +193,12 @@ export function ItemCompare({ targets }: { targets: PackedTargets }) {
 
       {result && (
         <>
-          <section className="rounded-2xl border border-gold-soft/50 bg-gradient-to-br from-gold/10 to-transparent p-5">
-            <p className="font-display text-2xl" style={{ color: winner === null ? undefined : SIDE[winner] }}>
+          <section className="rounded-2xl border border-accent-soft/50 bg-gradient-to-br from-accent/10 to-transparent p-5">
+            <p className="font-display text-xl" style={{ color: winner === null ? undefined : SIDE[winner] }}>
               {winner === null ? (byBuild ? ti.tieBuild : ti.tie) : fmt(ti.better, { w: winner ? ti.itemB : ti.itemA })}
             </p>
             {winner !== null && <p className="mt-1 text-sm text-muted">{fmt(byBuild ? ti.betterByBuild : ti.betterBy, { p: `+${pct(gain)}`, build: build?.title ?? "" })}</p>}
-            <p className="mt-4 text-[11px] uppercase tracking-wider text-faint">{ti.share}</p>
+            <p className="mt-4 text-xs text-faint">{ti.share}</p>
             <div className="mt-1 flex h-7 overflow-hidden rounded-lg text-xs font-semibold text-bg">
               {[result.a, result.b].map((v, k) => (
                 <div
@@ -209,7 +210,7 @@ export function ItemCompare({ targets }: { targets: PackedTargets }) {
                 </div>
               ))}
             </div>
-            <h3 className="mt-5 text-[11px] uppercase tracking-wider text-faint">{ti.byGroup}</h3>
+            <h3 className="mt-5 text-xs text-faint">{ti.byGroup}</h3>
             <ul className="mt-2 grid gap-x-6 gap-y-2 sm:grid-cols-2">
               {result.groups.map((g) => {
                 const sum = g.a + g.b;
@@ -233,8 +234,8 @@ export function ItemCompare({ targets }: { targets: PackedTargets }) {
           </section>
 
           {build && stage && wanted && (
-            <section className="rounded-xl border border-gold-soft/40 bg-surface p-4">
-              <h2 className="font-display text-lg text-gold">{fmt(ti.wantedTitle, { build: build.title, stage: stage.label })}</h2>
+            <section className="rounded-xl border border-accent-soft/40 bg-surface p-4">
+              <h2 className="font-display text-xl text-accent">{fmt(ti.wantedTitle, { build: build.title, stage: stage.label })}</h2>
               {wanted.uniques.length > 0 && (
                 <p className="mt-1 text-sm text-unique">{fmt(ti.wantedUnique, { u: wanted.uniques.join(", ") })}</p>
               )}
@@ -251,11 +252,11 @@ export function ItemCompare({ targets }: { targets: PackedTargets }) {
           )}
 
           {!byBuild && (
-          <section className="rounded-xl border border-line bg-surface p-4">
+          <section className="rounded-xl bg-surface p-4">
             <div className="flex items-center justify-between gap-3">
-              <h2 className="font-display text-lg text-gold">{ti.priorities}</h2>
+              <h2 className="font-display text-xl text-accent">{ti.priorities}</h2>
               {weights && (
-                <button type="button" onClick={() => setWeights(null)} className="text-xs text-faint hover:text-gold">
+                <button type="button" onClick={() => setWeights(null)} className="text-xs text-faint hover:text-accent">
                   {ti.reset}
                 </button>
               )}
@@ -272,7 +273,7 @@ export function ItemCompare({ targets }: { targets: PackedTargets }) {
                         type="button"
                         aria-pressed={w[g] === v}
                         onClick={() => setWeights({ ...w, [g]: v })}
-                        className={`px-2 py-1 text-xs ${w[g] === v ? "bg-gold/20 text-gold" : "text-faint hover:text-ink"}`}
+                        className={`px-2 py-1 text-xs ${w[g] === v ? "bg-accent/20 text-accent" : "text-faint hover:text-ink"}`}
                       >
                         {label}
                       </button>
@@ -285,10 +286,10 @@ export function ItemCompare({ targets }: { targets: PackedTargets }) {
           </section>
           )}
 
-          <div className="overflow-x-auto rounded-xl border border-line bg-surface">
+          <div className="overflow-x-auto rounded-xl bg-surface">
             <table className="w-full text-sm">
               <thead>
-                <tr className="border-b border-line text-left text-[11px] uppercase tracking-wider text-faint">
+                <tr className="border-b border-line text-left text-xs text-faint">
                   <th className="px-3 py-2 font-normal">{ti.stat}</th>
                   <th className="px-3 py-2 text-right font-normal" style={{ color: SIDE[0] }}>A</th>
                   <th className="px-3 py-2 text-right font-normal" style={{ color: SIDE[1] }}>B</th>
@@ -304,15 +305,16 @@ export function ItemCompare({ targets }: { targets: PackedTargets }) {
                     const best = a === b ? null : b > a ? 1 : 0;
                     const muted = !r.scored || w[r.group] === 0;
                     return (
-                      <tr key={r.key} className={`border-b border-line/60 last:border-0 ${muted ? "text-faint" : ""} ${r.key === "dps-total" ? "bg-gold/5 font-semibold" : ""}`}>
+                      <tr key={r.key} className={`border-b border-line/60 last:border-0 ${muted ? "text-faint" : ""} ${r.key === "dps-total" ? "bg-accent/5 font-semibold" : ""}`}>
                         <td className="px-3 py-1.5">
                           <span className={r.scored ? "" : "pl-3"}>{rowLabel(r)}</span>
-                          <span className="ml-2 text-[10px] uppercase tracking-wider text-faint">{ti.groups[r.group]}</span>
+                          <AffixMark side={r.affix} className="ml-2" />
+                          <span className="ml-2 text-xs text-faint">{ti.groups[r.group]}</span>
                         </td>
                         {[r.a, r.b].map((v, k) => (
                           <td key={k} className="px-3 py-1.5 text-right tabular-nums" style={best === k && !muted ? { color: SIDE[k] } : undefined}>
                             {v === null ? "—" : fmtNum(v)}
-                            {(k ? r.tierB : r.tierA) && <span className="ml-1 text-[10px] text-faint">{k ? r.tierB : r.tierA}</span>}
+                            {(k ? r.tierB : r.tierA) && <span className="ml-1 text-xs text-faint">{k ? r.tierB : r.tierA}</span>}
                           </td>
                         ))}
                         <td className={`px-3 py-1.5 text-right text-xs tabular-nums ${b > a ? "text-emerald-300" : b < a ? "text-red-300" : "text-faint"}`}>
@@ -326,7 +328,7 @@ export function ItemCompare({ targets }: { targets: PackedTargets }) {
           </div>
           {result.rows.some((r) => !r.scored && r.kind === "line") && (
             <label className="flex items-center gap-2 text-xs text-muted">
-              <input type="checkbox" checked={detail} onChange={(e) => setDetail(e.target.checked)} className="accent-[#d4a64f]" />
+              <input type="checkbox" checked={detail} onChange={(e) => setDetail(e.target.checked)} className="accent-accent" />
               {ti.showDetail}
             </label>
           )}
@@ -417,7 +419,7 @@ function DpsSettingsPanel({
                 type="checkbox"
                 checked={settings.types[type]}
                 onChange={(e) => set({ ...settings, types: { ...settings.types, [type]: e.target.checked } })}
-                className="accent-[#d4a64f]"
+                className="accent-accent"
               />
               <span style={{ color: TYPE_COLOR[type] }}>{tw.types[type]}</span>
             </label>

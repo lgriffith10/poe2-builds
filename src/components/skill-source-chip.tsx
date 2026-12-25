@@ -16,7 +16,7 @@ const SOURCE_ICON: Record<SkillSourceKind, string> = { weapon: "⚔", item: "◈
 
 export function SourceChip({ kind, label }: { kind: SkillSourceKind; label: string }) {
   return (
-    <span className={`shrink-0 rounded-full border px-2 py-0.5 text-xs ${SOURCE_STYLE[kind]}`}>
+    <span className={`shrink-0 rounded-md border px-2 py-0.5 text-xs ${SOURCE_STYLE[kind]}`}>
       <span aria-hidden className="mr-1">
         {SOURCE_ICON[kind]}
       </span>

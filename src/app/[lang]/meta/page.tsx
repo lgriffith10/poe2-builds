@@ -50,7 +50,7 @@ export default async function MetaPage({ params }: PageProps<"/[lang]/meta">) {
         {/* A past league's history says nothing about the current one. */}
         {metaHistory.league === ladder.league && metaHistory.points.length > 2 && (
           <section className="mt-12">
-            <h2 className="font-display text-2xl text-gold">{t.ladderMeta.history.title}</h2>
+            <h2 className="font-display text-xl text-accent">{t.ladderMeta.history.title}</h2>
             <p className="mt-1 text-sm text-muted">{fmt(t.ladderMeta.history.sub, { league: metaHistory.league, date: metaHistory.fetchedAt })}</p>
             <div className="mt-4 grid gap-4 lg:grid-cols-2">
               {(["classes", "skills"] as Dimension[]).map((dim) => (
@@ -73,7 +73,7 @@ export default async function MetaPage({ params }: PageProps<"/[lang]/meta">) {
                 if (!m) return null;
                 const from = fmt(m.from.startsWith("day-") ? t.ladderMeta.history.day : t.ladderMeta.history.week, { n: m.from.split("-")[1] });
                 return (
-                  <div key={dim} className="rounded-xl border border-line bg-surface p-4">
+                  <div key={dim} className="rounded-xl bg-surface p-4">
                     <h3 className="text-sm font-semibold">
                       {fmt(dim === "classes" ? t.ladderMeta.history.moversAsc : t.ladderMeta.history.moversSkills, { from })}
                     </h3>
@@ -102,7 +102,7 @@ export default async function MetaPage({ params }: PageProps<"/[lang]/meta">) {
         )}
         <p className="mt-10 text-xs text-faint">
           {t.ladderMeta.sourceNote}{" "}
-          <a href="https://poe.ninja/poe2/builds" rel="noopener" className="text-gold underline-offset-2 hover:underline">
+          <a href="https://poe.ninja/poe2/builds" rel="noopener" className="text-accent underline underline-offset-4 hover:no-underline">
             poe.ninja
           </a>
           .

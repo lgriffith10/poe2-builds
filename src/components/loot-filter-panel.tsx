@@ -1,5 +1,6 @@
 "use client";
 
+import { pickWithArrows } from "@/lib/a11y";
 import { useEffect, useMemo, useState } from "react";
 import {
   buildRules,
@@ -94,6 +95,7 @@ export interface LootFilterLabels {
   colors: Record<GameColor, string>;
   shapes: Record<string, string>;
   soft: string;
+  strictness: string;
   strict: string;
   strictHint: string;
   download: string;
@@ -125,7 +127,7 @@ function RuleEditor({ kind, style, onChange, l }: { kind: FilterRuleKind; style:
     <fieldset className="rounded-lg border border-line p-3">
       <legend className="px-1">
         <label className="flex items-center gap-2 text-sm font-medium">
-          <input type="checkbox" checked={style.enabled} onChange={(e) => set("enabled", e.target.checked)} className="accent-[var(--color-gold)]" />
+          <input type="checkbox" checked={style.enabled} onChange={(e) => set("enabled", e.target.checked)} className="accent-[var(--color-accent)]" />
           {l.kinds[kind]}
         </label>
       </legend>
@@ -140,7 +142,7 @@ function RuleEditor({ kind, style, onChange, l }: { kind: FilterRuleKind; style:
         </div>
         <label className="flex items-center gap-2 text-xs text-muted">
           {l.fontSize}
-          <input type="range" min={30} max={45} value={style.size} onChange={(e) => set("size", Number(e.target.value))} className="flex-1 accent-[var(--color-gold)]" />
+          <input type="range" min={30} max={45} value={style.size} onChange={(e) => set("size", Number(e.target.value))} className="flex-1 accent-[var(--color-accent)]" />
           <span className="w-6 tabular-nums text-ink">{style.size}</span>
         </label>
         <div className="flex flex-wrap items-center gap-2 text-xs text-muted">
@@ -154,7 +156,7 @@ function RuleEditor({ kind, style, onChange, l }: { kind: FilterRuleKind; style:
             ))}
           </select>
           <label className="flex items-center gap-1">
-            <input type="checkbox" checked={style.beamTemp} disabled={!style.beam} onChange={(e) => set("beamTemp", e.target.checked)} className="accent-[var(--color-gold)]" />
+            <input type="checkbox" checked={style.beamTemp} disabled={!style.beam} onChange={(e) => set("beamTemp", e.target.checked)} className="accent-[var(--color-accent)]" />
             {l.beamTemp}
           </label>
         </div>
@@ -262,16 +264,43 @@ export function LootFilterPanel({ fileName, targets, labels: l }: { fileName: st
       () => undefined,
     );
 
-  if (!rows.length) return <p className="rounded-xl border border-line bg-surface p-4 text-sm text-muted">{l.noTargets}</p>;
+  if (!rows.length) return <p className="rounded-xl bg-surface p-4 text-sm text-muted">{l.noTargets}</p>;
 
   return (
-    <div className="rounded-xl border border-line bg-surface p-4 text-sm">
-      <p className="text-muted">{l.intro}</p>
+    <div className="rounded-xl bg-surface p-4 text-sm">
+      <div className="flex flex-wrap items-center gap-2">
+        <div role="radiogroup" aria-label={l.strictness} onKeyDown={pickWithArrows} className="inline-flex rounded-md border border-line p-0.5 text-sm">
+          {([false, true] as const).map((strict) => (
+            <button
+              key={String(strict)}
+              type="button"
+              role="radio"
+              tabIndex={settings.strict === strict ? 0 : -1}
+              aria-checked={settings.strict === strict}
+              onClick={() => setSettings((p) => ({ ...p, strict }))}
+              className={`rounded px-2.5 py-1 ${settings.strict === strict ? "bg-surface-2 text-accent" : "text-muted hover:text-ink"}`}
+            >
+              {strict ? l.strict : l.soft}
+            </button>
+          ))}
+        </div>
+        <button type="button" onClick={download} className="rounded-md bg-accent px-3 py-1.5 text-sm font-semibold text-black hover:brightness-110">
+          ⬇ {l.download}
+        </button>
+        <button type="button" onClick={copy} className="rounded-md border border-line px-3 py-1.5 text-sm hover:border-accent-soft">
+          {copied ? `✓ ${l.copied}` : l.copy}
+        </button>
+      </div>
+      {settings.strict && <p className="mt-2 text-sm text-faint">{l.strictHint}</p>}
+      <p className="mt-3 max-w-[80ch] text-muted">{l.install}</p>
+      <p className="mt-1 max-w-[80ch] text-muted">{l.snippetHint}</p>
 
       {/* What each colour means */}
-      <h4 className="mt-4 font-semibold">{l.legendTitle}</h4>
-      <p className="mt-0.5 text-xs text-faint">{l.legendIntro}</p>
-      <ul className="mt-2 divide-y divide-line overflow-hidden rounded-lg border border-line bg-[#0b0a09]">
+      <details className="mt-5 rounded-lg border border-line">
+      <summary className="cursor-pointer select-none px-3 py-2 font-medium hover:text-accent">{l.legendTitle}</summary>
+      <div className="border-t border-line p-3">
+      <p className="text-faint">{l.legendIntro}</p>
+      <ul className="mt-2 divide-y divide-line overflow-hidden rounded-lg border border-line bg-[#0e1114]">
         {rows.map(({ kind, sample, items }) => {
           const style = settings.rules[kind];
           return (
@@ -291,10 +320,12 @@ export function LootFilterPanel({ fileName, targets, labels: l }: { fileName: st
           );
         })}
       </ul>
+      </div>
+      </details>
 
       {/* The reader's own colours */}
-      <details className="mt-3 rounded-lg border border-line">
-        <summary className="cursor-pointer select-none px-3 py-2 font-medium hover:text-gold">{l.customize}</summary>
+      <details className="mt-2 rounded-lg border border-line">
+        <summary className="cursor-pointer select-none px-3 py-2 font-medium hover:text-accent">{l.customize}</summary>
         <div className="space-y-3 border-t border-line p-3">
           <p className="text-xs text-faint">{l.customizeHint}</p>
           {rows.map(({ kind }) => (
@@ -321,10 +352,10 @@ export function LootFilterPanel({ fileName, targets, labels: l }: { fileName: st
 
       {/* Generic rules of the standalone filter */}
       <details className="mt-2 rounded-lg border border-line">
-        <summary className="cursor-pointer select-none px-3 py-2 font-medium hover:text-gold">{l.genericTitle}</summary>
+        <summary className="cursor-pointer select-none px-3 py-2 font-medium hover:text-accent">{l.genericTitle}</summary>
         <div className="border-t border-line p-3">
           <p className="text-xs text-faint">{l.genericIntro}</p>
-          <ul className="mt-2 grid gap-3 rounded-lg bg-[#0b0a09] p-3 sm:grid-cols-2">
+          <ul className="mt-2 grid gap-3 rounded-lg bg-[#0e1114] p-3 sm:grid-cols-2">
             {GENERIC_RULES.map((g) => (
               <li key={g.key} className="min-w-0">
                 <p className="mb-1 text-xs text-muted">{l.generic[g.key]}</p>
@@ -337,32 +368,6 @@ export function LootFilterPanel({ fileName, targets, labels: l }: { fileName: st
           </ul>
         </div>
       </details>
-
-      <div className="mt-4 flex flex-wrap items-center gap-2">
-        <div role="radiogroup" className="inline-flex rounded-md border border-line p-0.5 text-xs">
-          {([false, true] as const).map((strict) => (
-            <button
-              key={String(strict)}
-              type="button"
-              role="radio"
-              aria-checked={settings.strict === strict}
-              onClick={() => setSettings((p) => ({ ...p, strict }))}
-              className={`rounded px-2.5 py-1 ${settings.strict === strict ? "bg-surface-2 text-gold" : "text-muted hover:text-ink"}`}
-            >
-              {strict ? l.strict : l.soft}
-            </button>
-          ))}
-        </div>
-        <button type="button" onClick={download} className="rounded-md bg-gold px-3 py-1.5 text-sm font-semibold text-black hover:brightness-110">
-          ⬇ {l.download}
-        </button>
-        <button type="button" onClick={copy} className="rounded-md border border-line px-3 py-1.5 text-sm hover:border-gold-soft">
-          {copied ? `✓ ${l.copied}` : l.copy}
-        </button>
-      </div>
-      {settings.strict && <p className="mt-2 text-xs text-faint">{l.strictHint}</p>}
-      <p className="mt-2 text-xs text-faint">{l.snippetHint}</p>
-      <p className="mt-1 text-xs text-faint">{l.install}</p>
     </div>
   );
 }

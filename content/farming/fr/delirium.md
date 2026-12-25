@@ -73,7 +73,7 @@ items:
 
 Les priorités de Maxroll : « You can't scare me anymore! » pour les émotions Potent, « Is this about me... or you? » pour les Simulacrum Splinters, « I see your true nature now! » pour un Map Boss de plus et davantage de Grand Mirrors, et Recurring Nightmares réglé sur la propagation régulière. Son planner les atteint en passant par les nœuds intermédiaires, puis complète le reste. En carte, propagez vite le brouillard : quand un Grand Mirror apparaît, cherchez « Grand Mirror » sur l'Atlas et lancez cette carte. Montez la zone à 100 % de délire, faites le Simulacrum, puis recommencez. Mettez trois Liquid Paranoia sur vos meilleures Waystones pour avoir plus de rares.
 
-Lire l'arbre : les numéros donnent l'ordre de prise des notables au fil de vos points, et le chemin doré marque les petits nœuds à prendre en route. Survolez un nœud pour son effet exact ; les keystones (cercles en pointillés) imposent de choisir une option, donnée par la flèche dans la liste.
+Lire l'arbre : les numéros donnent l'ordre de prise des notables au fil de vos points, et le chemin doré marque les petits nœuds à prendre en route. Survolez un nœud pour son effet exact ; les keystones (les plus grands cercles) imposent de choisir une option, donnée par la flèche dans la liste.
 
 ```atlas
 tree: Delirium

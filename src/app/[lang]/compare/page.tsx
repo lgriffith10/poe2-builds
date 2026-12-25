@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Suspense, type ReactNode } from "react";
 import { Price } from "@/components/gear-inventory";
-import { ClassEmblem, GemIcon, PageHeader, TierBadge } from "@/components/ui";
-import { priceTag, uniquePrice } from "@/lib/prices";
+import { GemIcon, PageHeader, Portrait, TierBadge } from "@/components/ui";
+import { uniquePriceTag } from "@/lib/prices";
 import { getBuilds, type Build } from "@/lib/builds";
 import { getGem } from "@/lib/data";
 import { matchingNodes } from "@/lib/tree";
@@ -71,7 +71,7 @@ async function CompareBody({ params, searchParams }: Pick<PageProps<"/[lang]/com
         <form action={path("/compare")} className="mt-6 grid gap-3 sm:grid-cols-[1fr_1fr_auto]">
           {select("a", a)}
           {select("b", b)}
-          <button type="submit" className="rounded-lg bg-gold px-5 py-2 text-sm font-semibold text-bg hover:brightness-110">
+          <button type="submit" className="rounded-lg bg-accent px-5 py-2 text-sm font-semibold text-bg hover:brightness-110">
             {t.compare.submit}
           </button>
         </form>
@@ -100,7 +100,7 @@ async function CompareBody({ params, searchParams }: Pick<PageProps<"/[lang]/com
           const gem = getGem(name)!;
           const shared = other.includes(name);
           return (
-            <li key={name} className={`flex items-center gap-2 text-sm ${shared ? "font-semibold text-gold" : ""}`}>
+            <li key={name} className={`flex items-center gap-2 text-sm ${shared ? "font-semibold text-accent" : ""}`}>
               <GemIcon gem={gem} size={26} />
               {name}
             </li>
@@ -111,13 +111,13 @@ async function CompareBody({ params, searchParams }: Pick<PageProps<"/[lang]/com
     const uniqueList = (list: string[], other: string[]) =>
       list.length ? (
         <ul className="space-y-1 text-sm">
-          {list.map((u) => (
-            <li key={u} className={`flex items-center justify-between gap-2 ${other.includes(u) ? "font-semibold text-gold" : "text-unique"}`}>
+          {list.map((u) => ({ u, price: uniquePriceTag([u], lang) })).map(({ u, price }) => (
+            <li key={u} className={`flex items-center justify-between gap-2 ${other.includes(u) ? "font-semibold text-accent" : "text-unique"}`}>
               <span>
                 {other.includes(u) && <span aria-hidden>◆ </span>}
                 {u}
               </span>
-              {uniquePrice(u) !== null && <Price tag={priceTag(uniquePrice(u)!, lang)} alt={priceTag(uniquePrice(u)!, lang).unit === "divine" ? "Divine Orb" : "Exalted Orb"} />}
+              {price && <Price tag={price} />}
             </li>
           ))}
         </ul>
@@ -147,7 +147,7 @@ async function CompareBody({ params, searchParams }: Pick<PageProps<"/[lang]/com
             ) : (
               <span className="flex h-8 w-8 items-center justify-center rounded-md border border-line text-faint">–</span>
             )}
-            <span className="text-[10px] uppercase tracking-wider text-faint">{t.categories[c]}</span>
+            <span className="text-xs text-faint">{t.categories[c]}</span>
           </div>
         ))}
       </div>
@@ -160,13 +160,13 @@ async function CompareBody({ params, searchParams }: Pick<PageProps<"/[lang]/com
             <Link
               key={x.slug}
               href={path(`/builds/${x.slug}`)}
-              className="flex items-center gap-3 border-line p-4 first:border-r hover:bg-surface-2"
+              className="flex flex-col gap-3 border-line p-4 first:border-r hover:bg-surface-2 sm:flex-row sm:items-center"
             >
-              <ClassEmblem name={x.className} size={44} />
+              <Portrait name={x.ascendancy} size={72} />
               <div className="min-w-0">
-                <p className="truncate font-display text-lg font-semibold text-gold">{x.title}</p>
-                <p className="truncate text-sm text-muted">
-                  {x.ascendancy} · {x.className}
+                <p className="font-display text-lg font-bold leading-tight sm:text-xl">{x.title}</p>
+                <p className="mt-0.5 text-sm text-muted">
+                  {x.ascendancy}, {x.className}
                 </p>
               </div>
             </Link>
@@ -231,7 +231,7 @@ function Row({ label, children, wide }: { label: string; children: ReactNode; wi
   const cells = Array.isArray(children) ? children : [children];
   return (
     <section className="border-t border-line">
-      <h3 className="bg-surface-2/60 px-4 py-1.5 text-xs uppercase tracking-wider text-faint">{label}</h3>
+      <h2 className="bg-surface-2/60 px-4 py-1.5 text-xs text-faint">{label}</h2>
       {wide ? (
         <div className="p-4">{cells}</div>
       ) : (

@@ -1,7 +1,15 @@
 "use client";
 
-import { useRef, useState } from "react";
-import type { PriceTag } from "@/lib/prices";
+import { useRef, useState, useId, type ReactNode } from "react";
+import { useGearStage } from "./gear-stage";
+import { PriceAmount } from "./live-prices";
+import { AffixMark } from "./affix-mark";
+import { BaseAffixes } from "./affix-table";
+import { NewTab } from "./ui";
+import { useI18n } from "@/i18n/client";
+import { pickWithArrows } from "@/lib/a11y";
+import type { AffixSide } from "@/lib/affix";
+import type { PriceTag } from "@/lib/price-tag";
 import type { TradeSearch } from "@/lib/trade";
 import { useTradeLevel } from "@/lib/trade-level";
 import type { GearSlot, GearStage } from "@/lib/types";
@@ -29,6 +37,10 @@ export interface InventoryItem {
   icon: string | null;
   implicits: string[];
   mods: string[];
+  /** Prefix or suffix, for each of `mods` (empty for uniques). */
+  affixes: (AffixSide | null)[];
+  /** Page of the base with every modifier it can roll (rares). */
+  baseHref: string | null;
   /** Rares from a written guide: `mods` are listed by priority, most important first. */
   ranked: boolean;
   /** Socketed runes, soul cores and idols. */
@@ -57,11 +69,10 @@ export interface InventoryStage {
 }
 
 /** Small "19 [exalted icon]" chip. */
-export function Price({ tag, alt }: { tag: PriceTag; alt: string }) {
+export function Price({ tag }: { tag: PriceTag }) {
   return (
     <span className="inline-flex items-center gap-1 whitespace-nowrap rounded-md border border-line bg-black/40 px-1.5 py-0.5 text-xs font-semibold tabular-nums text-ink">
-      ≈ {tag.amount}
-      <img src={tag.icon} alt={alt} width={16} height={16} className="h-4 w-4" />
+      ≈ <PriceAmount tag={tag} />
     </span>
   );
 }
@@ -81,7 +92,7 @@ function Socket({ rune, size }: { rune: SocketedRune; size: "sm" | "md" }) {
   const box = size === "sm" ? "h-6 w-6" : "h-10 w-10";
   return (
     <span
-      className={`${box} inline-flex shrink-0 items-center justify-center rounded-full border border-[#c8b47a]/70 bg-[radial-gradient(circle,#2a2216_0%,#0b0907_75%)] shadow-[0_0_4px_rgba(200,180,122,0.35)]`}
+      className={`${box} inline-flex shrink-0 items-center justify-center rounded-full border border-[#c8b47a]/70 bg-[radial-gradient(circle,#2c353d_0%,#0e1114_75%)] shadow-[0_0_4px_rgba(200,180,122,0.35)]`}
     >
       {rune.icon ? (
         <img src={rune.icon} alt="" loading="lazy" className="h-[85%] w-[85%] object-contain" />
@@ -112,10 +123,9 @@ const ORDER: GearSlot[] = ["weapon", "helmet", "body", "offhand", "gloves", "boo
 
 export function GearInventory({
   stages,
-  initialStage,
   slotLabels,
   weaponSetsLabel = "Weapon sets",
-  weaponLabels = { title: "Weapons", set1: "Weapon Set I", set2: "Weapon Set II" },
+  weaponLabels = { set1: "Weapon Set I", set2: "Weapon Set II" },
   labels = {
     runes: "Socketed",
     ladder: "On the ladder",
@@ -131,11 +141,10 @@ export function GearInventory({
   priceLabels,
 }: {
   stages: InventoryStage[];
-  initialStage: number;
   slotLabels: Record<GearSlot, string>;
   weaponSetsLabel?: string;
-  /** Titles of the weapons row under the inventory. */
-  weaponLabels?: { title: string; set1: string; set2: string };
+  /** Weapon set switch under the inventory. */
+  weaponLabels?: { set1: string; set2: string };
   /** Section titles in the item panel. */
   labels?: {
     runes: string;
@@ -149,10 +158,12 @@ export function GearInventory({
     anyOf: string;
   };
   hint: string;
-  /** { divine, exalted, stageTotal, note } labels for the price chips. */
-  priceLabels: { divine: string; exalted: string; stageTotal: string; note: string };
+  /** Label of the stage total, and the source line of the prices. */
+  priceLabels: { stageTotal: string; note: ReactNode };
 }) {
-  const [stageIndex, setStageIndex] = useState(initialStage);
+  const { t } = useI18n();
+  const uid = useId();
+  const [stageIndex, setStageIndex] = useGearStage();
   const stage = stages[stageIndex];
   const bySlot = new Map(stage.items.map((it) => [it.slot, it]));
   const [selected, setSelected] = useState<GearSlot>(stage.items[0]?.slot ?? "weapon");
@@ -185,24 +196,21 @@ export function GearInventory({
     }
     if (!next.has("weapon2") && !next.has("offhand2")) setSwap(false);
   };
-  const weaponSets = ([
-    [1, ["weapon", "offhand"]],
-    [2, ["weapon2", "offhand2"]],
-  ] as const)
-    .map(([set, slots]) => ({ set, items: slots.map((sl) => bySlot.get(sl)).filter((it): it is InventoryItem => Boolean(it)) }))
-    .filter((g) => g.items.length);
-
   return (
     <div>
       {stages.length > 1 && (
-        <div role="tablist" className="mb-4 inline-flex flex-wrap gap-1 rounded-lg border border-line p-1">
+        <div role="tablist" aria-label={t.common.gear} onKeyDown={pickWithArrows} className="mb-4 inline-flex flex-wrap gap-1 rounded-lg border border-line p-1">
           {stages.map((s, i) => (
             <button
               key={s.id}
+              type="button"
               role="tab"
+              id={`${uid}-${i}`}
+              aria-controls={`${uid}-panel`}
+              tabIndex={i === stageIndex ? 0 : -1}
               aria-selected={i === stageIndex}
               onClick={() => changeStage(i)}
-              className={`rounded-md px-3 py-1.5 text-sm ${i === stageIndex ? "bg-surface-2 text-gold" : "text-muted hover:text-ink"}`}
+              className={`rounded-md px-3 py-1.5 text-sm ${i === stageIndex ? "bg-surface-2 text-accent" : "text-muted hover:text-ink"}`}
             >
               {s.label}
             </button>
@@ -210,14 +218,15 @@ export function GearInventory({
         </div>
       )}
       {stage.total && (
-        <p className="mb-3 flex flex-wrap items-center gap-2 text-sm text-muted">
+        <p className="mb-5 flex flex-wrap items-center gap-2 text-sm text-muted">
           {priceLabels.stageTotal}
-          <Price tag={stage.total} alt={stage.total.unit === "divine" ? priceLabels.divine : priceLabels.exalted} />
+          <Price tag={stage.total} />
           <span className="text-xs text-faint">{priceLabels.note}</span>
         </p>
       )}
-      <div>
-        <div className="mx-auto w-full max-w-md rounded-xl border border-line bg-[radial-gradient(ellipse_at_center,#1d1913_0%,#0c0a08_80%)] p-3">
+      <div {...(stages.length > 1 && { id: `${uid}-panel`, role: "tabpanel", "aria-labelledby": `${uid}-${stageIndex}` })}>
+        <div className="grid items-start gap-x-10 gap-y-6 lg:grid-cols-[25rem_minmax(0,1fr)]">
+        <div className="mx-auto w-full max-w-md rounded-xl border border-line bg-[radial-gradient(ellipse_at_center,#28313a_0%,#161b1f_80%)] p-3">
           <div className="grid aspect-[8/7] grid-cols-8 grid-rows-7 gap-1.5">
             {ORDER.map((base) => {
               const slot = shownSlot(base);
@@ -236,12 +245,12 @@ export function GearInventory({
                       : it.kind === "unique"
                         ? "border-unique/50 bg-[radial-gradient(circle,rgba(201,132,74,0.18),transparent_70%)] hover:border-unique"
                         : "border-[#e8d77a]/35 bg-[radial-gradient(circle,rgba(232,215,122,0.10),transparent_70%)] hover:border-[#e8d77a]/80"
-                  } ${active ? "ring-2 ring-gold" : ""}`}
+                  } ${active ? "ring-2 ring-accent" : ""}`}
                 >
                   {it?.icon ? (
                     <img src={it.icon} alt="" loading="lazy" className="h-full w-full object-contain p-0.5" />
                   ) : (
-                    <span className={`px-0.5 text-center text-[10px] leading-tight ${it ? "text-[#e8d77a]" : "text-faint"}`}>
+                    <span className={`px-0.5 text-center text-xs leading-tight ${it ? "text-[#e8d77a]" : "text-faint"}`}>
                       {it ? it.title : slotLabels[slot]}
                     </span>
                   )}
@@ -254,7 +263,7 @@ export function GearInventory({
                   )}
                   {hasSwap && (base === "weapon" || base === "offhand") && (
                     <span
-                      className="absolute left-1 top-1 rounded px-1 font-display text-[10px] font-bold text-black"
+                      className="absolute left-1 top-1 rounded px-1 font-display text-xs font-bold text-black"
                       style={{ background: WEAPON_SET_COLORS[swap ? 2 : 1].main }}
                     >
                       {swap ? "II" : "I"}
@@ -264,48 +273,46 @@ export function GearInventory({
               );
             })}
           </div>
-          {weaponSets.length > 0 && (
-            <div className="mt-3 border-t border-line pt-3" role="group" aria-label={weaponSetsLabel}>
-              <p className="text-xs uppercase tracking-wider text-faint">{weaponLabels.title}</p>
-              <div className={`mt-2 grid gap-2 ${weaponSets.length > 1 ? "grid-cols-2" : ""}`}>
-                {weaponSets.map((g) => {
-                  const on = (g.set === 2) === swap;
-                  return (
-                    <div
-                      key={g.set}
-                      className={`rounded-lg border p-1.5 ${on ? "bg-surface-2" : ""}`}
-                      style={{ borderColor: on ? WEAPON_SET_COLORS[g.set].main : "var(--color-line, #3a3227)" }}
-                    >
-                      <p className="flex items-center gap-1.5 text-[11px] font-semibold" style={{ color: WEAPON_SET_COLORS[g.set].light }}>
-                        <span className="h-2 w-2 rounded-full" style={{ background: WEAPON_SET_COLORS[g.set].main }} />
-                        {g.set === 1 ? weaponLabels.set1 : weaponLabels.set2}
-                      </p>
-                      <ul className="mt-1 space-y-1">
-                        {g.items.map((it) => (
-                          <li key={it.slot}>
-                            <button
-                              type="button"
-                              onClick={() => open(it.slot)}
-                              className={`flex w-full cursor-pointer items-center gap-2 rounded px-1 py-0.5 text-left text-xs hover:bg-black/30 ${
-                                current?.slot === it.slot ? "ring-1 ring-gold" : ""
-                              }`}
-                            >
-                              {it.icon ? (
-                                <img src={it.icon} alt="" loading="lazy" className="h-8 w-8 shrink-0 object-contain" />
-                              ) : (
-                                <span className="h-8 w-8 shrink-0 rounded bg-black/40" />
-                              )}
-                              <span className={`min-w-0 truncate ${it.kind === "unique" ? "text-unique" : "text-[#e8d77a]"}`}>{it.title}</span>
-                            </button>
-                          </li>
-                        ))}
-                      </ul>
-                    </div>
-                  );
-                })}
-              </div>
+          {/* Set II takes the same two cells as set I, like in game. */}
+          {hasSwap && (
+            <div className="mt-3 flex gap-2" role="group" aria-label={weaponSetsLabel}>
+              {([1, 2] as const).map((set) => {
+                const on = (set === 2) === swap;
+                return (
+                  <button
+                    key={set}
+                    type="button"
+                    aria-pressed={on}
+                    onClick={() => setSwap(set === 2)}
+                    className={`flex-1 rounded-md border px-2 py-1.5 text-sm ${on ? "bg-surface-2" : "hover:bg-surface-2"}`}
+                    style={{ color: WEAPON_SET_COLORS[set].light, borderColor: on ? WEAPON_SET_COLORS[set].main : "var(--color-line)" }}
+                  >
+                    {set === 1 ? weaponLabels.set1 : weaponLabels.set2}
+                  </button>
+                );
+              })}
             </div>
           )}
+        </div>
+
+        {/* The same pieces in words: what to wear or look for, without opening each card. */}
+        <ul className="divide-y divide-line border-y border-line">
+          {stage.items.map((it) => (
+            <li key={it.slot}>
+              <button type="button" onClick={() => open(it.slot)} className="grid w-full grid-cols-[2.5rem_minmax(0,1fr)_auto] items-center gap-x-4 px-2 py-2.5 text-left hover:bg-surface">
+                {it.icon ? <img src={it.icon} alt="" loading="lazy" className="h-10 w-10 object-contain" /> : <span />}
+                <span className="min-w-0">
+                  <span className="flex flex-wrap items-baseline gap-x-2.5">
+                    <span className={`font-semibold ${it.kind === "unique" ? "text-unique" : "text-[#e8d77a]"}`}>{it.title}</span>
+                    <span className="text-sm text-faint">{it.slotLabel}</span>
+                  </span>
+                  {it.kind === "rare" && it.mods.length > 0 && <span className="block text-sm text-muted">{it.mods.slice(0, 3).join(", ")}</span>}
+                </span>
+                {it.price && <Price tag={it.price} />}
+              </button>
+            </li>
+          ))}
+        </ul>
         </div>
 
         <dialog
@@ -352,21 +359,21 @@ export function GearInventory({
                 current.kind === "unique" ? "border-unique/30 bg-unique/10" : "border-[#e8d77a]/25 bg-[#e8d77a]/5"
               }`}
             >
-              <p className="text-xs uppercase tracking-wider text-faint">{current.slotLabel}</p>
-              <p className={`font-display text-lg ${current.kind === "unique" ? "text-unique" : "text-[#e8d77a]"}`}>
+              <p className="text-xs text-faint">{current.slotLabel}</p>
+              <p className={`font-display text-xl ${current.kind === "unique" ? "text-unique" : "text-[#e8d77a]"}`}>
                 {current.title}
               </p>
               {current.kind === "unique" && current.base && <p className="text-sm text-muted">{current.base}</p>}
               {current.price && (
                 <p className="mt-1.5">
-                  <Price tag={current.price} alt={current.price.unit === "divine" ? priceLabels.divine : priceLabels.exalted} />
+                  <Price tag={current.price} />
                 </p>
               )}
             </div>
             <div className="space-y-2 px-4 py-3 text-center text-sm">
               {current.grants && <p className="border-b border-line pb-2 font-semibold text-[#c8b47a]">{current.grants}</p>}
               {current.implicits.length > 0 && (
-                <ul className="space-y-0.5 border-b border-line pb-2 text-[#8fb6f0]">
+                <ul lang="en" className="space-y-0.5 border-b border-line pb-2 text-mod">
                   {current.implicits.map((m, i) => (
                     <li key={i}>{m}</li>
                   ))}
@@ -379,13 +386,14 @@ export function GearInventory({
                       const role = current.trade?.roles[i] ?? null;
                       return (
                         <li key={i} className="flex items-baseline gap-2">
-                          <span className="w-4 shrink-0 text-right text-xs font-semibold tabular-nums text-gold">{i + 1}</span>
+                          <span className="w-4 shrink-0 text-right text-xs font-semibold tabular-nums text-accent">{i + 1}</span>
                           <span className="min-w-0 flex-1">{m}</span>
+                          <AffixMark side={current.affixes[i]} />
                           {role && (
                             <span
                               title={role === "required" ? labels.required : labels.anyOf}
                               aria-label={role === "required" ? labels.required : labels.anyOf}
-                              className={`shrink-0 text-xs ${role === "required" ? "text-gold" : "text-faint"}`}
+                              className={`shrink-0 text-xs ${role === "required" ? "text-accent" : "text-faint"}`}
                             >
                               {role === "required" ? "◆" : "◇"}
                             </span>
@@ -394,26 +402,28 @@ export function GearInventory({
                       );
                     })}
                   </ol>
-                  <p className="mt-1.5 text-[11px] text-faint">
+                  <p className="mt-1.5 text-xs text-faint">
                     {labels.priority}
                     {current.trade && current.trade.roles.some(Boolean) && (
                       <>
                         {" · "}
-                        <span className="text-gold">◆</span> {labels.required} · ◇ {labels.anyOf}
+                        <span className="text-accent">◆</span> {labels.required} · ◇ {labels.anyOf}
                       </>
                     )}
                   </p>
                 </div>
               ) : (
-                <ul className={`space-y-0.5 ${current.kind === "unique" ? "text-[#8fb6f0]" : "text-ink"}`}>
+                <ul className={`space-y-0.5 ${current.kind === "unique" ? "text-mod" : "text-ink"}`}>
                   {current.mods.map((m, i) => (
-                    <li key={i}>{m}</li>
+                    <li key={i}>
+                      {m} <AffixMark side={current.affixes[i]} className="ml-1.5" />
+                    </li>
                   ))}
                 </ul>
               )}
               {current.runes.length > 0 && (
                 <div className="border-t border-line pt-2">
-                  <p className="text-xs uppercase tracking-wider text-faint">
+                  <p className="text-xs text-faint">
                     {labels.runes}
                   </p>
                   <ul className="mt-2 space-y-1.5 text-left">
@@ -423,7 +433,7 @@ export function GearInventory({
                         <span className="min-w-0 flex-1">
                           {r.name && (
                             <span className="flex flex-wrap items-baseline gap-x-1.5 text-sm">
-                              {r.count > 1 && <span className="font-semibold tabular-nums text-gold">{r.count}×</span>}
+                              {r.count > 1 && <span className="font-semibold tabular-nums text-accent">{r.count}×</span>}
                               {r.href ? (
                                 <a href={r.href} className="font-semibold text-[#e2cf8f] hover:underline">
                                   {r.name}
@@ -435,14 +445,14 @@ export function GearInventory({
                           )}
                           {r.effect && <span className={`block text-xs ${r.name ? "text-muted" : "text-[#c8b47a]"}`}>{r.effect}</span>}
                         </span>
-                        {r.price && <Price tag={r.price} alt={r.price.unit === "divine" ? priceLabels.divine : priceLabels.exalted} />}
+                        {r.price && <Price tag={r.price} />}
                       </li>
                     ))}
                   </ul>
                 </div>
               )}
               {current.note && <p className="border-t border-line pt-2 text-xs text-muted">{current.note}</p>}
-              {(current.craft || current.trade) && (
+              {(current.craft || current.trade || current.baseHref) && (
                 <p className="flex flex-wrap justify-center gap-2 border-t border-line pt-2">
                   {current.trade && (
                     <span className="inline-flex items-center gap-2">
@@ -450,9 +460,10 @@ export function GearInventory({
                         href={tradeUrl(current.trade, level)}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1 rounded-md border border-gold-soft px-2.5 py-1 text-xs text-gold hover:bg-surface-2"
+                        className="inline-flex items-center gap-1 rounded-md border border-accent-soft px-2.5 py-1 text-xs text-accent hover:bg-surface-2"
                       >
-                        ⇄ {labels.trade} ↗
+                        <span aria-hidden>⇄</span> {labels.trade}
+                        <NewTab label={t.common.newTab} />
                       </a>
                       <label className="inline-flex items-center gap-1 text-xs text-muted">
                         {labels.tradeLevel}
@@ -470,15 +481,20 @@ export function GearInventory({
                     </span>
                   )}
                   {current.craft && (
-                    <a href={current.craft} className="inline-flex items-center gap-1 rounded-md border border-gold-soft px-2.5 py-1 text-xs text-gold hover:bg-surface-2">
-                      ⚒ {labels.craft} →
+                    <a href={current.craft} className="inline-flex items-center gap-1 rounded-md border border-accent-soft px-2.5 py-1 text-xs text-accent hover:bg-surface-2">
+                      ⚒ {labels.craft}
+                    </a>
+                  )}
+                  {current.baseHref && (
+                    <a href={current.baseHref} className="inline-flex items-center gap-1 rounded-md border border-accent-soft px-2.5 py-1 text-xs text-accent hover:bg-surface-2">
+                      {t.affixes.basePage}
                     </a>
                   )}
                 </p>
               )}
               {current.ladder.length > 0 && (
                 <div className="border-t border-line pt-2 text-left">
-                  <p className="text-center text-xs uppercase tracking-wider text-faint">{labels.ladder}</p>
+                  <p className="text-center text-xs text-faint">{labels.ladder}</p>
                   <ul className="mt-1.5 space-y-1">
                     {current.ladder.map((e) => (
                       <li key={e.name} className="flex items-center gap-2 text-xs">
@@ -486,7 +502,7 @@ export function GearInventory({
                           {e.name}
                         </span>
                         <span className="h-1.5 flex-1 overflow-hidden rounded-full bg-surface-2">
-                          <span className="block h-full rounded-full bg-gold/70" style={{ width: `${e.pct}%` }} />
+                          <span className="block h-full rounded-full bg-accent/70" style={{ width: `${e.pct}%` }} />
                         </span>
                         <span className="w-9 text-right tabular-nums text-muted">{e.pct}%</span>
                       </li>
@@ -497,11 +513,12 @@ export function GearInventory({
             </div>
             </div>
             </div>
+            {current.baseHref && current.base && <BaseAffixes key={`${stage.id}-${current.slot}`} base={current.base} mods={current.mods} />}
           </div>
         )}
         </dialog>
       </div>
-      <p className="mt-2 text-xs text-faint">{hint}</p>
+      <p className="mt-4 max-w-[90ch] text-sm text-faint">{hint}</p>
     </div>
   );
 }

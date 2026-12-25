@@ -43,13 +43,13 @@ export default async function GuidePage({ params }: PageProps<"/[lang]/guides/[s
           ]),
         ]}
       />
-      <header className="border-b border-line">
+      <header>
         <div className="mx-auto max-w-7xl px-4 py-8">
-          <Link href={path("/guides")} className="text-sm text-muted hover:text-gold">
+          <Link href={path("/guides")} className="text-sm text-muted hover:text-accent">
             {t.guides.all}
           </Link>
-          <h1 className="mt-4 font-display text-3xl font-bold tracking-wide sm:text-4xl">{guide.title}</h1>
-          <p className="mt-2 max-w-3xl text-lg text-muted">{guide.summary}</p>
+          <h1 className="mt-4 max-w-[22ch] font-display text-3xl font-bold leading-none sm:text-5xl">{guide.title}</h1>
+          <p className="mt-4 max-w-[60ch] text-lg text-muted">{guide.summary}</p>
           <p className="mt-2 text-sm text-faint">{fmt(t.guides.updated, { date: guide.updated })}</p>
         </div>
       </header>
@@ -58,7 +58,7 @@ export default async function GuidePage({ params }: PageProps<"/[lang]/guides/[s
           <ul className="sticky top-24 space-y-1 border-l border-line text-sm">
             {guide.toc.map((s) => (
               <li key={s.id}>
-                <a href={`#${s.id}`} className="-ml-px block border-l border-transparent py-1 pl-4 text-muted hover:border-gold hover:text-ink">
+                <a href={`#${s.id}`} className="-ml-px block border-l border-transparent py-1 pl-4 text-muted hover:border-accent hover:text-ink">
                   {s.text}
                 </a>
               </li>
@@ -68,13 +68,13 @@ export default async function GuidePage({ params }: PageProps<"/[lang]/guides/[s
         <div className="min-w-0 max-w-3xl">
           <RefTooltips className="prose-guide" html={guide.html} />
           {guide.sources.length > 0 && (
-            <footer className="mt-12 rounded-xl border border-line bg-surface p-4 text-sm text-muted">
+            <footer className="mt-12 rounded-xl bg-surface p-4 text-sm text-muted">
               <p className="font-semibold text-ink">{t.guides.sources}</p>
               <p className="mt-1">{t.guides.sourcesNote}</p>
               <ul className="mt-2 list-disc space-y-1 pl-5">
                 {guide.sources.map((s) => (
                   <li key={s.url}>
-                    <a href={s.url} rel="noopener" className="text-gold underline-offset-2 hover:underline">
+                    <a href={s.url} rel="noopener" className="text-accent underline underline-offset-4 hover:no-underline">
                       {s.title}
                     </a>
                   </li>

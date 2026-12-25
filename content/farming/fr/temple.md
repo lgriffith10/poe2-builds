@@ -72,7 +72,7 @@ items:
 
 Le temple rapporte quand une longue chaîne de salles améliorées survit d'un run à l'autre. Les premiers nœuds vont donc aux Medallions, puisque celui de Juatalotli verrouille les salles, et à la puissance des salles, jusqu'aux salles de tier 4. Prenez ensuite le coffre d'Atziri et la duplication de la monnaie du temple, puis les salles restreintes. Les nœuds de balises ne changent que les Vaal Beacons de vos cartes : prenez-les en dernier, ou plus tôt si vous récoltez beaucoup de cristaux en carte.
 
-Lire l'arbre : les numéros donnent l'ordre de prise des notables au fil de vos points, et le chemin doré marque les petits nœuds à prendre en route. Survolez un nœud pour son effet exact ; les keystones (cercles en pointillés) imposent de choisir une option, donnée par la flèche dans la liste. Cet ordre est notre propre lecture de l'arbre, construite autour de la stratégie ci-dessus.
+Lire l'arbre : les numéros donnent l'ordre de prise des notables au fil de vos points, et le chemin doré marque les petits nœuds à prendre en route. Survolez un nœud pour son effet exact ; les keystones (les plus grands cercles) imposent de choisir une option, donnée par la flèche dans la liste. Cet ordre est notre propre lecture de l'arbre, construite autour de la stratégie ci-dessus.
 
 ```atlas
 tree: Incursion

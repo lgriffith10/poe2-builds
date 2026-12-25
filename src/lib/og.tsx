@@ -1,14 +1,15 @@
 import { ImageResponse } from "next/og";
+import { LogoMark } from "@/components/logo-mark";
 import type { Tier } from "./types";
 
 /** Share images (Open Graph): 1200x630 cards in the site's colours. Text and shapes only (no WebP game art). */
 export const OG_SIZE = { width: 1200, height: 630 };
 
-const GOLD = "#d4a64f";
+const GOLD = "#ffe3a6";
 /** Public address shown in the corner (SITE_URL, or URL on Netlify builds). */
 const SITE = process.env.SITE_URL ?? process.env.URL;
 const SITE_HOST = SITE ? new URL(SITE).host : null;
-const TIER_COLOR: Record<Tier, string> = { S: "#e8513f", A: "#ea8a3a", B: "#d9b649", C: "#79b85c", D: "#7b8794" };
+const TIER_COLOR: Record<Tier, string> = { S: "#f0705c", A: "#eea056", B: "#dfc257", C: "#8cc873", D: "#93a1ae" };
 
 export interface OgCard {
   eyebrow: string;
@@ -32,20 +33,17 @@ export function ogImage(card: OgCard) {
           flexDirection: "column",
           justifyContent: "space-between",
           padding: "56px 64px",
-          background: "radial-gradient(ellipse at 20% 0%, #2a2116 0%, #0c0a08 65%)",
-          color: "#ece4d4",
-          border: `6px solid ${GOLD}55`,
+          background: "#1a1f24",
+          color: "#e1e6e9",
+          
         }}
       >
         <div style={{ display: "flex", alignItems: "center", gap: 16 }}>
-          <svg width="44" height="44" viewBox="0 0 32 32">
-            <path d="M16 2 29 9v14l-13 7L3 23V9z" fill="none" stroke={GOLD} strokeWidth="1.8" />
-            <path d="M16 8v16M10 12l6 4 6-4" fill="none" stroke={GOLD} strokeWidth="1.8" strokeLinecap="round" />
-          </svg>
-          <div style={{ display: "flex", fontSize: 30, letterSpacing: 4, fontWeight: 700 }}>
-            EXILE <span style={{ color: GOLD, marginLeft: 12 }}>CODEX</span>
+          <LogoMark size={56} />
+          <div style={{ display: "flex", fontSize: 30, fontWeight: 700 }}>
+            Exile Codex
           </div>
-          <div style={{ display: "flex", marginLeft: "auto", fontSize: 24, color: "#a39883", textTransform: "uppercase", letterSpacing: 3 }}>
+          <div style={{ display: "flex", marginLeft: "auto", fontSize: 24, color: "#a9b3ba" }}>
             {card.eyebrow}
           </div>
         </div>
@@ -73,7 +71,7 @@ export function ogImage(card: OgCard) {
           )}
           <div style={{ display: "flex", flexDirection: "column", gap: 12, flex: 1 }}>
             <div style={{ display: "flex", fontSize: card.title.length > 32 ? 58 : 72, fontWeight: 700, lineHeight: 1.05 }}>{card.title}</div>
-            {card.subtitle && <div style={{ display: "flex", fontSize: 30, color: "#a39883", lineHeight: 1.3 }}>{card.subtitle}</div>}
+            {card.subtitle && <div style={{ display: "flex", fontSize: 30, color: "#a9b3ba", lineHeight: 1.3 }}>{card.subtitle}</div>}
           </div>
         </div>
 
@@ -97,12 +95,12 @@ export function ogImage(card: OgCard) {
                 >
                   {t.tier}
                 </div>
-                <div style={{ display: "flex", fontSize: 18, color: "#a39883", textTransform: "uppercase", letterSpacing: 2 }}>{t.label}</div>
+                <div style={{ display: "flex", fontSize: 18, color: "#a9b3ba" }}>{t.label}</div>
               </div>
             ))}
             {!card.tiers?.length &&
               (card.chips ?? []).map((c) => (
-                <div key={c} style={{ display: "flex", padding: "8px 18px", borderRadius: 999, border: "2px solid #40372a", fontSize: 24, color: "#ece4d4" }}>
+                <div key={c} style={{ display: "flex", padding: "8px 18px", borderRadius: 999, border: "2px solid #4d5a65", fontSize: 24, color: "#e1e6e9" }}>
                   {c}
                 </div>
               ))}
@@ -110,7 +108,7 @@ export function ogImage(card: OgCard) {
           <div style={{ display: "flex", flexDirection: "column", alignItems: "flex-end", gap: 10 }}>
             {card.tiers?.length
               ? (card.chips ?? []).slice(0, 3).map((c) => (
-                  <div key={c} style={{ display: "flex", padding: "6px 16px", borderRadius: 999, border: "2px solid #40372a", fontSize: 22 }}>
+                  <div key={c} style={{ display: "flex", padding: "6px 16px", borderRadius: 999, border: "2px solid #4d5a65", fontSize: 22 }}>
                     {c}
                   </div>
                 ))

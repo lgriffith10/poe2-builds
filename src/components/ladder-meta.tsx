@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useState } from "react";
 import { useI18n } from "@/i18n/client";
 import type { Gem } from "@/lib/types";
-import { ClassEmblem, GemIcon } from "./ui";
+import { ClassDot, GemIcon } from "./ui";
 
 export interface MetaRow {
   name: string;
@@ -54,7 +54,7 @@ function Bars({ rows, of, unit, f }: { rows: MetaRow[]; of: number; unit: string
             <span className="truncate">{r.name}</span>
           </span>
           <span className="h-2 overflow-hidden rounded-r bg-line/40">
-            <span className="block h-full rounded-r bg-gold/80 group-hover:bg-gold" style={{ width: `${(100 * r.count) / max}%` }} />
+            <span className="block h-full rounded-r bg-accent/80 group-hover:bg-accent" style={{ width: `${(100 * r.count) / max}%` }} />
           </span>
           <span className="text-right text-xs tabular-nums text-muted">{pct(r.count, of)}</span>
         </li>
@@ -83,14 +83,14 @@ export function LadderMeta({
   return (
     <div className="grid gap-8 lg:grid-cols-[minmax(0,22rem)_1fr]">
       <section>
-        <h2 className="font-display text-lg text-gold">{t.ladderMeta.ascendancies}</h2>
+        <h2 className="font-display text-xl text-accent">{t.ladderMeta.ascendancies}</h2>
         <p className="mb-3 text-xs text-faint">{t.ladderMeta.ascendanciesHint}</p>
         <ul className="space-y-1">
           <li>
             <button
               type="button"
               onClick={() => setSelected(null)}
-              className={`w-full rounded-md px-2 py-1.5 text-left text-sm ${!selected ? "bg-surface-2 text-gold" : "text-muted hover:text-ink"}`}
+              className={`w-full rounded-md px-2 py-1.5 text-left text-sm ${!selected ? "bg-surface-2 text-accent" : "text-muted hover:text-ink"}`}
             >
               {t.ladderMeta.allLadder} · {int(total)}
             </button>
@@ -103,15 +103,15 @@ export function LadderMeta({
                 onClick={() => setSelected(selected === a.name ? null : a.name)}
                 title={`${a.name}: ${int(a.count)} (${pct(a.count, total)})`}
                 className={`grid w-full grid-cols-[minmax(0,10rem)_1fr_3rem] items-center gap-2 rounded-md px-2 py-1 text-left text-sm ${
-                  selected === a.name ? "bg-surface-2 text-gold" : "hover:bg-surface-2"
+                  selected === a.name ? "bg-surface-2 text-accent" : "hover:bg-surface-2"
                 }`}
               >
                 <span className="flex min-w-0 items-center gap-2">
-                  <ClassEmblem name={a.className} size={20} />
+                  <ClassDot name={a.className} />
                   <span className="truncate">{a.name}</span>
                 </span>
                 <span className="h-2 overflow-hidden rounded-r bg-line/40">
-                  <span className="block h-full rounded-r bg-gold/80" style={{ width: `${(100 * a.count) / max}%` }} />
+                  <span className="block h-full rounded-r bg-accent/80" style={{ width: `${(100 * a.count) / max}%` }} />
                 </span>
                 <span className="text-right text-xs tabular-nums text-muted">{pct(a.count, total)}</span>
               </button>
@@ -122,7 +122,7 @@ export function LadderMeta({
 
       <section className="min-w-0 space-y-8">
         <div>
-          <h2 className="font-display text-2xl text-gold">{asc ? asc.name : t.ladderMeta.allLadder}</h2>
+          <h2 className="font-display text-xl text-accent">{asc ? asc.name : t.ladderMeta.allLadder}</h2>
           <p className="text-sm text-muted">
             {fmt(t.ladderMeta.characters, { n: int(scope.count) })}
             {asc && ` · ${fmt(t.ladderMeta.shareOfLadder, { p: pct(asc.count, total) })}`}
@@ -132,7 +132,7 @@ export function LadderMeta({
               <span className="text-faint">{t.ladderMeta.ourGuides}</span>
               {asc.guides.length ? (
                 asc.guides.map((g) => (
-                  <Link key={g.slug} href={path(`/builds/${g.slug}`)} className="rounded-md border border-line px-2 py-0.5 hover:border-gold-soft hover:text-gold">
+                  <Link key={g.slug} href={path(`/builds/${g.slug}`)} className="rounded-md border border-line px-2 py-0.5 hover:border-accent-soft hover:text-accent">
                     {g.title}
                   </Link>
                 ))

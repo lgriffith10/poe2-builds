@@ -1,6 +1,7 @@
 "use client";
 
-import { createContext, useContext, useEffect, useMemo, useState, type ReactNode } from "react";
+import { createContext, useContext, useEffect, useMemo, useState, type ReactNode, useId } from "react";
+import { pickWithArrows } from "@/lib/a11y";
 import { useI18n } from "@/i18n/client";
 import {
   Crafter,
@@ -21,6 +22,7 @@ import {
 } from "@/lib/craft";
 import { frenchModText, parseItemText } from "@/lib/craft-import";
 import { decodeCraft, encodeCraft } from "@/lib/craft-share";
+import { useLivePrices } from "../live-prices";
 import { PriceCheck, type UniquePrices } from "./price-check";
 
 type Tc = ReturnType<typeof useI18n>["t"]["craft"];
@@ -95,6 +97,7 @@ function Tile({
 }) {
   const { t, path } = useI18n();
   const entry = useContext(WikiContext)[label];
+  const tipId = useId();
   return (
     <span className="group relative inline-block">
       <button
@@ -102,29 +105,30 @@ function Tile({
         onClick={onClick}
         disabled={disabled}
         aria-label={label}
+        aria-describedby={tipId}
         aria-pressed={active}
-        className={`relative flex items-center justify-center rounded-md border bg-[radial-gradient(circle_at_50%_40%,#2a241b,#0e0c09)] transition ${
-          active ? "border-red-500 shadow-[0_0_0_1px_rgba(239,68,68,0.6),0_0_12px_rgba(239,68,68,0.35)]" : "border-line-strong hover:border-gold-soft"
+        className={`relative flex items-center justify-center rounded-md border bg-[radial-gradient(circle_at_50%_40%,#2c353d,#14191d)] transition ${
+          active ? "border-red-500 shadow-[0_0_0_1px_rgba(239,68,68,0.6),0_0_12px_rgba(239,68,68,0.35)]" : "border-line-strong hover:border-accent-soft"
         } disabled:cursor-not-allowed disabled:opacity-35 disabled:grayscale`}
         style={{ width: size, height: size }}
       >
         {icon ? <img src={icon} alt="" className="h-[85%] w-[85%] object-contain" /> : <span className="text-xs text-faint">?</span>}
         {badge && (
-          <span className="absolute -bottom-1 -right-1 rounded bg-gold px-1 text-[9px] font-bold leading-tight text-black">{badge}</span>
+          <span className="absolute -bottom-1 -right-1 rounded bg-accent px-1 text-xs font-bold leading-tight text-black">{badge}</span>
         )}
       </button>
       {/* Padding (not margin) under the card keeps the hover alive while the pointer moves up to the wiki link. */}
       <span
-        role="tooltip"
-        className="absolute bottom-full left-1/2 z-30 hidden w-64 -translate-x-1/2 pb-2 group-hover:block"
+        id={tipId}
+        className="css-tip absolute bottom-full left-1/2 z-30 hidden w-64 -translate-x-1/2 pb-2 group-hover:block group-has-[:focus-visible]:block"
       >
         <span className="block rounded-lg border border-line-strong bg-surface p-2.5 text-left text-xs shadow-xl shadow-black/60">
           <span className="block font-semibold text-[#c9b37e]">{label}</span>
           {entry?.description && <span className="mt-1 block whitespace-pre-line leading-snug text-ink/85">{entry.description}</span>}
           {desc && <span className="mt-1 block leading-snug text-muted">{desc}</span>}
           {entry && (
-            <a href={path(`/database/currency/${entry.slug}`)} className="mt-1.5 block font-semibold text-gold hover:underline">
-              {t.craft.wikiLink} →
+            <a href={path(`/database/currency/${entry.slug}`)} className="mt-1.5 block font-semibold text-accent hover:underline">
+              {t.craft.wikiLink}
             </a>
           )}
         </span>
@@ -142,11 +146,11 @@ function Divider({ color }: { color: string }) {
 function Pips({ used, max, label }: { used: number; max: number; label: string }) {
   return (
     <span className="inline-flex items-center gap-1" title={`${label} ${used}/${max}`}>
-      <span className="text-[10px] uppercase tracking-wider text-faint">{label}</span>
+      <span className="text-xs text-faint">{label}</span>
       {Array.from({ length: 3 }, (_, k) => (
         <span
           key={k}
-          className={`h-2 w-2 rotate-45 border ${k >= max ? "border-line/40" : k < used ? "border-gold bg-gold" : "border-gold-soft"}`}
+          className={`h-2 w-2 rotate-45 border ${k >= max ? "border-line/40" : k < used ? "border-accent bg-accent" : "border-accent-soft"}`}
         />
       ))}
     </span>
@@ -157,10 +161,14 @@ function Pips({ used, max, label }: { used: number; max: number; label: string }
 
 export function CraftSim({
   wiki = {},
-  prices = {},
-  market,
+  prices: snapshot = {},
+  market: snapshotMarket,
 }: { wiki?: CraftWiki; prices?: Record<string, number>; market?: { league: string; uniques: UniquePrices } } = {}) {
   const { t, fmt, lang } = useI18n();
+  // Snapshot prices from the page, replaced by the live ones once loaded.
+  const live = useLivePrices();
+  const prices = useMemo(() => (live ? { ...snapshot, ...live.currency } : snapshot), [live, snapshot]);
+  const market = snapshotMarket && live ? { ...snapshotMarket, uniques: { ...snapshotMarket.uniques, ...live.uniques } } : snapshotMarket;
   const [data, setData] = useState<CraftData | null>(null);
   const [error, setError] = useState<string | null>(null);
   useEffect(() => {
@@ -172,7 +180,7 @@ export function CraftSim({
   if (error) return <p className="text-red-400">{error}</p>;
   if (!data)
     return (
-      <div className="flex h-96 items-center justify-center rounded-xl border border-line bg-surface text-muted">{t.craft.loading}</div>
+      <div className="flex h-96 items-center justify-center rounded-xl bg-surface text-muted">{t.craft.loading}</div>
     );
   return (
     <WikiContext.Provider value={wiki}>
@@ -387,8 +395,8 @@ function Workbench({
     <div className="grid gap-6 xl:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)]">
       <div className="space-y-5">
         {/* Base picker */}
-        <div className="flex flex-wrap items-end gap-2 rounded-xl border border-line bg-surface p-3">
-          <label className="min-w-36 flex-1 text-[11px] uppercase tracking-wider text-faint">
+        <div className="flex flex-wrap items-end gap-2 rounded-xl bg-surface p-3">
+          <label className="min-w-36 flex-1 text-xs text-faint">
             {t.itemClass}
             <select
               value={cls}
@@ -397,16 +405,16 @@ function Workbench({
                 const first = Object.entries(data.bases).filter(([, b]) => b[0] === e.target.value).sort((a, b) => b[1][1] - a[1][1])[0]?.[0];
                 if (first) pickBase(first);
               }}
-              className="mt-1 w-full rounded-md border border-line bg-surface-2 px-2 py-1.5 text-sm normal-case tracking-normal text-ink"
+              className="mt-1 w-full rounded-md border border-line bg-surface-2 px-2 py-1.5 text-sm normal-case text-ink"
             >
               {classes.map((x) => (
                 <option key={x}>{x}</option>
               ))}
             </select>
           </label>
-          <label className="min-w-44 flex-[2] text-[11px] uppercase tracking-wider text-faint">
+          <label className="min-w-44 flex-[2] text-xs text-faint">
             {t.base}
-            <select value={base} onChange={(e) => pickBase(e.target.value)} className="mt-1 w-full rounded-md border border-line bg-surface-2 px-2 py-1.5 text-sm normal-case tracking-normal text-ink">
+            <select value={base} onChange={(e) => pickBase(e.target.value)} className="mt-1 w-full rounded-md border border-line bg-surface-2 px-2 py-1.5 text-sm normal-case text-ink">
               {basesOfClass.map(([n, b]) => (
                 <option key={n} value={n}>
                   {baseName(n)} · {b[1]}
@@ -414,10 +422,10 @@ function Workbench({
               ))}
             </select>
           </label>
-          <div className="text-[11px] uppercase tracking-wider text-faint">
+          <div className="text-xs text-faint">
             {t.itemLevel}
             <div className="mt-1 flex items-center overflow-hidden rounded-md border border-line bg-surface-2">
-              <button type="button" aria-label={`${t.itemLevel} −1`} onClick={() => setLevel(Math.max(1, ilvl - 1))} className="px-2 py-1.5 text-muted hover:text-ink">−</button>
+              <button type="button" aria-label={`${t.itemLevel} −1`} onClick={() => setLevel(Math.max(1, ilvl - 1))} className="min-w-8 px-2 py-1.5 text-muted hover:text-ink">−</button>
               <input
                 aria-label={t.itemLevel}
                 type="number"
@@ -427,21 +435,21 @@ function Workbench({
                 onChange={(e) => setLevel(Math.max(1, Math.min(86, Number(e.target.value) || 1)))}
                 className="w-12 bg-transparent py-1.5 text-center text-sm text-ink [appearance:textfield] [&::-webkit-inner-spin-button]:appearance-none"
               />
-              <button type="button" aria-label={`${t.itemLevel} +1`} onClick={() => setLevel(Math.min(86, ilvl + 1))} className="px-2 py-1.5 text-muted hover:text-ink">+</button>
+              <button type="button" aria-label={`${t.itemLevel} +1`} onClick={() => setLevel(Math.min(86, ilvl + 1))} className="min-w-8 px-2 py-1.5 text-muted hover:text-ink">+</button>
             </div>
           </div>
         </div>
 
         {/* Start from an existing item */}
-        <div className="rounded-xl border border-line bg-surface">
+        <div className="rounded-xl bg-surface">
           <button
             type="button"
             onClick={() => setImportOpen((o) => !o)}
             aria-expanded={importOpen}
-            className="flex w-full items-center justify-between px-3 py-2.5 text-left text-sm font-semibold text-gold"
+            className="flex w-full items-center justify-between px-3 py-2.5 text-left text-sm font-semibold text-accent"
           >
             {t.startFrom}
-            <span className="text-faint">{importOpen ? "−" : "+"}</span>
+            <span aria-hidden className="text-faint">{importOpen ? "−" : "+"}</span>
           </button>
           {importOpen && (
             <div className="space-y-2 border-t border-line p-3">
@@ -452,21 +460,21 @@ function Workbench({
                 rows={6}
                 aria-label={t.startFrom}
                 placeholder={"Item Class: Boots\nRarity: Rare\n…"}
-                className="w-full rounded-lg border border-line bg-surface-2 px-3 py-2 font-mono text-xs placeholder:text-faint focus:border-gold-soft focus:outline-none"
+                className="w-full rounded-lg border border-line bg-surface-2 px-3 py-2 font-mono text-xs placeholder:text-faint focus:border-accent-soft"
               />
               <div className="flex flex-wrap items-center gap-2">
                 <button
                   type="button"
                   onClick={importItem}
                   disabled={!importText.trim()}
-                  className="rounded-md bg-gold px-3 py-1.5 text-sm font-semibold text-black hover:brightness-110 disabled:opacity-40"
+                  className="rounded-md bg-accent px-3 py-1.5 text-sm font-semibold text-black hover:brightness-110 disabled:opacity-40"
                 >
                   {t.importButton}
                 </button>
                 <button
                   type="button"
                   onClick={() => setEditing(true)}
-                  className="rounded-md border border-line px-3 py-1.5 text-sm hover:border-gold-soft"
+                  className="rounded-md border border-line px-3 py-1.5 text-sm hover:border-accent-soft"
                 >
                   ✎ {t.editByHand}
                 </button>
@@ -487,16 +495,16 @@ function Workbench({
 
         {/* Item */}
         <div className="flex flex-col items-center gap-4 sm:flex-row sm:items-start">
-          <div className="flex h-40 w-28 shrink-0 items-center justify-center rounded-lg border border-line-strong bg-[radial-gradient(ellipse_at_center,#221d16,#0b0907_75%)]">
+          <div className="flex h-40 w-28 shrink-0 items-center justify-center rounded-lg border border-line-strong bg-[radial-gradient(ellipse_at_center,#221d16,#0e1114_75%)]">
             {baseIcon && <img src={baseIcon} alt="" className="max-h-[85%] max-w-[85%] object-contain drop-shadow-[0_4px_12px_rgba(0,0,0,0.8)]" />}
           </div>
           <div
             key={flash}
-            className="w-full max-w-md animate-[craftflash_0.45s_ease-out] overflow-hidden rounded-md border bg-[#0b0907]/95 text-center shadow-2xl shadow-black/60"
+            className="w-full max-w-md animate-[craftflash_0.45s_ease-out] overflow-hidden rounded-md border bg-[#0e1114]/95 text-center shadow-2xl shadow-black/60"
             style={{ borderColor: `${color}88` }}
           >
             <div className="border-b px-4 py-2" style={{ borderColor: `${color}55`, background: `linear-gradient(180deg, ${color}2e, ${color}0d)` }}>
-              {item.rarity !== "normal" && <p className="text-[10px] uppercase tracking-[0.25em]" style={{ color }}>{t.rarity[item.rarity]}</p>}
+              {item.rarity !== "normal" && <p className="text-xs" style={{ color }}>{t.rarity[item.rarity]}</p>}
               <p className="font-display text-xl" style={{ color }}>
                 {baseName(base)}
               </p>
@@ -518,7 +526,7 @@ function Workbench({
                       const tiers = editing ? tiersOf(mod.group, Boolean(m.desecrated)) : [];
                       return (
                         <li key={m.i} className={`group/mod relative grid items-center gap-1 ${editing ? "grid-cols-[2.2rem_1fr_auto]" : "grid-cols-[2.2rem_1fr_2.2rem]"}`}>
-                          <span className={`justify-self-start rounded px-1 text-[9px] font-bold ${mod.affix === "P" ? "bg-sky-500/15 text-sky-300" : "bg-violet-500/15 text-violet-300"}`}>
+                          <span className={`justify-self-start rounded px-1 text-xs font-bold ${mod.affix === "P" ? "bg-sky-500/15 text-sky-300" : "bg-violet-500/15 text-violet-300"}`}>
                             {mod.affix === "P" ? t.prefixShort : t.suffixShort}
                           </span>
                           <button
@@ -527,7 +535,7 @@ function Workbench({
                             onClick={() => toggleTarget(mod.group)}
                             title={wanted ? t.unmarkWanted : t.markWanted}
                             aria-pressed={wanted}
-                            className={`whitespace-pre-line rounded leading-snug ${editing ? "" : "hover:bg-white/5"} ${wanted ? "underline decoration-gold/50 underline-offset-2" : ""}`}
+                            className={`whitespace-pre-line rounded leading-snug ${editing ? "" : "hover:bg-white/5"} ${wanted ? "underline decoration-accent/50 underline-offset-2" : ""}`}
                             style={{ color: m.desecrated ? "#d4807a" : m.crafted ? "#b9a6ff" : wanted ? "#e8c46a" : "#8888ff" }}
                           >
                             {tr(rolledText(mod.text, m.r))}
@@ -541,7 +549,7 @@ function Workbench({
                                   const i = Number(e.target.value);
                                   edit({ ...item, mods: item.mods.map((x) => (x === m ? { ...x, i } : x)) });
                                 }}
-                                className="rounded border border-line bg-surface-2 px-1 py-0.5 text-[11px] text-ink"
+                                className="rounded border border-line bg-surface-2 px-1 py-0.5 text-xs text-ink"
                               >
                                 {(tiers.includes(m.i) ? tiers : [m.i, ...tiers]).map((i) => (
                                   <option key={i} value={i}>
@@ -559,7 +567,7 @@ function Workbench({
                               </button>
                             </span>
                           ) : (
-                          <span className="justify-self-end text-[10px] text-faint" title={mod.text}>
+                          <span className="justify-self-end text-xs text-faint" title={mod.text}>
                             {m.crafted ? <span className="mr-0.5 text-[#b9a6ff]">✦</span> : m.desecrated ? <span className="mr-0.5 text-[#d4807a]">◆</span> : null}
                             T{tierOf.get(m.i)}
                           </span>
@@ -579,7 +587,7 @@ function Workbench({
                 </>
               )}
               {item.mods.length > 0 && (
-                <p className="mt-2 text-[10px] text-faint">
+                <p className="mt-2 text-xs text-faint">
                   {t.tierHint}
                   {c.hasCrafted(item) && (
                     <>
@@ -596,11 +604,11 @@ function Workbench({
                 </p>
               )}
             </div>
-            {item.mods.length > 0 && !editing && <p className="-mt-1 px-4 pb-2 text-[10px] text-faint">{t.clickToWant}</p>}
+            {item.mods.length > 0 && !editing && <p className="-mt-1 px-4 pb-2 text-xs text-faint">{t.clickToWant}</p>}
             {editing && (
               <div className="border-t border-line bg-surface/60 px-4 py-3 text-left">
                 <div className="mb-2 flex flex-wrap items-center gap-2">
-                  <span className="text-[11px] uppercase tracking-wider text-faint">{t.rarityLabel}</span>
+                  <span className="text-xs text-faint">{t.rarityLabel}</span>
                   {(["normal", "magic", "rare"] as Rarity[]).map((r) => (
                     <button
                       key={r}
@@ -616,18 +624,19 @@ function Workbench({
                   <button
                     type="button"
                     onClick={() => setEditing(false)}
-                    className="ml-auto rounded-md bg-gold px-2.5 py-1 text-xs font-semibold text-black hover:brightness-110"
+                    className="ml-auto rounded-md bg-accent px-2.5 py-1 text-xs font-semibold text-black hover:brightness-110"
                   >
                     {t.editDone}
                   </button>
                 </div>
-                <p className="mb-2 text-[11px] text-faint">{t.editHint}</p>
+                <p className="mb-2 text-xs text-faint">{t.editHint}</p>
                 <input
                   type="search"
                   value={editQuery}
                   onChange={(e) => setEditQuery(e.target.value)}
+                  aria-label={t.addMod}
                   placeholder={t.addMod}
-                  className="mb-1 w-full rounded-lg border border-line bg-surface-2 px-3 py-1.5 text-sm placeholder:text-faint focus:border-gold-soft focus:outline-none"
+                  className="mb-1 w-full rounded-lg border border-line bg-surface-2 px-3 py-1.5 text-sm placeholder:text-faint focus:border-accent-soft"
                 />
                 <ul className="max-h-48 space-y-0.5 overflow-y-auto pr-1">
                   {groups
@@ -639,9 +648,9 @@ function Workbench({
                           onClick={() => addMod(g.group)}
                           className="flex w-full items-center gap-2 rounded px-2 py-1 text-left text-sm text-muted hover:bg-surface-2 hover:text-ink"
                         >
-                          <span className="text-gold">+</span>
+                          <span className="text-accent">+</span>
                           <span className="flex-1">{g.label}</span>
-                          <span className={`text-[9px] font-bold ${g.affix === "P" ? "text-sky-300/70" : "text-violet-300/70"}`}>
+                          <span className={`text-xs font-bold ${g.affix === "P" ? "text-sky-300/70" : "text-violet-300/70"}`}>
                             {g.affix === "P" ? t.prefixShort : t.suffixShort}
                           </span>
                         </button>
@@ -677,18 +686,19 @@ function Workbench({
         </div>
 
         {/* Stash */}
-        <div className="rounded-xl border border-line bg-[linear-gradient(180deg,#17130e,#100d0a)] p-4">
+        <div className="rounded-xl bg-surface p-4">
           <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
-            <h3 className="font-display text-lg text-gold">{t.currencies}</h3>
-            <div role="radiogroup" aria-label={t.tierLabel} className="inline-flex rounded-md border border-line p-0.5 text-xs">
+            <h2 className="font-display text-xl text-accent">{t.currencies}</h2>
+            <div role="radiogroup" aria-label={t.tierLabel} onKeyDown={pickWithArrows} className="inline-flex rounded-md border border-line p-0.5 text-xs">
               {(["normal", "greater", "perfect"] as CurrencyTier[]).map((x) => (
                 <button
                   key={x}
                   type="button"
                   role="radio"
+                  tabIndex={tier === x ? 0 : -1}
                   aria-checked={tier === x}
                   onClick={() => setTier(x)}
-                  className={`rounded px-2.5 py-1 ${tier === x ? "bg-surface-2 text-gold" : "text-muted hover:text-ink"}`}
+                  className={`rounded px-2.5 py-1 ${tier === x ? "bg-surface-2 text-accent" : "text-muted hover:text-ink"}`}
                 >
                   {t.tiers[x]}
                 </button>
@@ -712,7 +722,7 @@ function Workbench({
             })}
           </div>
 
-          <p className="mb-2 mt-4 text-[11px] uppercase tracking-wider text-faint">{t.omens}</p>
+          <p className="mb-2 mt-4 text-xs text-faint">{t.omens}</p>
           <div className="flex flex-wrap gap-2">
             {OMENS.map((o) => (
               <Tile
@@ -728,7 +738,7 @@ function Workbench({
           </div>
           {omen && <p className="mt-2 text-xs text-red-300">{fmt(t.omenActive, { omen })}</p>}
 
-          <p className="mb-2 mt-4 text-[11px] uppercase tracking-wider text-faint">
+          <p className="mb-2 mt-4 text-xs text-faint">
             {essenceTier === "greater" ? t.essencesGreater : t.essencesPerfect}
           </p>
           <div className="flex flex-wrap gap-2">
@@ -750,10 +760,10 @@ function Workbench({
           </div>
 
           <div className="mt-4 flex flex-wrap items-center gap-2 border-t border-line pt-3">
-            <button type="button" onClick={undo} disabled={!history.length} className="rounded-md border border-line px-3 py-1 text-sm hover:border-gold-soft disabled:opacity-40">
+            <button type="button" onClick={undo} disabled={!history.length} className="rounded-md border border-line px-3 py-1 text-sm hover:border-accent-soft disabled:opacity-40">
               ↶ {t.undo}
             </button>
-            <button type="button" onClick={() => reset()} className="rounded-md border border-line px-3 py-1 text-sm hover:border-gold-soft">
+            <button type="button" onClick={() => reset()} className="rounded-md border border-line px-3 py-1 text-sm hover:border-accent-soft">
               {t.reset}
             </button>
             <button
@@ -761,22 +771,22 @@ function Workbench({
               onClick={() => setEditing((e) => !e)}
               aria-pressed={editing}
               disabled={!!reveal}
-              className={`rounded-md border px-3 py-1 text-sm disabled:opacity-40 ${editing ? "border-gold-soft text-gold" : "border-line hover:border-gold-soft"}`}
+              className={`rounded-md border px-3 py-1 text-sm disabled:opacity-40 ${editing ? "border-accent-soft text-accent" : "border-line hover:border-accent-soft"}`}
             >
               ✎ {t.editByHand}
             </button>
-            <button type="button" onClick={share} className="rounded-md border border-line px-3 py-1 text-sm hover:border-gold-soft">
+            <button type="button" onClick={share} className="rounded-md border border-line px-3 py-1 text-sm hover:border-accent-soft">
               {copied ? `✓ ${t.shared}` : t.share}
             </button>
             {history.length > 0 && (
-              <div className="ml-auto flex max-w-full flex-wrap items-center gap-1" aria-label={t.history}>
+              <div role="group" className="ml-auto flex max-w-full flex-wrap items-center gap-1" aria-label={t.history}>
                 {history.map((h, k) => (
                   <span key={k} className="group relative">
                     <span className="flex h-7 w-7 items-center justify-center rounded border border-line bg-black/40">
-                      {h.icon ? <img src={h.icon} alt={h.label} className="h-5 w-5 object-contain" /> : <span className="text-xs text-muted" aria-label={h.label}>✎</span>}
+                      {h.icon ? <img src={h.icon} alt={h.label} className="h-5 w-5 object-contain" /> : <span className="text-xs text-muted" role="img" aria-label={h.label}>✎</span>}
                       {h.omenIcon && <img src={h.omenIcon} alt="" className="absolute -right-1 -top-1 h-3.5 w-3.5" />}
                     </span>
-                    <span className="pointer-events-none invisible absolute bottom-full right-0 z-30 mb-1 whitespace-nowrap rounded border border-line bg-surface px-2 py-1 text-[11px] text-muted opacity-0 group-hover:visible group-hover:opacity-100">
+                    <span className="pointer-events-none invisible absolute bottom-full right-0 z-30 mb-1 whitespace-nowrap rounded border border-line bg-surface px-2 py-1 text-xs text-muted opacity-0 group-hover:visible group-hover:opacity-100">
                       {k + 1}. {h.label}
                     </span>
                   </span>
@@ -789,14 +799,14 @@ function Workbench({
 
       {/* Goals and advice */}
       <div className="space-y-5">
-        <div className="rounded-xl border border-line bg-surface p-4">
-          <h3 className="font-display text-lg text-gold">{t.goals}</h3>
+        <div className="rounded-xl bg-surface p-4">
+          <h2 className="font-display text-xl text-accent">{t.goals}</h2>
           <p className="mb-3 text-xs text-faint">{t.goalsHint}</p>
           {targets.size > 0 && (
             <div className="mb-3 flex flex-wrap gap-1.5">
               {[...targets].map((g) => {
                 const d = diagnose(c, item, g);
-                const dot = d.status === "done" ? "bg-emerald-400" : d.status === "ok" ? "bg-gold" : "bg-red-400";
+                const dot = d.status === "done" ? "bg-emerald-400" : d.status === "ok" ? "bg-accent" : "bg-red-400";
                 return (
                   <button
                     key={g}
@@ -817,8 +827,9 @@ function Workbench({
             type="search"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
+            aria-label={t.search}
             placeholder={t.search}
-            className="mb-2 w-full rounded-lg border border-line bg-surface-2 px-3 py-1.5 text-sm placeholder:text-faint focus:border-gold-soft focus:outline-none"
+            className="mb-2 w-full rounded-lg border border-line bg-surface-2 px-3 py-1.5 text-sm placeholder:text-faint focus:border-accent-soft"
           />
           <ul className="max-h-64 space-y-0.5 overflow-y-auto pr-1">
             {groups
@@ -830,9 +841,9 @@ function Workbench({
                     onClick={() => setTargets((s) => new Set(s).add(g.group))}
                     className="flex w-full items-center gap-2 rounded px-2 py-1 text-left text-sm text-muted hover:bg-surface-2 hover:text-ink"
                   >
-                    <span className="text-gold">+</span>
+                    <span className="text-accent">+</span>
                     <span className="flex-1">{g.label}</span>
-                    <span className={`text-[9px] font-bold ${g.affix === "P" ? "text-sky-300/70" : "text-violet-300/70"}`}>
+                    <span className={`text-xs font-bold ${g.affix === "P" ? "text-sky-300/70" : "text-violet-300/70"}`}>
                       {g.affix === "P" ? t.prefixShort : t.suffixShort}
                     </span>
                   </button>
@@ -854,8 +865,8 @@ function Workbench({
           )}
         </div>
 
-        <div className="rounded-xl border border-line bg-surface p-4">
-          <h3 className="font-display text-lg text-gold">{t.advice}</h3>
+        <div className="rounded-xl bg-surface p-4">
+          <h2 className="font-display text-xl text-accent">{t.advice}</h2>
           {!targets.size ? (
             <p className="mt-2 text-sm text-faint">{t.adviceEmpty}</p>
           ) : advice.length === 0 ? (
@@ -863,9 +874,9 @@ function Workbench({
           ) : (
             <ol className="mt-3 space-y-2">
               {advice.map((a, k) => (
-                <li key={a.action.id} className={`flex items-center gap-3 rounded-lg border p-2.5 ${k === 0 ? "border-gold-soft bg-gold/5" : "border-line bg-surface-2/40"}`}>
+                <li key={a.action.id} className={`flex items-center gap-3 rounded-lg border p-2.5 ${k === 0 ? "border-accent-soft bg-accent/5" : "border-line bg-surface-2/40"}`}>
                   <span className="relative shrink-0">
-                    <span className="flex h-11 w-11 items-center justify-center rounded-md border border-line-strong bg-[radial-gradient(circle_at_50%_40%,#2a241b,#0e0c09)]">
+                    <span className="flex h-11 w-11 items-center justify-center rounded-md border border-line-strong bg-[radial-gradient(circle_at_50%_40%,#2c353d,#14191d)]">
                       <img src={icon(a.action.currency)} alt="" className="h-9 w-9 object-contain" />
                     </span>
                     {a.action.omen && (
@@ -877,11 +888,11 @@ function Workbench({
                     {a.action.omen && <p className="truncate text-xs text-red-300/90">+ {a.action.omen}</p>}
                     <div className="mt-1.5 flex items-center gap-2">
                       <span className="h-1.5 flex-1 overflow-hidden rounded-full bg-line/50">
-                        <span className="block h-full rounded-full bg-gold" style={{ width: pct(a.gain) }} />
+                        <span className="block h-full rounded-full bg-accent" style={{ width: pct(a.gain) }} />
                       </span>
-                      <span className="w-10 text-right text-xs tabular-nums text-gold">{pct(a.gain)}</span>
+                      <span className="w-10 text-right text-xs tabular-nums text-accent">{pct(a.gain)}</span>
                     </div>
-                    {a.loss > 0 && <p className="mt-0.5 text-[11px] text-red-300">{fmt(t.loss, { p: pct(a.loss) })}</p>}
+                    {a.loss > 0 && <p className="mt-0.5 text-xs text-red-300">{fmt(t.loss, { p: pct(a.loss) })}</p>}
                   </div>
                   <button
                     type="button"
@@ -892,7 +903,7 @@ function Workbench({
                         omenIcon: a.action.omen ? icon(a.action.omen) : undefined,
                       })
                     }
-                    className="shrink-0 rounded-md bg-gold px-2.5 py-1 text-xs font-semibold text-black hover:brightness-110 disabled:opacity-40"
+                    className="shrink-0 rounded-md bg-accent px-2.5 py-1 text-xs font-semibold text-black hover:brightness-110 disabled:opacity-40"
                   >
                     {t.apply}
                   </button>
@@ -900,18 +911,18 @@ function Workbench({
               ))}
             </ol>
           )}
-          <p className="mt-3 text-[11px] leading-relaxed text-faint">{t.disclaimer}</p>
+          <p className="mt-3 text-xs leading-relaxed text-faint">{t.disclaimer}</p>
         </div>
 
         {/* Whole strategy: success rate, currency used and cost */}
-        <div className="rounded-xl border border-line bg-surface p-4">
-          <h3 className="font-display text-lg text-gold">{t.plan}</h3>
+        <div className="rounded-xl bg-surface p-4">
+          <h2 className="font-display text-xl text-accent">{t.plan}</h2>
           <p className="mt-1 text-xs text-faint">{t.planHint}</p>
           <button
             type="button"
             onClick={runPlan}
             disabled={!targets.size || planning}
-            className="mt-3 rounded-md bg-gold px-3 py-1.5 text-sm font-semibold text-black hover:brightness-110 disabled:opacity-40"
+            className="mt-3 rounded-md bg-accent px-3 py-1.5 text-sm font-semibold text-black hover:brightness-110 disabled:opacity-40"
           >
             {planning ? t.planRunning : t.planRun}
           </button>
@@ -920,21 +931,21 @@ function Workbench({
             <div className="mt-3 space-y-3 text-sm">
               <div className="grid grid-cols-3 gap-2 text-center">
                 <div className="rounded-lg border border-line bg-surface-2/50 p-2">
-                  <p className="text-lg font-semibold text-gold tabular-nums">{pct(plan.result.success)}</p>
-                  <p className="text-[11px] text-faint">{t.planSuccess}</p>
+                  <p className="text-lg font-semibold text-accent tabular-nums">{pct(plan.result.success)}</p>
+                  <p className="text-xs text-faint">{t.planSuccess}</p>
                 </div>
                 <div className="rounded-lg border border-line bg-surface-2/50 p-2">
                   <p className="text-lg font-semibold tabular-nums">{plan.result.success ? plan.result.steps.toFixed(0) : "—"}</p>
-                  <p className="text-[11px] text-faint">{t.planSteps}</p>
+                  <p className="text-xs text-faint">{t.planSteps}</p>
                 </div>
                 <div className="rounded-lg border border-line bg-surface-2/50 p-2">
                   <p className="text-lg font-semibold tabular-nums">{plan.result.cost === null ? "—" : `${plan.result.partial ? "≥ " : "≈ "}${priceText(plan.result.cost)}`}</p>
-                  <p className="text-[11px] text-faint">{t.planCost}</p>
+                  <p className="text-xs text-faint">{t.planCost}</p>
                 </div>
               </div>
               {plan.result.route.length > 0 && (
                 <div>
-                  <p className="mb-1.5 text-[11px] uppercase tracking-wider text-faint">{t.planRoute}</p>
+                  <p className="mb-1.5 text-xs text-faint">{t.planRoute}</p>
                   <ol className="flex flex-wrap items-center gap-1">
                     {plan.result.route.map((r, k) => (
                       <li key={k} className="flex items-center gap-1">
@@ -950,11 +961,11 @@ function Workbench({
               )}
               {plan.result.usage.length > 0 && (
                 <div>
-                  <p className="mb-1 text-[11px] uppercase tracking-wider text-faint">{t.planUsage}</p>
+                  <p className="mb-1 text-xs text-faint">{t.planUsage}</p>
                   <ul className="space-y-0.5 text-xs">
                     {plan.result.usage.slice(0, 8).map((u) => (
                       <li key={`${u.currency}|${u.omen}`} className="flex items-center gap-2">
-                        <span className="w-10 text-right tabular-nums text-gold">×{u.avg < 10 ? u.avg.toFixed(1) : Math.round(u.avg)}</span>
+                        <span className="w-10 text-right tabular-nums text-accent">×{u.avg < 10 ? u.avg.toFixed(1) : Math.round(u.avg)}</span>
                         <span className="min-w-0 flex-1 truncate text-muted">
                           {u.currency}
                           {u.omen && <span className="text-red-300/90"> + {u.omen}</span>}
@@ -975,7 +986,7 @@ function Workbench({
               {plan.result.partial && <p className="text-xs text-faint">{t.planPartial}</p>}
             </div>
           )}
-          <p className="mt-3 text-[11px] leading-relaxed text-faint">{t.planDisclaimer}</p>
+          <p className="mt-3 text-xs leading-relaxed text-faint">{t.planDisclaimer}</p>
         </div>
       </div>
       {market && (

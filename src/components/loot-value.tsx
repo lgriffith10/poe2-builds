@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useMemo, useState } from "react";
 import { useI18n } from "@/i18n/client";
+import { useLivePrices } from "./live-prices";
 import { priceLoot, type PricedName } from "@/lib/loot-value";
 
 const EXAMPLE = `3x Divine Orb
@@ -15,10 +16,17 @@ Orb of Annulment
 --------
 Stack Size: 4/20`;
 
-export function LootValue({ names, exaltedPerDivine }: { names: PricedName[]; exaltedPerDivine: number }) {
+/** `names` and `exaltedPerDivine` come from the snapshot; live prices replace them once loaded. */
+export function LootValue({ names: snapshot, exaltedPerDivine: snapshotRate }: { names: PricedName[]; exaltedPerDivine: number }) {
   const { t, lang } = useI18n();
   const tl = t.loot;
   const [text, setText] = useState("");
+  const live = useLivePrices();
+  const exaltedPerDivine = live?.rates.exalted ?? snapshotRate;
+  const names = useMemo(
+    () => (live ? snapshot.map((n) => ({ ...n, div: (n.kind === "unique" ? live.uniques[n.name]?.div : live.currency[n.name]) ?? n.div })) : snapshot),
+    [live, snapshot],
+  );
   const result = useMemo(() => priceLoot(text, names), [text, names]);
   const nf = (n: number, d: number) => n.toLocaleString(lang === "fr" ? "fr-FR" : "en-US", { maximumFractionDigits: d });
   // Same reading as the price chips: Divine Orbs from 1 div up, Exalted Orbs below.
@@ -42,10 +50,10 @@ export function LootValue({ names, exaltedPerDivine }: { names: PricedName[]; ex
           rows={14}
           spellCheck={false}
           placeholder={EXAMPLE}
-          className="w-full rounded-xl border border-line bg-surface p-3 font-mono text-sm placeholder:text-faint focus:border-gold-soft focus:outline-none"
+          className="w-full rounded-xl bg-surface p-3 font-mono text-sm placeholder:text-faint focus:border-accent-soft"
         />
         <div className="mt-2 flex flex-wrap gap-2 text-xs">
-          <button type="button" onClick={() => setText(EXAMPLE)} className="rounded-lg border border-line px-2.5 py-1 text-muted hover:text-gold">
+          <button type="button" onClick={() => setText(EXAMPLE)} className="rounded-lg border border-line px-2.5 py-1 text-muted hover:text-accent">
             {tl.example}
           </button>
           {text && (
@@ -58,8 +66,8 @@ export function LootValue({ names, exaltedPerDivine }: { names: PricedName[]; ex
       </div>
 
       <div className="min-w-0" aria-live="polite">
-        <div className="mb-3 flex items-baseline justify-between gap-3 rounded-xl border border-gold-soft/50 bg-gold/5 px-4 py-3">
-          <span className="font-display text-lg text-gold">{tl.total}</span>
+        <div className="mb-3 flex items-baseline justify-between gap-3 rounded-xl border border-accent-soft/50 bg-accent/5 px-4 py-3">
+          <span className="font-display text-xl text-accent">{tl.total}</span>
           <span className="flex items-center gap-3 text-lg font-semibold">
             {price(result.total)}
             {result.total >= 1 && <span className="text-sm text-muted">≈ {nf(result.total * exaltedPerDivine, 0)} ex</span>}

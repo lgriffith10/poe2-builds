@@ -34,20 +34,20 @@ export default async function CraftPage({ params }: PageProps<"/[lang]/craft">) 
   return (
     <>
       <PageHeader title={t.craft.title} sub={t.craft.intro}>
-        <Link href={path("/guides/crafting-basics")} className="mt-4 inline-block text-sm text-gold hover:underline">
-          {t.craft.guideLink} →
+        <Link href={path("/guides/crafting-basics")} className="mt-4 inline-block text-sm text-accent hover:underline">
+          {t.craft.guideLink}
         </Link>
       </PageHeader>
       <div className="mx-auto max-w-7xl px-4 py-8">
-        <details className="group mb-6 rounded-xl border border-gold-soft/50 bg-gold/5 px-4 py-3 text-sm">
-          <summary className="cursor-pointer font-semibold text-gold marker:text-gold">{t.craft.help.title}</summary>
+        <details className="group mb-6 rounded-xl border border-accent-soft/50 bg-accent/5 px-4 py-3 text-sm">
+          <summary className="cursor-pointer font-semibold text-accent marker:text-accent">{t.craft.help.title}</summary>
           <ul className="mt-3 list-disc space-y-1.5 pl-5 text-muted">
             {t.craft.help.points.map((p) => (
               <li key={p}>{p}</li>
             ))}
           </ul>
-          <Link href={path("/guides/crafting-strategy")} className="mt-3 inline-block text-gold hover:underline">
-            {t.craft.help.link} →
+          <Link href={path("/guides/crafting-strategy")} className="mt-3 inline-block text-accent hover:underline">
+            {t.craft.help.link}
           </Link>
         </details>
         <CraftSim wiki={craftWiki()} prices={craftPrices()} market={{ league: prices.league, uniques: prices.uniques }} />

@@ -33,7 +33,7 @@ export function useShowMore<T extends { id: string }>(items: T[], pageSize: numb
       <button
         type="button"
         onClick={() => setPage({ items, limit: limit + pageSize })}
-        className="mx-auto mt-6 block rounded-lg border border-line-strong px-5 py-2 text-sm text-muted hover:border-gold-soft hover:text-gold"
+        className="mx-auto mt-6 block rounded-lg border border-line-strong px-5 py-2 text-sm text-muted hover:border-accent-soft hover:text-accent"
       >
         {fmt(t.common.showMore, { n: items.length - limit })}
       </button>

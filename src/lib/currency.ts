@@ -1,6 +1,7 @@
 import "server-only";
 import currencyJson from "@/data/generated/currency.json";
 import { actions } from "./craft";
+import { makePriceTag, type PriceTag } from "./price-tag";
 import { prices } from "./prices";
 import type { CurrencyCategory, CurrencyItem, RefTip } from "./types";
 
@@ -14,19 +15,10 @@ export const getCurrency = (name: string) => byName.get(name.toLowerCase());
 export const getCurrencyBySlug = (slug: string) => bySlug.get(slug);
 export const currencyHref = (c: Pick<CurrencyItem, "slug">) => `/database/currency/${c.slug}`;
 
-/** poe.ninja price of one item, in Divine Orbs (scripts/sync-prices.mjs). */
-export const currencyPrice = (name: string): number | null => prices.currency?.[name] ?? null;
-
-/** Divine value -> "≈ 1.3 div", "≈ 12 ex" or "≈ 0.19 ex" (cheap currencies cost a fraction of an Exalted Orb). */
-export function currencyPriceTag(div: number, lang = "en") {
-  const nf = (n: number, opts: Intl.NumberFormatOptions) => n.toLocaleString(lang === "fr" ? "fr-FR" : "en-US", opts);
-  if (div >= 1) return { amount: nf(div, { maximumFractionDigits: div < 10 ? 1 : 0 }), unit: "divine" as const, icon: "/img/currency/price-divine.png" };
-  const ex = div * prices.rates.exalted;
-  return {
-    amount: ex >= 10 ? nf(ex, { maximumFractionDigits: 0 }) : nf(ex, { maximumSignificantDigits: 2 }),
-    unit: "exalted" as const,
-    icon: "/img/currency/price-exalted.png",
-  };
+/** poe.ninja price of one item ("1.3 div", "12 ex", "0.19 ex"), or null when it has none. */
+export function currencyPriceTag(name: string, lang = "en"): PriceTag | null {
+  const div = prices.currency?.[name];
+  return div === undefined ? null : makePriceTag(div, { kind: "currency", names: [name] }, prices.rates.exalted, lang);
 }
 
 /** Hover-card data for a currency (see gemTip in tips.ts). */

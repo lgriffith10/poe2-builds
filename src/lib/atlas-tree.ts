@@ -1,6 +1,7 @@
 import "server-only";
 import YAML from "yaml";
 import atlasJson from "@/data/generated/atlas.json";
+import { atlasNeighbours, drawAtlasTree, type AtlasTree } from "./atlas-svg";
 
 /**
  * A mechanic's Atlas sub-tree for guides: a fenced ```atlas block naming the sub-tree and the order to take its
@@ -19,53 +20,56 @@ import atlasJson from "@/data/generated/atlas.json";
  * Each listed node must be reachable from the previous ones through small nodes only: a path that crosses a
  * notable not listed yet is an error, so the numbers always match what the reader allocates.
  */
-interface AtlasNode {
-  x: number;
-  y: number;
-  name: string;
-  kind: "root" | "small" | "notable" | "keystone";
-  stats: string[];
-}
-interface AtlasTree {
-  root: number;
-  nodes: Record<string, AtlasNode>;
-  /** [a, b] straight, or [a, b, radius, sweep] along an orbit arc. */
-  edges: number[][];
-}
-interface Step {
+export interface AtlasStep {
   node: string;
   choice?: string;
   note?: string;
 }
 
-const trees = (atlasJson as unknown as { trees: Record<string, AtlasTree> }).trees;
-export const ATLAS_TREES = Object.keys(trees);
+export const atlasTrees = (atlasJson as unknown as { trees: Record<string, AtlasTree> }).trees;
 
 const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
-export function renderAtlasTree(source: string, where: string): string {
-  const spec = YAML.parse(source) as { tree?: string; order?: (string | Step)[] };
+/** A sub-tree's bare shape (lines, then nodes with their radius), to draw in a page header. */
+export function atlasShape(name: string): { viewBox: string; lines: string; nodes: { x: number; y: number; r: number }[]; stroke: number } {
+  const { nodes, edges } = atlasTrees[name];
+  const list = Object.values(nodes);
+  const xs = list.map((n) => n.x);
+  const ys = list.map((n) => n.y);
+  const [minX, minY, w, h] = [Math.min(...xs), Math.min(...ys), Math.max(...xs) - Math.min(...xs), Math.max(...ys) - Math.min(...ys)];
+  const k = Math.max(w, h) / 520;
+  const pad = 14 * k;
+  const size = { root: 11, keystone: 11, notable: 8, small: 4 };
+  return {
+    viewBox: [minX - pad, minY - pad, w + 2 * pad, h + 2 * pad].map(Math.round).join(" "),
+    lines: edges
+      .map(([a, b, r, sweep]) => `M${nodes[a].x} ${nodes[a].y}${r ? `A${r} ${r} 0 0 ${sweep}` : "L"}${r ? " " : ""}${nodes[b].x} ${nodes[b].y}`)
+      .join(""),
+    nodes: list.map((n) => ({ x: n.x, y: n.y, r: Math.round(size[n.kind] * k) })),
+    stroke: Math.round(2.5 * k),
+  };
+}
+
+/** The steps of a ```atlas block, with the node each one takes and every node on the way. */
+function readAtlasBlock(source: string, where: string) {
+  const spec = YAML.parse(source) as { tree?: string; order?: (string | AtlasStep)[] };
   const fail = (msg: string): never => {
     throw new Error(`[${where}] atlas block: ${msg}`);
   };
-  const tree = trees[spec.tree ?? ""] ?? fail(`unknown tree "${spec.tree}" (expected ${ATLAS_TREES.join(", ")})`);
-  const steps: Step[] = (spec.order ?? []).map((s) => (typeof s === "string" ? { node: s } : s));
+  const name = spec.tree ?? "";
+  const tree = atlasTrees[name] ?? fail(`unknown tree "${name}" (expected ${Object.keys(atlasTrees).join(", ")})`);
+  const steps: AtlasStep[] = (spec.order ?? []).map((s) => (typeof s === "string" ? { node: s } : s));
   if (!steps.length) fail("empty order");
 
-  const ids = Object.keys(tree.nodes).map(Number);
-  const byName = new Map(ids.filter((id) => tree.nodes[id].kind !== "small").map((id) => [tree.nodes[id].name, id]));
-  const adj = new Map<number, number[]>(ids.map((id) => [id, []]));
-  for (const [a, b] of tree.edges) {
-    adj.get(a)!.push(b);
-    adj.get(b)!.push(a);
-  }
+  const byName = new Map(Object.entries(tree.nodes).filter(([, n]) => n.kind !== "small").map(([id, n]) => [n.name, Number(id)]));
+  const adj = atlasNeighbours(tree);
 
   // Allocate each listed node in turn by the shortest path from what is already taken.
   const taken = new Set([tree.root]);
-  const number = new Map<number, number>();
+  const numbers = new Map<number, number>();
   steps.forEach((step, i) => {
-    const target = byName.get(step.node) ?? fail(`unknown node "${step.node}" in ${spec.tree}`);
-    if (number.has(target)) fail(`"${step.node}" is listed twice`);
+    const target = byName.get(step.node) ?? fail(`unknown node "${step.node}" in ${name}`);
+    if (numbers.has(target)) fail(`"${step.node}" is listed twice`);
     const from = new Map<number, number>();
     const queue = [...taken];
     for (const id of queue) from.set(id, -1);
@@ -80,54 +84,28 @@ export function renderAtlasTree(source: string, where: string): string {
     }
     if (!from.has(target)) fail(`"${step.node}" cannot be reached without an unlisted notable first`);
     for (let id = target; !taken.has(id); id = from.get(id)!) taken.add(id);
-    number.set(target, i + 1);
+    numbers.set(target, i + 1);
   });
+  return { name, tree, steps: steps.map((s) => ({ ...s, id: byName.get(s.node)! })), taken, numbers };
+}
 
-  // Fit the drawing to the sub-tree. Sizes are in tree units, scaled so the drawing reads at ~560px wide or tall.
-  const xs = ids.map((id) => tree.nodes[id].x);
-  const ys = ids.map((id) => tree.nodes[id].y);
-  const k = Math.max(Math.max(...xs) - Math.min(...xs), Math.max(...ys) - Math.min(...ys)) / 520;
-  const px = (n: number) => Math.round(n * k * 10) / 10;
-  const pad = px(20);
-  const minX = Math.min(...xs) - pad;
-  const minY = Math.min(...ys) - pad;
-  const w = Math.max(...xs) + pad - minX;
-  const h = Math.max(...ys) + pad - minY;
-  const radius = { keystone: px(14), notable: px(11.5), root: px(12), small: px(5) };
+/** The recommended order of a mechanic's sub-tree, from the ```atlas block of its page (for the Atlas planner). */
+export function atlasOrder(markdown: string, where: string): { name: string; steps: (AtlasStep & { id: number })[]; taken: number[] } | null {
+  const block = markdown.match(/^```atlas\n([\s\S]*?)^```/m)?.[1];
+  if (!block) return null;
+  const { name, steps, taken } = readAtlasBlock(block, where);
+  return { name, steps, taken: [...taken] };
+}
 
-  const edges = tree.edges
-    .map(([a, b, r, sweep]) => {
-      const p = tree.nodes[a];
-      const q = tree.nodes[b];
-      const d = r ? `M${p.x} ${p.y}A${r} ${r} 0 0 ${sweep} ${q.x} ${q.y}` : `M${p.x} ${p.y}L${q.x} ${q.y}`;
-      return `<path d="${d}"${taken.has(a) && taken.has(b) ? ` class="on" stroke-width="${px(4)}"` : ""}/>`;
-    })
-    .join("");
-
-  const nodes = ids
-    .map((id) => {
-      const n = tree.nodes[id];
-      const step = number.get(id);
-      const cls = [`at-${n.kind}`, taken.has(id) ? "on" : ""].filter(Boolean).join(" ");
-      const tip = n.kind === "root" ? spec.tree! : [n.name, ...n.stats].join("\n");
-      return `<g class="${cls}"><title>${esc(tip)}</title><circle cx="${n.x}" cy="${n.y}" r="${radius[n.kind]}"${
-        n.kind === "keystone" ? ` stroke-dasharray="${px(5)} ${px(2.5)}"` : ""
-      }/>${
-        step ? `<text x="${n.x}" y="${n.y}">${step}</text>` : ""
-      }</g>`;
-    })
-    .join("");
-
+export function renderAtlasTree(source: string, where: string): string {
+  const { name, tree, steps, taken, numbers } = readAtlasBlock(source, where);
   const legend = steps
     .map((s) => {
-      const n = tree.nodes[byName.get(s.node)!];
+      const n = tree.nodes[s.id];
       return `<li><span class="at-name">${esc(n.name)}</span>${n.kind === "keystone" ? ' <span class="at-tag">keystone</span>' : ""}${
         s.choice ? ` <span class="at-choice">→ ${esc(s.choice)}</span>` : ""
       }${s.note ? `<span class="at-note">${esc(s.note)}</span>` : ""}<span class="at-stats">${esc(n.stats.join(" · "))}</span></li>`;
     })
     .join("");
-
-  return `<figure class="atlas-tree"><svg viewBox="${minX} ${minY} ${w} ${h}" role="img" aria-label="${esc(
-    `${spec.tree} Atlas passive tree`,
-  )}"><g class="at-edges" stroke-width="${px(2.5)}">${edges}</g><g stroke-width="${px(2)}" font-size="${px(12)}">${nodes}</g></svg><ol class="atlas-order">${legend}</ol></figure>\n`;
+  return `<figure class="atlas-tree">${drawAtlasTree(tree, name, { taken, numbers })}<ol class="atlas-order">${legend}</ol></figure>\n`;
 }

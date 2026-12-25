@@ -7,6 +7,8 @@ export interface PobItem {
   name: string;
   base: string;
   mods: string[];
+  /** For each of `mods`: false for implicits, enchantments and runes, which are neither prefixes nor suffixes. */
+  own: boolean[];
 }
 
 export interface PobCharacter {
@@ -79,11 +81,13 @@ function parseItemText(text: string): PobItem {
   const body = rest.slice(named ? 2 : 1);
   const implicitsIdx = body.findIndex((l) => /^Implicits:/.test(l));
   const modLines = implicitsIdx >= 0 ? body.slice(implicitsIdx + 1) : body.filter((l) => !/^[A-Za-z ]+:/.test(l));
-  const mods = modLines
+  // "Implicits: 2": the first two lines are the item's implicits, enchantments and runes.
+  const fixed = implicitsIdx >= 0 ? Number(body[implicitsIdx].match(/\d+/)?.[0] ?? 0) : 0;
+  const read = modLines
     .filter((l) => !/^(ModRange|<)/.test(l))
-    .map((l) => l.replace(/\{[^}]*\}/g, "").trim())
-    .filter(Boolean);
-  return { rarity, name, base, mods };
+    .map((l, i) => ({ text: l.replace(/\{[^}]*\}/g, "").trim(), own: i >= fixed && !/\{(rune|enchant|implicit)\}/.test(l) }))
+    .filter((l) => l.text);
+  return { rarity, name, base, mods: read.map((l) => l.text), own: read.map((l) => l.own) };
 }
 
 export function parsePobXml(xml: string): PobCharacter {

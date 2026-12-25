@@ -9,8 +9,11 @@ import type { Dictionary } from "@/i18n/dictionaries/en";
 import { rankGuides, type Comparison, type GuideFingerprint } from "@/lib/compare";
 import { decodePobCode, extractPobbId, parsePobXml, type PobCharacter } from "@/lib/pob";
 import { GEAR_SLOTS, type PlannerState } from "@/lib/types";
+import { AffixFinder } from "@/lib/affix";
+import { loadCrafter } from "@/lib/load-crafter";
+import { AffixMark } from "../affix-mark";
 import { BuildTreeViewer } from "../build-tree-viewer";
-import { ClassEmblem, GemIcon, ItemIcon, Pill, SectionTitle } from "../ui";
+import { ClassDot, GemIcon, ItemIcon, Pill, SectionTitle } from "../ui";
 
 export interface CharacterMeta {
   classes: { name: string; ascendancies: string[] }[];
@@ -65,6 +68,11 @@ export function CharacterImport({ guides, meta }: { guides: GuideFingerprint[]; 
   const [knownNodes, setKnownNodes] = useState<Set<number> | null>(null);
   // Gem and item icons are only needed once a character is shown.
   const catalog = useCatalog(Boolean(char));
+  const [affixes, setAffixes] = useState<AffixFinder | null>(null);
+  useEffect(() => {
+    // Only adds the prefix / suffix marks: the page works without it.
+    if (char && !affixes) loadCrafter().then((c) => setAffixes(new AffixFinder(c)), () => undefined);
+  }, [char, affixes]);
 
   const runImport = async (value: string) => {
     setStatus({ loading: true, error: null });
@@ -158,7 +166,7 @@ export function CharacterImport({ guides, meta }: { guides: GuideFingerprint[]; 
   return (
     <div className="mx-auto max-w-7xl px-4 py-8">
       <form
-        className="rounded-xl border border-line bg-surface p-4"
+        className="rounded-xl bg-surface p-4"
         onSubmit={(e) => {
           e.preventDefault();
           void runImport(input);
@@ -174,13 +182,13 @@ export function CharacterImport({ guides, meta }: { guides: GuideFingerprint[]; 
           rows={3}
           spellCheck={false}
           placeholder="https://pobb.in/…  or  eNrtPWtz47aun…"
-          className="mt-2 w-full resize-y rounded-lg border border-line bg-surface-2 px-3 py-2 font-mono text-xs placeholder:text-faint focus:border-gold-soft focus:outline-none"
+          className="mt-2 w-full resize-y rounded-lg border border-line bg-surface-2 px-3 py-2 font-mono text-xs placeholder:text-faint focus:border-accent-soft"
         />
         <div className="mt-3 flex flex-wrap items-center gap-3">
           <button
             type="submit"
             disabled={status.loading}
-            className="rounded-lg bg-gold px-4 py-2 text-sm font-semibold text-black hover:bg-[#e2b964] disabled:opacity-60"
+            className="rounded-lg bg-accent px-4 py-2 text-sm font-semibold text-black hover:bg-[#fff0cc] disabled:opacity-60"
           >
             {status.loading ? c.importing : c.import}
           </button>
@@ -204,10 +212,10 @@ export function CharacterImport({ guides, meta }: { guides: GuideFingerprint[]; 
       {char && derived && (
         <div className="mt-8 space-y-12">
           {/* Character header */}
-          <div className="flex flex-col gap-4 rounded-xl border border-line bg-surface p-5 sm:flex-row sm:items-center">
-            <ClassEmblem name={char.className} size={64} />
+          <div className="flex flex-col gap-4 rounded-xl bg-surface p-5 sm:flex-row sm:items-center">
+            <ClassDot name={char.className} />
             <div className="flex-1">
-              <h2 className="font-display text-2xl font-bold">
+              <h2 className="font-display text-xl font-bold">
                 {char.ascendancy ?? char.className}
                 <span className="ml-2 text-base font-normal text-muted">
                   {char.ascendancy && `${char.className} · `}
@@ -231,7 +239,7 @@ export function CharacterImport({ guides, meta }: { guides: GuideFingerprint[]; 
             </div>
             <Link
               href={path(`/planner#${derived.code}`)}
-              className="rounded-lg border border-gold-soft px-4 py-2 text-sm text-gold hover:bg-surface-2"
+              className="rounded-lg border border-accent-soft px-4 py-2 text-sm text-accent hover:bg-surface-2"
             >
               {tr.common.openInPlanner}
             </Link>
@@ -247,16 +255,16 @@ export function CharacterImport({ guides, meta }: { guides: GuideFingerprint[]; 
                   type="button"
                   onClick={() => setSelected(r.guide.slug)}
                   className={`rounded-xl border p-4 text-left transition ${
-                    match?.guide.slug === r.guide.slug ? "border-gold-soft bg-surface-2" : "border-line bg-surface hover:border-line-strong"
+                    match?.guide.slug === r.guide.slug ? "border-accent-soft bg-surface-2" : "border-line bg-surface hover:border-line-strong"
                   }`}
                 >
                   <div className="flex items-center gap-3">
-                    <ClassEmblem name={r.guide.className} size={36} />
+                    <ClassDot name={r.guide.className} />
                     <div className="min-w-0 flex-1">
                       <p className="truncate font-semibold">{r.guide.title}</p>
                       <p className="text-xs text-muted">{r.guide.ascendancy}</p>
                     </div>
-                    <span className="font-display text-2xl font-bold text-gold">{pct(r.score)}</span>
+                    <span className="font-display text-xl font-bold text-accent">{pct(r.score)}</span>
                   </div>
                   <div className="mt-3 space-y-1.5 text-xs text-muted">
                     <Bar label={c.barPassive} value={r.passives} />
@@ -271,7 +279,7 @@ export function CharacterImport({ guides, meta }: { guides: GuideFingerprint[]; 
                 aria-label={c.compareWith}
                 value={match?.guide.slug ?? ""}
                 onChange={(e) => setSelected(e.target.value)}
-                className="mt-3 rounded-lg border border-line bg-surface px-3 py-2 text-sm"
+                className="mt-3 rounded-lg bg-surface px-3 py-2 text-sm"
               >
                 {derived.ranking.map((r) => (
                   <option key={r.guide.slug} value={r.guide.slug}>
@@ -293,7 +301,7 @@ export function CharacterImport({ guides, meta }: { guides: GuideFingerprint[]; 
             <SectionTitle>{tr.common.skills}</SectionTitle>
             <div className="grid gap-3 md:grid-cols-2">
               {char.skills.map((s, i) => (
-                <div key={i} className="rounded-xl border border-line bg-surface p-3">
+                <div key={i} className="rounded-xl bg-surface p-3">
                   <GemLine name={s.gem} catalog={catalog} size={40} bold />
                   <div className="mt-2 flex flex-wrap gap-1.5">
                     {s.supports.map((sup, k) => (
@@ -313,17 +321,20 @@ export function CharacterImport({ guides, meta }: { guides: GuideFingerprint[]; 
                 const unique = it.rarity === "UNIQUE";
                 const icon = catalog?.itemByName.get((unique ? it.name : it.base).toLowerCase())?.icon ?? catalog?.itemByName.get(it.base.toLowerCase())?.icon ?? null;
                 return (
-                  <div key={slot} className="flex gap-3 rounded-xl border border-line bg-surface p-3">
+                  <div key={slot} className="flex gap-3 rounded-xl bg-surface p-3">
                     <ItemIcon src={icon} alt={it.name} size={64} />
                     <div className="min-w-0 flex-1">
-                      <p className="text-xs uppercase tracking-wider text-faint">{tr.slots[slot]}</p>
+                      <p className="text-xs text-faint">{tr.slots[slot]}</p>
                       <p className={`font-semibold ${unique ? "text-unique" : it.rarity === "RARE" ? "text-[#e8d77a]" : ""}`}>
                         {unique || it.rarity === "RARE" ? it.name : it.base}
                       </p>
                       {(unique || it.rarity === "RARE") && <p className="text-xs text-muted">{it.base}</p>}
-                      <ul className="mt-1 space-y-0.5 text-sm text-[#8fb6f0]">
+                      <ul lang="en" className="mt-1 space-y-0.5 text-sm text-mod">
                         {it.mods.map((m, k) => (
-                          <li key={k}>{m}</li>
+                          <li key={k} className="flex gap-2">
+                            <span className="min-w-0 flex-1">{m}</span>
+                            {!unique && it.own[k] && <AffixMark side={affixes?.side(it.base, m)} className="pt-0.5" />}
+                          </li>
                         ))}
                       </ul>
                     </div>
@@ -343,7 +354,7 @@ function Bar({ label, value }: { label: string; value: number }) {
     <div className="flex items-center gap-2">
       <span className="w-20 shrink-0">{label}</span>
       <span className="h-1.5 flex-1 overflow-hidden rounded-full bg-line">
-        <span className="block h-full rounded-full bg-gold" style={{ width: pct(value) }} />
+        <span className="block h-full rounded-full bg-accent" style={{ width: pct(value) }} />
       </span>
       <span className="w-9 text-right">{pct(value)}</span>
     </div>
@@ -384,18 +395,18 @@ function ComparisonDetails({ match, catalog }: { match: Comparison; catalog: Cat
   const done =
     !match.missingKeyPassives.length && !match.missingSkills.length && !match.missingSupports.length && !match.missingUniques.length;
   return (
-    <div className="mt-6 rounded-xl border border-line bg-surface p-5">
+    <div className="mt-6 rounded-xl bg-surface p-5">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <h3 className="font-semibold">
-          {c.comparedWith} <span className="text-gold">{match.guide.title}</span>
+          {c.comparedWith} <span className="text-accent">{match.guide.title}</span>
           {!match.sameAscendancy && <span className="ml-2 text-sm font-normal text-amber-300">{c.differentAsc}</span>}
         </h3>
-        <Link href={path(`/builds/${match.guide.slug}`)} className="text-sm text-gold hover:underline">
+        <Link href={path(`/builds/${match.guide.slug}`)} className="text-sm text-accent hover:underline">
           {c.readGuide}
         </Link>
       </div>
       {done ? (
-        <p className="mt-3 text-sm text-[#7fbf6a]">{c.allGood}</p>
+        <p className="mt-3 text-sm text-gem-g">{c.allGood}</p>
       ) : (
         <div className="mt-4 grid gap-6 md:grid-cols-2">
           {match.missingKeyPassives.length > 0 && (

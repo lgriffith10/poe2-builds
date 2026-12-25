@@ -1,6 +1,7 @@
 "use client";
 
-import { useState } from "react";
+import { AffixMark } from "./affix-mark";
+import { useGearStage } from "./gear-stage";
 import type { StatPriorityStage } from "@/lib/stat-priority";
 
 export interface StatPriorityLabels {
@@ -16,85 +17,65 @@ export interface StatPriorityLabels {
   tips: string[];
 }
 
+/** Modifiers to look for at the gear stage picked in the inventory above (see gear-stage.tsx). */
 export function StatPriority({
   stages,
-  initialStage,
   ordered,
   labels,
 }: {
   stages: StatPriorityStage[];
-  initialStage: number;
   /** False for ladder characters, whose modifiers are not listed by importance. */
   ordered: boolean;
   labels: StatPriorityLabels;
 }) {
-  const [index, setIndex] = useState(initialStage);
+  const [index] = useGearStage();
   const stage = stages[index];
+  // The stage is picked further up the page: say which one these stats are for.
+  const heading = (text: string) => (stages.length > 1 ? `${text} (${stage.label})` : text);
 
   return (
     <div>
-      {stages.length > 1 && (
-        <div role="tablist" className="mb-4 inline-flex flex-wrap gap-1 rounded-lg border border-line p-1">
-          {stages.map((s, i) => (
-            <button
-              key={s.id}
-              type="button"
-              role="tab"
-              aria-selected={i === index}
-              onClick={() => setIndex(i)}
-              className={`rounded-md px-3 py-1.5 text-sm ${i === index ? "bg-surface-2 text-gold" : "text-muted hover:text-ink"}`}
-            >
-              {s.label}
-            </button>
-          ))}
-        </div>
-      )}
-
       {!stage.weapons.length && !stage.ranked.length ? (
         <p className="text-sm text-muted">{labels.allUniques}</p>
       ) : (
-        <div className="grid gap-4 md:grid-cols-2">
-          <div className="rounded-xl border border-line bg-surface p-4">
-            <h3 className="font-semibold text-gold">{labels.weapons}</h3>
-            <p className="mt-1 text-xs text-muted">{ordered ? labels.weaponsSub : labels.weaponsSubLadder}</p>
+        <div className={`grid gap-x-12 gap-y-10 ${stage.weapons.length ? "md:grid-cols-2" : ""}`}>
+          <div>
+            <h3 className="text-lg font-semibold">{heading(labels.weapons)}</h3>
+            {stage.weapons.length > 0 && <p className="mt-1 text-sm text-muted">{ordered ? labels.weaponsSub : labels.weaponsSubLadder}</p>}
             {stage.weapons.length ? (
               stage.weapons.map((w) => (
                 <div key={w.slotLabel} className="mt-3">
-                  <p className="text-xs uppercase tracking-wide text-muted">
-                    {w.slotLabel} · {w.title}
+                  <p className="text-sm text-muted">
+                    {w.slotLabel} : {w.title}
                   </p>
-                  <ol className="mt-1 space-y-1 text-sm">
+                  <ol className="mt-1 divide-y divide-line">
                     {w.mods.map((m, i) => (
-                      <li key={m} className="flex gap-2">
-                        <span className="w-5 shrink-0 text-right font-semibold tabular-nums text-gold">{i + 1}.</span>
-                        <span>{m}</span>
+                      <li key={m} className="flex gap-3 py-2.5">
+                        <span className="w-5 shrink-0 text-right font-semibold tabular-nums text-accent">{i + 1}</span>
+                        <span className="min-w-0 flex-1">{m}</span>
+                        <AffixMark side={w.affixes[i]} className="pt-0.5" />
                       </li>
                     ))}
                   </ol>
                 </div>
               ))
             ) : (
-              <p className="mt-3 text-sm text-muted">{labels.noWeapon}</p>
+              <p className="mt-1 text-muted">{labels.noWeapon}</p>
             )}
           </div>
 
-          <div className="rounded-xl border border-line bg-surface p-4">
-            <h3 className="font-semibold text-gold">{labels.others}</h3>
-            <p className="mt-1 text-xs text-muted">{ordered ? labels.othersSub : labels.othersSubLadder}</p>
-            <ol className="mt-3 space-y-2 text-sm">
+          <div>
+            <h3 className="text-lg font-semibold">{heading(labels.others)}</h3>
+            <p className="mt-1 text-sm text-muted">{ordered ? labels.othersSub : labels.othersSubLadder}</p>
+            <ol className={`mt-3 ${stage.weapons.length ? "" : "gap-x-12 md:columns-2"}`}>
               {stage.ranked.map((r, i) => (
-                <li key={r.stat} className="flex gap-2">
-                  <span className="w-5 shrink-0 text-right font-semibold tabular-nums text-gold">{i + 1}.</span>
-                  <span className="min-w-0">
+                <li key={r.stat} className="flex break-inside-avoid gap-3 border-b border-line py-2.5">
+                  <span className="w-5 shrink-0 text-right font-semibold tabular-nums text-accent">{i + 1}</span>
+                  <span className="min-w-0 flex-1">
                     {r.stat}
-                    <span className="mt-0.5 flex flex-wrap gap-1">
-                      {r.slots.map((s) => (
-                        <span key={s} className="rounded border border-line px-1.5 py-px text-[11px] text-muted">
-                          {s}
-                        </span>
-                      ))}
-                    </span>
+                    <span className="block text-sm text-faint">{r.slots.join(", ")}</span>
                   </span>
+                  <AffixMark side={r.affix} className="pt-0.5" />
                 </li>
               ))}
             </ol>
@@ -102,7 +83,7 @@ export function StatPriority({
         </div>
       )}
 
-      <details className="mt-4 rounded-xl border border-line bg-surface p-4" open={stage.id === "campaign"}>
+      <details className="mt-8 rounded-xl bg-surface p-4" open={stage.id === "campaign"}>
         <summary className="cursor-pointer font-semibold">{labels.tipsTitle}</summary>
         <ul className="mt-3 list-disc space-y-1.5 pl-5 text-sm text-muted">
           {labels.tips.map((t) => (

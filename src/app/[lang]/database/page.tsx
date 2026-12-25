@@ -27,15 +27,16 @@ export default async function DatabasePage({ params }: PageProps<"/[lang]/databa
     <div className="mt-6">
       <DbHeading title={t.database.h1.index} sub={t.database.indexMeta} />
     </div>
-    <div className="grid gap-4 sm:grid-cols-2">
+    <div className="mt-8 grid gap-x-12 gap-y-8 sm:grid-cols-2">
       {DB_SECTIONS.map((s) => (
         <Link
           key={s.href}
           href={path(s.href)}
-          className="group rounded-xl border border-line bg-surface p-6 transition hover:border-gold-soft hover:bg-surface-2"
+          className="group border-t border-line pt-5"
         >
-          <p className="font-display text-3xl font-bold text-gold">{counts[s.href]}</p>
-          <h2 className="mt-1 text-lg font-semibold group-hover:text-gold">{t.database[s.key]}</h2>
+          <h2 className="font-display text-2xl font-bold group-hover:text-accent">
+            {t.database[s.key]} <span className="text-faint">{counts[s.href]}</span>
+          </h2>
           <p className="mt-1 text-sm text-muted">{t.database[s.blurb]}</p>
         </Link>
       ))}

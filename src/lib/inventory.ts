@@ -1,25 +1,21 @@
 import "server-only";
 import type { InventoryItem, InventoryStage, SocketedRune } from "@/components/gear-inventory";
-import { currencyHref, currencyPrice, currencyPriceTag, getCurrency } from "./currency";
+import { currencyHref, currencyPriceTag, getCurrency } from "./currency";
 import { fmt, type Dictionary } from "@/i18n";
 import type { Build } from "./builds";
 import { getBase, getUnique } from "./data";
 import { modLabel } from "./mod-labels";
-import { priceTag, uniquePrice } from "./prices";
+import { uniquePriceTag } from "./prices";
 import { baseGrants } from "./skill-source";
 import { GEAR_SLOTS, GEAR_STAGES, type GearSet } from "./types";
-import fs from "node:fs";
-import path from "node:path";
 import { localePath, type Locale } from "@/i18n/config";
-import { Crafter } from "./craft";
+import { affixes, basePath, crafter } from "./craft-server";
 import { encodeCraft, groupsForLines } from "./craft-share";
 import { grantedSkillLine, tradeSearch } from "./trade";
 import { isLocalWeapon } from "./trade-query";
 
-let crafter: Crafter | null = null;
 /** Link to the crafting simulator with this rare's base and its listed modifiers as goals (null when not craftable). */
 function craftLink(base: string | undefined, mods: string[], lang: string): string | null {
-  crafter ??= new Crafter(JSON.parse(fs.readFileSync(path.join(process.cwd(), "public", "data", "craft.json"), "utf8")));
   if (!base || !crafter.data.bases[base]) return null;
   const targets = groupsForLines(crafter, base, mods);
   const code = encodeCraft(crafter, { base, ilvl: 82, rarity: "normal", mods: [] }, targets);
@@ -31,14 +27,13 @@ function socketed(line: string, lang: string): SocketedRune {
   const m = line.match(/^(?:(\d+)× )?(.+?)(?:: (.+))?$/)!;
   const c = getCurrency(m[2]);
   if (!c) return { count: 1, name: null, effect: line, icon: null, href: null, price: null };
-  const div = currencyPrice(c.name);
   return {
     count: Number(m[1] ?? 1),
     name: c.name,
     effect: m[3] ?? "",
     icon: c.icon,
     href: localePath(lang as Locale, currencyHref(c)),
-    price: div !== null ? currencyPriceTag(div, lang) : null,
+    price: currencyPriceTag(c.name, lang),
   };
 }
 
@@ -57,6 +52,7 @@ export function inventoryItems(gear: GearSet, t: Dictionary, reference?: GearSet
     const piece = { ...gear[slot]!, note: gear[slot]!.note ?? (sameItem ? ref.note : undefined) };
     const unique = piece.unique ? getUnique(piece.unique) : undefined;
     const base = piece.base ? getBase(piece.base) : undefined;
+    const mods = (piece.mods ?? []).map((m) => modLabel(m, isLocalWeapon(base?.name)));
     return unique
       ? {
           slot,
@@ -67,6 +63,8 @@ export function inventoryItems(gear: GearSet, t: Dictionary, reference?: GearSet
           icon: unique.icon,
           implicits: unique.implicits,
           mods: unique.mods,
+          affixes: [],
+          baseHref: null,
           ranked: false,
           runes: (piece.runes ?? []).map((r) => socketed(r, lang)),
           ladder: piece.ladder ?? [],
@@ -74,7 +72,7 @@ export function inventoryItems(gear: GearSet, t: Dictionary, reference?: GearSet
           grantsUsed: [],
           craft: null,
           trade: tradeSearch(slot, piece, ordered),
-          price: uniquePrice(unique.name) !== null ? priceTag(uniquePrice(unique.name)!, lang) : null,
+          price: uniquePriceTag([unique.name], lang),
           note: piece.note ?? null,
         }
       : {
@@ -85,11 +83,13 @@ export function inventoryItems(gear: GearSet, t: Dictionary, reference?: GearSet
           base: base?.name ?? null,
           icon: base?.icon ?? null,
           implicits: piece.implicits ?? [],
-          mods: (piece.mods ?? []).map((m) => modLabel(m, isLocalWeapon(base?.name))),
+          mods,
+          affixes: affixes.sides(base?.name, mods),
+          baseHref: base ? localePath(lang as Locale, basePath(base)) : null,
           ranked: ordered,
           trade: tradeSearch(slot, piece, ordered, usedGrants(base?.name, skills)),
           grantsUsed: usedGrants(base?.name, skills).map(grantedSkillLine),
-          craft: craftLink(base?.name, (piece.mods ?? []).map((m) => modLabel(m, isLocalWeapon(base?.name))), lang),
+          craft: craftLink(base?.name, mods, lang),
           runes: (piece.runes ?? []).map((r) => socketed(r, lang)),
           ladder: piece.ladder ?? [],
           price: null,
@@ -107,8 +107,7 @@ const usedGrants = (base: string | undefined, skills: string[]) => baseGrants(ba
 /** Gear progression tabs; the reference gear alone when the guide has no stages. Endgame is selected first. */
 /** Price of the uniques in a gear set, or null when it has no priced unique. */
 function stageTotal(gear: GearSet, lang: string) {
-  const values = Object.values(gear).flatMap((p) => (p?.unique && uniquePrice(p.unique) !== null ? [uniquePrice(p.unique)!] : []));
-  return values.length ? priceTag(values.reduce((a, b) => a + b, 0), lang) : null;
+  return uniquePriceTag(Object.values(gear).flatMap((p) => (p?.unique ? [p.unique] : [])), lang);
 }
 
 /** Gear progression tabs; the reference gear alone when the guide has no stages. Endgame is selected first. */

@@ -64,6 +64,22 @@ function resized(canvas, size) {
   return out;
 }
 
+/** Small portraits for the lists: the upper middle of each illustration, where the character stands. */
+export async function buildPortraits(outDir) {
+  const from = path.join(outDir, "classes");
+  const to = path.join(outDir, "portraits");
+  await fs.mkdir(to, { recursive: true });
+  for (const file of await fs.readdir(from)) {
+    const img = await loadImage(await fs.readFile(path.join(from, file)));
+    const side = img.width * 0.6;
+    const c = createCanvas(256, 256);
+    const ctx = c.getContext("2d");
+    ctx.imageSmoothingQuality = "high";
+    ctx.drawImage(img, (img.width - side) / 2, img.height * 0.13, side, side, 0, 0, 256, 256);
+    await fs.writeFile(path.join(to, file), await c.encode("webp", 80));
+  }
+}
+
 /**
  * 1.0+: frames, ring and class art come from WebP sprite sheets (`tree.spriteCoords[file][name]` = { x, y, w, h }).
  * The class start ornament is no longer shipped: the cell from the previous build of frames.webp is kept.
@@ -122,6 +138,7 @@ export async function buildTreeArt(tree, readSheet, outDir) {
   await fs.mkdir(path.join(outDir, "classes"), { recursive: true });
   if (Object.keys(tree.spriteCoords ?? {}).length) {
     const classes = await buildFromSprites(tree, readSheet, outDir);
+    await buildPortraits(outDir);
     return {
       base: "/data/tree-art/",
       frames: { url: "frames.webp", cell: FRAME_CELL, keys: Object.keys(FRAMES) },
@@ -164,6 +181,7 @@ export async function buildTreeArt(tree, readSheet, outDir) {
     await fs.writeFile(path.join(outDir, "classes", file), await img.encode("webp", 72));
     classes.push([id, file]);
   }
+  await buildPortraits(outDir);
 
   return {
     base: "/data/tree-art/",

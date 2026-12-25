@@ -1,12 +1,7 @@
 import Link from "next/link";
 import { MECHANIC_INFO, mechanicHref, type Fit, type MechanicFit } from "@/lib/farming";
 
-const FIT_STYLE: Record<Fit, string> = {
-  great: "border-[#7fbf6a]/60 bg-[#7fbf6a]/10 text-[#9fd88c]",
-  good: "border-gold-soft text-gold",
-  fair: "border-line-strong text-muted",
-  poor: "border-[#e07a6a]/60 bg-[#e07a6a]/10 text-[#e8968a]",
-};
+const FIT_STYLE: Record<Fit, string> = { great: "text-gem-g", good: "text-accent", fair: "text-muted", poor: "text-gem-r" };
 
 /** The endgame mechanics ranked for one build (see lib/farming.ts), each linking to its mechanic page. */
 export function FarmingRanking({
@@ -20,22 +15,21 @@ export function FarmingRanking({
 }) {
   return (
     <div>
-      <p className="mb-4 text-sm text-muted">{labels.intro}</p>
-      <ol className="space-y-2">
+      <p className="mb-6 max-w-[72ch] text-muted">{labels.intro}</p>
+      <ol className="max-w-4xl">
         {ranking.map((m, i) => {
           const info = MECHANIC_INFO[m.id];
           return (
-            <li key={m.id} className="flex gap-3 rounded-lg border border-line bg-surface p-3">
-              <span className="w-5 shrink-0 text-center font-display text-lg text-gold">{i + 1}</span>
+            <li key={m.id} className="flex gap-4 border-t border-line py-5">
+              <span className="w-5 shrink-0 text-center font-display text-xl text-accent">{i + 1}</span>
               <div className="min-w-0 flex-1">
                 <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
-                  <p className="font-semibold">{info.name}</p>
-                  <span className={`rounded-full border px-2 py-0.5 text-xs ${FIT_STYLE[m.fit]}`}>{labels.fit[m.fit]}</span>
-                  <Link href={path(mechanicHref(m.id))} className="ml-auto text-xs text-gold hover:underline">
-                    {labels.guide} →
+                  <Link href={path(mechanicHref(m.id))} title={labels.guide} className="text-lg font-semibold underline decoration-line-strong underline-offset-4 hover:text-accent hover:decoration-accent">
+                    {info.name}
                   </Link>
+                  <span className={`text-sm font-semibold ${FIT_STYLE[m.fit]}`}>{labels.fit[m.fit]}</span>
                 </div>
-                <p className="mt-1 text-sm text-muted">{m.reasons.join(" ")}</p>
+                <p className="mt-1 max-w-[72ch] text-muted">{m.reasons.join(" ")}</p>
               </div>
             </li>
           );

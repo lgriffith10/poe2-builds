@@ -5,8 +5,8 @@ import type { BuildSummary } from "@/lib/build-summary";
 import { useI18n } from "@/i18n/client";
 import { DEFAULT_CATEGORY, DIFFICULTIES, TIER_CATEGORIES, TIERS, type Difficulty, type TierCategory } from "@/lib/types";
 import { useFavorites } from "@/lib/favorites";
-import { BuildCard } from "./build-card";
-import { ClassEmblem } from "./ui";
+import { BuildRow } from "./build-row";
+import { ClassRoster } from "./class-roster";
 
 export function BuildsBrowser({ builds, classes }: { builds: BuildSummary[]; classes: string[] }) {
   const { t, fmt } = useI18n();
@@ -19,6 +19,12 @@ export function BuildsBrowser({ builds, classes }: { builds: BuildSummary[]; cla
   const [onlyFavorites, setOnlyFavorites] = useState(false);
   const { favorites } = useFavorites();
   const favoriteCount = builds.filter((b) => favorites.has(b.slug)).length;
+
+  const counts = useMemo(() => {
+    const m = new Map<string, number>();
+    for (const b of builds) if (!b.legacy) m.set(b.className, (m.get(b.className) ?? 0) + 1);
+    return m;
+  }, [builds]);
 
   // Links from the home page preselect a class with ?class=Name (read after hydration: the page is static).
   useEffect(() => {
@@ -93,114 +99,97 @@ export function BuildsBrowser({ builds, classes }: { builds: BuildSummary[]; cla
       .sort((a, b) => rank(a) - rank(b) || a.title.localeCompare(b.title));
   }, [list, cls, category, query, source, difficulty, onlyFavorites, favorites]);
 
+  const current = visible.filter((b) => !b.legacy);
+  const legacy = visible.filter((b) => b.legacy);
+  const field = "h-11 w-full min-w-0 rounded-lg bg-surface-2 px-3 text-[0.95rem] text-ink placeholder:text-faint";
+
   return (
     <div>
-      <div className="flex flex-wrap gap-2">
-        <button
-          type="button"
-          onClick={() => setOnlyFavorites(!onlyFavorites)}
-          aria-pressed={onlyFavorites}
-          className={`flex items-center gap-1.5 rounded-lg border px-3 py-2 text-sm ${
-            onlyFavorites ? "border-gold-soft bg-surface-2 text-gold" : "border-line text-muted hover:text-ink"
-          }`}
-        >
-          <span aria-hidden="true">{onlyFavorites ? "★" : "☆"}</span>
-          {fmt(t.favorites.filter, { n: favoriteCount })}
-        </button>
-        <button
-          type="button"
-          onClick={() => setCls(null)}
-          className={`rounded-lg border px-3 py-2 text-sm ${!cls ? "border-gold-soft bg-surface-2 text-gold" : "border-line text-muted hover:text-ink"}`}
-        >
-          {t.common.allClasses}
-        </button>
-        {classes.map((c) => (
-          <button
-            key={c}
-            type="button"
-            onClick={() => setCls(cls === c ? null : c)}
-            aria-pressed={cls === c}
-            className={`flex items-center gap-2 rounded-lg border py-1.5 pl-1.5 pr-3 text-sm ${
-              cls === c ? "border-gold-soft bg-surface-2 text-ink" : "border-line text-muted hover:text-ink"
-            }`}
-          >
-            <ClassEmblem name={c} size={26} />
-            {c}
-          </button>
-        ))}
-      </div>
+      <ClassRoster classes={classes} counts={counts} picked={cls} onPick={setCls} />
 
-      <div className="mt-4 flex flex-col gap-3 xl:flex-row xl:items-center xl:justify-between">
-        <div className="flex flex-wrap gap-3">
-          <div className="inline-flex rounded-lg border border-line p-1">
-            {TIER_CATEGORIES.map((c) => (
-              <button
-                key={c}
-                type="button"
-                onClick={() => setCategory(c)}
-                className={`rounded-md px-3 py-1.5 text-sm ${category === c ? "bg-surface-2 text-gold" : "text-muted hover:text-ink"}`}
-              >
-                {t.categories[c]}
-              </button>
-            ))}
-          </div>
-          <div role="group" aria-label={t.home.filterDifficulty} className="inline-flex rounded-lg border border-line p-1">
-            {[null, ...DIFFICULTIES].map((d) => (
-              <button
-                key={d ?? "all"}
-                type="button"
-                onClick={() => setDifficulty(d)}
-                aria-pressed={difficulty === d}
-                className={`rounded-md px-3 py-1.5 text-sm ${difficulty === d ? "bg-surface-2 text-gold" : "text-muted hover:text-ink"}`}
-              >
-                {d ? capitalize(t.levels[d]) : t.home.allDifficulties}
-              </button>
-            ))}
-          </div>
-        </div>
-        <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
-          <label className="flex items-center gap-2 text-sm text-muted">
-            <span className="shrink-0">{t.home.filterSource}</span>
-            <select
-              value={source}
-              onChange={(e) => setSource(e.target.value)}
-              className="w-full rounded-lg border border-line bg-surface px-3 py-2 text-sm text-ink focus:border-gold-soft focus:outline-none sm:w-56"
-            >
-              <option value="">{t.home.allSources}</option>
-              {sources.map((s) => (
-                <optgroup key={s.site} label={s.site}>
-                  <option value={`site:${s.site}`}>
-                    {fmt(t.home.allFromSite, { site: s.site })} ({s.count})
-                  </option>
-                  {s.authors.map(([author, n]) => (
-                    <option key={author} value={`author:${s.site}:${author}`}>
-                      {author} ({n})
-                    </option>
-                  ))}
-                </optgroup>
-              ))}
-            </select>
-          </label>
+      <div className="mt-4 grid grid-cols-2 gap-2 lg:grid-cols-[minmax(0,1fr)_auto_12rem_12rem]">
+        <div className="relative col-span-2 lg:col-span-1">
+          <svg viewBox="0 0 24 24" className="pointer-events-none absolute left-3 top-3 h-5 w-5 text-faint" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden>
+            <circle cx="11" cy="11" r="7" />
+            <path d="m20 20-4-4" />
+          </svg>
           <input
             type="search"
+            aria-label={t.home.find}
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             placeholder={t.home.searchPlaceholder}
-            className="w-full rounded-lg border border-line bg-surface px-3 py-2 text-sm placeholder:text-faint focus:border-gold-soft focus:outline-none sm:w-72"
+            className={`${field} pl-10`}
           />
         </div>
+        <label className="col-span-2 flex items-center gap-2 text-[0.95rem] text-muted lg:col-span-1 lg:pl-3">
+          <span className="shrink-0">{t.home.sort}</span>
+          <select value={category} onChange={(e) => setCategory(e.target.value as TierCategory)} className={field}>
+            {TIER_CATEGORIES.map((c) => (
+              <option key={c} value={c}>
+                {t.categories[c]}
+              </option>
+            ))}
+          </select>
+        </label>
+        <select aria-label={t.home.filterDifficulty} value={difficulty ?? ""} onChange={(e) => setDifficulty((e.target.value || null) as Difficulty | null)} className={field}>
+          <option value="">{t.home.allDifficulties}</option>
+          {DIFFICULTIES.map((d) => (
+            <option key={d} value={d}>
+              {capitalize(t.levels[d])}
+            </option>
+          ))}
+        </select>
+        <select aria-label={t.home.filterSource} value={source} onChange={(e) => setSource(e.target.value)} className={field}>
+          <option value="">{t.home.allSources}</option>
+          {sources.map((s) => (
+            <optgroup key={s.site} label={s.site}>
+              <option value={`site:${s.site}`}>
+                {fmt(t.home.allFromSite, { site: s.site })} ({s.count})
+              </option>
+              {s.authors.map(([author, n]) => (
+                <option key={author} value={`author:${s.site}:${author}`}>
+                  {author} ({n})
+                </option>
+              ))}
+            </optgroup>
+          ))}
+        </select>
       </div>
 
-      {visible.length ? (
-        <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {visible.map((b) => (
-            <BuildCard key={b.slug} build={b} category={category} />
-          ))}
+      <div className="mt-5 flex items-center justify-between gap-4 text-sm text-muted">
+        <div className="flex flex-wrap items-baseline gap-x-4">
+          <p aria-live="polite">{fmt(t.home.results, { n: current.length })}</p>
+          {cls && (
+            <button type="button" onClick={() => setCls(null)} className="font-semibold text-accent underline-offset-4 hover:underline">
+              {t.common.allClasses}
+            </button>
+          )}
         </div>
-      ) : (
-        <p className="mt-10 text-center text-muted">
-          {onlyFavorites && !favoriteCount ? t.favorites.empty : t.home.noMatch}
-        </p>
+        <label className="flex items-center gap-2">
+          <input type="checkbox" checked={onlyFavorites} onChange={(e) => setOnlyFavorites(e.target.checked)} className="h-4 w-4 accent-accent" />
+          {fmt(t.favorites.filter, { n: favoriteCount })}
+        </label>
+      </div>
+
+      {current.length > 0 && (
+        <ul className="mt-1">
+          {current.map((b) => (
+            <BuildRow key={b.slug} build={b} category={category} />
+          ))}
+        </ul>
+      )}
+      {visible.length === 0 && <p className="mt-10 text-muted">{onlyFavorites && !favoriteCount ? t.favorites.empty : t.home.noMatch}</p>}
+      {legacy.length > 0 && (
+        // Open when it is all that matches, so a search never looks empty.
+        <details className="mt-10" open={current.length === 0} key={String(current.length === 0)}>
+          <summary className="cursor-pointer py-2 font-semibold text-muted hover:text-ink">{fmt(t.home.old, { n: legacy.length })}</summary>
+          <ul className="mt-2 opacity-80">
+            {legacy.map((b) => (
+              <BuildRow key={b.slug} build={b} category={category} />
+            ))}
+          </ul>
+        </details>
       )}
     </div>
   );

@@ -127,13 +127,20 @@ Since PoE2 1.0, poe.ninja only publishes ladder sizes and the ten most played as
 snapshot then holds shares only (no skills, uniques or characters), `/meta` says so, and `draft:ninja` and `meta:history`
 do not work.
 
-The site never calls poe.ninja at runtime: `npm run ladder:sync` writes a snapshot to `src/data/generated/ladder.json`,
+The site never calls poe.ninja for ladder data at runtime: `npm run ladder:sync` writes a snapshot to `src/data/generated/ladder.json`,
 which feeds the `/meta` page and the "x% of players" line on build pages. `scripts/ninja-lib.mjs` decodes poe.ninja's
 protobuf search responses and its "NDIC" dictionaries, and throttles requests (one per second, long back-off on 429).
 
 Guides with `origin: ladder` are drawn from one ladder character instead of a written guide; the page says so and links
 the character as the source. Pick a character whose main damage really comes from the skill in the title (check its DPS
 breakdown), and prefer modest gear over the richest character.
+
+## Prices (poe.ninja)
+
+Pages are rendered with the price snapshot (`src/data/generated/prices.json`, `npm run prices:sync`), then the browser
+switches to live prices from `/api/prices`. That route reads poe.ninja's economy endpoints for the snapshot's league and
+caches the answer for five minutes (poe.ninja recomputes its prices every ten). When poe.ninja is unreachable, pages keep
+the snapshot prices. Loot tier lists (farming pages) still use the weekly snapshot (`npm run loot:sync`).
 
 ## Automatic data refresh
 

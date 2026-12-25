@@ -87,7 +87,7 @@ export function NavProgress() {
   return (
     <div aria-hidden className="pointer-events-none fixed inset-x-0 top-0 z-[100] h-0.5">
       <div
-        className="h-full bg-gold shadow-[0_0_8px_var(--color-gold)]"
+        className="h-full bg-accent shadow-[0_0_8px_var(--color-accent)]"
         style={{
           width: phase === "done" ? "100%" : grow ? "85%" : "0%",
           opacity: phase === "done" ? 0 : 1,

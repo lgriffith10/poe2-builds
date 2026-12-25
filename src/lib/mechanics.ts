@@ -3,6 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 import matter from "gray-matter";
 import { DEFAULT_LOCALE, type Locale } from "@/i18n/config";
+import { atlasOrder } from "./atlas-tree";
 import { getBuilds, renderBody } from "./builds";
 import { summarize, type BuildSummary } from "./build-summary";
 import { MECHANICS, mechanicTier, rankMechanics, type MechanicId } from "./farming";
@@ -34,9 +35,12 @@ export interface Mechanic {
   demands: Record<Demand, 1 | 2 | 3>;
   updated: string;
   sources: { title: string; url: string }[];
-  html: string;
-  toc: { id: string; text: string }[];
+  /** The body, cut at its headings: the five sections every page has, in this order. */
+  sections: Record<Section, string>;
 }
+
+const SECTIONS = ["how", "rewards", "currency", "strategy", "builds"] as const;
+type Section = (typeof SECTIONS)[number];
 
 function read(id: MechanicId, lang: Locale): Mechanic {
   const where = `farming/${id}.md`;
@@ -57,7 +61,9 @@ function read(id: MechanicId, lang: Locale): Mechanic {
       return [d, v];
     }),
   ) as Mechanic["demands"];
-  const { html, toc } = renderBody(tr?.content.trim() ? tr.content : base.content, where, lang);
+  const { html } = renderBody(tr?.content.trim() ? tr.content : base.content, where, lang);
+  const parts = html.split(/(?=<h2 )/).filter((p) => p.trim());
+  if (parts.length !== SECTIONS.length) fail(`${lang}: expected ${SECTIONS.length} "##" sections (${SECTIONS.join(", ")}), found ${parts.length}`);
   return {
     id,
     title: tr?.data.title ?? fm.title,
@@ -68,9 +74,15 @@ function read(id: MechanicId, lang: Locale): Mechanic {
     demands,
     updated: fm.updated instanceof Date ? fm.updated.toISOString().slice(0, 10) : String(fm.updated),
     sources: fm.sources ?? [],
-    html,
-    toc,
+    sections: Object.fromEntries(SECTIONS.map((s, i) => [s, parts[i]])) as Mechanic["sections"],
   };
+}
+
+/** The recommended Atlas sub-tree of a mechanic, from its page; null for the trials. */
+export function mechanicAtlas(id: MechanicId, lang: Locale = DEFAULT_LOCALE) {
+  const translated = path.join(DIR, lang, `${id}.md`);
+  const file = lang !== DEFAULT_LOCALE && fs.existsSync(translated) ? translated : path.join(DIR, `${id}.md`);
+  return atlasOrder(fs.readFileSync(file, "utf8"), `farming/${id}.md`);
 }
 
 export const getMechanics = (lang: Locale = DEFAULT_LOCALE): Mechanic[] => MECHANICS.map((id) => read(id, lang));

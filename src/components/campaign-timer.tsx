@@ -113,32 +113,32 @@ export function CampaignTimer({ storageKey, at, labels }: { storageKey: string; 
   const diff = (a: number, b: number) => `${a > b ? "+" : "−"}${clock(Math.abs(a - b))}`;
 
   return (
-    <div ref={panel} className="relative flex shrink-0 items-center gap-1">
+    <div ref={panel} className="relative flex shrink-0 items-center">
       <button
         type="button"
         onClick={toggle}
         aria-label={store.running ? tt.pause : tt.start}
         title={store.running ? tt.pause : tt.start}
-        className={`flex h-8 w-8 items-center justify-center rounded-lg border text-sm ${
-          store.running ? "border-emerald-500/60 text-emerald-300" : "border-line text-muted hover:border-gold-soft hover:text-gold"
-        }`}
+        className={`flex h-9 w-9 items-center justify-center rounded-lg hover:bg-surface-2 ${store.running ? "text-accent" : "text-muted hover:text-accent"}`}
       >
-        {store.running ? "❚❚" : "▶"}
+        <svg viewBox="0 0 12 12" className="h-3.5 w-3.5" fill="currentColor" aria-hidden>
+          <path d={store.running ? "M2 1h3v10H2zM7 1h3v10H7z" : "M2.5 1v10L11 6z"} />
+        </svg>
       </button>
       <button
         type="button"
         onClick={() => setOpen(!open)}
         aria-expanded={open}
         title={tt.details}
-        className="rounded-lg border border-line px-2 py-1 text-left leading-tight hover:border-line-strong"
+        className="flex h-9 items-center gap-2 rounded-lg px-2 text-sm tabular-nums hover:bg-surface-2"
       >
-        <span className={`block font-mono text-sm tabular-nums ${store.running ? "text-ink" : "text-muted"}`}>{clock(elapsed)}</span>
-        <span className="block text-[10px] tabular-nums text-faint">
-          {tt.step} {clock(step)}
-          {bestStep !== undefined && step > 0 && (
-            <span className={step > bestStep ? "text-red-300" : "text-emerald-300"}> {diff(step, bestStep)}</span>
-          )}
-        </span>
+        <span className={`font-semibold ${store.running ? "text-ink" : "text-muted"}`}>{clock(elapsed)}</span>
+        {elapsed > 0 && (
+          <span className="hidden text-faint sm:inline">
+            {tt.step} {clock(step)}
+            {bestStep !== undefined && step > 0 && <span className={step > bestStep ? "text-red-300" : "text-emerald-300"}> {diff(step, bestStep)}</span>}
+          </span>
+        )}
       </button>
       {open && (
         <div className="absolute right-0 top-full z-20 mt-2 w-72 rounded-xl border border-line-strong bg-surface p-3 text-sm shadow-xl shadow-black/60">
@@ -165,7 +165,7 @@ export function CampaignTimer({ storageKey, at, labels }: { storageKey: string; 
             </p>
           )}
           <div className="mt-3 flex gap-2">
-            <button type="button" onClick={finish} disabled={elapsed === 0} className="flex-1 rounded-lg border border-gold-soft px-2 py-1 text-xs text-gold hover:bg-surface-2 disabled:opacity-40">
+            <button type="button" onClick={finish} disabled={elapsed === 0} className="flex-1 rounded-lg border border-accent-soft px-2 py-1 text-xs text-accent hover:bg-surface-2 disabled:opacity-40">
               {tt.finish}
             </button>
             <button type="button" onClick={reset} disabled={elapsed === 0} className="rounded-lg border border-line px-2 py-1 text-xs text-muted hover:text-red-300 disabled:opacity-40">

@@ -4,8 +4,7 @@ import Link from "next/link";
 import { useMemo, useState } from "react";
 import { useI18n } from "@/i18n/client";
 import { DEFAULT_ANSWERS, rankBuilds, type QuizAnswers, type QuizBuild, type Reason } from "@/lib/quiz";
-import { classStyle } from "@/lib/classes";
-import { ClassEmblem, GemIcon, TierBadge } from "./ui";
+import { Portrait, TierBadge } from "./ui";
 
 type Question = { [K in keyof QuizAnswers]: { key: K; options: QuizAnswers[K][] } }[keyof QuizAnswers];
 
@@ -46,7 +45,7 @@ export function BuildQuiz({ builds }: { builds: QuizBuild[] }) {
         {QUESTIONS.map((q, i) => (
           <fieldset key={q.key} className="min-w-0">
             <legend className="mb-2 text-sm font-semibold">
-              <span className="mr-2 font-display text-gold">{i + 1}.</span>
+              <span className="mr-2 font-display text-accent">{i + 1}.</span>
               {tq.questions[q.key].label}
             </legend>
             <div className="flex flex-wrap gap-1.5">
@@ -59,7 +58,7 @@ export function BuildQuiz({ builds }: { builds: QuizBuild[] }) {
                     aria-pressed={on}
                     onClick={() => setAnswers({ ...answers, [q.key]: o })}
                     className={`rounded-lg border px-3 py-1.5 text-sm transition-colors ${
-                      on ? "border-gold-soft bg-surface-2 text-gold" : "border-line text-muted hover:border-line-strong hover:text-ink"
+                      on ? "border-accent-soft bg-surface-2 text-accent" : "border-line text-muted hover:border-line-strong hover:text-ink"
                     }`}
                   >
                     {(tq.questions[q.key].options as Record<string, string>)[o]}
@@ -73,45 +72,22 @@ export function BuildQuiz({ builds }: { builds: QuizBuild[] }) {
       </div>
 
       <div aria-live="polite" className="min-w-0">
-        <h2 className="mb-3 font-display text-xl font-semibold text-gold">{tq.results}</h2>
-        <ol className="space-y-3">
+        <h2 className="mb-3 font-display text-2xl font-bold">{tq.results}</h2>
+        <ol>
           {top.map(({ build: b, reasons }, i) => {
             const rating = b.ratings[answers.goal];
             return (
               <li key={b.slug}>
-                <Link
-                  href={path(`/builds/${b.slug}`)}
-                  className="group relative flex gap-4 overflow-hidden rounded-xl border border-line bg-surface p-4 transition hover:border-gold-soft hover:bg-surface-2"
-                >
-                  <span className="absolute inset-y-0 left-0 w-0.5" style={{ background: classStyle(b.className).color }} />
-                  <span className="font-display text-2xl font-bold text-faint">{i + 1}</span>
-                  <ClassEmblem name={b.className} size={44} />
+                <Link href={path(`/builds/${b.slug}`)} className="group flex items-start gap-5 border-t border-line py-5 hover:bg-surface">
+                  <Portrait name={b.ascendancy} size={i === 0 ? 112 : 72} />
                   <div className="min-w-0 flex-1">
-                    <div className="flex items-start gap-2">
-                      <div className="min-w-0 flex-1">
-                        <h3 className="truncate font-semibold group-hover:text-gold">{b.title}</h3>
-                        <p className="truncate text-sm text-muted">
-                          {b.ascendancy} · {b.playstyle}
-                        </p>
-                      </div>
-                      {rating && (
-                        <span className="flex shrink-0 items-center gap-1 text-xs text-muted">
-                          <TierBadge tier={rating.tier} size="sm" estimated={rating.estimated} />
-                          <span className="hidden sm:inline">{t.categories[answers.goal]}</span>
-                        </span>
-                      )}
-                      {b.gem && <GemIcon gem={b.gem} size={36} />}
-                    </div>
-                    {reasons.length > 0 && (
-                      <ul className="mt-2 flex flex-wrap gap-1.5 text-xs">
-                        {reasons.map((r, k) => (
-                          <li key={k} className="rounded-full border border-emerald-500/40 bg-emerald-500/5 px-2 py-0.5 text-emerald-300">
-                            ✓ {reasonText(r)}
-                          </li>
-                        ))}
-                      </ul>
-                    )}
+                    <h3 className={`font-semibold leading-snug group-hover:text-accent ${i === 0 ? "text-2xl" : "text-lg"}`}>{b.title}</h3>
+                    <p className="text-sm text-muted">
+                      {b.ascendancy}, {b.playstyle.toLowerCase()}
+                    </p>
+                    {reasons.length > 0 && <p className="mt-1.5 text-sm">{reasons.map(reasonText).join(", ")}</p>}
                   </div>
+                  {rating && <TierBadge tier={rating.tier} estimated={rating.estimated} title={`${t.categories[answers.goal]}`} />}
                 </Link>
               </li>
             );
@@ -124,8 +100,8 @@ export function BuildQuiz({ builds }: { builds: QuizBuild[] }) {
             <ul className="grid gap-2 sm:grid-cols-2">
               {more.map(({ build: b }) => (
                 <li key={b.slug}>
-                  <Link href={path(`/builds/${b.slug}`)} className="flex items-center gap-2.5 rounded-lg border border-line bg-surface px-3 py-2 hover:border-gold-soft">
-                    <ClassEmblem name={b.className} size={28} />
+                  <Link href={path(`/builds/${b.slug}`)} className="flex items-center gap-3 rounded-lg py-1.5 hover:bg-surface">
+                    <Portrait name={b.ascendancy} size={44} />
                     <span className="min-w-0 flex-1">
                       <span className="block truncate text-sm font-medium">{b.title}</span>
                       <span className="block truncate text-xs text-muted">{fmt(tq.moreLine, { asc: b.ascendancy, budget: t.levels[b.budget] })}</span>

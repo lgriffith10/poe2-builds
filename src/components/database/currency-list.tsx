@@ -3,8 +3,9 @@
 import Link from "next/link";
 import { useMemo, useState } from "react";
 import { useI18n } from "@/i18n/client";
-import type { PriceTag } from "@/lib/prices";
+import type { PriceTag } from "@/lib/price-tag";
 import type { CurrencyCategory } from "@/lib/types";
+import { PriceAmount } from "../live-prices";
 import { ItemIcon } from "../ui";
 import { FilterBar } from "./filter-bar";
 
@@ -52,7 +53,7 @@ export function CurrencyList({ rows, categories }: { rows: CurrencyRow[]; catego
       />
       {groups.map((g) => (
         <section key={g.c} className="mt-6">
-          <h2 className="mb-3 font-display text-lg text-gold">
+          <h2 className="mb-3 font-display text-xl text-accent">
             {t.database.currencyCategories[g.c]} <span className="text-sm text-faint">({g.rows.length})</span>
           </h2>
           <div className="grid gap-2 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
@@ -60,7 +61,7 @@ export function CurrencyList({ rows, categories }: { rows: CurrencyRow[]; catego
               <Link
                 key={r.slug}
                 href={path(`/database/currency/${r.slug}`)}
-                className="flex gap-3 rounded-lg border border-line bg-surface p-2.5 transition hover:border-gold-soft hover:bg-surface-2"
+                className="flex gap-3 rounded-lg bg-surface p-2.5 transition hover:border-accent-soft hover:bg-surface-2"
               >
                 <ItemIcon src={r.icon} alt="" size={44} />
                 <div className="min-w-0 flex-1">
@@ -68,8 +69,7 @@ export function CurrencyList({ rows, categories }: { rows: CurrencyRow[]; catego
                     <p className="text-sm font-semibold text-[#c9b37e]">{r.name}</p>
                     {r.price && (
                       <span className="inline-flex shrink-0 items-center gap-0.5 text-xs tabular-nums text-muted">
-                        {r.price.amount}
-                        <img src={r.price.icon} alt={r.price.unit} width={14} height={14} className="h-3.5 w-3.5" />
+                        <PriceAmount tag={r.price} size={14} />
                       </span>
                     )}
                   </div>

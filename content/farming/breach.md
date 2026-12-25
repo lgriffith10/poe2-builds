@@ -95,7 +95,7 @@ items:
 
 Breach pays out in Rares, so take the nodes that add Rares and keep Breaches open longer first. Then turn the Genesis Tree into a source of currency: set Breeding Program to Lavish Wombgifts, which hatch into currency, and put the extra Genesis points into the Currency womb. Vruun's nodes come next, for the Lineage Support jackpot. Leave the Hive nodes for last unless you play minions or totems, which do well defending Ailith from a fixed spot.
 
-How to read the tree: the numbers give the order to take the notables in as your points come in, and the gold path marks the small nodes on the way. Hover a node for its exact effect; keystones (dashed rings) make you pick one option, given by the arrow in the list. This order is our own reading of the tree, built around the strategy above.
+How to read the tree: the numbers give the order to take the notables in as your points come in, and the gold path marks the small nodes on the way. Hover a node for its exact effect; keystones (the largest rings) make you pick one option, given by the arrow in the list. This order is our own reading of the tree, built around the strategy above.
 
 ```atlas
 tree: Breach

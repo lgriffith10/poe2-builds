@@ -290,7 +290,7 @@ export function frenchModText(c: Crafter, text: string): string {
       const direct = table[statKey(line)];
       if (direct) return sign(direct);
       const flipped = table[statKey(line.replace(/\breduced\b/, "increased"))];
-      if (flipped) return sign(flipped).replace(/d'augmentation/, "de réduction").replace(/augmenté(e?s?)\b/, "réduit$1");
+      if (flipped) return sign(flipped).replace(/d'(a)ugmentation/i, (_, a) => (a === "A" ? "de Réduction" : "de réduction")).replace(/^Augmente\b/, "Réduit").replace(/(a)ugmenté(e?s?)(?![a-zé])/i, (_, a, end) => `${a === "A" ? "R" : "r"}éduit${end}`);
       return line;
     })
     .join("\n");

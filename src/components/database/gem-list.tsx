@@ -53,7 +53,7 @@ export function GemList({ gems }: { gems: Gem[] }) {
           <div
             key={g.id}
             id={g.id}
-            className="scroll-mt-32 rounded-xl border border-line bg-surface p-3 target:border-gold target:ring-1 target:ring-gold"
+            className="scroll-mt-32 rounded-xl bg-surface p-3 target:border-accent target:ring-1 target:ring-accent"
           >
             <div className="flex items-center gap-3">
               <GemIcon gem={g} size={44} />
@@ -65,7 +65,7 @@ export function GemList({ gems }: { gems: Gem[] }) {
                 </p>
               </div>
             </div>
-            {g.text && <p className="mt-2 text-sm text-[#8fb6f0]">{g.text}</p>}
+            {g.text && <p lang="en" className="mt-2 text-sm text-mod">{g.text}</p>}
             {g.tags.length > 0 && (
               <p className="mt-2 text-xs capitalize text-faint">{g.tags.map((t) => t.replace(/_/g, " ")).join(" · ")}</p>
             )}

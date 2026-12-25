@@ -17,15 +17,15 @@ export default async function GuidesPage({ params }: PageProps<"/[lang]/guides">
   return (
     <>
       <PageHeader title={t.guides.title} sub={t.guides.intro} />
-      <div className="mx-auto grid max-w-7xl gap-4 px-4 py-8 md:grid-cols-2">
+      <div className="mx-auto grid max-w-7xl gap-x-12 gap-y-10 px-4 py-8 md:grid-cols-2">
         {guides.map((g) => (
           <Link
             key={g.slug}
             href={path(`/guides/${g.slug}`)}
-            className="rounded-xl border border-line bg-surface p-5 hover:border-gold-soft"
+            className="group border-t border-line pt-5"
           >
-            <h2 className="font-display text-xl font-semibold text-gold">{g.title}</h2>
-            <p className="mt-2 text-muted">{g.summary}</p>
+            <h2 className="font-display text-2xl font-bold group-hover:text-accent">{g.title}</h2>
+            <p className="mt-2 max-w-[60ch] text-muted">{g.summary}</p>
             <p className="mt-3 text-xs text-faint">{fmt(t.guides.updated, { date: g.updated })}</p>
           </Link>
         ))}

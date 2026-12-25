@@ -1,5 +1,8 @@
 import "server-only";
 import YAML from "yaml";
+import { getDictionary } from "@/i18n";
+import { DEFAULT_LOCALE, type Locale } from "@/i18n/config";
+import { affixes } from "./craft-server";
 import { getBase, getUnique } from "./data";
 
 /**
@@ -33,7 +36,9 @@ interface Card {
 
 const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
-export function renderItemCards(source: string, where: string): string {
+export function renderItemCards(source: string, where: string, lang: Locale = DEFAULT_LOCALE): string {
+  const ta = getDictionary(lang).affixes;
+  const words = { P: ta.prefix, S: ta.suffix, PS: ta.either };
   const spec = YAML.parse(source) as { flow?: boolean; cards?: Card[] } | Card[];
   const cards = Array.isArray(spec) ? spec : spec.cards ?? [];
   const flow = !Array.isArray(spec) && spec.flow;
@@ -46,6 +51,8 @@ export function renderItemCards(source: string, where: string): string {
     const title = card.name ?? unique?.name ?? base?.name ?? "";
     const icon = unique?.icon ?? base?.icon;
     const mods = card.mods ?? (unique ? [...unique.implicits, ...unique.mods] : []);
+    // Prefix or suffix next to each modifier of magic and rare items (coloured by CSS, worded by the page language).
+    const sides = unique || rarity === "normal" ? [] : affixes.sides(base?.name, mods);
     const marked = new Set(card.mark ?? []);
     const bad = new Set(card.bad ?? []);
     return `<figure class="item-card item-${rarity}${card.verdict ? ` item-${card.verdict}` : ""}">
@@ -54,7 +61,7 @@ ${card.step ? `<figcaption class="item-step">${esc(card.step)}</figcaption>` : "
       unique || (card.name && base) ? `<p class="item-base">${esc(unique?.base ?? base!.name)}</p>` : ""
     }</div></div>
 <ul class="item-mods">${mods
-      .map((m, k) => `<li${marked.has(k) ? ' class="item-new"' : bad.has(k) ? ' class="item-unwanted"' : ""}>${esc(m)}</li>`)
+      .map((m, k) => `<li${marked.has(k) ? ' class="item-new"' : bad.has(k) ? ' class="item-unwanted"' : ""}>${esc(m)}${sides[k] ? ` <span class="item-affix item-affix-${sides[k]!.toLowerCase()}">${esc(words[sides[k]!])}</span>` : ""}</li>`)
       .join("")}</ul>
 ${card.note ? `<p class="item-note">${esc(card.note)}</p>` : ""}
 </figure>`;
