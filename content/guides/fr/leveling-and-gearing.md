@@ -27,7 +27,11 @@ La plupart des morts en campagne viennent des trois mêmes causes : un mauvais p
 
 ### Prenez les statistiques permanentes gratuites
 
-La campagne cache des récompenses permanentes dans du contenu optionnel : des points de passif en plus (24 sur l'ensemble des actes et interludes), +10 % à toutes les résistances élémentaires sur les actes 1 à 3, et jusqu'à 100 points d'esprit grâce à des boss optionnels. L'esprit permet de garder auras, hérauts et serviteurs actifs : ne sautez pas ces combats. La page de Maxroll sur les [statistiques permanentes](https://maxroll.gg/poe2/getting-started/permanent-stats-from-campaign) indique où les trouver.
+La campagne cache des récompenses permanentes dans du contenu optionnel : 24 points de passif en plus (quatre dans chacun des six actes), +10 % à toutes les résistances élémentaires sur les actes 1 à 3, un peu de vie et de mana, et 100 points d'esprit. L'esprit permet de garder auras, hérauts et serviteurs actifs : ne manquez pas ses trois sources, le King in the Mist à Freythorn (acte 1), Ignagduk dans l'Azak Bog (acte 3) et le Gemcrust Skull de la Blighted Crypt (acte 5). À l'acte 2, la Valley of the Titans donne aussi un emplacement de charme ; vous pouvez en avoir jusqu'à six depuis la 1.0. La page de Maxroll sur les [statistiques permanentes](https://maxroll.gg/poe2/getting-started/permanent-stats-from-campaign) indique où les trouver.
+
+### Ramassez les ravitaillements de la ligue
+
+Dans la ligue Conquerors of Wraeclast, la plupart des zones cachent quelques caches de ravitaillement gardées. Ouvrez-les : elles paient votre armée et donnent des récompenses garanties la première fois. Avec cette armée, attaquez les camps ennemis que vous croisez, libérez les prisonniers et engagez-les contre de l'or. Plus tard, le même système vous donne un [bastion en endgame](/guides/endgame-start#conquerors-of-wraeclast-votre-bastion).
 
 ### Gardez votre compétence principale à jour
 
@@ -43,7 +47,7 @@ Vos dégâts dépendent surtout du niveau de votre compétence principale. Utili
 Par ordre d'importance approximatif :
 
 1. **Vitesse de déplacement** sur les bottes.
-2. **Résistances.**
+2. **Résistances.** Chaque acte terminé les baisse de 10 % : remplacez régulièrement les vieilles pièces.
 3. **Vie** (la force donne aussi de la vie).
 4. **Dégâts de base :** une meilleure arme et des dégâts ajoutés pour les attaques, des +niveaux de compétences pour les sorts.
 5. **Amplification des dégâts :** vitesse d'attaque ou d'incantation, dégâts « increased » de votre type.
@@ -79,19 +83,21 @@ Ce sont les moments où une amélioration importante devient disponible. Surveil
 | 12 | Sapphire Ring : ayez de la résistance au froid avant la fin de l'acte 1 |
 | 16 | Bottes à 15 % de vitesse, flacons Grand, Topaz Ring |
 | 23 | Flacons Giant, ceintures avec un emplacement de charme en plus |
+| 26 | Meilleur « gains charges per second » sur les flacons |
 | 30 | Flacons Colossal, Solar Amulet (un soutien de plus pour une compétence d'esprit) |
 | 33 | Bottes à 20 % de vitesse |
 | 35 | Prismatic Rings (toutes les résistances élémentaires) |
 | 40 | Flacons Gargantuan |
 | 46 | Bottes à 25 % de vitesse : elles valent un Regal Orb si elles ont aussi une résistance |
 | 50 / 60 | Flacons Transcendent, puis Ultimate : investissez pour de bons modificateurs, ils vous accompagnent dans les cartes |
+| 62 | Fine Belt |
 
 ### Utilisez les outils de la ville
 
 - **Les marchands** renouvellent leur stock au fil de la progression. À chaque passage en ville, comparez-les à votre problème le plus urgent : une résistance manquante, des flacons dépassés, pas de vitesse de déplacement, une arme qui a deux actes de retard.
 - **Le parieur** vend un objet aléatoire du type choisi. Cher en or, mais c'est le moyen le plus rapide d'obtenir un type d'arme précis qui vous manque.
 - **Les runes** sont votre meilleur outil de fabrication en campagne. Mettez des runes de dégâts dans votre arme, et des runes de résistance dans l'armure pour corriger une résistance faible avant un boss difficile. Recyclez l'équipement avec qualité ou châsses que vous n'utiliserez pas : cela donne la monnaie pour ajouter châsses et qualité.
-- **L'établi de reforge** (à partir de l'acte 3) transforme trois copies ratées de la même base et rareté en un nouvel objet. Utile quand il vous faut une base précise, comme un type de bijou ou une arme clé.
+- **Le Forgemaster's Bench** (Reforging Bench avant la 1.0, débloqué dans la Molten Vault à l'acte 3) transforme trois copies ratées de la même base et rareté en un nouvel objet. Utile quand il vous faut une base précise, comme un type de bijou ou une arme clé.
 - **Désenchanter ou vendre ?** Au début, vendez pour l'or (flacons, armes, bijoux chez les marchands). Ensuite, désenchantez objets magiques et rares pour accumuler des fragments de Transmutation et de Regal. Équilibrez selon vos besoins.
 
 ## Dépenser sa monnaie en campagne
@@ -112,7 +118,7 @@ Ce sont les moments où une amélioration importante devient disponible. Surveil
 
 Votre équipement sera un patchwork d'objets de campagne, et c'est normal. Avant de pousser des cartes plus dures, corrigez ces points dans l'ordre :
 
-1. **75 % de résistance au feu, au froid et à la foudre.** Les dégâts des cartes sont équilibrés pour des résistances au maximum. À 50 % au lieu de 75 %, vous subissez *deux fois* plus de dégâts, pas juste un peu plus. La résistance au chaos est un plus, mais pas obligatoire au début.
+1. **75 % de résistance au feu, au froid et à la foudre.** Les dégâts des cartes sont équilibrés pour des résistances au maximum. À 50 % au lieu de 75 %, vous subissez *deux fois* plus de dégâts, pas juste un peu plus. La résistance au chaos n'est pas obligatoire au début, mais visez 40-50 % dès les cartes jaunes et près de 75 % dans les rouges.
 2. **Des bottes à 25-30 % de vitesse de déplacement.**
 3. **Une arme à votre niveau.** Pour les attaques, l'arme fait l'essentiel des dégâts.
 4. **De bons flacons** avec régénération de charges.
@@ -126,7 +132,7 @@ Presque tout s'échange :
 - **L'échange asynchrone :** placez des objets dans un Merchant's Tab avec un prix, et d'autres joueurs peuvent les acheter pendant que vous êtes hors ligne. Vous récupérez vos gains plus tard.
 - **Le site d'échange** (ou la touche `/` en jeu) cherche parmi tous les objets en vente. Renseignez toujours le niveau d'objet et les modificateurs vraiment nécessaires ; trop de précision rend tout cher.
 
-L'essentiel de vos revenus vient de butins ordinaires : waystones, Jeweller's Orbs, Gemcutter's Prisms, essences, distilled emotions. Vérifiez leur prix une fois pour savoir ce qui vaut la peine d'être ramassé, et mettez-les en vente au lieu de les laisser dormir dans le coffre.
+L'essentiel de vos revenus vient de butins ordinaires : waystones, Jeweller's Orbs, Gemcutter's Prisms, essences, Liquid Emotions. Vérifiez leur prix une fois pour savoir ce qui vaut la peine d'être ramassé, et mettez-les en vente au lieu de les laisser dormir dans le coffre.
 
 ### Utilisez un filtre de butin
 
@@ -150,7 +156,7 @@ Partez d'un objet blanc ou magique de la bonne base et du bon niveau, idéalemen
 - **Les orbes Greater et Perfect** relèvent la puissance minimale de ce qu'elles ajoutent.
 - **Les Omens** rendent les monnaies plus prévisibles : choisir préfixe ou suffixe, doubler un Exalted Orb, ou contrôler ce qu'un Chaos Orb retire.
 - **La profanation** (monnaies de l'Abysse) ajoute un modificateur en vous laissant choisir parmi trois : idéal pour finir un objet ou sauver un presque-réussi.
-- **Les Fluxes** changent la résistance d'un objet vers un autre élément. Pensez-y en échange : un objet avec la « mauvaise » résistance est souvent moins cher.
+- **Les Fluxes** convertissent un modificateur au hasard de l'objet, comme une résistance, vers un autre élément. Depuis la 1.0, ils n'en touchent jamais plus d'un. Pensez-y en échange : un objet avec la « mauvaise » résistance est souvent moins cher.
 - **Les Vaal Orbs** corrompent définitivement un objet et peuvent le ruiner. Ne les utilisez que sur des objets terminés.
 
 Un objet ne peut porter **qu'un seul** modificateur fabriqué (essence ou équivalent). Planifiez en conséquence.

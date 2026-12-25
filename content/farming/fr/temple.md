@@ -13,7 +13,9 @@ rewards:
 
 ## Fonctionnement
 
-Tuez les monstres corrompus dans les cercles vaal qui apparaissent dans les cartes pour récupérer des Energized Crystals ; six ouvrent un portail vers les ruines vaal. La cité de Lira Vaal, au nord de l'Atlas, a des balises garanties et donne des points d'Atlas Fate of the Vaal. Dans la console du temple, vous placez six salles par run sur un plateau de 80 cases et vous les reliez. Les salles s'améliorent entre elles quand elles sont posées à côté du bon voisin (maintenez ALT sur une salle pour voir lequel), jusqu'au palier 3 : plus le palier est haut, plus la salle est dure et rapporte. Après chaque run, une partie du temple se **déstabilise** et disparaît, beaucoup plus après avoir tué l'Architecte ou Atziri.
+Tuez les monstres corrompus dans les cercles vaal qui apparaissent dans les cartes pour récupérer des Energized Crystals ; six ouvrent un portail vers les ruines vaal. La cité de Lira Vaal, au nord de l'Atlas, a des balises garanties et donne des points d'Atlas Fate of the Vaal. Dans la console du temple, vous placez six salles par run sur un plateau de 80 cases et vous les reliez. Les salles s'améliorent entre elles quand elles sont posées à côté du bon voisin (maintenez ALT sur une salle pour voir lequel), jusqu'au palier 3 (palier 4 avec le passif d'Atlas Transcendent Progress) : plus le palier est haut, plus la salle est dure et rapporte. Après chaque run, environ 10 % des salles se **déstabilisent** et disparaissent, et environ 30 % si vous tuez l'Architecte ou Atziri.
+
+**Atteindre Atziri** demande au moins deux runs. Au premier, tuez l'Architecte pour recevoir la Royal Access Chamber ; le temple doit être de niveau de zone 75 ou plus. Lors d'un run suivant, reliez votre chemin à cette salle et affrontez-la. Depuis la 1.0, vaincre Atziri donne 3 points Fate of the Vaal.
 
 ```flow
 caption: "Déroulé d'un passage au temple"
@@ -23,7 +25,7 @@ steps:
   - title: "Placer six salles"
     text: "Sur le plateau de 80 cases, placez et reliez six salles par passage."
   - title: "Améliorer par voisinage"
-    text: "Une salle à côté du bon voisin monte de rang, jusqu'au rang 3 (maintenez ALT pour voir lesquelles)."
+    text: "Une salle à côté du bon voisin monte de rang, jusqu'au rang 3, ou 4 avec un passif d'Atlas (maintenez ALT pour voir lesquelles)."
   - title: "Parcourir le temple"
     text: "Les rangs élevés sont plus durs et rapportent plus ; les bonus s'additionnent sur tout le temple."
   - title: "Survivre à la déstabilisation"
@@ -41,7 +43,8 @@ steps:
 
 - Construisez une longue chaîne de salles (un « serpent ») autour des salles de rareté et de monstres, et verrouillez son extrémité avec un médaillon de Juatalotli pour que toute la chaîne survive à la déstabilisation.
 - Placez tôt l'Architecte à un bon endroit, puis évitez-le, ainsi qu'Atziri, tant que le temple grandit : tous deux en effacent de grandes parties.
-- Vendez ce que donnent les chambres fortes : gemmes Lineage, uniques, Tablets et Soul Cores.
+- **Ou foncez vers Atziri.** Le plan de Maxroll est une ligne droite de cases Path jusqu'à l'autre bout du temple, avec des salles en plus au bout et le long pour encaisser la déstabilisation. Évitez l'Architecte tant que la ligne n'est pas finie. On peut alors affronter Atziri environ un run sur deux, avec une chance d'obtenir des Lineage Supports comme Atziri's Communion.
+- Vendez ce que donnent les chambres fortes : gemmes Lineage, uniques, Tablets et Soul Cores. La plupart des cores valent moins d'un Orbe Divin. Les exceptions sont [[Jiquani's Thesis]] à environ 75, [[Guatelitzi's Thesis]] à 60 et [[Quipolatl's Thesis]] à 7.
 - La double corruption est un pari : utilisez-la sur des objets que vous pouvez perdre, ou sur des uniques bon marché qui prennent de la valeur avec le bon résultat.
 
 ```loot
@@ -57,7 +60,7 @@ items:
     value: medium
   - item: "Soul Cores"
     use: "À sertir pour des modificateurs puissants"
-    sell: "Vendez les plus chères"
+    sell: "Les Thesis sont celles qui valent cher"
     value: medium
   - item: "Médaillons"
     use: "Verrouiller, améliorer, relancer ou ajouter des salles"
@@ -92,7 +95,8 @@ order:
     note: "Ou un Medallion tant que vous construisez votre plateau."
   - Protected Treasures
   - Expanded Designs
-  - Secrets of the Ancients
+  - node: Secrets of the Ancients
+    note: "Depuis la 1.0.1, chaque Terraforming Research Room permet de placer une Restricted Room de plus, du type de votre choix."
   - Royal Prerogative
   - Offerings to the Queen
   - Military Reinforcements

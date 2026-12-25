@@ -1,6 +1,8 @@
 // Minimal client for poe.ninja's public PoE2 build data, used only by offline scripts (never at runtime).
 //
-// - /poe2/api/data/index-state            JSON: leagues and the current snapshot version of each
+// - /poe2/api/data/index-state            JSON: leagues (it stopped listing snapshot versions with PoE2 1.0)
+// - /poe2/api/data/build-index-state      JSON: ladder size and the ten most played ascendancies of each league
+// The three endpoints below need a snapshot version, which is now only on pages behind a Cloudflare challenge.
 // - /poe2/api/builds/<version>/search     protobuf: ladder aggregates (classes, skills, items...) for a filter
 // - /poe2/api/builds/dictionary/<hash>    "NDIC" string table that maps aggregate keys to names
 // - /poe2/api/builds/<version>/character  JSON: one character (passives, skills, items)
@@ -100,9 +102,22 @@ async function dictionary(hash) {
 
 // --- public API --------------------------------------------------------------------------------
 
+/** Ladder size and most played ascendancies of a league (no skills or items), from the public index. */
+export async function ladderIndex(leagueUrl) {
+  const { leagueBuilds } = await get(`${BASE}/data/build-index-state`);
+  const s = leagueBuilds.find((x) => x.leagueUrl === leagueUrl);
+  if (!s) throw new Error(`League "${leagueUrl}" not found on poe.ninja`);
+  return {
+    league: s.leagueName,
+    total: s.total,
+    ascendancies: s.statistics.map((x) => ({ name: x.class, count: Math.round((s.total * x.percentage) / 100) })),
+  };
+}
+
 /** Snapshot info for a build league url (e.g. "forbiddenrites"). */
 export async function snapshot(leagueUrl) {
   const state = await get(`${BASE}/data/index-state`);
+  if (!state.snapshotVersions) throw new Error("poe.ninja no longer publishes snapshot versions: detailed ladder data (skills, uniques, characters) is unavailable");
   const s = state.snapshotVersions.find((x) => x.url === leagueUrl);
   if (!s) throw new Error(`League "${leagueUrl}" not found on poe.ninja`);
   return { league: s.name, version: s.version, overview: s.snapshotName };

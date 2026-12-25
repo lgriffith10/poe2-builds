@@ -42,13 +42,18 @@ const fromStat = (id) => {
   const m = id.match(/^local_display_grants_(\w+?)_skill$/);
   return m ? [m[1].split("_").map((w) => w[0].toUpperCase() + w.slice(1)).join(" ")] : [];
 };
+/** "SpearImplicitDisplaySpearThrow1" -> "Spear Throw": display-only implicits lost their text in RePoE 1.0.1. */
+const fromImplicitId = (id) => {
+  const m = id.match(/ImplicitDisplay([A-Z][A-Za-z]+?)\d*$/);
+  return m && !mods[id]?.text ? [m[1].replace(/([a-z])([A-Z])/g, "$1 $2")] : [];
+};
 for (const base of bases) {
   const variants = byName.get(base.name);
   if (!variants) continue;
   const skills = variants.flatMap((b) => [
     // A base listing several skills can roll one of them (e.g. Lament Amulet): not a fixed grant, skip it.
     ...((b.skills_granted ?? []).length === 1 ? b.skills_granted.map(gemName).filter(Boolean) : []),
-    ...(b.implicits ?? []).flatMap((id) => [...(mods[id]?.text ? fromText(mods[id].text) : []), ...(mods[id]?.stats ?? []).flatMap((st) => fromStat(st.id))]),
+    ...(b.implicits ?? []).flatMap((id) => [...(mods[id]?.text ? fromText(mods[id].text) : []), ...(mods[id]?.stats ?? []).flatMap((st) => fromStat(st.id)), ...fromImplicitId(id)]),
   ]);
   if (skills.length) out.bases[base.name] = [...new Set(skills)];
 }

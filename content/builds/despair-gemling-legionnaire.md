@@ -5,6 +5,7 @@ ascendancy: Gemling Legionnaire
 author: Exile Codex
 updated: 2026-11-18
 patch: 0.5.5
+legacy: true
 source:
   title: Despair Gemling Makes Mapping Feel Effortless | PoE2 0.5.5
   author: ExFluent (YouTube)

@@ -47,7 +47,8 @@ export default async function MetaPage({ params }: PageProps<"/[lang]/meta">) {
           ascendancies={ascendancies}
           overall={{ skills: skillRows(ladder.skills), uniques: uniqueRows(ladder.uniques), keystones: ladder.keystones }}
         />
-        {metaHistory.points.length > 2 && (
+        {/* A past league's history says nothing about the current one. */}
+        {metaHistory.league === ladder.league && metaHistory.points.length > 2 && (
           <section className="mt-12">
             <h2 className="font-display text-2xl text-gold">{t.ladderMeta.history.title}</h2>
             <p className="mt-1 text-sm text-muted">{fmt(t.ladderMeta.history.sub, { league: metaHistory.league, date: metaHistory.fetchedAt })}</p>

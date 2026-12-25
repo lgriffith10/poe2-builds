@@ -1,56 +1,73 @@
 ---
-summary: "Titan à la masse à deux mains qui prépare les packs à l'étourdissement avec Leap Slam, les pulvérise avec Boneshatter et abat Hammer of the Gods sur les boss."
-tags: [corps à corps, masse, étourdissement, frappe au sol, début de ligue]
+summary: "Titan à la masse qui prépare les packs à l'étourdissement avec Leap Slam et les pulvérise avec Boneshatter, pendant que les répliques d'Earthshatter s'occupent des rares et des boss. À deux mains en campagne, puis masse et bouclier."
+tags: [corps à corps, masse, étourdissement, frappe au sol, début de ligue, ssf]
 damage: Physique / Feu
 playstyle: Corps à corps
 pros:
-  - Fonctionne sans aucun unique dès le début de la campagne
-  - Énormes explosions basées sur l'étourdissement contre les packs
-  - Hammer of the Gods frappe très fort sur les boss
+  - "Aucun unique nécessaire : jouable en SSF et en Hardcore"
+  - "Énormes explosions d'étourdissement sur les packs"
+  - "Les répliques d'Earthbreaker déclenchent les dégâts d'Earthshatter sans cri de guerre"
+  - "Défense très solide avec masse et bouclier"
 cons:
-  - Boneshatter a besoin d'ennemis préparés à l'étourdissement pour briller
-  - Attaques lentes et lourdes par rapport aux builds à distance
-  - Les boss demandent une courte préparation avant le gros coup
+  - "Boneshatter a besoin d'ennemis préparés à l'étourdissement"
+  - "Il faut annuler les animations avec la roulade pour que ce soit fluide"
+  - "Attaques lentes et lourdes par rapport aux builds à distance"
 skillNotes:
-  Boneshatter: Compétence principale de nettoyage ; explose sur les ennemis préparés à l'étourdissement
-  Leap Slam: Déplacement qui prépare les ennemis à l'étourdissement
-  Earthshatter: Pointes qui explosent quand vous lancez un cri de guerre
-  Hammer of the Gods: Gros coup sur cible unique ; renforcez-le d'abord avec Infernal Cry
-  Infernal Cry: Renforce les attaques et fait exploser les pointes
-  Seismic Cry: Fait exploser les pointes d'Earthshatter
-  Herald of Ash: Dégâts de feu et explosions enflammées
-  Scavenged Plating: Bonus d'armure
-  War Banner: Dégâts supplémentaires sur cible unique
+  Earthshatter: "Piliers dont les répliques infligent les dégâts d'explosion"
+  Boneshatter: "Compétence principale de nettoyage ; explose sur les ennemis préparés à l'étourdissement"
+  Infernal Cry: "Renforce les attaques et fait exploser les piliers"
+  Herald of Ash: "Dégâts de feu et explosions enflammées"
+  Leap Slam: "Prépare les ennemis à l'étourdissement ; gardez-le à bas niveau avec Brink II"
+  Hammer of the Gods: "Gros coup final ; renforcez-le d'abord avec Infernal Cry"
+  Seismic Cry: "Fait exploser les piliers d'Earthshatter"
+  Forge Hammer: "Burst supplémentaire sur les boss ; ses fissures éclatent quand vous lancez un cri"
+  War Banner: "Dégâts supplémentaires sur les boss"
 ---
 
 ## Fonctionnement
 
-Les ennemis préparés à l'étourdissement explosent quand [[Boneshatter]] les touche : la boucle de base est donc simple. Préparez les packs avec [[Leap Slam]] (avec Crater, il inflige aussi de vrais dégâts), puis frappez tout le groupe avec Boneshatter.
+Les ennemis préparés à l'étourdissement explosent quand [[Boneshatter]] les touche. Un [[Leap Slam]] dans un pack le prépare, puis Boneshatter pulvérise tout le groupe. Un orbe lumineux au-dessus d'un monstre indique qu'il est préparé.
 
-Contre les cibles plus solides, [[Earthshatter]] fait surgir des pointes qui éclatent quand vous utilisez [[Seismic Cry]] ou [[Infernal Cry]], et [[Hammer of the Gods]] sert de coup de grâce. [[Herald of Ash]] ajoute des dégâts de feu.
+[[Earthshatter]] est le second moteur. Il fait surgir jusqu'à neuf piliers de roche qui explosent quand vous utilisez [[Infernal Cry]] ou [[Seismic Cry]]. Une réplique (Aftershock) répète une frappe, et celles d'Earthshatter utilisent les dégâts de l'explosion du pilier, pas ceux du faible premier coup. Avec assez de chances de réplique, il suffit de maintenir la touche, sans cri de guerre.
 
-Colossal Capacity, Hulking Form, Stone Skin et Mysterious Lineage du Titan ajoutent taille, armure et défenses. Le guide source couvre aussi la campagne (Rolling Slam, Mace Strike, Perfect Strike et Shockwave Totem avant l'arrivée des compétences principales).
+L'ascendance Titan nourrit les deux. Hulking Form rend chaque petit passif 50 % plus fort, et Earthbreaker donne à vos frappes au sol 35 % de chances (surpassing) de provoquer une réplique. Colossal Capacity est l'étape avant Hulking Form et ajoute de la place dans l'inventaire. Le dernier choix est Stone Skin pour l'armure ou Ancestral Empowerment pour les dégâts sur cible unique.
 
-## Gameplay
+[[Sunder]] a été renforcé en 1.0. En endgame, la source propose aussi une version où il remplace Boneshatter pour nettoyer.
 
-**En carte.** [[Leap Slam]] dans un pack, puis [[Boneshatter]].
+## Ce qui change en 1.0.1
 
-**Contre les boss.** Utilisez [[Earthshatter]] jusqu'à l'étourdissement lourd du boss, puis [[Seismic Cry]] et [[Infernal Cry]] pour faire exploser les pointes, et abattez [[Hammer of the Gods]]. Posez les pointes à l'avance pendant l'apparition d'un boss ou avant d'ouvrir une essence. Placez les cris de guerre sur le set d'armes 2.
+Les répliques des Molten Fissures infligent maintenant 40 % de dégâts en moins au lieu de 70 %. Les fissures de [[Forge Hammer]] en profitent. Les piliers d'Earthshatter ne sont pas des Molten Fissures : rien ne change pour eux.
+
+## Montée en niveau
+
+La campagne se joue avec une masse à deux mains. Rolling Slam prépare les packs pour Boneshatter au début, et [[Perfect Strike]] avec Infernal Cry tue les boss de l'acte 1. Forge Hammer et Leap Slam arrivent à l'acte 2, puis Earthshatter, Hammer of the Gods et Seismic Cry à l'acte 3. Passez à masse et bouclier en arrivant sur les cartes.
+
+Pour l'ascendance, commencez par Stone Skin. Retirez-le après votre deuxième épreuve pour passer par Colossal Capacity jusqu'à Hulking Form, puis prenez Earthbreaker.
+
+## Style de jeu
+
+**Packs.** [[Leap Slam]], roulade pour sortir de la réception, [[Boneshatter]] sur un ennemi préparé, nouvelle roulade. Lancez d'abord [[Infernal Cry]] s'il y a un rare dans le pack.
+
+**Boss.** [[Earthshatter]] jusqu'à l'étourdissement lourd du boss, puis [[Seismic Cry]] et [[Infernal Cry]], puis [[Hammer of the Gods]]. Posez les piliers à l'avance pendant l'apparition d'un boss ou avant d'ouvrir une essence.
+
+**Sets d'armes.** Les attaques vont sur le set 1 avec la masse et le bouclier. Les cris de guerre vont sur le set 2, où sont pris les passifs de cri.
 
 ## Priorités d'équipement
 
-Une grosse masse à deux mains avec des dégâts physiques d'abord, puis de la vie, de l'armure et des résistances. Le build n'a besoin d'aucun unique ; Thrillsteel est une amélioration courante.
+Plafonnez les résistances élémentaires, puis cumulez la vie. L'essentiel de votre réduction des dégâts physiques vient du torse : portez celui qui a le plus d'armure. Sur la masse, cherchez de gros dégâts physiques de base, puis des dégâts physiques augmentés et ajoutés et de la vitesse d'attaque. Vitesse de déplacement sur les bottes, vitesse d'attaque sur les gants.
+
+Aucun unique n'est requis. Defiance of Destiny est une amélioration courante en début de cartes, et Surefooted Sigil est le choix de la mobilité. Plus tard, Sadist's Mercy est une masse peu chère difficile à battre, et Kaom's Madness améliore beaucoup Earthshatter à la place de Seismic Upheaval.
 
 ## FAQ
 
-**Pourquoi Leap Slam ne prépare-t-il pas les ennemis pour Boneshatter ?** Gardez [[Leap Slam]] à bas niveau pour qu'il ne tue pas les monstres, et liez-le à Brink, qui l'empêche de les étourdir lourdement pour qu'ils restent préparés, ainsi qu'à Overpower, qui permet même à un Leap Slam de bas niveau d'accumuler assez d'étourdissement. Ne prenez jamais Crushing Impacts : il supprime totalement votre capacité à préparer les ennemis. Si vous l'avez pris, faites-le retirer immédiatement auprès du Hooded One.
+**Pourquoi Leap Slam ne prépare pas les ennemis ?** Gardez-le à bas niveau pour qu'il ne les tue pas. Liez-le à Brink, qui empêche l'étourdissement lourd pour qu'ils restent préparés, et à Stun I ou II pour qu'un Leap Slam de bas niveau accumule quand même assez d'étourdissement.
 
-**Comment obtenir assez de Force pour Giant's Blood ?** Prenez la Force sur chaque nœud de trajet et allez jusqu'au groupe Polymathy, dont les petits nœuds de réduction des prérequis d'attributs diminuent la Force nécessaire. Cherchez le plus de Force possible sur l'équipement, et n'hésitez pas à utiliser une arme de palier inférieur : une masse de milieu de gamme bien roulée suffit jusqu'à ce que vous puissiez manier les meilleures bases.
+**Les boss sont trop longs.** Suivez la rotation : sans les cris, Hammer of the Gods n'inflige qu'une fraction de ses dégâts. Infernal Cry a une recharge assez courte et renforce aussi Earthshatter : utilisez-le même quand le marteau n'est pas prêt.
 
-**Comment régler les problèmes de mana ?** Une seule ligne de vol de mana sur un anneau ou les gants les résout. Ne montez pas [[Leap Slam]], [[Infernal Cry]] ni [[Seismic Cry]] ; monter Infernal Cry pour la vitesse des cris de guerre ne vaut la peine que si votre mana est confortable ou si vous avez une cinquième châsse pour y lier [[Lifetap]].
+**Comment régler le mana ?** Un seul vol de mana sur un anneau ou les gants suffit. Ne montez pas [[Leap Slam]], [[Infernal Cry]] ou [[Seismic Cry]]. Infernal Cry fait exception si votre mana est confortable ou si vous avez un cinquième emplacement pour [[Lifetap]].
 
-**Je meurs sans cesse après avoir sauté dans les packs. Que faire ?** La plupart des dégâts subis pendant le leveling sont physiques, et l'essentiel de votre réduction des dégâts physiques vient de l'armure de corps : portez toujours le torse avec le plus d'armure possible. Mieux encore, évitez les coups : faites une roulade juste après l'atterrissage pour que les monstres frappent dans le vide, puis achevez-les avec [[Boneshatter]].
+**Je meurs après avoir sauté dans les packs.** La plupart des dégâts en campagne sont physiques : portez le torse avec le plus d'armure. Faites une roulade juste après la réception pour que les monstres frappent dans le vide, puis utilisez Boneshatter.
 
-**Pourquoi le build paraît-il lent ?** L'annulation d'animation est au cœur du build. Maintenez la touche de roulade juste avant que [[Leap Slam]] n'atterrisse pour sortir de la lourde réception, puis enchaînez Leap Slam, roulade, [[Mace Strike]] et une autre roulade si rien n'a été préparé, [[Boneshatter]] sur un ennemi préparé et une dernière roulade. Boneshatter frappe tôt dans son mouvement : testez à quel moment vous pouvez rouler tout en infligeant les dégâts.
+**Le build paraît lent.** Maintenez la roulade juste avant que Leap Slam n'atterrisse pour sortir de la lourde réception. Boneshatter frappe tôt dans son mouvement : vous pouvez aussi en sortir avec une roulade.
 
-**Pourquoi Perfect Strike n'inflige-t-il aucun dégât ?** Il demande un timing précis pour obtenir son gros multiplicateur : surveillez le flash de la masse pendant que votre personnage arme son coup et relâchez la touche quand elle clignote pendant le mouvement de recul. Si vous avez encore du mal, remplacez Window of Opportunity par Fire Infusion.
+**Perfect Strike ne fait aucun dégât.** Relâchez-le quand la masse brille pendant l'élan. Si le timing ne vient pas, remplacez Window of Opportunity par Fire Attunement.

@@ -3,23 +3,22 @@ title: Permafrost Bolt Witchhunter
 class: Mercenary
 ascendancy: Witchhunter
 author: Exile Codex
-updated: 2026-11-07
-patch: "0.5.5"
+updated: 2026-12-25
+patch: "1.0.1"
 source:
   title: "Permafrost Bolt Witchhunter Build Guide"
   author: "aer0 (Maxroll)"
   url: https://maxroll.gg/poe2/build-guides/permafrost-bolt-witchhunter-build-guide
-  updated: 2026-09-02
+  updated: 2026-12-23
 summary: "Crossbow Mercenary that freezes packs with Permafrost Bolts and detonates them with Fragmentation Rounds, from level 1 to endgame."
 tags: [crossbow, cold, freeze, league starter]
 damage: Cold / Physical
 playstyle: Ranged attack
 difficulty: easy
 budget: low
-tiers:
-  starter: B
-  endgame: B
-  bossing: B
+tiers: {starter: A, endgame: B, bossing: B}
+tierChanges:
+  starter: up
 pros:
   - "Very easy campaign"
   - "Same skills from level 1 to 100"
@@ -29,23 +28,37 @@ cons:
   - "Can get overrun with bad positioning"
 skills:
   - gem: "Permafrost Bolts"
-    supports: [Ice Bite II, Elemental Armament II, Close Combat II, Projectile Acceleration, Rapid Attacks II]
+    supports: [Ice Bite II, Elemental Armament II, Close Combat II, Rapid Attacks II, Projectile Acceleration]
+    weaponSet: 1
+    note: "Main skill: a spread of bolts that freezes and shatters packs"
   - gem: "Fragmentation Rounds"
     supports: [Elemental Armament II, Cold Attunement, Concentrated Area, Deliberation, Elemental Focus]
+    weaponSet: 2
+    note: "Explodes frozen enemies; a freeze can be consumed twice on rares and three times on uniques"
   - gem: "Explosive Grenade"
-    supports: [Multishot II, Elemental Armament II, Close Combat II, Deliberation, Fire Penetration II]
+    supports: [Multishot II, Elemental Armament II, Close Combat II, Deliberation, Elemental Penetration]
+    weaponSet: 2
+    note: "Damage while a boss cannot be frozen again yet"
   - gem: "Herald of Ash"
-    supports: [Prolonged Duration II, Magnified Area II, Swift Affliction II, Fire Mastery]
+    supports: [Magnified Area II, Fire Mastery, Elemental Armament II, Fire Attunement]
+    note: "First spirit gem; overkill ignites nearby enemies"
   - gem: "Herald of Ice"
-    supports: [Overreach, Cold Attunement, Elemental Armament II, Elemental Focus]
+    supports: [Cold Attunement, Elemental Armament II, Elemental Focus, Magnified Area II]
+    weaponSet: 1
+    note: "Cold explosions for clear, on weapon set 1"
   - gem: "Shard Scavenger"
     supports: [Prolonged Duration II, Physical Mastery]
+    weaponSet: 2
+    note: "Reloads the crossbow and a grenade after Fragmentation Rounds, on weapon set 2"
   - gem: "Wind Dancer"
-    supports: [Blinding Potency, Pin II, Magnified Area II, Knockback]
+    supports: [Pin, Pinned, Knockback]
+    note: "Evasion, and knocks back enemies that hit you"
   - gem: "Freezing Mark"
     supports: [Mark of Siphoning II, Charged Mark, Lightning Exposure, Efficiency II]
+    note: "Faster freezes on bosses; Charged Mark shocks them"
   - gem: "Sorcery Ward"
     supports: [Cold Mastery, Clarity I]
+    note: "Shield based on your armour and evasion"
 gemPriority:
   skills:
     - label: "1"
@@ -100,9 +113,9 @@ leveling:
           - gem: "Explosive Grenade"
             supports: [Multishot I, Magnified Area I, Elemental Armament I, Adhesive Grenades II]
           - gem: "Herald of Ash"
-            supports: [Magnified Area I, Swift Affliction I, Prolonged Duration II]
+            supports: [Magnified Area I, Elemental Armament I]
           - gem: "Herald of Ice"
-            supports: [Overreach, Elemental Armament I, Cold Attunement]
+            supports: [Magnified Area II, Elemental Armament I, Cold Attunement]
           - gem: "Shard Scavenger"
             supports: [Prolonged Duration I]
           - gem: "Wind Dancer"
@@ -113,19 +126,19 @@ leveling:
       - name: "Early Maps"
         skills:
           - gem: "Permafrost Bolts"
-            supports: [Ice Bite II, Elemental Armament II, Close Combat II, Projectile Acceleration, Rapid Attacks II]
+            supports: [Ice Bite II, Elemental Armament II, Close Combat II, Rapid Attacks II, Projectile Acceleration]
           - gem: "Fragmentation Rounds"
             supports: [Elemental Armament II, Cold Attunement, Concentrated Area, Deliberation, Elemental Focus]
           - gem: "Explosive Grenade"
-            supports: [Multishot II, Elemental Armament II, Close Combat II, Deliberation, Fire Penetration II]
+            supports: [Multishot II, Elemental Armament II, Close Combat II, Deliberation, Elemental Penetration]
           - gem: "Herald of Ash"
-            supports: [Prolonged Duration II, Magnified Area II, Swift Affliction II, Fire Mastery]
+            supports: [Magnified Area II, Fire Mastery, Elemental Armament II, Fire Attunement]
           - gem: "Herald of Ice"
-            supports: [Overreach, Cold Attunement, Elemental Armament II, Elemental Focus]
+            supports: [Cold Attunement, Elemental Armament II, Elemental Focus, Magnified Area II]
           - gem: "Shard Scavenger"
             supports: [Prolonged Duration II, Physical Mastery]
           - gem: "Wind Dancer"
-            supports: [Blinding Potency, Pin II, Magnified Area II, Knockback]
+            supports: [Pin, Pinned, Knockback]
           - gem: "Freezing Mark"
             supports: [Mark of Siphoning II, Charged Mark, Lightning Exposure, Efficiency II]
           - gem: "Sorcery Ward"
@@ -213,7 +226,7 @@ gearStages:
       runes: ["Iron Rune: 16% increased Armour, Evasion and Energy Shield"]
     boots:
       base: Stacked Sabatons
-      mods: [Deflection, Movement Speed, Lightning Resistance]
+      mods: [Deflection, Movement Speed]
       runes: ["Iron Rune: 16% increased Armour, Evasion and Energy Shield"]
     amulet:
       base: Bloodstone Amulet
@@ -298,28 +311,27 @@ passives:
     - "Overwhelm"
     - "Colossal Weapon"
     - "Curved Weapon"
+    - "Afterimage"
+    - "Gem Enthusiast"
     - "Reusable Ammunition"
     - "Full Salvo"
     - "Efficient Loading"
     - "Giantslayer"
     - "Cull the Hordes"
     - "Bounty Hunter"
+    - "Crystal Elixir"
+    - "Forces of Nature"
+    - "Escape Strategy"
+    - "Careful Consideration"
     - "Acceleration"
     - "Maiming Strike"
-    - "Catalysis"
     - "Escape Velocity"
+    - "Freedom of Movement"
     - "Harness the Elements"
-    - "Sand in the Eyes"
     - "Enhanced Reflexes"
     - "Beastial Skin"
-    - "Forces of Nature"
-    - "Crystal Elixir"
-    - "Afterimage"
-    - "Gem Enthusiast"
-    - "Natural Immunity"
-    - "Freedom of Movement"
-    - "Careful Consideration"
-    - "Escape Strategy"
+    - "Deep Freeze"
+    - "Primal Sundering"
   ascendancy: [Pitiless Killer, "Judge, Jury, and Executioner", Obsessive Rituals, Ceremonial Ablution]
   weaponSet1: [Adrenaline Rush, The Spring Hare]
   weaponSet2: [Grenadier, Cluster Bombs]
@@ -335,7 +347,9 @@ farming:
 
 [[Permafrost Bolts]] can be used from level 1, so you play the endgame build from the start. Both it and [[Fragmentation Rounds]] fire a spread of bolts, so they hit hardest at close range. Fragmentation Rounds only shine on frozen enemies, but thanks to its built-in pierce you only need one frozen enemy in a pack: the explosions spread to other frozen enemies and chain through the group. [[Shard Scavenger]] then reloads your crossbow instantly after Fragmentation Rounds.
 
-Witchhunter's Pitiless Killer and Judge, Jury, and Executioner speed up kills, while Obsessive Rituals and Ceremonial Ablution add defences.
+Witchhunter's Pitiless Killer and Judge, Jury, and Executioner speed up kills, while Obsessive Rituals turns armour and evasion into the [[Sorcery Ward]] shield and Ceremonial Ablution makes that shield stop physical and chaos hits too.
+
+Patch 1.0.1 made Fragmentation Rounds about 10% cheaper in mana. The patch notes list no other change to the skills of this build.
 
 ## Weapon Swap Setup
 
@@ -349,7 +363,7 @@ You can now fire both in sequence without reloading.
 
 **Mapping.** Early on, freeze with Permafrost Bolts and finish with Fragmentation Rounds. Later, Permafrost Bolts clear on their own and you save Fragmentation Rounds for rares.
 
-**Bossing.** Apply [[Freezing Mark]], freeze the boss with Permafrost Bolts, then unload Fragmentation Rounds. [[Wind Dancer]] knocks back enemies that hit you.
+**Bossing.** Apply [[Freezing Mark]], freeze the boss with Permafrost Bolts, then fire Fragmentation Rounds three times: a unique enemy's freeze can be consumed three times, a rare's twice. Bosses resist freezing for a short time afterwards, so throw [[Explosive Grenade]] before you freeze them again. You can also drop grenades just before the boss spawns. [[Wind Dancer]] knocks back enemies that hit you.
 
 ## Endgame Progression
 
@@ -360,12 +374,12 @@ You can now fire both in sequence without reloading.
 
 **Endgame uniques.**
 - **Hyrri's Ire** is the best-in-slot and most important item: it doubles your evasion when you have not been hit in the last 4 seconds, and with it your deflection and the Sorcery Ward shield. The higher your evasion, the less often you get hit and the more often the shield stays up.
-- **Yoke of Suffering** gives enemies 80% increased damage taken when they suffer all four elemental ailments. Permafrost Bolt chills and freezes, Charged Mark shocks enemies you freeze with Freezing Mark, and Explosive Grenade ignites on single target. Instill Climate Change on the amulet for extra fire damage.
+- **Yoke of Suffering** gives enemies 80% increased damage taken when they suffer all four elemental ailments. Permafrost Bolt chills and freezes, Charged Mark shocks enemies you freeze with Freezing Mark, and Explosive Grenade ignites on single target. Instill Rhythm of Ice on the amulet, which gives your freezes a chance to be consumed one more time.
 - **Sine Aequo** improves freeze uptime and damage: enemies are immobilised when the bar reaches half, roughly doubling freeze uptime on single targets.
 
 ## FAQ
 
-**How do I improve my defences?** Stack evasion. Besides avoiding hits, it scales your other layers: Deflect is based on your evasion rating, the [[Sorcery Ward]] shield depends entirely on your evasion, and being hit less lets that shield regenerate faster.
+**How do I improve my defences?** Stack evasion. Besides avoiding hits, it scales your other layers: Deflect is based on your evasion rating, the [[Sorcery Ward]] shield depends entirely on your evasion, and being hit less lets that shield regenerate faster. The shield caps at 5,000 damage, reached at 16,667 combined armour and evasion. Past that point, invest in Deflection.
 
 **Which gems should get quality first?** [[Permafrost Bolts]] first, for extra projectiles that speed up clearing and freeze tanky enemies, then [[Fragmentation Rounds]], then [[Explosive Grenade]], both for single target damage.
 

@@ -2,7 +2,7 @@
 title: "Leveling & Gearing: A Beginner's Guide"
 summary: "How to get through the campaign quickly, which gear upgrades matter and when, how to spend your currency, and how to keep improving your character once you reach maps."
 order: 1
-updated: 2026-11-08
+updated: 2026-12-25
 sources:
   - title: "Comprehensive League Start Leveling Guide (Maxroll)"
     url: https://maxroll.gg/poe2/getting-started/comprehensive-league-start-leveling-guide
@@ -14,6 +14,10 @@ sources:
     url: https://maxroll.gg/poe2/resources/trade-in-path-of-exile-2
   - title: "Permanent Stats from the Campaign (Maxroll)"
     url: https://maxroll.gg/poe2/getting-started/permanent-stats-from-campaign
+  - title: "Conquerors of Wraeclast Overview (Maxroll)"
+    url: https://maxroll.gg/poe2/resources/conquerors-of-wraeclast-overview
+  - title: "Patch 1.0 notes (Grinding Gear Games)"
+    url: https://pathofexile2.com/community/post/683
 ---
 
 Path of Exile 2 gives you a lot of systems at once: gems, passives, runes, a dozen currencies, crafting benches. You do not need to master them to have fun. This guide covers what actually moves the needle, in the order you meet it.
@@ -40,7 +44,11 @@ Most campaign deaths come from the same three things: fighting in a bad position
 
 ### Take the free permanent stats
 
-The campaign hides permanent rewards in optional content: extra passive points (24 across the acts and interludes), +10% to all elemental resistances from Acts 1 to 3, and up to 100 Spirit from optional bosses. Spirit is what lets you run auras, heralds and minions, so do not skip those fights. Maxroll's page on [permanent stats](https://maxroll.gg/poe2/getting-started/permanent-stats-from-campaign) lists where each one is.
+The campaign hides permanent rewards in optional content: 24 extra passive points (four in each of the six acts), +10% to all elemental resistances from Acts 1 to 3, some life and mana, and 100 Spirit. Spirit is what lets you run auras, heralds and minions, so do not skip its three sources: the King in the Mist in Freythorn (Act 1), Ignagduk in the Azak Bog (Act 3) and the Gemcrust Skull from the Blighted Crypt (Act 5). In Act 2, the Valley of the Titans also gives you a Charm slot; you can have up to six since 1.0. Maxroll's page on [permanent stats](https://maxroll.gg/poe2/getting-started/permanent-stats-from-campaign) lists where each one is.
+
+### Pick up the league supplies
+
+In the Conquerors of Wraeclast league, most areas hide a few guarded supply caches. Open them: they pay for your army and give guaranteed rewards the first time. Use the army to attack the enemy camps you meet, free the prisoners and hire them for gold. Later, the same system gives you a [stronghold in the endgame](/guides/endgame-start#conquerors-of-wraeclast-your-stronghold).
 
 ### Keep your main skill gem up to date
 
@@ -56,7 +64,7 @@ Your damage mostly comes from the level of your main skill. Use new Uncut Skill 
 In rough order of importance:
 
 1. **Movement speed** on boots.
-2. **Resistances.**
+2. **Resistances.** Each act you finish lowers them by 10%, so keep replacing old pieces.
 3. **Life** (Strength also gives life).
 4. **Base damage:** a better weapon and flat added damage for attacks, +skill levels for spells.
 5. **Damage scaling:** attack or cast speed, "increased" damage of your type.
@@ -92,19 +100,21 @@ These are the moments when a meaningful upgrade becomes available. Check drops a
 | 12 | Sapphire ring: have some cold resistance before the end of Act 1 |
 | 16 | 15% movement speed boots, Grand flasks, Topaz ring |
 | 23 | Giant flasks, belts with an extra charm slot |
+| 26 | Better "gains charges per second" on flasks |
 | 30 | Colossal flasks, Solar Amulet (an extra support for a Spirit skill) |
 | 33 | 20% movement speed boots |
 | 35 | Prismatic rings (all elemental resistances) |
 | 40 | Gargantuan flasks |
 | 46 | 25% movement speed boots: worth a Regal Orb if they also have a resistance |
 | 50 / 60 | Transcendent, then Ultimate flasks: spend currency to get good modifiers, they carry you into maps |
+| 62 | Fine Belt |
 
 ### Use the town tools
 
 - **Vendors** restock as you progress. Each time you are in town, check them against your most pressing problem: a missing resistance, old flasks, no movement speed, a weapon two acts behind.
 - **The gambler** sells a random item of the type you pick. Expensive in gold, but the fastest way to get a specific weapon type you are missing.
 - **Runes** are your best campaign crafting tool. Socket damage runes in your weapon, and resistance runes in armour to fix a weak resistance before a hard boss. Salvage gear with quality or sockets you will not use: it gives you the currency to add sockets and quality.
-- **The reforging bench** (from Act 3) turns three failed copies of the same base and rarity into a new one. Useful when you need one specific base, like a jewellery type or a key weapon.
+- **The Forgemaster's Bench** (the Reforging Bench before 1.0, unlocked in the Molten Vault in Act 3) turns three failed copies of the same base and rarity into a new one. Useful when you need one specific base, like a jewellery type or a key weapon.
 - **Disenchant or sell?** Sell early for gold (flasks, weapons, jewellery from vendors). Then disenchant magic and rare items to stock up on Transmutation and Regal shards for crafting. Balance the two based on what you need.
 
 ## Spending Currency in the Campaign
@@ -125,7 +135,7 @@ These are the moments when a meaningful upgrade becomes available. Check drops a
 
 Your gear will be a patchwork of campaign items, and that is normal. Before pushing harder maps, fix these in order:
 
-1. **75% fire, cold and lightning resistance.** Map damage is balanced around capped resistances. At 50% instead of 75% you take *double* the damage, not a little more. Chaos resistance is welcome but not required at first.
+1. **75% fire, cold and lightning resistance.** Map damage is balanced around capped resistances. At 50% instead of 75% you take *double* the damage, not a little more. Chaos resistance is not required at first, but aim for 40-50% by the yellow maps and close to 75% by the red ones.
 2. **25-30% movement speed boots.**
 3. **A weapon that matches your level.** For attacks, the weapon is most of your damage.
 4. **Good flasks** with charge regeneration.
@@ -139,7 +149,7 @@ You can trade almost everything:
 - **Asynchronous trade:** put items in a Merchant's Tab with a price and other players can buy them while you are offline. You collect your earnings later.
 - **The trade website** (or the `/` key in game) searches every listed item. Always set your item level and the modifiers you really need; being too specific makes everything expensive.
 
-Most of your income comes from ordinary drops: waystones, Jeweller's Orbs, Gemcutter's Prisms, essences, distilled emotions. Price them once so you know what is worth picking up, and list them instead of leaving them in your stash.
+Most of your income comes from ordinary drops: waystones, Jeweller's Orbs, Gemcutter's Prisms, essences, Liquid Emotions. Price them once so you know what is worth picking up, and list them instead of leaving them in your stash.
 
 ### Use a loot filter
 
@@ -163,7 +173,7 @@ Start from a white or magic item of the right base and item level, ideally with 
 - **Greater and Perfect orbs** raise the minimum strength of what they add.
 - **Omens** make currencies more predictable: pick prefix or suffix, double an Exalted Orb, or control what a Chaos Orb removes.
 - **Desecration** (Abyss currencies) adds a modifier and lets you choose between three options: a good way to finish an item or save a near miss.
-- **Fluxes** swap the resistance on an item to another element. Keep this in mind when trading: an item with the "wrong" resistance is often cheaper.
+- **Fluxes** turn one random modifier of an item, such as a resistance, into another element. Since 1.0 they never touch more than one. Keep this in mind when trading: an item with the "wrong" resistance is often cheaper.
 - **Vaal Orbs** corrupt an item permanently and can ruin it. Only use them on finished items.
 
 An item can only hold **one** crafted modifier (from an essence or similar). Plan around it.

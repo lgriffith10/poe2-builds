@@ -4,7 +4,7 @@ tags: [lanceur, chaos, dégâts sur la durée, bouclier d'énergie]
 damage: Chaos
 playstyle: Lanceur de sorts
 pros:
-  - Adapté au jeu en solo, fonctionne avec presque aucun équipement spécifique
+  - Adapté au jeu en solo, aucun unique obligatoire
   - Les packs meurent en réaction en chaîne grâce à Contagion
   - La Lich transforme le bouclier d'énergie en forte réduction des dégâts
 cons:
@@ -31,6 +31,18 @@ farmingNotes:
 
 L'ascendance Lich porte les défenses. Eldritch Empowerment accorde plus de dégâts quand vous sacrifiez du bouclier d'énergie ; Soulless Form améliore la régénération de mana et fait qu'une partie des dégâts subis contourne le bouclier d'énergie ; Eternal Life transforme alors ces dégâts contournants en réduction des dégâts tant qu'il vous reste du bouclier d'énergie. Crystalline Phylactery double l'effet d'un joyau serti ; n'importe quel joyau avec du % de bouclier d'énergie maximum convient.
 
+Le guide source d'endgame porte encore la mention 0.5.5 ; son auteur a mis à jour le guide de montée en niveau associé pour la 1.0. Cette version retire les soutiens supprimés par la 1.0 (Poison II et III, Urgent Totems III). En 1.0, Essence Drain fait un peu moins de dégâts aux bas niveaux de gemme et plus aux hauts niveaux, et la limite de propagation du poison de Contagion a été assouplie en 1.0.1, à 3 à 5 ennemis. L'arbre passif est notre propre chemin à travers les notables qui existent encore.
+
+## Montée en niveau
+
+- **Avant le niveau 6.** Utilisez [[Chaos Bolt]] sur cible unique et [[Flame Wall]] avec [[Unearth]] sur les packs. La Gas Arrow d'un [[Skeletal Sniper]] combinée à Flame Wall fait de gros dégâts sur cible unique.
+- **Niveau 6.** Passez à Essence Drain (Chain I, Zenith I) et Contagion. Chaos Bolt sert maintenant à cumuler Wither.
+- **Fin de l'acte 1.** Ajoutez [[Withering Presence]] avec la gemme du King in the Mists.
+- **Niveau 22.** Maudissez avec [[Temporal Chains]].
+- **Niveau 25.** Mettez un Chiming Staff sur le set d'armes 2 pour [[Sigil of Power]], et réglez vos autres compétences sur le set 1.
+- **Niveau 31.** Ajoutez [[Dark Effigy]] et [[Despair]]. Temporal Chains passe sur [[Blasphemy]] dès que vous l'avez.
+- **Ascendance.** Faites le Trial of the Sekhemas au plus tard avant le Dreadnought, avec de l'équipement à bouclier d'énergie pour Eldritch Empowerment.
+
 ## Gameplay
 
 **Nettoyage.** Lancez [[Contagion]], puis [[Essence Drain]] sur le même pack. Regroupez les packs voisins avant de lancer pour que la propagation touche plus d'ennemis.
@@ -40,7 +52,7 @@ L'ascendance Lich porte les défenses. Eldritch Empowerment accorde plus de dég
 1. Lancez [[Essence Drain]] et [[Contagion]] sur le boss.
 2. Cumulez Wither avec quelques lancers de [[Chaos Bolt]].
 3. À partir du milieu de la campagne, posez [[Sigil of Power]] avant d'attaquer ; plus tard, ajoutez [[Despair]] et une [[Dark Effigy]].
-4. [[Zenith II]] récompense les lancers avec beaucoup de mana : laissez votre mana remonter (ou utilisez une flasque de mana) entre deux salves.
+4. [[Zenith II]] récompense les lancers au-dessus de 90 % de mana : laissez votre mana remonter (ou utilisez une flasque de mana) entre deux salves.
 
 ## Défenses
 

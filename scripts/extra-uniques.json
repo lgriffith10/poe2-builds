@@ -1,0 +1,70 @@
+[
+  {
+    "id": "goldshaper",
+    "name": "Goldshaper",
+    "base": "Construct Hammer",
+    "category": "Weapon: One Handed Mace",
+    "source": null,
+    "league": "Conquerors of Wraeclast",
+    "level": 36,
+    "implicits": [
+      "25% chance for Slam Skills to create Jagged Ground"
+    ],
+    "mods": [
+      "(125-150)% increased Physical Damage",
+      "Attacks Gain (10-20)% of Damage as Extra Physical Damage",
+      "Attacks Gain (10-20)% of Damage as Extra Fire Damage",
+      "+300 to Armour",
+      "+(30-40)% to Fire Resistance",
+      "Causes (40-50)% increased Stun Buildup",
+      "Inflicts Molten Gold on Hit if you have Heavy Stunned a target in the past 10 seconds",
+      "You are Unaffected by Ignite"
+    ],
+    "class": "Mace",
+    "icon": "https://repoe-fork.github.io/poe2/Art/2DItems/Weapons/OneHandWeapons/OneHandMaces/Uniques/Goldshaper.webp"
+  },
+  {
+    "id": "gatecrasher",
+    "name": "Gatecrasher",
+    "base": "Sturdy Crossbow",
+    "category": "Weapon: Crossbow",
+    "source": null,
+    "league": "Conquerors of Wraeclast",
+    "level": 10,
+    "implicits": [
+      "Grants Skill: Level (1-20) Kinetic Overload"
+    ],
+    "mods": [
+      "Adds 1 to (41-52) Physical Damage",
+      "(7-14)% increased Reload speed",
+      "Loads an additional bolt",
+      "+25% to Block chance",
+      "Physical Damage from Hits also Contributes to Shock Chance"
+    ],
+    "class": "Crossbow",
+    "icon": "https://repoe-fork.github.io/poe2/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/Uniques/ImpactCrossbow.webp"
+  },
+  {
+    "id": "zalatls-ire",
+    "name": "Zalatl's Ire",
+    "base": "Condemned Talisman",
+    "category": "Weapon: Talisman",
+    "source": null,
+    "league": "Conquerors of Wraeclast",
+    "level": 61,
+    "implicits": [
+      "Grants Skill: Level (1-20) Stormhunt",
+      "(10-20)% increased Effect of your Mark Skills"
+    ],
+    "mods": [
+      "Adds (1-7) to (931-1117) Lightning Damage",
+      "(11-18)% increased Attack Speed",
+      "Lightning damage from Hits Contributes to Electrocution Buildup",
+      "Your Skills treat Electrocuted targets as though also Frozen",
+      "Can Consume Electrocution from targets as though it was Freeze",
+      "100% of Damage with Werewolf and Ice Fragment Skills Converted to Lightning Damage"
+    ],
+    "class": "Talisman",
+    "icon": "https://repoe-fork.github.io/poe2/Art/2DItems/Offhand/Talismans/Uniques/VaalWolfTalisman.webp"
+  }
+]

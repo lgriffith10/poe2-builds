@@ -1,70 +1,101 @@
 ---
-summary: "Monk commandant de serviteurs qui monte en niveau à l'arbalète, puis laisse une armée de squelettes, Wolf Pack et des spectres faire le travail derrière un mur de bouclier d'énergie et d'évasion."
+summary: "Monk commandant de serviteurs qui monte en niveau à l'arbalète, puis partage ses Remnants de chaos avec des spectres Plague Harvester et une armée de squelettes."
 tags: [serviteurs, spectre, bouclier d'énergie, évasion, début de ligue]
-damage: Physique / Foudre
+damage: Physique / Chaos
 playstyle: Serviteurs
 pros:
-  - "Très sûr : l'armée encaisse pendant que vous restez en retrait"
-  - "Peu de boutons une fois l'armée en place"
-  - "Aucun unique nécessaire pour la campagne"
+  - "Très gros dégâts grâce à l'armée"
+  - "Résistant à partir du milieu de partie"
+  - "Peu de boutons une fois la configuration de milieu de partie prête"
 cons:
-  - "Se joue à l'arbalète et aux grenades jusqu'à la fin de l'acte 3"
-  - "Beaucoup de gemmes de serviteurs à monter et à lier"
-  - "Les spectres changent plusieurs fois au fil de la progression"
+  - "Se joue à l'arbalète et aux grenades jusqu'à l'acte 5"
+  - "Peut être fragile jusqu'au milieu de partie"
+  - "Le passage aux serviteurs coûte cher en or"
+skillNotes:
+  "Pain Offering": "Bonus pour toute l'armée contre les rares et les boss"
+  "Despair": "Malédiction pour les rares et les boss"
+  "Skeletal Storm Mage": "Un seul suffit : choc et meilleur Muster"
+  "Skeletal Cleric": "Soigne l'armée et renforce Muster"
+  "Skeletal Warrior": "Les deux gratuits du sceptre : première ligne et cible de Pain Offering"
+  "Into the Breach": "Remnants que Selfless Remnants partage avec l'armée"
+  "Convalescence": "Relance la recharge du bouclier d'énergie quand vous êtes bas"
+  "Keeper of the Flame": "Compagnon d'Order of the Keepers ; les premières gemmes sont les compétences qu'il utilise"
+  "Raging Spirits": "Invoqués par Volcano"
+  "Volcano": "À relancer sans cesse pour les Raging Spirits ; gardez-le au niveau 3 à 5"
+  "Ravenous Swarm": "Nuée de serviteurs en plus, brise l'armure"
+  "Bind Spectre": "Plague Harvesters : dégâts principaux, une fois Melee Splash sur la ceinture"
 ---
 
 ## Fonctionnement
 
-Jusqu'à la fin de l'acte 3, vous jouez un Monk à distance : [[Crossbow Shot]] et [[Explosive Grenade]] portent les premiers actes, avec [[Frost Bomb]] et [[Flash Grenade]] en soutien. Dès que vous pouvez lier des spectres, le build devient une armée de serviteurs.
+L'armée permanente se compose de [[Skeletal Warrior]] devant, [[Skeletal Cleric]] pour soigner, un [[Skeletal Storm Mage]] pour le choc et [[Ravenous Swarm]]. Les dégâts viennent de vos spectres : des Vaal Guards à partir de l'acte 5, puis des Plague Harvesters en milieu de partie. [[Volcano]] invoque en plus des [[Raging Spirits]] en continu.
 
-Le cœur de l'armée est permanent : [[Skeletal Warrior]] en première ligne, [[Skeletal Storm Mage]] pour les dégâts de foudre, [[Skeletal Cleric]] pour relever les morts et [[Wolf Pack]] pour du nombre. L'emplacement de spectre suit la campagne : Vaal Guards dès la fin de l'acte 3, Skeletal Reavers pendant les interludes, puis Plague Harvesters une fois l'équipement de milieu de partie en place.
+**Le moteur de Remnants.** Waking Dream crée des Remnants, Choice of Power ne garde que les violets qui ajoutent des dégâts de chaos, et [[Selfless Remnants]] sur [[Into the Breach]] transmet ces dégâts à vos serviteurs. Order of the Keepers ajoute un compagnon [[Keeper of the Flame]].
 
-Vous renforcez et affaiblissez depuis l'arrière. [[Pain Offering]] fait frapper l'armée plus fort, [[Blasphemy]] diffuse [[Despair]] autour de vous, et [[Into the Breach]] fait apparaître des Remnants qui maintiennent vos ressources.
+## Montée en niveau
+
+Les niveaux 1 à 3 se jouent avec [[Quarterstaff Strike]], [[Falling Thunder]] et [[Killing Palm]]. Dès que vous avez une Makeshift Crossbow, taillez [[Explosive Grenade]], puis [[Flash Grenade]] avec [[Lightning Attunement]]. [[Permafrost Bolts]] nettoie les packs, [[Crossbow Shot]] comble les trous, et [[War Banner]] se lance avant les boss. À l'acte 3, prenez une Bombard Crossbow et maudissez avec [[Elemental Weakness]]. [[Wolf Pack]] remplace [[War Banner]] après l'Azak Bog Witch.
+
+Au début de l'acte 5, tout le build change : spectres Vaal Guard, [[Raging Spirits]] invoqués par un [[Flame Wall]] de bas niveau (puis [[Volcano]] en cartes), [[Pain Offering]], [[Despair]], [[Wolf Pack]] et [[Ravenous Swarm]].
 
 ## Gameplay
 
-**En carte.** Avancez et laissez l'armée engager. Relancez [[Pain Offering]] quand un gros pack ou un rare apparaît.
+**Nettoyage.** Laissez l'armée engager et relancez [[Volcano]] pour les [[Raging Spirits]]. En fin de partie, [[Unearth]] sur les cadavres prend ce rôle.
 
-**Contre les boss.** Restez à distance, gardez [[Despair]] sur le boss via [[Blasphemy]], et utilisez [[Refutation]] quand une grosse attaque arrive.
+**Cible unique.** [[Pain Offering]] d'abord, puis [[Despair]] sur le rare ou le boss. Utilisez [[Convalescence]] quand votre bouclier d'énergie est bas.
 
 ## Défenses
 
-Bouclier d'énergie et évasion sur toutes les pièces d'armure. Les serviteurs sont votre première couche : ils attirent l'attention et bloquent le passage. [[Refutation]] bloque les attaques dans les moments dangereux, et [[Convalescence]] ajoute de la récupération dans les combats longs.
+Le bouclier d'énergie d'abord, avec Mind Over Matter et Heavy Buffer pour répartir les coups sur le mana. [[Convalescence]] arrive vers 4 000 de bouclier d'énergie. En milieu de partie, [[Sacrosanctum]] apporte un énorme gain de survie, même sans Esprit dessus. Chayula's Gift double votre résistance au chaos, et [[Loyalty]] sur [[Wolf Pack]] réduit les dégâts subis avant le milieu de partie.
 
 ## Progression en endgame
 
 **Premières cartes.**
-- Plafonnez d'abord les résistances et les attributs, avec + niveaux de serviteurs sur le sceptre, le casque et l'amulette. Un bon jet de « Allies in your Presence deal added attack Fire damage » sur le sceptre vaut beaucoup : Choice of Power et Waking Dream le multiplient.
-- Un Rattling Sceptre est le meilleur, mais tout Shrine Sceptre convient : il donne des résistances et fait tourner Upwelling II, Strong Hearted, Cool Headed et Vitality II sans Esprit supplémentaire.
-- Des Bones of Ullr pour invoquer plus de serviteurs (efficacité de réservation et vitesse de déplacement d'abord ; l'enclume Verisium ajoute 5 % de vitesse). Alpha's Howl pour l'Esprit et un rayon de présence doublé avec Selfless Remnants et Waking Dream ; s'il est trop cher au début, portez un casque +2 niveaux de serviteurs.
-- Onction Essence Infusion sur l'amulette. Warding Rune of Bodyguards dans le sceptre (Primate Idol dans un second emplacement), Talisman of Ralakesh dans le casque. Les Fluxes équilibrent les résistances ; une fois plafonnées, utilisez des Greater Iron Runes pour le bouclier d'énergie ou un Soul Core of Tacati pour la résistance au chaos.
-- Avec Refutation, passez les bottes et Enfolding Dawn au Runeforge pour gagner du Ward, en choisissant la base qui perd le moins de bouclier d'énergie.
+
+- Plafonnez d'abord les résistances et les attributs, avec + niveaux de serviteurs sur le sceptre, le casque et l'amulette. L'Esprit sur l'armure, l'amulette et le sceptre donne plus de serviteurs.
+- Un bon jet de « Allies in your Presence deal added attack Fire damage » sur le sceptre vaut très cher, car les bonus de Remnants le multiplient.
+- Un Rattling Sceptre est le meilleur, mais tout Shrine Sceptre convient et donne des résistances. Sertissez-y un Primate Idol.
+- Trois uniques bon marché portent cette étape : un [[Enfolding Dawn]] passé au Runeforge, un [[Bonemeld]] avec +2 niveaux de serviteurs, et des [[Bones of Ullr]] avec une bonne efficacité de réservation (la Verisium Anvil ajoute 5 % de vitesse de déplacement).
+- Faites l'onction Essence Infusion sur l'amulette et placez un Idol of Ralakesh dans le casque. Les Fluxes changent une résistance en une autre. Une fois au plafond, les Greater Iron Runes ajoutent du bouclier d'énergie et un Soul Core of Tacati aide la résistance au chaos.
 
 **Milieu de partie.**
-- Une ceinture rare avec « Minion strikes have melee splash » est indispensable.
-- Bouclier d'énergie et évasion sur l'armure (Rambler ou Sleek Jacket) et les gants, idéalement avec de la déflexion. Des gants Opulent, Gold ou Elegant Runeforged (les bases Vaal demandent un Prism Guardian Runeforged).
-- Onction Warlord Leader. Prism Guardian pour l'Esprit, et un Alpha's Howl corrompu avec +1 niveau de serviteurs.
-- À 450+ d'Esprit, un Amanamu's Gaze dans les bottes ; seule l'efficacité de réservation compte alors sur les Bones of Ullr. Un flacon de mana Lavianga's Spirits, et des anneaux de serviteurs (dégâts, vitesse d'attaque et d'incantation, résistances).
-- Wardbound Minions veut environ +100 de Ward venant des bottes et gants Runeforged, ou aussi du Prism Guardian.
 
-**Fin de partie.** Deux anneaux de serviteurs (deux fois corrompus avec de l'Esprit ou un emplacement en plus si possible), un focus à fort bouclier d'énergie avec +2 niveaux de serviteurs, Cadigan's Epiphany dans les gants.
+- Une ceinture avec « Minions' Strikes have Melee Splash » est indispensable : elle libère l'emplacement de [[Minion Splash II]] pour un autre soutien de dégâts. Elle marque aussi le passage aux Plague Harvesters.
+- [[Sacrosanctum]] avec « +2 to limit of Minions Summoned » pour les serviteurs temporaires, un [[Prism Guardian]] pour l'Esprit, et une Farrul's Rune of the Chase dans les bottes.
+- Warlord Leader sur l'amulette, un flacon de mana [[Lavianga's Spirits]], et un ou deux anneaux avec dégâts, vitesse d'attaque et d'incantation et résistances des serviteurs.
 
-**Min-max.** Un flacon Blood of the Warrior, Zarokh's Gift sur l'amulette, Sacrificial Regalia si vous trouvez les bons modificateurs, Legacy of Greymake sur un Alpha's Howl corrompu, et un Primate Idol à la place de la Warding Rune of Bodyguards. Mageblood (Quicksilver, Gold, Bismuth) peut remplacer la ceinture ; remplacez Amanamu's Gaze par une Farrul's Rune of the Chase pour profiter de la vitesse de Quicksilver. Vos spectres Plague Harvester ont alors besoin de Minion Splash II à la place de Heft, Minion Mastery ou Rapid Attacks II.
+**Fin de partie.**
+
+- Remplacez [[Raging Spirits]] et [[Volcano]] par [[Unearth]] et un [[Skeletal Sniper]].
+- Sacramental Robe, Vile Robe ou Corvus Mantle comme base d'armure, avec une Craiceann's Rune of Warding. Cadigan's Epiphany dans les gants. Un [[Prism Guardian]] corrompu (deux emplacements ou +60 Esprit) avec un Ox Idol pour 50 % de blocage.
+- [[Pale Sovereign's Demand]] avec Greater Leadership Affinity est la grosse amélioration. Il faut sept objets avec un modificateur Minion : sceptre, casque, amulette, deux anneaux, ceinture et une Corvus Mantle. Vos serviteurs gagnent alors Gigantic, Last Gasp et d'autres bonus. Ses affinités plus petites sont optionnelles.
+- À 390+ Esprit, un Amanamu's Gaze dans les bottes donne de la vitesse de déplacement ; seule l'efficacité de réservation compte alors sur les [[Bones of Ullr]].
+
+**Min-max.**
+
+- Blood of Rage et Warlord Berserker, l'un sur l'amulette et l'autre sur le casque avec un Raven-Touched Shard, donnent de la Rage à l'armée à chaque gorgée d'un flacon [[Blood of the Warrior]]. [[Rage III]] devient alors inutile. Ne buvez jamais à Rage pleine : rien ne se déclenche.
+- Placez [[Despair]] dans [[Blasphemy]] pour en faire une aura, mais prenez un Plague Harvester de plus avant [[Heightened Curse]].
+- [[Mageblood]] (Quicksilver, Gold, Bismuth) peut remplacer la ceinture +2 serviteurs. Remplacez alors Amanamu's Gaze par une Farrul's Rune of the Chase pour profiter de la vitesse de Quicksilver, et remettez [[Minion Splash II]] sur les spectres.
+- Avec [[Mageblood]], utilisez un Sacred Focus avec +1 niveau de serviteurs pour garder tout le bonus de [[Pale Sovereign's Demand]].
 
 ## Priorités d'équipement
 
-+Niveau de toutes les compétences de serviteur sur l'arme, le casque et l'amulette d'abord, puis de l'esprit pour entretenir tous les serviteurs. Les bottes [[Bones of Ullr]] sont une amélioration peu chère dès la campagne, et [[Enfolding Dawn]] est l'armure du guide source en début de partie. Pour les cartes, [[Alpha's Howl]] est l'unique clé du build.
++Niveau de toutes les compétences de serviteurs sur le sceptre, le casque et l'amulette d'abord, puis l'Esprit pour tenir tous les serviteurs, puis le bouclier d'énergie. [[Bones of Ullr]], [[Bonemeld]] et [[Enfolding Dawn]] sont les uniques courants à acheter pendant la campagne. Sur les joyaux, cherchez d'abord la zone de présence, puis le bouclier d'énergie maximum, la vitesse d'attaque et d'incantation et les dégâts des serviteurs.
 
 ## FAQ
 
-**Quel Vaal Guard faut-il lier comme spectre ?** À Utzaal, à la fin de l'acte 3, trois monstres différents portent le nom de Vaal Guard. Utilisez [[Bind Spectre]] sur celui qui lance des bombes (50 d'esprit), pas sur celui de mêlée (50 d'esprit) ni sur celui à distance (60 d'esprit). C'est à ce moment que vous abandonnez [[Explosive Grenade]] : ayez déjà de l'équipement +1 aux compétences de serviteur (casque, amulette, sceptre).
+**De quoi ai-je besoin avant de passer aux serviteurs ?** Le passage se fait au début de l'acte 5, vers les niveaux 51 à 53, quand votre première Uncut Support Gem (Level 5) permet de tailler [[Selfless Remnants]]. La réinitialisation complète coûte environ 70 000 pièces d'or : identifiez et vendez tous les rares. Gardez une Uncut Skill Gem de niveau 5 ou 6 en plus, vos Uncut Support Gems de niveau 3 et 4 en trop, et tout sceptre, casque ou amulette avec +1 ou +2 niveaux de serviteurs.
 
-**Où trouver des Plague Harvesters ?** Dans la zone The Dreadnought de l'acte 2. Passez-y dans la configuration intermédiaire, dès que vous portez une ceinture avec « Minions' Strikes have Melee Splash » : ils se déplacent plus vite, survolent les obstacles et ne se bloquent pas entre eux comme les Skeletal Reavers.
+**Quel Vaal Guard lier comme spectre ?** À Utzaal, à la fin de l'acte 3, trois monstres portent le nom Vaal Guard. Utilisez [[Bind Spectre]] sur celui qui lance des Explosive Grenades : il coûte 32 d'Esprit. Les deux autres sont un modèle de mêlée et un modèle à distance. Retournez le chercher au début de l'acte 5, au moment du passage aux serviteurs. Si les explosions font chuter vos performances, utilisez plutôt des [[Skeletal Reaver]]s.
 
-**Combien de serviteurs de chaque type invoquer ?** Cela dépend de votre esprit. Gardez les deux [[Skeletal Warrior]] gratuits du sceptre (n'en invoquez pas davantage), un ou deux [[Skeletal Cleric]], un [[Skeletal Storm Mage]] et [[Wolf Pack]], puis mettez le reste dans votre serviteur de dégâts. Pendant la campagne, cela veut dire trois Vaal Guards ou plus ; dès que vous obtenez un Greater Jeweller's Orb, utilisez-le sur [[Skeletal Reaver]] et remplacez les Vaal Guards par les Reavers.
+**Où trouver des Plague Harvesters ?** Dans la zone The Dreadnought, à l'acte 2. Passez-y en milieu de partie, quand vous portez une ceinture avec « Minions' Strikes have Melee Splash ». Le PNJ peut désenchanter votre gemme Vaal Guard en un [[Bind Spectre]] vierge de même niveau et avec les mêmes emplacements.
 
-**Je meurs trop souvent, que vérifier ?** Montez vos résistances élémentaires à 75 %, gardez au moins 60 % de résistance au chaos, et portez des bases qui donnent le plus de bouclier d'énergie possible. Mind Over Matter et Heavy Buffer améliorent nettement la survie.
+**Combien de serviteurs de chaque type invoquer ?** Cela dépend de votre Esprit. Gardez les deux [[Skeletal Warrior]]s gratuits du sceptre et n'en invoquez pas plus. Prenez ensuite un ou deux [[Skeletal Cleric]]s (jusqu'à trois en premières cartes), un [[Skeletal Storm Mage]], [[Ravenous Swarm]] et [[Raging Spirits]]. [[Wolf Pack]] sert en campagne, en premières cartes, puis de nouveau en min-max. Tout l'Esprit restant va aux spectres.
 
-**Comment obtenir plus de châsses de soutien pour mes Skeletal Warriors ?** Quand ils viennent d'un Rattling Sceptre, leur nombre de châsses dépend du niveau de la compétence sur le sceptre : un [[Skeletal Warrior]] de niveau 20 accepte cinq soutiens. Un Perfect Jeweller's Orb sur le sceptre ajoute des châsses, mais il ne fonctionne pas sur un objet corrompu ou sanctifié.
+**Comment fonctionne le snapshot des sets d'armes ?** C'est optionnel. Dans les arbres « snapshot » du guide source, le set d'armes 2 porte les nœuds de Remnants. Entrez dans chaque zone avec le set 2 actif, puis passez au set 1 : vous gardez les bonus de Remnants et tenez facilement 10 charges, pour 20 à 30 % de dégâts en plus. Si vous êtes entré avec le mauvais set, sortez et revenez par un portail, ou reconnectez-vous. Un passage de niveau l'annule aussi. Ne prenez pas cet arbre sans changer de set : vous perdriez environ la moitié de vos dégâts. L'arbre de cette page n'en a pas besoin.
 
-**Comment faire plus de dégâts aux boss pinacles ?** Retirez [[Blasphemy]] et lancez [[Despair]] vous-même, soutenu par [[Heightened Curse]], [[Cursed Ground]], [[Prolonged Duration II]], [[Efficiency II]] et [[Ritualistic Curse]]. L'esprit libéré devrait aussi permettre une ou deux Plague Harvesters de plus.
+**Je meurs trop souvent, que vérifier ?** Plafonnez vos résistances élémentaires à 75 %, prenez au moins 60 % de résistance au chaos et portez des bases qui donnent un maximum de bouclier d'énergie. Mind Over Matter et Heavy Buffer ajoutent beaucoup de survie. Le build peut sembler fragile jusqu'à la configuration de milieu de partie et sa [[Sacrosanctum]].
+
+**Comment obtenir plus d'emplacements de soutien pour mes Skeletal Warriors ?** Quand ils viennent d'un Rattling Sceptre, leur nombre d'emplacements suit le niveau de la compétence sur le sceptre : un [[Skeletal Warrior]] de niveau 20 permet cinq soutiens. Un Perfect Jeweller's Orb sur le sceptre ajoute des emplacements, mais il ne fonctionne pas sur les objets corrompus ou sanctifiés.
+
+**Comment faire plus de dégâts aux boss ultimes ?** Si vous jouez la version min-max avec [[Blasphemy]], retirez-la et lancez [[Despair]] vous-même, avec [[Heightened Curse]], [[Cursed Ground]], [[Prolonged Duration II]], [[Efficiency II]] et [[Ritualistic Curse]]. L'Esprit libéré doit permettre un ou deux Plague Harvesters de plus.

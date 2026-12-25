@@ -3,194 +3,345 @@ title: Cyclone Master at Arms
 class: Duelist
 ascendancy: Master at Arms
 author: Exile Codex
-updated: 2026-12-12
+updated: 2026-12-25
 patch: "1.0"
 source:
   title: "Duelist Master at Arms Leveling Guide"
-  author: "DarkPirate (Metaroad), from Ulfhednar's guide"
+  author: "DarkPirate (Metaroad), from Ronarray's guide"
   url: https://metaroad.gg/poe2/build-guides/duelist-master-at-arms-leveling-guide-poe2-10
-  updated: 2026-12-11
-summary: "Campaign Master at Arms with a two-handed sword in weapon set I and a dagger in set II for Shroud and three warcries. Sword Slash and Sand Scour early, then Cyclone from level 22 (or Earthrend and Blade Plunge from 14)."
-tags: [melee, sword, warcry, channelling, league start, leveling]
-damage: Physical / Fire / Lightning
+  updated: 2026-12-15
+summary: "Master at Arms from level 1 to maps: Bloodied Blade into Charged Slash does the campaign, then Cyclone takes over once Greentusk and Wake of Destruction are in hand."
+tags: [melee, sword, channelling, physical, league start, leveling]
+damage: Physical / Lightning
 playstyle: Melee
 difficulty: medium
-budget: low
+budget: medium
+tiers:
+  endgame: A
+  bossing: B
 pros:
-  - "Two branches from the same start, decided at level 14 or 22"
-  - "Warcries on the dagger set buff the sword without taking its sockets"
-  - "Shroud on the dagger fixes melee's slow movement"
-  - "Strong single target and area damage once the branch is online"
+  - "Strong clear from act 1 with the Charged Slash spin"
+  - "Levels on cheap rare swords"
+  - "Many gear options at every stage"
+  - "Cyclone hits harder and stops faster since 1.0.1"
 cons:
-  - "Campaign only, and marked as a work in progress by its source"
-  - "Slow to move without Shroud, combo-heavy early on"
-  - "Key skills come late: Cyclone at 23, Blade Conduit and Echoing Strikes at 32"
+  - "Cyclone feels weak until you own Greentusk and Wake of Destruction"
+  - "Stances and charges take practice"
+  - "Greentusk only fits in the third weapon set, which this page cannot show"
+  - "The source guide is older than patch 1.0.1"
 skills:
-  - gem: "Sword Slash"
-    supports: [Rapid Attacks I, Rage I]
-    weaponSet: 1
-    note: "The two-handed sword's own attack; main button until Cyclone"
-  - gem: "Sand Scour"
-    supports: [Impact Shockwave, Magnified Area I, Fire Attunement]
-    weaponSet: 1
-    note: "Blows up softened packs"
-  - gem: "Shroud"
-    supports: [Rapid Attacks I, Rage I]
-    weaponSet: 2
-    note: "Movement and stealth on the dagger set"
   - gem: "Cyclone"
-    supports: [Rapid Attacks I, Rage I, Fire Attunement, Chaos Attunement]
+    supports: [Rageforged II, Burgeon II, Momentum, Close Combat II]
     weaponSet: 1
-    note: "From level 23: hold it and move through packs"
-  - gem: "Blade Conduit"
-    supports: [Rapid Attacks I]
+    note: "Main skill once you own the uniques; hold it for 6 to 8 seconds, then renew the stances"
+  - gem: "Engage"
+    supports: [Rapid Attacks I, Rage I]
+    note: "Weapon set III with Greentusk: builds Frenzy Charges"
+  - gem: "Gladiator's Prowess"
+    supports: [Armour Demolisher II, Eroding Sands, Ancestral Advantage]
+    note: "Weapon set III: puts you in both stances; only works while dual wielding"
+  - gem: "Charged Slash"
+    supports: [Lightning Attunement, Elemental Armament II, Ancestral Call I, Living Lightning I]
     weaponSet: 1
-    note: "Makes Cyclone lightning enhanced (level 32)"
-  - gem: "Infernal Cry"
-    supports: [Tireless, Raging Cry]
-    weaponSet: 2
-    note: "Warcry on the dagger set: press before the burst"
+    note: "Campaign main skill, used from Ready Stance"
   - gem: "Intimidate"
-    supports: [Tireless, Raging Cry]
-    weaponSet: 2
-    note: "Warcry on the dagger set"
-  - gem: "Whispers of the Damned"
-    supports: [Tireless, Magnified Area I]
-    weaponSet: 2
-    note: "Warcry on the dagger set; builds Rage with Raging Cry"
-  - gem: "Blood Rage"
-    supports: [Cooldown Recovery I]
-    note: "Boss burst (level 31; cut from the spear list)"
-  - gem: "Echoing Strikes"
-    supports: [Cooldown Recovery I]
+    supports: [Tireless]
     weaponSet: 1
-    note: "Boss burst (level 32)"
+    note: "Warcry with shockwaves for extra damage"
+  - gem: "Herald of Blood"
+    supports: [Magnified Area II, Execute II]
+    note: "Clears packs; replaces Herald of Ash once Engage gives you Blood Stance"
+  - gem: "Berserk"
+    supports: [Vitality II]
+    note: "Spirit skill added in early maps"
+  - gem: "Attrition"
+    supports: []
+    note: "Helps when bosses take too long"
 leveling:
   - name: "Campaign"
     steps:
-      - name: "Lvl 1-21"
+      - name: "Lvl 1-23"
         skills:
-          - gem: "Sword Slash"
-            supports: [Rapid Attacks I, Rage I]
-          - gem: "Sand Scour"
-            supports: [Impact Shockwave, Magnified Area I]
-          - gem: "Shroud"
-            supports: [Rapid Attacks I, Rage I]
+          - gem: "Bloodied Blade"
+            supports: [Rage I, Rapid Attacks I]
           - gem: "Charged Slash"
-            supports: [Innervate, Rage I]
+            supports: [Rapid Attacks I, Elemental Armament I, Lightning Attunement]
+          - gem: "Sword Slash"
+            supports: [Concentrated Area, Brutality I]
           - gem: "Intimidate"
             supports: [Tireless]
-          - gem: "Infernal Cry"
-            supports: [Tireless]
-          - gem: "Frost Bomb"
-            supports: [Rapid Casting I, Prolonged Duration I]
-          - gem: "Whispers of the Damned"
-            supports: [Tireless, Magnified Area I]
-      - name: "14+ Earthrend & Blade Plunge"
-        skills:
-          - gem: "Sword Slash"
-            supports: [Rapid Attacks I, Rage I]
-          - gem: "Sand Scour"
-            supports: [Impact Shockwave, Magnified Area I, Fire Attunement]
           - gem: "Shroud"
-            supports: [Rapid Attacks I, Rage I]
-          - gem: "Earthrend"
-            supports: [Upheaval, Rapid Attacks I, Fire Attunement, Chaos Attunement]
-          - gem: "Blade Plunge"
-            supports: [Rapid Attacks I, Rage I, Fire Attunement, Chaos Attunement]
-          - gem: "Blade Conduit"
-            supports: [Rapid Attacks I]
-          - gem: "Infernal Cry"
-            supports: [Tireless, Raging Cry]
+          - gem: "Parry"
+          - gem: "Herald of Ash"
+      - name: "Lvl 23-46"
+        skills:
+          - gem: "Charged Slash"
+            supports: [Lightning Attunement, Elemental Armament II, Rapid Attacks I]
+          - gem: "Bloodied Blade"
+            supports: [Defensive Stance, Rapid Attacks I, Ancestral Advantage]
+          - gem: "Herald of Ash"
+            supports: [Magnified Area I]
           - gem: "Intimidate"
-            supports: [Tireless, Raging Cry]
-          - gem: "Whispers of the Damned"
-            supports: [Tireless, Magnified Area I]
-          - gem: "Blood Rage"
-            supports: [Cooldown Recovery I]
-      - name: "22+ Cyclone"
-        skills:
-          - gem: "Sword Slash"
-            supports: [Rapid Attacks I, Rage I]
-          - gem: "Sand Scour"
-            supports: [Impact Shockwave, Magnified Area I, Fire Attunement]
+            supports: [Tireless]
           - gem: "Shroud"
-            supports: [Rapid Attacks I, Rage I]
+          - gem: "Parry"
+      - name: "Lvl 46-65"
+        skills:
           - gem: "Cyclone"
-            supports: [Rapid Attacks I, Rage I, Fire Attunement, Chaos Attunement]
+            supports: [Rapid Attacks I, Burgeon I, Ancestral Call I, Close Combat I]
+          - gem: "Engage"
+            supports: [Rapid Attacks I, Rage I]
+          - gem: "Gladiator's Prowess"
+            supports: [Defensive Stance, Rapid Attacks I, Rage I, Ancestral Advantage]
+          - gem: "Charged Slash"
+            supports: [Lightning Attunement, Elemental Armament II, Ancestral Call I, Living Lightning I]
           - gem: "Blade Conduit"
             supports: [Rapid Attacks I]
-          - gem: "Infernal Cry"
-            supports: [Tireless, Raging Cry]
-          - gem: "Intimidate"
-            supports: [Tireless, Raging Cry]
-          - gem: "Whispers of the Damned"
-            supports: [Tireless, Magnified Area I]
-          - gem: "Blood Rage"
-            supports: [Cooldown Recovery I]
           - gem: "Echoing Strikes"
-            supports: [Cooldown Recovery I]
+          - gem: "Intimidate"
+            supports: [Tireless]
+          - gem: "Herald of Blood"
+            supports: [Magnified Area I]
+          - gem: "Attrition"
+          - gem: "Shroud"
+          - gem: "Parry"
+      - name: "Early Endgame"
+        skills:
+          - gem: "Cyclone"
+            supports: [Rageforged II, Burgeon II, Momentum, Close Combat II]
+          - gem: "Engage"
+            supports: [Rapid Attacks I, Rage I]
+          - gem: "Gladiator's Prowess"
+            supports: [Armour Demolisher II, Eroding Sands, Ancestral Advantage]
+          - gem: "Charged Slash"
+            supports: [Lightning Attunement, Elemental Armament II, Ancestral Call I, Living Lightning I]
+          - gem: "Intimidate"
+            supports: [Tireless]
+          - gem: "Herald of Blood"
+            supports: [Magnified Area II, Execute II]
+          - gem: "Berserk"
+            supports: [Vitality II]
+          - gem: "Attrition"
+campaignChoices:
+  relics: charges
+  venom: stun
+  tawhoa: lightning
+  tasalio: cold
+  ngamahu: fire
+  justice: life
+rotations:
+  - name: "Campaign"
+    steps:
+      - gem: "Bloodied Blade"
+        label: "Hold until Ready Stance"
+      - gem: "Charged Slash"
+  - name: "Cyclone"
+    steps:
+      - gem: "Engage"
+      - gem: "Gladiator's Prowess"
+        label: "Enter both stances"
+      - gem: "Cyclone"
+        label: "6 to 8 seconds, then repeat"
 gear:
   weapon:
-    base: Arced Blade
-    mods: [Increased Physical Damage, Adds Physical Damage, Adds Fire Damage, Increased Attack Speed, +Level of all Melee Skills]
-  weapon2:
-    base: Moon Dagger
+    base: Corroded Longsword
+    mods: [Increased Physical Damage, Adds Physical Damage, +Level of all Melee Skills, Increased Attack Speed]
+    runes: ["2× Greater Iron Rune: 18% increased Physical Damage"]
+    note: "Weapon set III (not shown): Greentusk with a rare Sickle Sword, or two Greentusk"
   helmet:
-    mods: [+Maximum Life, Armour, Elemental Resistances]
+    mods: [+Maximum Life, Fire Resistance, Chaos Resistance]
   body:
-    mods: [+Maximum Life, Armour, Elemental Resistances]
+    mods: [+Maximum Life, +Spirit, Armour, Chaos Resistance]
   gloves:
-    mods: [Adds Physical Damage to Attacks, Increased Attack Speed, +Maximum Life, Elemental Resistances]
+    mods: [Adds Physical Damage to Attacks, +Level of all Melee Skills, Increased Attack Speed]
   boots:
-    mods: [Movement Speed, +Maximum Life, Elemental Resistances]
+    unique: Wake of Destruction
+  amulet:
+    base: Bloodstone Amulet
+    mods: [+Level of all Melee Skills, +Maximum Life]
+    note: "Anointed with Bestial Rage"
   ring1:
-    mods: [Adds Physical Damage to Attacks, +Maximum Life, Elemental Resistances]
+    base: Topaz Ring
+    mods: [Adds Physical Damage to Attacks, +Maximum Life, Chaos Resistance, +Strength, +Dexterity]
   ring2:
-    mods: [Adds Fire Damage to Attacks, +Maximum Life, Elemental Resistances]
+    base: Amethyst Ring
+    mods: [Adds Physical Damage to Attacks, +Maximum Life, +All Attributes]
   belt:
-    mods: [+Maximum Life, Armour, Elemental Resistances]
+    base: Utility Belt
+    mods: [+Maximum Life, Elemental Resistances]
+gearStages:
+  campaign:
+    weapon:
+      base: Corroded Longsword
+      mods: [Increased Physical Damage, Adds Physical Damage, +Level of all Melee Skills, Increased Attack Speed]
+    helmet:
+      mods: [+Maximum Life, Armour, Elemental Resistances]
+    body:
+      mods: [+Maximum Life, Armour, Elemental Resistances]
+    gloves:
+      mods: [Adds Physical Damage to Attacks, Increased Attack Speed, +Maximum Life, Elemental Resistances]
+    boots:
+      unique: Wake of Destruction
+    amulet:
+      mods: [+Attributes, +Level of all Melee Skills]
+    ring1:
+      base: Iron Ring
+      mods: [Adds Physical Damage to Attacks, +Maximum Life]
+    ring2:
+      base: Iron Ring
+      mods: [Adds Physical Damage to Attacks, +Maximum Life]
+    belt:
+      base: Rawhide Belt
+      mods: [+Maximum Life]
+    offhand2:
+      base: Aegis Buckler
+      mods: []
+  mapping:
+    weapon:
+      base: Corroded Longsword
+      mods: [Increased Physical Damage, Adds Physical Damage, +Level of all Melee Skills, Increased Attack Speed]
+      runes: ["2× Greater Iron Rune: 18% increased Physical Damage"]
+    helmet:
+      mods: [+Maximum Life, Fire Resistance, Chaos Resistance]
+    body:
+      mods: [+Maximum Life, +Spirit, Armour, Chaos Resistance]
+    gloves:
+      mods: [Adds Physical Damage to Attacks, +Level of all Melee Skills, Increased Attack Speed]
+    boots:
+      unique: Wake of Destruction
+    amulet:
+      base: Bloodstone Amulet
+      mods: [+Level of all Melee Skills, +Maximum Life]
+    ring1:
+      base: Topaz Ring
+      mods: [Adds Physical Damage to Attacks, +Maximum Life, Chaos Resistance, +Strength, +Dexterity]
+    ring2:
+      base: Amethyst Ring
+      mods: [Adds Physical Damage to Attacks, +Maximum Life, +All Attributes]
+    belt:
+      base: Utility Belt
+      mods: [+Maximum Life, Elemental Resistances]
+  endgame:
+    weapon:
+      base: Tyrant Blade
+      mods: [Increased Physical Damage, Adds Physical Damage, +Level of all Melee Skills]
+      runes: ["2× Greater Iron Rune: 18% increased Physical Damage"]
+    offhand:
+      base: Balanced Longsword
+      mods: [Increased Physical Damage, Adds Physical Damage, +Level of all Melee Skills]
+      runes: ["2× Greater Iron Rune: 18% increased Physical Damage"]
+    helmet:
+      unique: Blood Price
+    body:
+      base: Death Mail
+      mods: [+Maximum Life, Armour, Armour applies to Elemental Damage, Chaos Resistance]
+    gloves:
+      base: Titan Mitts
+      mods: [+Level of all Melee Skills, Adds Physical Damage to Attacks, Increased Attack Speed, +Maximum Life, Cold Resistance]
+    boots:
+      base: Dragonscale Boots
+      mods: [Movement Speed, +Maximum Life, Elemental Resistances]
+      runes: ["Farrul's Rune of the Chase: 5% increased Movement Speed"]
+    amulet:
+      base: Solar Amulet
+      mods: [+Level of all Melee Skills, +Maximum Life]
+    ring1:
+      unique: "Berek's Grip"
+    ring2:
+      base: Iron Ring
+      mods: [Adds Physical Damage to Attacks, +Maximum Life, +All Attributes, Chaos Resistance]
+    belt:
+      unique: "Ryslatha's Coil"
 passives:
   attribute: str
   path:
-    - "Heavy Blade"
-    - "For Justice"
+    - "Guts and Glory"
+    - "Armed to the Teeth"
+    - "Overwhelm"
+    - "Colossal Weapon"
+    - "Curved Weapon"
+    - "Battle Dance"
+    - "Perpetual Motion"
+    - "Crushing Judgement"
+    - "Ripping Blade"
+    - "Battle Trance"
+    - "Tempered Defences"
+    - "Finality"
     - "For Battle"
-  ascendancy: [Lessons in War, Formative Years, Manifold Master, Defensive Styles]
+    - "Blazing Arms"
+    - "Mass Hysteria"
+    - "Devastation"
+    - "Heavy Blade"
+    - "Authority"
+    - "Smash"
+    - "Brutal"
+    - "Sturdy Metal"
+    - "Polished Iron"
+    - "Cruel Methods"
+    - "Fortifying Blood"
+    - "Voracious"
+    - "Iron Reflexes"
+  ascendancy: [Manifold Master, Formative Years, Traditions of Combat, Defensive Styles]
 farming:
-  clear: 2
+  clear: 3
   single: 2
   tank: 2
   speed: 2
   style: melee
   traits: [armour, physical]
 ---
+
 ## How It Works
 
-A two-handed sword in weapon set I does the killing; a dagger in set II carries [[Shroud]] (which needs a dagger) and three warcries, [[Infernal Cry]], [[Intimidate]] and [[Whispers of the Damned]], which buff the sword attacks that follow. The weapon swap is automatic when you press a skill.
+This guide has two main skills, one after the other.
 
-The start is shared: [[Sword Slash]], the sword's own attack, is the hardest early hitter without setup, and [[Sand Scour]] blows apart packs that are already softened. Then pick a branch. Earthrend (level 7) leaves blades in the ground and Blade Plunge (15) sets them off for both packs and bosses. [[Cyclone]] (23) is simpler: hold the button and move through packs, with [[Blade Conduit]] for lightning and [[Echoing Strikes]] and [[Blood Rage]] for boss burst from level 31-32. This guide shows the Cyclone branch, the class's headline skill and the safe pick.
+From level 1, hold [[Bloodied Blade]] until you are in Ready Stance, then use [[Charged Slash]]. The spin hits everything around you and shocks it. Bloodied Blade builds the Rage and gives the stance; Charged Slash does the damage, so level that gem first.
 
-Master at Arms comes at the first trial. The source takes Lessons in War (Brinerot, which pairs with Blade Conduit) first, then Formative Years, then Manifold Master (an extra weapon set and a free weapon mastery per set) and Defensive Styles: Abundance; swap the last two if you are dying. On the tree, Heavy Blade first, then For Justice and For Battle, which need Ancestrally Boosted skills from a two-handed weapon implicit.
+[[Cyclone]] unlocks around level 23, but do not switch yet. It needs three things: [[Greentusk]], [[Wake of Destruction]] and Ancestral Call I. The switch depends on your items, not on your level. Until you own them, Charged Slash finishes the campaign just as well.
+
+With the uniques in hand, [[Engage]] builds Frenzy Charges, [[Gladiator's Prowess]] spends one to put you in Blood Stance and Sand Stance together, and Cyclone benefits from both. Wake of Destruction leaves Shocked Ground behind you, and spinning through it makes Cyclone stronger.
+
+## What 1.0.1 Changed
+
+Cyclone launched weak, which is why the source moved the campaign to Charged Slash. Patch 1.0.1 raised its base damage by about 28% at all levels and made its minimum channel time and its recovery much shorter. The source was last updated on December 15, before the patch, so its advice on when to switch does not take this into account. Greentusk also gained a Verisium upgrade.
+
+## Weapon Sets
+
+Manifold Master comes first in the ascendancy because it gives a third weapon set.
+
+- **Set I:** your two-handed sword, for Cyclone, Charged Slash and everything else.
+- **Set II:** during the campaign, a buckler for [[Parry]].
+- **Set III:** Greentusk and another one-handed sword, for Engage and Gladiator's Prowess. Lock both skills to this set. Gladiator's Prowess only works with two weapons.
 
 ## Playstyle
 
-**Packs.** Hold [[Cyclone]] through them; Shroud to reposition. Before 22: Sword Slash, then Sand Scour on the softened pack.
+**Campaign.** Bloodied Blade, Charged Slash, repeat. Add [[Intimidate]] when you want more damage.
 
-**Bosses.** The warcries on the dagger set first, then back to the sword: Blade Conduit, Echoing Strikes and channel Cyclone on the boss. With Raging Cry, the warcries build Rage even with nothing around. From Act 4, a Worldcutter (two-handed sword, level 42) is the usual addition for bosses.
+**Cyclone.** Engage, Gladiator's Prowess, then Cyclone for 6 to 8 seconds, and start again. While leveling, [[Blade Conduit]] drops Shocked Ground: spin into it at once.
+
+**No Greentusk yet?** [[Hiltless]] also gives you Blood Stance. Otherwise, use Parry, then Bloodied Blade, then your damage skill.
+
+## Passives and Ascendancy
+
+Go straight to Overwhelm, then Devastation and Finality. In maps, take Iron Reflexes to turn your evasion into armour.
+
+Manifold Master first, with Weapon Mastery: Determination. Then Formative Years for [[Blood of the Arena]] and Traditions of Combat. Defensive Styles comes last and lets leeched life overflow.
 
 ## Gear Priorities
 
-A two-handed sword (a Corroded Longsword to start) with % increased physical damage, then flat physical or elemental damage, attack speed and +levels to melee skills. A Simple Dagger in set II, then a Moon Dagger. Flat damage on rings and gloves scales very well in the campaign. Movement speed boots first, always; then life, armour and resistances on the rest.
+- **Two-handed sword:** physical damage first, then +levels to melee skills, then attack speed. If you must take an element, take lightning.
+- **Boots:** movement speed above all, until Wake of Destruction.
+- **Rings and gloves:** flat physical damage first. Attack speed is good on gloves.
+- **Everything else:** life, armour and resistances.
+- **Early maps:** the build goes fully physical. The source found the elemental version too weak in higher map tiers.
+- **Endgame:** two two-handed swords with Giant's Blood, but only when both have +3 or more to melee or attack skills. [[Berek's Grip]] then replaces Wake of Destruction, with [[Ryslatha's Coil]] and [[Blood Price]].
 
 ## FAQ
 
-**What goes in weapon set II?** A dagger with Shroud and the three warcries. Any dagger works at first.
+**When should I switch to Cyclone?** When Greentusk, Wake of Destruction and Ancestral Call I are all in hand. The source's planner shows it at level 46-65.
 
-**Earthrend or Cyclone?** Earthrend comes earlier and pairs with Blade Plunge for packs and bosses; Cyclone is simpler to play and the safe pick if you cannot decide.
+**Can I stay on Charged Slash?** Yes. The source has a separate endgame guide for it, and it stays on the bar here too.
 
-**Can I take Knight first?** Yes: Knight at the first trial for War Banner and the Vaal standard, then respec to Master at Arms in Act 3 for about 7,000 gold.
+**Which Spirit skill first?** [[Herald of Ash]]. Move to [[Herald of Blood]] once Engage gives you Blood Stance.
 
-**Where is Blood Rage?** In 1.0 it is cut from the spear gem list, not the sword list.
-
-**Why Chaos Attunement on a fire and physical build?** In 1.0 it has no downside and adds extra chaos damage.
+**I run out of mana.** Look for mana leech on one ring.

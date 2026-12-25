@@ -5,6 +5,7 @@ ascendancy: Martial Artist
 author: Exile Codex
 updated: 2026-11-08
 patch: 0.5.5
+legacy: true
 source:
   title: "Forbidden Rites ladder: Martial Artist using Flicker Strike"
   author: Hendecagon (poe.ninja)

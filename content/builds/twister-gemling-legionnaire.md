@@ -5,6 +5,7 @@ ascendancy: Gemling Legionnaire
 author: Exile Codex
 updated: 2026-11-07
 patch: "0.5.5"
+legacy: true
 source:
   title: Gemling Legionnaire Twister Build Guide
   author: Goratha (Maxroll)
@@ -16,8 +17,6 @@ damage: Elemental
 playstyle: Ranged attack
 difficulty: hard
 budget: medium
-tiers:
-  starter: S
 pros:
   - Screen-wide clear once Whirling Slash and Barrage are combined
   - Whirling Slash doubles as fast movement

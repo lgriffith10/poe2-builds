@@ -5,6 +5,7 @@ ascendancy: Martial Artist
 author: Exile Codex
 updated: 2026-11-15
 patch: "0.5.5"
+legacy: true
 source:
   title: "Hollow Form Whirling Assault Martial Artist Build Guide"
   author: "manni (Maxroll)"
@@ -16,8 +17,6 @@ damage: Physical / Lightning
 playstyle: Melee
 difficulty: medium
 budget: low
-tiers:
-  starter: S
 pros:
   - "Smooth playstyle: hold Hollow Form and let the clones work"
   - "Self-sufficient early variant without expensive items"

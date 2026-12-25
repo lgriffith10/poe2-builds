@@ -3,13 +3,13 @@ title: Djinn Minion Disciple of Varashta
 class: Sorceress
 ascendancy: Disciple of Varashta
 author: Exile Codex
-updated: 2026-11-07
-patch: "0.5.5"
+updated: 2026-12-25
+patch: "1.0.1"
 source:
   title: Disciple of Varashta Minion Build Guide
   author: Helmbreaker (Maxroll)
   url: https://maxroll.gg/poe2/build-guides/disciple-of-varashta-minion-build-guide
-  updated: 2026-11-06
+  updated: 2026-12-24
 summary: Sorceress minion army led by the djinn Kelari and Ruzhan, whose command skills deliver huge physical and fire bursts while skeletons hold the line.
 tags: [minion, djinn, energy shield, commands]
 damage: Physical / Fire
@@ -17,9 +17,11 @@ playstyle: Minions
 difficulty: medium
 budget: low
 tiers:
-  starter: S
+  starter: A
   endgame: A
   bossing: S
+tierChanges:
+  starter: down
 pros:
   - Very tanky energy shield character
   - Very high damage from the djinn command skills
@@ -27,67 +29,39 @@ cons:
   - Many buttons to press for full damage
   - Lots of minions on screen hurt visual clarity
 skills:
-  - gem: Kelari, the Tainted Sands
-    supports: [Muster, Bidding II, Pure Brutality, Heft, Minion Mastery]
-    note: Djinn whose commands deal high physical area damage
-  - gem: Ruzhan, the Blazing Sword
-    supports: [Muster, Long Fuse II, Bidding II, Magnified Area II, Fire Attunement]
-    note: Fire djinn; Ruzhan's Gambit creates fire tornadoes
-  - gem: Frost Bomb
-    supports: [Long Fuse II, Spell Echo, Overabundance II, Potent Exposure]
-    note: Applies exposure and makes Ruzhan attack
-  - gem: Pain Offering
-    supports: [Elemental Army, Meat Shield II, Danse Macabre, Prolonged Duration II]
-    note: Minion damage buff for large packs and bosses
-  - gem: Elemental Weakness
+  - gem: "Kelari, the Tainted Sands"
+    supports: [Bidding II, Kurgal's Leash, Brutality II, Heft, Minion Mastery]
+    note: "Djinn whose commands deal high physical area damage"
+  - gem: "Ruzhan, the Blazing Sword"
+    supports: [Long Fuse II, Bidding II, Fire Attunement, Magnified Area II, Minion Mastery]
+    note: "Fire djinn; Ruzhan's Gambit creates fire tornadoes"
+  - gem: "Bind Spectre"
+    supports: [Pierce III, Wildshards II, Muster, Tecrod's Revenge, Feeding Frenzy II]
+    note: "Chaos Zealots that cast Spark, mainly for bosses"
+  - gem: "Frost Bomb"
+    supports: [Long Fuse II, Overabundance II, Spell Echo, Potent Exposure, Prolonged Duration II]
+    note: "Applies exposure and makes Ruzhan attack"
+  - gem: "Pain Offering"
+    supports: [Danse Macabre, Sacrificial Offering, Meat Shield II, Elemental Army, Magnified Area II]
+    note: "Minion damage buff for large packs and bosses"
+  - gem: "Elemental Weakness"
     supports: [Efficiency II, Heightened Curse, Cursed Ground, Prolonged Duration II]
-    note: Curse bosses before the fight
-  - gem: Skeletal Warrior
-    supports: [Last Gasp, Meat Shield II, Deathmarch]
-    note: Front line
-  - gem: Skeletal Cleric
-    supports: [Last Gasp, Rapid Casting II, Meat Shield II]
-    note: Revives minions
-  - gem: Skeletal Reaver
-    supports: [Last Gasp, Muster, Rage III, Feeding Frenzy II]
-  - gem: Skeletal Storm Mage
-    supports: [Muster, Shock, Overamplification, Feeding Frenzy II]
-  - gem: Skeletal Sniper
-    supports: [Last Gasp, Maim, Chain III]
-  - gem: Wolf Pack
-    supports: [Muster, Last Gasp, Loyalty, Rage III, Feeding Frenzy II]
-gemPriority:
-  skills:
-    - label: "First    (Max level 7 Volcano)"
-      gems: [Volcano, Skeletal Sniper]
-    - label: ""
-      gems: [Unearth, Contagion, Frost Bomb]
-    - label: ""
-      gems: [Skeletal Arsonist, Freezing Mark, Skeletal Reaver, Skeletal Sniper, Pain Offering, Skeletal Storm Mage]
-    - label: "Act 4 (Use one or two)"
-      gems: [Skeletal Cleric]
-    - label: "Swap to Powered Zealot Spectres in the Interlude"
-      gems: [Bind Spectre, Elemental Weakness]
-  spirit:
-    - label: "ACT I (The King in The Mist)"
-      gems: [Raging Spirits]
-    - label: "ACT II (Golden Tomb)"
-      gems: [Raging Spirits]
-    - label: "ACT III (The Azak Bog Witch)"
-      gems: [Wolf Pack]
-  supports:
-    - label: "Act I"
-      gems: [Multishot I, Fire Attunement, Ignite I, Last Gasp, Arcane Surge, Lightning Attunement, Rapid Casting I]
-    - label: "Act II"
-      gems: [Multishot II, Bidding I, Elemental Armament II, Mark for Death I, Armour Demolisher I, Fire Attunement, Last Gasp]
-    - label: "Act Iii"
-      gems: [Muster, Bidding I, Loyalty, Last Gasp]
-    - label: ""
-      gems: [Last Gasp, Meat Shield II]
-    - label: "Act 4"
-      gems: [Bidding II, Long Fuse I, Feeding Frenzy II, Danse Macabre, Meat Shield II, Elemental Army, Muster]
-    - label: "Interludes"
-      gems: [Pierce III, Wildshards II, Pure Brutality, Maim, Cursed Ground, Heightened Curse, Efficiency II, Chain III, Mobility, Heft]
+    note: "Curse bosses before the fight"
+  - gem: "Skeletal Cleric"
+    supports: [Last Gasp, Rapid Casting II, Meat Shield II, Essence Harvest]
+    note: "Heals the army and strengthens Muster"
+  - gem: "Wolf Pack"
+    supports: [Last Gasp, Loyalty, Brutality II, Rage III, Feeding Frenzy II]
+    note: "Front line; Loyalty reduces the damage you take"
+  - gem: "Ravenous Swarm"
+    supports: [Rage III, Rapid Attacks II, Brutality II, Uruk's Smelting, Overabundance I]
+    note: "Swarm of extra minions, breaks armour"
+  - gem: "Skeletal Sniper"
+    supports: [Last Gasp, Maim, Chain III, Essence Harvest]
+    note: "One is enough"
+  - gem: "Convalescence"
+    supports: [Second Wind II, Cooldown Recovery II, Prolonged Duration II, Rapid Casting II]
+    note: "Restarts energy shield recharge when you are low"
 leveling:
   - name: "Campaign"
     steps:
@@ -95,232 +69,237 @@ leveling:
         skills:
           - gem: "Firebolt"
           - gem: "Spark"
-          - gem: "Skeletal Sniper"
-            supports: [Multishot I, Fire Attunement]
+            supports: [Unleash]
           - gem: "Volcano"
-            supports: [Ignite I]
+            supports: [Overabundance I, Fire Attunement]
           - gem: "Skeletal Warrior"
+            supports: [Last Gasp]
+          - gem: "Frost Bomb"
+          - gem: "Skeletal Arsonist"
+            supports: [Multishot I, Last Gasp]
           - gem: "Unearth"
       - name: "Act 1 Step 2"
         skills:
-          - gem: "Unearth"
-          - gem: "Skeletal Sniper"
-            supports: [Multishot I, Fire Attunement]
           - gem: "Volcano"
-            supports: [Ignite I, Arcane Surge]
-          - gem: "Skeletal Warrior"
-            supports: [Last Gasp]
-          - gem: "Contagion"
+            supports: [Overabundance I, Arcane Surge]
           - gem: "Frost Bomb"
-      - name: "Act 1 Step 3"
-        skills:
-          - gem: "Unearth"
-            supports: [Lightning Attunement, Rapid Casting I]
-          - gem: "Skeletal Sniper"
+          - gem: "Skeletal Warrior"
+            supports: [Last Gasp, Lightning Attunement]
+          - gem: "Skeletal Arsonist"
             supports: [Multishot I, Last Gasp]
-          - gem: "Volcano"
-            supports: [Ignite I, Arcane Surge]
-          - gem: "Skeletal Warrior"
-          - gem: "Raging Spirits"
-            supports: [Fire Attunement, Last Gasp]
-          - gem: "Frost Bomb"
-      - name: "Act 2 & Snipers"
-        skills:
           - gem: "Unearth"
-            supports: [Lightning Attunement, Rapid Casting I]
-          - gem: "Volcano"
-            supports: [Ignite I, Arcane Surge]
-          - gem: "Skeletal Warrior"
           - gem: "Raging Spirits"
-            supports: [Fire Attunement, Last Gasp, Elemental Armament II]
-          - gem: "Skeletal Sniper"
-            supports: [Last Gasp, Multishot II]
+            supports: [Last Gasp, Elemental Armament I]
+      - name: "Act 2"
+        skills:
+          - gem: "Volcano"
+            supports: [Overabundance I, Arcane Surge]
           - gem: "Frost Bomb"
+          - gem: "Skeletal Warrior"
+            supports: [Last Gasp, Lightning Attunement]
+          - gem: "Unearth"
+          - gem: "Skeletal Arsonist"
+            supports: [Multishot II, Last Gasp]
+          - gem: "Raging Spirits"
+            supports: [Last Gasp, Elemental Armament II, Rapid Attacks I]
       - name: "Act 2 & Djinns"
         skills:
           - gem: "Volcano"
             supports: [Arcane Surge, Rapid Casting I]
+          - gem: "Frost Bomb"
+            supports: [Potent Exposure]
           - gem: "Skeletal Warrior"
             supports: [Last Gasp]
-          - gem: "Raging Spirits"
-            supports: [Fire Attunement, Last Gasp, Elemental Armament II]
           - gem: "Skeletal Arsonist"
-            supports: [Multishot II, Last Gasp, Fire Attunement]
+            supports: [Multishot II, Last Gasp, Elemental Armament II]
+          - gem: "Raging Spirits"
+            supports: [Last Gasp, Elemental Armament II, Rapid Attacks I]
           - gem: "Kelari, the Tainted Sands"
             supports: [Bidding I, Lightning Attunement]
-          - gem: "Frost Bomb"
-          - gem: "Freezing Mark"
-            supports: [Mark for Death I, Armour Demolisher I]
+          - gem: "Elemental Weakness"
+            supports: [Efficiency I]
+          - gem: "Ravenous Swarm"
+            supports: [Brutality II, Overabundance I]
       - name: "Act 3 & New Supports"
         skills:
           - gem: "Volcano"
             supports: [Arcane Surge, Rapid Casting I]
           - gem: "Skeletal Warrior"
-            supports: [Last Gasp]
+            supports: [Last Gasp, Rapid Attacks I]
           - gem: "Skeletal Arsonist"
-            supports: [Multishot II, Last Gasp, Muster]
+            supports: [Multishot II, Feeding Frenzy I, Last Gasp]
           - gem: "Ruzhan, the Blazing Sword"
-            supports: [Muster, Bidding I, Fire Attunement]
+            supports: [Bidding I, Fire Attunement, Chaos Attunement]
           - gem: "Kelari, the Tainted Sands"
-            supports: [Bidding I, Lightning Attunement, Muster]
+            supports: [Bidding I, Lightning Attunement, Chaos Attunement]
           - gem: "Wolf Pack"
-            supports: [Last Gasp, Loyalty, Muster]
-          - gem: "Skeletal Sniper"
-            supports: [Last Gasp]
-          - gem: "Skeletal Reaver"
-            supports: [Last Gasp]
-          - gem: "Freezing Mark"
-            supports: [Mark for Death I, Armour Demolisher I]
+            supports: [Last Gasp, Loyalty, Brutality II]
+          - gem: "Raging Spirits"
+            supports: [Last Gasp, Feeding Frenzy I, Elemental Armament II]
+          - gem: "Ravenous Swarm"
+            supports: [Brutality II, Overabundance I, Rapid Attacks I]
           - gem: "Skeletal Storm Mage"
             supports: [Last Gasp]
-          - gem: "Pain Offering"
-            supports: [Meat Shield II]
+          - gem: "Elemental Weakness"
+            supports: [Cursed Ground, Efficiency I]
       - name: "Act 4 & Vaal Guards"
-        skills:
-          - gem: "Volcano"
-            supports: [Arcane Surge, Rapid Casting I]
-          - gem: "Skeletal Warrior"
-            supports: [Last Gasp]
-          - gem: "Ruzhan, the Blazing Sword"
-            supports: [Muster, Bidding II, Long Fuse I]
-          - gem: "Kelari, the Tainted Sands"
-            supports: [Lightning Attunement, Bidding II, Muster]
-          - gem: "Wolf Pack"
-            supports: [Last Gasp, Loyalty, Muster]
-          - gem: "Skeletal Sniper"
-            supports: [Last Gasp, Maim]
-          - gem: "Skeletal Reaver"
-            supports: [Last Gasp, Muster]
-          - gem: "Freezing Mark"
-            supports: [Mark for Death I, Armour Demolisher I]
-          - gem: "Skeletal Storm Mage"
-            supports: [Last Gasp]
-          - gem: "Pain Offering"
-            supports: [Meat Shield II, Danse Macabre]
-          - gem: "Skeletal Cleric"
-            supports: [Last Gasp, Meat Shield II]
-      - name: "Interludes Powered Zealots"
         skills:
           - gem: "Volcano"
             supports: [Arcane Surge, Rapid Casting I, Mobility]
           - gem: "Skeletal Warrior"
+            supports: [Last Gasp, Rapid Attacks I]
+          - gem: "Ruzhan, the Blazing Sword"
+            supports: [Bidding II, Fire Attunement, Long Fuse I]
+          - gem: "Kelari, the Tainted Sands"
+            supports: [Bidding II, Lightning Attunement, Chaos Attunement]
+          - gem: "Wolf Pack"
+            supports: [Last Gasp, Loyalty, Brutality II]
+          - gem: "Ravenous Swarm"
+            supports: [Brutality II, Overabundance I, Rapid Attacks II]
+          - gem: "Raging Spirits"
+            supports: [Last Gasp, Feeding Frenzy I, Elemental Armament II]
+          - gem: "Vulnerability"
+            supports: [Cursed Ground, Efficiency I]
+          - gem: "Pain Offering"
+            supports: [Meat Shield II, Danse Macabre]
+      - name: "Act 5 - 6 Vaal Guards"
+        skills:
+          - gem: "Volcano"
+            supports: [Arcane Surge, Rapid Casting II, Mobility]
+          - gem: "Skeletal Warrior"
             supports: [Last Gasp, Meat Shield II]
           - gem: "Ruzhan, the Blazing Sword"
-            supports: [Muster, Long Fuse II, Bidding II, Fire Attunement]
+            supports: [Long Fuse II, Bidding II, Fire Attunement, Chaos Attunement]
           - gem: "Kelari, the Tainted Sands"
-            supports: [Muster, Bidding II, Pure Brutality, Heft]
+            supports: [Bidding II, Lightning Attunement, Chaos Attunement, Heft]
           - gem: "Wolf Pack"
-            supports: [Muster, Loyalty, Last Gasp, Feeding Frenzy II]
-          - gem: "Skeletal Sniper"
-            supports: [Last Gasp, Maim, Chain III]
-          - gem: "Skeletal Reaver"
-            supports: [Last Gasp, Muster, Feeding Frenzy II]
-          - gem: "Freezing Mark"
-            supports: [Mark for Death I, Armour Demolisher I]
+            supports: [Loyalty, Last Gasp, Rage III, Feeding Frenzy II]
+          - gem: "Ravenous Swarm"
+            supports: [Rage III, Rapid Attacks II, Brutality II, Overabundance I]
+          - gem: "Skeletal Storm Mage"
+            supports: [Last Gasp, Shock, Feeding Frenzy II]
           - gem: "Pain Offering"
             supports: [Elemental Army, Meat Shield II, Danse Macabre]
           - gem: "Skeletal Cleric"
             supports: [Last Gasp, Rapid Casting II, Meat Shield II]
-          - gem: "Elemental Weakness"
+          - gem: "Vulnerability"
             supports: [Cursed Ground, Efficiency II, Heightened Curse]
       - name: "Early Maps"
         skills:
-          - gem: "Skeletal Warrior"
-            supports: [Last Gasp, Meat Shield II, Deathmarch]
           - gem: "Pain Offering"
             supports: [Elemental Army, Meat Shield II, Danse Macabre, Prolonged Duration II]
           - gem: "Elemental Weakness"
             supports: [Efficiency II, Heightened Curse, Cursed Ground, Prolonged Duration II]
           - gem: "Skeletal Cleric"
-            supports: [Last Gasp, Rapid Casting II, Meat Shield II]
+            supports: [Last Gasp, Meat Shield II, Essence Harvest, Rapid Casting II]
           - gem: "Frost Bomb"
             supports: [Long Fuse II, Spell Echo, Overabundance II, Potent Exposure]
           - gem: "Ruzhan, the Blazing Sword"
-            supports: [Muster, Long Fuse II, Bidding II, Magnified Area II, Fire Attunement]
+            supports: [Long Fuse II, Bidding II, Fire Attunement, Minion Mastery, Magnified Area II]
           - gem: "Kelari, the Tainted Sands"
-            supports: [Muster, Bidding II, Pure Brutality, Heft, Minion Mastery]
+            supports: [Bidding II, Brutality II, Heft, Minion Mastery, Chaos Attunement]
           - gem: "Wolf Pack"
-            supports: [Muster, Last Gasp, Loyalty, Rage III, Feeding Frenzy II]
+            supports: [Last Gasp, Loyalty, Rage III, Feeding Frenzy I, Brutality II]
+          - gem: "Ravenous Swarm"
+            supports: [Rage III, Rapid Attacks II, Brutality II, Armour Demolisher II, Overabundance I]
           - gem: "Skeletal Sniper"
-            supports: [Last Gasp, Maim, Chain III]
-          - gem: "Skeletal Reaver"
-            supports: [Last Gasp, Muster, Rage III, Feeding Frenzy II]
-          - gem: "Skeletal Storm Mage"
-            supports: [Muster, Shock, Overamplification, Feeding Frenzy II]
+            supports: [Last Gasp, Maim, Chain III, Essence Harvest]
     rotations:
-      - name: "Act1 Step 1 & 2"
+      - name: "Act1 Step 1"
         steps:
           - gem: "Volcano"
-            label: "Command skill"
-          - gem: "Skeletal Sniper"
-          - gem: "Spark"
-            label: "Aoe dmg"
-          - gem: "Contagion"
-          - gem: "Unearth"
-            label: "Corpses"
+            label: "All enemies"
           - gem: "Frost Bomb"
             label: "Bosses/rares"
+          - gem: "Unearth"
+            label: "Corpses"
+          - gem: "Volcano"
+            label: "Spam cast for damage"
+          - gem: "Spark"
+            label: "Aoe damage"
       - name: "Act 1 - 2"
         steps:
           - gem: "Volcano"
-            label: "Command Skill"
-          - gem: "Skeletal Sniper"
-          - gem: "Volcano"
-            label: "Raging Spirits"
-          - gem: "Unearth"
-            label: "Corpses"
+            label: "All enemies"
           - gem: "Frost Bomb"
             label: "Bosses/rares"
+          - gem: "Unearth"
+            label: "Corpses"
+          - gem: "Volcano"
+            label: "Spam cast for Raging Spirits"
+          - gem: "Spark"
+            label: "Aoe damage"
       - name: "Djinns Clearing"
         steps:
           - gem: "Kelari's Deception"
-            label: "Clearing djinn skills"
-          - gem: "Ruzhan's Gambit"
+            label: "All enemies"
           - gem: "Kelari, the Tainted Sands"
+            label: "Brutality"
+          - gem: "Ruzhan's Gambit"
+            label: "Aoe damage"
           - gem: "Volcano"
             label: "Ruzhan attack"
-          - gem: "Ruzhan, the Blazing Sword"
+          - gem: "Kelari, the Tainted Sands"
+            label: "Brutality"
+          - gem: "Kelari's Deception"
+          - gem: "Ruzhan's Gambit"
+          - gem: "Volcano"
+            label: "Ruzhan attack"
       - name: "Djinns Bossing"
         steps:
           - gem: "Ruzhan's Gambit"
-            label: "Pre-cast before fight starts"
+            label: "Pre-cast at start"
           - gem: "Pain Offering"
-          - gem: "Freezing Mark"
-            label: "Cast Mark and two Kelaris Brutality at the start of the fight"
+            label: "Pre-cast at start"
           - gem: "Kelari, the Tainted Sands"
+            label: "Cast Brutality two times"
           - gem: "Kelari's Deception"
             label: "Cast 3x in a row"
-          - gem: "Volcano"
-            label: "Keep casting"
-          - gem: "Kelari, the Tainted Sands"
           - gem: "Kelari's Deception"
+            label: "Cast on cooldown"
+          - gem: "Kelari, the Tainted Sands"
+            label: "Brutality"
+          - gem: "Volcano"
+            label: "Ruzhan attack"
           - gem: "Ruzhan's Gambit"
+            label: "Cast on cooldown"
 rotations:
-  - name: "Clearing"
+  - name: "Mapping"
     steps:
-      - gem: "Ruzhan's Gambit"
-        label: "Main clearing skills"
-      - gem: "Kelari's Deception"
-      - gem: "Frost Bomb"
-      - gem: "Kelari, the Tainted Sands"
-        label: "Kelari's Brutality"
       - gem: "Pain Offering"
-        count: 3
-        label: "Buff on abysses and breaches"
+        label: "Rares & Bosses"
+      - gem: "Convalescence"
+        label: "ES recovery"
+      - gem: "Ruzhan's Gambit"
+        label: "Aoe damage"
+      - gem: "Kelari's Deception"
+        label: "All enemies"
+      - gem: "Kelari, the Tainted Sands"
+        label: "Brutality"
+      - gem: "Frost Bomb"
+        label: "Ruzhan attack"
   - name: "Bossing"
     steps:
       - gem: "Elemental Weakness"
-        label: "Pre-cast before fight & Keep up at all times"
+        label: "Pre-cast at start"
       - gem: "Pain Offering"
+        label: "Pre-cast at start"
       - gem: "Ruzhan's Gambit"
-      - gem: "Frost Bomb"
+        label: "Pre-cast at start"
       - gem: "Kelari, the Tainted Sands"
-        label: "Cast Brutality at the start of the fight"
+        label: "Cast Brutality two times"
       - gem: "Kelari's Deception"
-        label: "Skills to cast during fight"
+        label: "Cast 3x in a row"
+      - gem: "Convalescence"
+        label: "ES recovery"
+      - gem: "Kelari's Deception"
+        label: "Cast on cooldown"
       - gem: "Kelari, the Tainted Sands"
+        label: "Brutality"
       - gem: "Frost Bomb"
+        label: "Ruzhan attack"
       - gem: "Ruzhan's Gambit"
+        label: "Cast on cooldown"
 campaignChoices:
   relics: charges
   venom: mana
@@ -331,39 +310,37 @@ campaignChoices:
   kaimana: defences
 gear:
   weapon:
-    base: Rattling Sceptre
-    mods: [+Level of all Minion Skills, Allies in Presence deal Increased Damage, Allies in Presence Critical Damage Bonus, Increased Spirit, Presence Area]
-    runes: ["Primate Idol: Allies in your Presence deal 40% increased Damage", "Xipocado's Soul Core of Dominion: Minions deal 40% increased Damage with Command Skills"]
+    base: Chronal Sceptre
+    mods: [+Level of all Minion Skills, Increased Allies in presence Damage, +Spirit, Presence Area, Critical Damage Bonus, Allies in Presence Critical Hit Chance]
+    runes: ["Primate Idol: Allies in your Presence deal 40% increased Damage"]
   offhand:
-    base: Painted Crest Shield
-    mods: [+Maximum Life, Chaos Resistance, Elemental Resistances]
-    runes: ["Greater Glacial Rune: +18% to Cold Resistance"]
+    unique: "Prism Guardian"
+    runes: ["Soul Core of Ticaba: Hits against you have 50% reduced Critical Damage Bonus"]
   helmet:
     base: Kamasan Tiara
-    mods: [+Level of all Minion Skills, Energy Shield, Increased Energy Shield]
+    mods: [+Level of all Minion Skills, Energy Shield, Elemental Resistances, +Intelligence]
     runes: ["Idol of Ralakesh: 8% increased Reservation Efficiency of Minion Skills"]
   body:
-    unique: Enfolding Dawn
-    runes: ["Greater Desert Rune: +18% to Fire Resistance", "Greater Glacial Rune: +18% to Cold Resistance"]
+    unique: "Silks of Veneration"
+    runes: ["Craiceann's Rune of Warding: 50% reduced effect of Curses on you", "Greater Iron Rune: 18% increased Armour, Evasion and Energy Shield"]
   gloves:
     base: Vaal Gloves
-    mods: [Energy Shield, Increased Energy Shield, +Maximum Life, Cold Resistance]
-    runes: ["Cadigan's Epiphany: Destroys all Augment Sockets on the item to create a Jewel Socket"]
+    mods: [Energy Shield, Elemental Resistances, +Attributes]
+    runes: ["Greater Storm Rune: +18% to Lightning Resistance"]
   boots:
-    unique: Bones of Ullr
-    runes: ["Farrul's Rune of the Chase: 5% increased Movement Speed", "Legacy of Wanderlust"]
+    unique: "Bones of Ullr"
+    runes: ["Farrul's Rune of the Chase: 5% increased Movement Speed"]
   amulet:
     base: Lapis Amulet
-    mods: [+Level of all Minion Skills, Increased Energy Shield, Fire Resistance]
+    mods: [+Level of all Minion Skills, +Spirit, Energy Shield, Elemental Resistances, +Attributes]
   ring1:
     base: Sapphire Ring
-    mods: [+Maximum Life, Minions deal Increased Damage, Cold Resistance]
+    mods: [Increased Minion Damage, Minions Break Armour, Elemental Resistances, +Attributes, Minion Cooldown Recovery, Critical Damage Bonus]
   ring2:
-    base: Topaz Ring
-    mods: [+Maximum Life, Minions deal Increased Damage, Lightning Resistance]
+    unique: "Evergrasping Ring"
   belt:
-    base: Double Belt
-    mods: [Increased Damage with Command Skills, +Maximum Life, Fire Resistance]
+    base: Heavy Belt
+    mods: [Increased Command Skill Damage, Elemental Resistances, Minion Additional Projectile Chance, +Strength, Minion Damage per Different Command Skill, Minion Area of Effect]
   weapon2:
     base: Chiming Staff
     mods: [+Level of all Spell Skills]
@@ -405,66 +382,62 @@ gearStages:
       mods: [Elemental Resistances, +Maximum Life, Chaos Resistance, +Strength, Armour, +Maximum Mana]
     weapon2:
       unique: Trenchtimbre
-      runes: ["Lesser Resolve Rune: +6 to Intelligence"]
     offhand2:
       base: Rattling Sceptre
       mods: [+Level of all Minion Skills, Increased Allies in presence Damage, +Spirit]
-      runes: ["Primate Idol: Allies in your Presence deal 40% increased Damage"]
   mapping:
     weapon:
-      base: Rattling Sceptre
-      mods: [+Level of all Minion Skills, +Spirit, Increased Allies in presence Damage, Critical Damage Bonus]
-      runes: ["Xipocado's Soul Core of Dominion: Minions deal 40% increased Damage with Command Skills"]
+      base: Chronal Sceptre
+      mods: [+Level of all Minion Skills, +Spirit, Increased Allies in presence Damage, Critical Damage Bonus, Allies in Presence Critical Hit Chance, Allies in Presence Cast Speed]
+      runes: ["Primate Idol: Allies in your Presence deal 40% increased Damage"]
     offhand:
       base: Painted Crest Shield
-      mods: [Block Chance, +Maximum Life, Chaos Resistance, Elemental Resistances, +Attributes]
+      mods: [+Maximum Life, Chaos Resistance, Elemental Resistances, Maximum Elemental Resistances, +Attributes]
       runes: ["Greater Glacial Rune: +18% to Cold Resistance"]
     helmet:
       base: Kamasan Tiara
       mods: [+Level of all Minion Skills, Elemental Resistances, Energy Shield, +Maximum Life, +Intelligence]
-      runes: ["Idol of Ralakesh: 8% increased Reservation Efficiency of Minion Skills"]
+      runes: ["Soul Core of Tacati: +13% to Chaos Resistance"]
     body:
       unique: "Enfolding Dawn"
       runes: ["Greater Desert Rune: +18% to Fire Resistance", "Greater Glacial Rune: +18% to Cold Resistance"]
     gloves:
       base: Vaal Gloves
       mods: [Energy Shield, Elemental Resistances, +Maximum Life, +Attributes]
-      runes: ["Greater Storm Rune: +18% to Lightning Resistance"]
+      runes: ["Soul Core of Tacati: +13% to Chaos Resistance"]
     boots:
       unique: "Bones of Ullr"
-      runes: ["Farrul's Rune of the Chase: 5% increased Movement Speed", "Greater Desert Rune: +18% to Fire Resistance"]
+      runes: ["Soul Core of Tacati: +13% to Chaos Resistance"]
     amulet:
-      base: Lapis Amulet
-      mods: [+Level of all Minion Skills, +Spirit, Elemental Resistances, Energy Shield, +Attributes, +Maximum Life]
+      unique: "Bonemeld"
     ring1:
       base: Sapphire Ring
-      mods: [Elemental Resistances, Increased Minion Damage, +Attributes, +Maximum Life]
+      mods: [Elemental Resistances, Increased Minion Damage, +Attributes, +Maximum Life, Minion Cooldown Recovery]
     ring2:
       base: Topaz Ring
-      mods: [Elemental Resistances, Increased Minion Damage, +Attributes, +Maximum Life]
+      mods: [Elemental Resistances, Increased Minion Damage, +Attributes, +Maximum Life, Minion Cooldown Recovery]
     belt:
       base: Double Belt
-      mods: [Increased Minion commanded skill Damage, Elemental Resistances, +Maximum Life, +Strength, Minion Area of Effect]
+      mods: [Increased Command Skill Damage, Elemental Resistances, +Maximum Life, +Strength, Minion Area of Effect, Minion Damage per Different Command Skill]
     weapon2:
       base: Chiming Staff
       mods: [+Level of all Spell Skills]
   endgame:
     weapon:
-      base: Rattling Sceptre
-      mods: [+Level of all Minion Skills, +Spirit, Increased Allies in presence Damage]
-      runes: ["Xipocado's Soul Core of Dominion: Minions deal 40% increased Damage with Command Skills"]
+      base: Chronal Sceptre
+      mods: [+Level of all Minion Skills, +Spirit, Increased Allies in presence Damage, Presence Area, Allies in Presence Cast Speed]
+      runes: ["Primate Idol: Allies in your Presence deal 40% increased Damage"]
     offhand:
       base: Sacred Focus
       mods: [+Level of all Minion Skills, Energy Shield, Elemental Resistances, +Intelligence, Increased Cast Speed]
-      runes: ["Greater Iron Rune: 18% increased Physical Damage"]
+      runes: ["Greater Iron Rune: 18% increased Armour, Evasion and Energy Shield"]
     helmet:
       base: Kamasan Tiara
-      mods: [+Level of all Minion Skills, Energy Shield, Elemental Resistances, +Intelligence]
+      mods: [+Level of all Minion Skills, Energy Shield, Elemental Resistances, +Intelligence, Spirit Reservation Efficiency]
       runes: ["Idol of Ralakesh: 8% increased Reservation Efficiency of Minion Skills"]
     body:
-      base: Sacramental Robe
-      mods: [+Spirit, Elemental Resistances, Energy Shield, +Intelligence]
-      runes: ["Craiceann's Rune of Warding: 50% reduced effect of Curses on you", "Perfect Iron Rune: 20% increased Armour, Evasion and Energy Shield"]
+      unique: "Silks of Veneration"
+      runes: ["Craiceann's Rune of Warding: 50% reduced effect of Curses on you", "Greater Iron Rune: 18% increased Armour, Evasion and Energy Shield"]
     gloves:
       base: Vaal Gloves
       mods: [Energy Shield, Elemental Resistances, +Attributes]
@@ -476,13 +449,14 @@ gearStages:
       base: Amber Amulet
       mods: [+Level of all Minion Skills, +Spirit, Elemental Resistances, Energy Shield, +Attributes]
     ring1:
-      unique: "Evergrasping Ring"
+      base: Topaz Ring
+      mods: [Critical Damage Bonus, Increased Minion Damage, Minion Cooldown Recovery]
     ring2:
       base: Topaz Ring
-      mods: [Increased Minion Damage, Critical Damage Bonus]
+      mods: [Increased Minion Damage, Minions Break Armour, Minion Cooldown Recovery, Critical Damage Bonus, Minion Elemental Resistances]
     belt:
       base: Heavy Belt
-      mods: [Increased Minion commanded skill Damage, Elemental Resistances, Minion Area of Effect, +Strength]
+      mods: [Increased Command Skill Damage, Elemental Resistances, Minion Additional Projectile Chance, Minion Damage per Different Command Skill, Mana Flask Recovery, Minion Area of Effect]
     weapon2:
       base: Chiming Staff
       mods: [+Level of all Spell Skills]
@@ -490,20 +464,20 @@ gearStages:
       unique: Prism Guardian
   minmax:
     weapon:
-      base: Rattling Sceptre
-      mods: [+Level of all Minion Skills, +Spirit, Increased Allies in presence Damage]
-      runes: ["Primate Idol: Allies in your Presence deal 40% increased Damage", "Xipocado's Soul Core of Dominion: Minions deal 40% increased Damage with Command Skills"]
+      base: Chronal Sceptre
+      mods: [+Level of all Minion Skills, +Spirit, Increased Allies in presence Damage, Presence Area, Allies in Presence Cast Speed]
+      runes: ["2× Primate Idol: Allies in your Presence deal 40% increased Damage"]
     offhand:
       base: Sacred Focus
       mods: [+Level of all Minion Skills, Energy Shield, Elemental Resistances, +Intelligence, Increased Cast Speed]
-      runes: ["2× Perfect Iron Rune: 20% increased Physical Damage"]
+      runes: ["2× Perfect Iron Rune: 20% increased Armour, Evasion and Energy Shield"]
     helmet:
       base: Ancestral Tiara
-      mods: [+Level of all Minion Skills, Energy Shield, Elemental Resistances, +Intelligence]
+      mods: [+Level of all Minion Skills, Energy Shield, Elemental Resistances, +Intelligence, Spirit Reservation Efficiency]
       runes: ["Idol of Ralakesh: 8% increased Reservation Efficiency of Minion Skills", "Raven-Touched Shard"]
     body:
       base: Sacramental Robe
-      mods: [+Spirit, Elemental Resistances, Energy Shield, +Intelligence]
+      mods: [+Spirit, Elemental Resistances, Energy Shield, +Intelligence, Spirit Reservation Efficiency]
       runes: ["Craiceann's Rune of Warding: 50% reduced effect of Curses on you", "2× Perfect Iron Rune: 20% increased Armour, Evasion and Energy Shield"]
     gloves:
       base: Vaal Gloves
@@ -516,42 +490,44 @@ gearStages:
       base: Portent Amulet
       mods: [+Level of all Minion Skills, +Spirit, Elemental Resistances, Energy Shield, +Attributes]
     ring1:
-      base: Ruby Ring
-      mods: [Increased Minion Damage, Critical Damage Bonus]
+      unique: "Kalandra's Touch"
     ring2:
       base: Topaz Ring
-      mods: [Increased Minion Damage, Critical Damage Bonus]
+      mods: [Increased Minion Damage, Critical Damage Bonus, Minion Cooldown Recovery, Minion Elemental Resistances]
     belt:
       base: Heavy Belt
-      mods: [+Level of all Minion Skills, Increased Minion commanded skill Damage, Minion Area of Effect, Elemental Resistances]
+      mods: [+Level of all Minion Skills, Minion Additional Projectile Chance, Increased Command Skill Damage, +Maximum Mana, Elemental Resistances, Mana Flask Recovery]
     weapon2:
       base: Chiming Staff
       mods: [+Level of all Spell Skills]
-    offhand2:
-      unique: Prism Guardian
 passives:
   attribute: int
   path:
-    - Gigantic Following
-    - At your Command
-    - Puppet Master Effect
-    - Lord of Horrors
-    - Archon of Undeath
-    - Necrotic Touch
-    - Grip of Evil
-    - Right Hand of Darkness
-    - Restless Dead
-    - Growing Swarm
-    - Enduring Archon
-    - Resurging Archon
-    - Dampening Shield
-    - Rapid Recharge
-    - Pure Energy
-    - Ingenuity
-    - Enhanced Barrier
-    - Melding
-    - Crystalline Flesh
-    - Insightfulness
+    - "Gigantic Following"
+    - "At your Command"
+    - "Endless Dance"
+    - "Lord of Horrors"
+    - "Right Hand of Darkness"
+    - "Archon of Undeath"
+    - "Necrotic Touch"
+    - "Hidden Hand"
+    - "Entropic Incarnation"
+    - "Enhanced Barrier"
+    - "Growing Swarm"
+    - "Relentless Fallen"
+    - "Necrotised Flesh"
+    - "Armed Force"
+    - "Pure Energy"
+    - "Dampening Shield"
+    - "Patient Barrier"
+    - "Ingenuity"
+    - "Melding"
+    - "Chaos Inoculation"
+    - "Rapid Recharge"
+    - "Insightfulness"
+    - "Profane Commander"
+    - "Vile Mending"
+    - "Grip of Evil"
   ascendancy: [Barya of Kelari, Kelari's Deception, Barya of Ruzhan, Ruzhan's Gambit, The Fourth Teaching, Sacred Rituals]
 farming:
   clear: 2
@@ -559,57 +535,80 @@ farming:
   tank: 3
   speed: 1
   style: minion
-  traits: [es]
+  traits: [es, ci]
 ---
-
 ## How It Works
 
-The Disciple of Varashta binds djinn to her service. Barya of Kelari and Kelari's Deception unlock the command skills of [[Kelari, the Tainted Sands]], who deals large physical area bursts. Barya of Ruzhan brings [[Ruzhan, the Blazing Sword]], who attacks whenever you cast a damaging spell such as [[Frost Bomb]], and whose Ruzhan's Gambit command lays traps that spawn fire tornadoes. A skeleton army and [[Wolf Pack]] fill out the ranks and keep enemies busy.
+The Disciple of Varashta binds djinn to her service. Barya of Kelari and Kelari's Deception unlock the command skills of [[Kelari, the Tainted Sands]], who deals large physical area bursts. Barya of Ruzhan brings [[Ruzhan, the Blazing Sword]], who attacks whenever you cast a damaging spell such as [[Volcano]] or [[Frost Bomb]]. His Ruzhan's Gambit command lays eight traps that spawn fire tornadoes. Chaos Zealot spectres that cast Spark help on bosses, and a small army keeps enemies busy.
 
-Defensively, the build is built on energy shield: The Fourth Teaching improves energy shield recharge and Sacred Rituals reduces physical damage taken. The source guide later moves to Chaos Inoculation around level 83, once you have roughly 5,000 to 6,000 energy shield.
+## Leveling
+
+Start with [[Volcano]] (never above level 5), [[Spark]] with [[Unleash]] and [[Frost Bomb]]. Buy a Rattling Sceptre from Una, summon two [[Skeletal Arsonist]]s and cast [[Unearth]] on corpses. After The King in the Mists, [[Raging Spirits]] turns each [[Volcano]] into two spirits. Kelari arrives with your first ascendancy and replaces [[Unearth]]. Respec four points at that moment, as the source trees show.
+
+At the end of Act 3, Vaal Guard spectres can replace the Arsonists. Until early maps, [[Volcano]] triggers Ruzhan's attacks.
 
 ## Playstyle
 
 **Mapping.**
 
 1. Command Ruzhan's Gambit to scatter fire tornado traps ahead of you.
-2. Throw [[Frost Bomb]] on packs for exposure and to make Ruzhan strike.
-3. Command Kelari's Deception on rares (consecutive casts deal more damage), and Kelari's Brutality when the others are on cooldown.
-4. Use [[Pain Offering]] on very large packs.
+2. Command Kelari's Deception. Consecutive casts deal 50% more damage, so aim them at rares.
+3. Use Kelari's Brutality when the others are on cooldown.
+4. Cast [[Frost Bomb]] on packs for exposure and to make Ruzhan strike.
+5. Use [[Pain Offering]] on very large packs, and [[Convalescence]] when your energy shield runs low.
 
-**Bossing.** Before the fight, curse with [[Elemental Weakness]], cast [[Pain Offering]] and lay Ruzhan's traps. Then cycle [[Frost Bomb]] and Kelari's commands.
+**Bossing.** Before the fight, curse with [[Elemental Weakness]], cast [[Pain Offering]] and lay Ruzhan's traps. Open with Kelari's Brutality twice for Critical Weakness, then Kelari's Deception three times in a row. After that, cycle the commands and [[Frost Bomb]] on cooldown.
+
+## Defences
+
+The build is built on energy shield: The Fourth Teaching improves energy shield recharge and Sacred Rituals reduces physical damage taken. [[Wolf Pack]] with [[Loyalty]] cuts hits by 10%. Around level 85, with roughly 5,000 to 6,000 energy shield, take Chaos Inoculation and add [[Convalescence]]. [[Silks of Veneration]] is a massive step in survivability at that point.
 
 ## Endgame Progression
 
 **Early maps.**
-- Cap resistances and meet attribute requirements first, with + minion levels on sceptre, helmet and amulet, and increased Spirit or + Spirit on body armour, amulet and sceptre to summon more minions.
-- A Rattling Sceptre is best, but any Shrine Sceptre works: it gives resistances and runs Upwelling II, Strong Hearted, Cool Headed and Vitality II without extra Spirit. Socket a Xipocado's Soul Core of Dominion or a Primate Talisman (better with sources of increased presence area).
-- Energy shield on every armour piece and the amulet, body armour and helmet first. Cast speed helps you use command skills faster.
-- Instill Splintering Force on the amulet, then replace Freezing Mark with Skeletal Storm Mage.
-- Runeforge Enfolding Dawn. Bones of Ullr for more minions (reservation efficiency and movement speed; the Verisium Anvil adds 5% movement speed). Talisman of Ralakesh in the helmet. Fluxes balance resistances; once capped, Greater Iron Runes add energy shield and a Soul Core of Tacati helps chaos resistance.
+
+- Cap resistances and meet attribute requirements first, with + minion levels on sceptre, helmet and amulet. Spirit on the body armour, amulet and sceptre means more minions.
+- A Chronal Sceptre is best, but any Shrine Sceptre or a Rattling Sceptre works. Socket a Xipocado's Soul Core of Dominion or a Primate Idol (better with increased presence area).
+- Three cheap uniques carry this stage: a Runeforged [[Enfolding Dawn]], a [[Bonemeld]] with +2 minion levels, and [[Bones of Ullr]] with high reservation efficiency (the Verisium Anvil adds 5% movement speed).
+- Energy shield on every other piece. Recharge rate and faster start of recharge are good defensive modifiers. Cast speed helps you use command skills faster.
+- Instill Essence Infusion on the amulet and put an Idol of Ralakesh in the helmet. Fluxes turn one resistance into another. Once capped, Greater Iron Runes add energy shield and a Soul Core of Tacati helps chaos resistance.
 
 **Mid (Chaos Inoculation).**
-- Maximum energy shield on every piece. A Sacramental or Vile Robe, Runeforged for more energy shield and Runic Ward. A Farrul's Rune of the Chase in the boots, ideally corrupted with 3-5% extra movement speed.
-- A rare ring with "Minions Break Armour equal to #% of Physical damage dealt": with it, instill Warlord Leader instead of Splintering Force. One Evergrasping Ring for extra minion chaos damage (its drawback no longer matters with CI), or a rare ring with several minion modifiers. Prism Guardian for Spirit.
 
-**Late.** Instill Dominion on the amulet. A high energy shield focus with +2 minion levels, Runeforged Bones of Ullr with 14-15% movement speed and 29-30% reservation efficiency, Lavianga's Spirits instead of the Ultimate Mana Flask, Cadigan's Epiphany in the gloves and a Craiceann's Rune of Warding in the body armour.
+- [[Silks of Veneration]], a [[Prism Guardian]], Warlord Leader on the amulet and a Farrul's Rune of the Chase in the boots.
+- One [[Evergrasping Ring]] for extra minion chaos damage: its drawback no longer matters with Chaos Inoculation. A rare ring with several minion modifiers also works.
+- [[Kurgal's Leash]] on Kelari and [[Tecrod's Revenge]] on the Zealots.
 
-**Min-max.** A Megalomaniac with Warlord Leader, Zarokh's Gift on the helmet with a Raven-Touched Shard. Powered by Verisium needs Runic Ward on boots, gloves and the helmet or body armour: around 120-150 is enough, so avoid Runeforging items that lose most of their energy shield. Avoid "Minions have +#% to all Elemental Resistances". Mageblood (Quicksilver, Gold, Bismuth) can replace the +2 minion belt; with Quicksilver, put a Farrul's Rune of the Chase in the boots for the movement speed.
+**Late.**
+
+- **Fire and Sand** keeps Ruzhan and this playstyle. [[Vorana's Siege]] goes on Kelari.
+- **Ice and Sand** respecs Ruzhan's two notables into Barya of Navira and Navira's Fracturing. [[Cast on Minion Death]] with [[Powered by Verisium]] feeds [[Ice Nova]], which chills the ground that [[Navira, the Last Mirage]] then explodes. It needs about 120 to 150 Runic Ward on boots, gloves and the helmet or body armour. Avoid "Minions have +% to all Elemental Resistances" in this version.
+- [[Pale Sovereign's Demand]] with Greater Leadership Affinity is the big upgrade. It needs seven items with a Minion modifier: sceptre, helmet, amulet, two rings, belt and focus. Your minions then gain Gigantic, Last Gasp and other bonuses. Its smaller affinities are optional.
+- A Sacramental or Vile Robe with a Craiceann's Rune of Warding, a focus with +1 minion levels (take Warding Fetish), Runeforged [[Bones of Ullr]] with 14-15% movement speed and 29-30% reservation efficiency, [[Lavianga's Spirits]], and Cadigan's Epiphany in the gloves.
+
+**Min-max.**
+
+- Zarokh's Gift on the helmet with a Raven-Touched Shard, [[Uul-Netol's Embrace]] on Kelari and [[Xoph's Pyre]] on Ruzhan.
+- [[Mageblood]] (Quicksilver, Gold, Bismuth) can replace the +2 minion belt.
 
 ## Gear Priorities
 
-+Level of all Minion Skills on sceptre, helmet and amulet comes first, followed by energy shield and resistances. [[Enfolding Dawn]] gives a lot of Spirit for the army, and [[Bones of Ullr]] adds movement speed and reservation efficiency for undead minions. The source guide warns against "Minions have +% to all Elemental Resistances" modifiers on your gear for this setup.
++Level of all Minion Skills on the sceptre, helmet and amulet comes first, followed by Spirit, energy shield and resistances. [[Enfolding Dawn]], [[Bonemeld]] and [[Bones of Ullr]] are the common uniques to look for. [[Soul Mantle]] at level 36 and [[Waveshaper]] at level 51 are good defensive options for the campaign.
 
 ## FAQ
 
-**How do I get the right spectres?** At the end of Act 3, in Utzaal, use [[Bind Spectre]] on a Vaal Guard. Three monsters share that name: a melee one (50 Spirit), a ranged one (60 Spirit) and the one you want, which throws bombs (50 Spirit). In the Interludes, start with Doryani's Contingency: in its second to last area, Etched Ravine, three kinds of Powered Zealot appear, and only the one casting lightning balls (Spark) is worth binding, for 55 Spirit. Wait until you have cut [[Wildshards II]] and [[Pierce III]] before replacing your Vaal Guards. Disenchanting the Vaal Guard spectre gem at the NPC gives back a clean [[Bind Spectre]] with the same level and sockets.
+**How do I get the right Zealot?** Chaos Zealots sometimes appear in the Trial of Chaos. Several monsters share the name and only one version casts Spark. Let it attack you a few times first: you want the one with the large blue lightning ball. Cut [[Wildshards II]] and [[Pierce III]] before you replace your Vaal Guards, and use your first Perfect Jeweller's Orb on [[Bind Spectre]]. The NPC can disenchant the Vaal Guard gem into a clean [[Bind Spectre]] with the same level and sockets. The source guide no longer recommends Powered Zealots in 1.0.
 
-**How do I fix mana problems in the campaign?** Never level [[Volcano]] above level 7, and you can support it with [[Efficiency I]] instead of [[Arcane Surge]]. Support [[Elemental Weakness]] with [[Efficiency I]]; [[Pain Offering]] can take it too.
+**Which Vaal Guard should I bind as a spectre?** In Utzaal, at the end of Act 3, three monsters share the name Vaal Guard. Use [[Bind Spectre]] on the one that throws Explosive Grenades: it costs 32 Spirit. The other two are a melee one and a ranged one. Do not cast [[Unearth]] while you hunt it, since that destroys the corpse. If the explosions hurt your performance, stay on [[Skeletal Arsonist]] with the same supports.
 
-**Why do I get one-shot with Chaos Inoculation and high energy shield?** Under Chaos Inoculation you cannot have any modifier saying damage taken bypasses energy shield, such as the Heavy Buffer notable. The Mind Over Matter keystone is one way around it: damage is taken from mana before life, at the cost of 50% less mana recovery. Never use a mana flask that removes mana recovered from life when used, like a Caustic Ultimate Mana Flask with that modifier. Before CI, cap elemental resistances at 75% and aim for around 60% chaos resistance; ignore chaos resistance once you have CI.
+**Can I replace the Chaos Zealots with another spectre?** Yes: they are mainly there for bosses. In Act 1, look for Death Knights in the Cemetery of the Eternals and bind a rare one, since normal and magic ones lack the special skill that greatly boosts single target damage. Support it with [[Muster]], [[Feeding Frenzy II]], [[Rage III]], [[Rapid Attacks II]] and [[Brutality II]] or [[Dialla's Desire]]. Then replace the [[Skeletal Sniper]] with a [[Skeletal Storm Mage]], because the Zealots no longer shock for you.
 
-**Can I replace the Powered Zealots with another spectre?** Yes: they are mainly there for bosses, so another boss-killing spectre works. In Act 1, look for Death Knights in the Cemetery of the Eternals and bind a rare one, since normal and magic ones lack the special skill that greatly boosts single target damage. Support it with [[Muster]], [[Feeding Frenzy II]], [[Rage III]], [[Rapid Attacks II]], and [[Heft]] or [[Pure Brutality]] (if you have no extra chaos damage) or [[Dialla's Desire]].
+**How do I fix mana problems in the campaign?** Keep [[Volcano]] at a low level, and support it with [[Efficiency I]] instead of [[Arcane Surge]] if needed. Support [[Elemental Weakness]] with [[Efficiency I]]; [[Pain Offering]] can take it too.
 
-**How many of each minion should I use?** It depends on your Spirit. As a guide: one to three [[Skeletal Cleric]]s, up to one [[Skeletal Sniper]] and one [[Skeletal Reaver]], the two [[Skeletal Warrior]]s that come free with your Rattling Sceptre (do not spend Spirit on more), [[Wolf Pack]], and the rest on Powered Zealot spectres.
+**I die too often, what should I check?** Cap your elemental resistances at 75%, aim for 60% chaos resistance or more, and wear bases that give as much energy shield as possible. Around level 85 the build takes Chaos Inoculation, but only with roughly 5,000 to 6,000 energy shield. Chaos resistance no longer matters after that.
 
-**How do I get more sockets for my Skeletal Warriors?** With Skeletal Warriors granted by a Rattling Sceptre, the number of support sockets follows the skill level on the sceptre: level 20 allows five supports. A Perfect Jeweller's Orb on the sceptre also adds sockets, except on corrupted or sanctified items.
+**Why do I get one-shot with Chaos Inoculation and high energy shield?** Chaos Inoculation does not work with any modifier saying "Damage taken bypasses Energy Shield", such as the Heavy Buffer notable. Mind Over Matter is one way around it: damage is taken from mana before life, at the cost of 50% less mana recovery. Never use a mana flask with "Removes 15% of Mana Recovered from Life when used".
+
+**How many of each minion should I summon?** It depends on your Spirit. Keep the two free [[Skeletal Warrior]]s from the sceptre and do not summon more. Then run two or three [[Skeletal Cleric]]s, one [[Skeletal Sniper]] and [[Wolf Pack]]. All remaining Spirit goes to Chaos Zealots.
+
+**How do I get more support sockets for my Skeletal Warriors?** When they come from a Rattling Sceptre, their socket count follows the skill level on the sceptre: level 20 [[Skeletal Warrior]] allows five supports. A Perfect Jeweller's Orb on the sceptre adds sockets, but it does not work on corrupted or sanctified items.

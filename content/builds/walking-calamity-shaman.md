@@ -3,14 +3,14 @@ title: Walking Calamity Shaman
 class: Druid
 ascendancy: Shaman
 author: Exile Codex
-updated: 2026-11-07
-patch: "0.5.5"
+updated: 2026-12-25
+patch: "1.0.1"
 source:
   title: "Walking Calamity Shaman Build Guide"
   author: "cptngarbage (Maxroll)"
   url: https://maxroll.gg/poe2/build-guides/walking-calamity-shaman-build-guide
-  updated: 2026-09-04
-summary: "Bear-form Druid that builds Rage with Maul and Rampage, then unleashes Walking Calamity eruptions; Polcirkeln adds chill and shatter."
+  updated: 2026-12-11
+summary: "Bear-form Druid that fills Rage with Ferocious Roar, then walks through maps under a long Walking Calamity meteor shower; Polcirkeln adds chill and shatter."
 tags: [shapeshift, bear, rage, melee]
 damage: Fire / Physical
 playstyle: Melee
@@ -25,53 +25,32 @@ pros:
   - "Armour-stacking bear form is tanky"
   - "Strong rage-based burst"
 cons:
-  - "Setup-heavy boss rotation"
+  - "Several buffs to refresh about every 30 seconds"
   - "Several uniques to unlock the full build"
 skills:
   - gem: "Rampage"
-    supports: [Momentum, Burgeon II, Close Combat II, Stomping Ground, Heavy Swing]
+    supports: [Momentum, Burgeon II, Close Combat II, Stomping Ground, Aftershock II]
   - gem: "Walking Calamity"
-    supports: [Prolonged Duration II, Elemental Armament II, Magnified Area II, Find Weakness, Close Combat II]
+    supports: [Prolonged Duration II, Elemental Armament II, Rigwald's Ferocity, Magnified Area II]
   - gem: "Maul"
-    supports: [Rapid Attacks II, Armour Break III, Armour Demolisher II, Close Combat II]
+    supports: [Rapid Attacks II, Armour Demolisher II, Close Combat II]
   - gem: "Ferocious Roar"
-    supports: [Echoing Cry, Raging Cry, Enraged Warcry II, Magnified Area II]
+    supports: [Echoing Cry, Raging Cry, Enraged Warcry II, Magnified Area II, Cooldown Recovery II]
   - gem: "Herald of Ice"
-    supports: [Magnified Area II, Armour Explosion, Armour Break III, Armour Demolisher II, Find Weakness]
+    supports: [Magnified Area II, Elemental Armament II, Elemental Penetration, Close Combat II, Cold Mastery]
   - gem: "Savage Fury"
     supports: [Prolonged Duration II]
   - gem: "Charge Regulation"
-    supports: [Vitality II, Precision I]
+    supports: [Her Declaration, Vitality II, Precision I]
   - gem: "Lunar Assault"
-    supports: [Bhatair's Vengeance, Ancestral Call II, Freeze, Elemental Armament II]
-  - gem: "Entangle"
-    supports: [Seismic Upheaval, Pinpoint Critical, Inexorable Critical, Rapid Casting II]
-  - gem: "Scavenged Plating"
-    supports: [Prolonged Duration II]
-gemPriority:
-  skills:
-    - label: "Act I"
-      gems: [Furious Slam, Volcano, Shockwave Totem, Pounce, Frost Bomb, Fury of the Mountain]
-    - label: "Act Ii"
-      gems: [Rampage, Ferocious Roar, Infernal Cry]
-    - label: "Act Iii+"
-      gems: [Rampage, Walking Calamity]
-  spirit:
-    - label: "Act I"
-      gems: [Herald of Ash]
-    - label: "Act Iii"
-      gems: [Savage Fury]
-    - label: "End of Campaign"
-      gems: [Charge Regulation]
-  supports:
-    - label: "Act I"
-      gems: [Fist of War I, Rapid Attacks I, Concentrated Area, Magnified Area I, Urgent Totems I, Overabundance I, Upheaval, Elemental Armament I]
-    - label: "Act Ii"
-      gems: [Fist of War II, Raging Cry, Armour Break, Magnified Area I]
-    - label: "Act Iii+"
-      gems: [Momentum, Burgeon I, Stomping Ground, Elemental Penetration, Prolonged Duration II, Close Combat I]
+    supports: [Bhatair's Vengeance, Ancestral Call II, Rapid Attacks II, Rage III]
+  - gem: "Furious Slam"
+    supports: [Fist of War II, Aftershock II, Close Combat II, Rapid Attacks II]
+  - gem: "Herald of Ash"
+    supports: [Magnified Area II, Fire Mastery]
 leveling:
-  - steps:
+  - name: "Campaign"
+    steps:
       - name: "Act 1"
         skills:
           - gem: "Maul"
@@ -120,14 +99,14 @@ leveling:
           - gem: "Charge Regulation"
           - gem: "Herald of Ash"
             supports: [Magnified Area I]
-      - name: "Endgame"
+      - name: "Early Maps"
         skills:
           - gem: "Rampage"
-            supports: [Momentum, Burgeon II, Close Combat II, Stomping Ground]
+            supports: [Momentum, Burgeon II, Close Combat II, Stomping Ground, Aftershock II]
           - gem: "Walking Calamity"
             supports: [Prolonged Duration II, Elemental Armament II, Close Combat II, Magnified Area II]
           - gem: "Maul"
-            supports: [Rapid Attacks II, Armour Break III, Armour Demolisher II, Close Combat II]
+            supports: [Rapid Attacks II, Armour Demolisher II, Close Combat II]
           - gem: "Ferocious Roar"
             supports: [Echoing Cry, Raging Cry, Enraged Warcry II]
           - gem: "Herald of Ice"
@@ -138,6 +117,65 @@ leveling:
             supports: [Vitality II, Precision I]
           - gem: "Lunar Assault"
             supports: [Bhatair's Vengeance, Ancestral Call II, Freeze, Elemental Armament II]
+          - gem: "Scavenged Plating"
+            supports: [Prolonged Duration II]
+          - gem: "Herald of Ash"
+            supports: [Magnified Area II, Fire Mastery]
+    rotations:
+      - name: "Early Single Target"
+        steps:
+          - gem: "Maul"
+            label: "Until 30 Rage"
+          - gem: "Furious Slam"
+            label: "Slam"
+          - gem: "Maul"
+            label: "x2"
+          - gem: "Furious Slam"
+            label: "Slam"
+          - gem: "Shockwave Totem"
+            label: "Use any of these if needed"
+          - gem: "Ferocious Roar"
+          - gem: "Volcano"
+          - gem: "Frost Bomb"
+          - gem: "Savage Fury"
+            label: "Maintain"
+      - name: "Early Clear"
+        steps:
+          - gem: "Maul"
+            label: "Until 30 Rage"
+          - gem: "Furious Slam"
+            label: "Slam"
+          - gem: "Maul"
+            label: "2x to regain rage"
+          - gem: "Furious Slam"
+            label: "Fist of War if possible"
+          - gem: "Pounce"
+            label: "Use for mobility"
+          - gem: "Savage Fury"
+            label: "Maintain"
+      - name: "Later Single Target"
+        steps:
+          - gem: "Ferocious Roar"
+            label: "Generate Rage"
+          - gem: "Walking Calamity"
+          - gem: "Entangle"
+            label: "Entangle for Critical Weakness"
+          - gem: "Rampage"
+            label: "Run around Boss"
+          - gem: "Savage Fury"
+            label: "Maintain"
+      - name: "Late Clear"
+        steps:
+          - gem: "Ferocious Roar"
+            label: "Generate Rage"
+          - gem: "Lunar Assault"
+            label: "Proc Bhatair's every second Calamity Cast"
+          - gem: "Walking Calamity"
+            label: "Calamity for 25+ seconds"
+          - gem: "Rampage"
+            label: "Rampage on tanky mobs"
+          - gem: "Savage Fury"
+            label: "Maintain"
 rotations:
   - name: "Early Single Target"
     steps:
@@ -205,7 +243,7 @@ gear:
   weapon:
     base: Maji Talisman
     mods: [Increased Physical Damage, Adds Physical Damage, Adds Cold Damage, Adds Lightning Damage, Adds Fire Damage, Critical Hit Chance]
-    runes: ["Saqawal's Rune of the Sky: Gain 5% of Damage as Extra Damage of all Elements", "Astrid's Creativity: Can have 1 additional Crafted Modifier"]
+    runes: ["Saqawal's Rune of the Sky: Gain 5% of Damage as Extra Damage of all Elements", "Farrul's Rune of the Hunt: 50% increased Attack Damage against Rare or Unique Enemies"]
   helmet:
     base: Warmonger Greathelm
     mods: [Elemental Resistances, Armour applies to Elemental Damage, Armour, +Maximum Life, Chaos Resistance]
@@ -220,11 +258,11 @@ gear:
   boots:
     base: Ornate Greaves
     mods: [Movement Speed, Armour applies to Elemental Damage, Elemental Resistances, +Maximum Life, Armour]
-    runes: ["Soul Core of Tacati: +13% to Chaos Resistance"]
+    runes: ["Farrul's Rune of the Chase: 5% increased Movement Speed"]
   amulet:
     unique: "Defiance of Destiny"
   ring1:
-    base: Amethyst Ring
+    base: Gold Ring
     mods: [+Maximum Life, Elemental Resistances, Mana Regeneration, Adds Cold Damage to Attacks, Adds Physical Damage to Attacks, Adds Lightning Damage to Attacks]
   ring2:
     unique: "Polcirkeln"
@@ -238,15 +276,15 @@ gearStages:
       runes: ["2× Iron Rune: 16% increased Physical Damage"]
     helmet:
       base: Warrior Greathelm
-      mods: [+Maximum Life, Armour, Elemental Resistances, Armour applies to Elemental Damage]
+      mods: [Elemental Resistances, Armour, +Maximum Life, Armour applies to Elemental Damage]
       runes: ["Desert Rune: +14% to Fire Resistance"]
     body:
       base: Vaal Cuirass
-      mods: [+Maximum Life, Elemental Resistances, Armour, Armour applies to Elemental Damage]
+      mods: [Armour, Elemental Resistances, +Maximum Life, Armour applies to Elemental Damage]
       runes: ["Desert Rune: +14% to Fire Resistance"]
     gloves:
       base: Moulded Mitts
-      mods: [Increased Attack Speed, Adds Physical Damage to Attacks, Adds Cold Damage to Attacks, Adds Fire Damage to Attacks, +Maximum Life, Elemental Resistances]
+      mods: [Elemental Resistances, Increased Attack Speed, Adds Physical Damage to Attacks, Adds Cold Damage to Attacks, Adds Fire Damage to Attacks, Adds Lightning Damage to Attacks]
       runes: ["Glacial Rune: +14% to Cold Resistance"]
     boots:
       base: Stone Greaves
@@ -254,52 +292,51 @@ gearStages:
       runes: ["Storm Rune: +14% to Lightning Resistance"]
     amulet:
       base: Jade Amulet
-      mods: [+Level of all Melee Skills, Elemental Resistances, +Maximum Life, Chaos Resistance]
+      mods: [Elemental Resistances, +Level of all Melee Skills, +Maximum Life]
     ring1:
       base: Topaz Ring
       mods: [Adds Lightning Damage to Attacks, Adds Physical Damage to Attacks, +Maximum Life]
     ring2:
       base: Topaz Ring
-      mods: [Adds Lightning Damage to Attacks, Adds Physical Damage to Attacks, +Maximum Life, Adds Cold Damage to Attacks, Adds Fire Damage to Attacks]
+      mods: [Elemental Resistances, Adds Lightning Damage to Attacks, Adds Physical Damage to Attacks, +Maximum Life, Adds Cold Damage to Attacks, Adds Fire Damage to Attacks]
     belt:
       base: Rawhide Belt
-      mods: [+Maximum Life, Elemental Resistances, Chaos Resistance]
+      mods: [+Maximum Life, Elemental Resistances]
   mapping:
     weapon:
-      base: Wildwood Talisman
-      mods: [Adds Fire Damage, Increased Physical Damage]
-      runes: ["2× Iron Rune: 16% increased Physical Damage"]
+      base: Maji Talisman
+      mods: [Increased Physical Damage, Adds Physical Damage, Adds Cold Damage, +Level of all Melee Skills, Adds Lightning Damage, Increased Attack Speed]
+      runes: ["Saqawal's Rune of the Sky: Gain 5% of Damage as Extra Damage of all Elements", "Farrul's Rune of the Hunt: 50% increased Attack Damage against Rare or Unique Enemies"]
     helmet:
-      base: Guardian Greathelm
-      mods: [Armour, +Maximum Life, +Strength, Fire Resistance]
-      runes: ["Glacial Rune: +14% to Cold Resistance"]
+      base: Warmonger Greathelm
+      mods: [Armour applies to Chaos Damage, Armour, Armour applies to Elemental Damage]
+      runes: ["Soul Core of Tacati: +13% to Chaos Resistance"]
     body:
       unique: "Cloak of Flame"
       runes: ["Tecrod's Gaze: Regenerate 1.5% of maximum Life per second", "Soul Core of Tacati: +13% to Chaos Resistance"]
     gloves:
       base: Knightly Mitts
-      mods: [Increased Attack Speed, Adds Physical Damage to Attacks, Mana Leech, Life Leech]
+      mods: [Mana Leech, Armour, +Maximum Life, Armour applies to Elemental Damage, Elemental Resistances]
       runes: ["Soul Core of Tacati: +13% to Chaos Resistance"]
     boots:
       base: Bulwark Greaves
-      mods: [Movement Speed, +Maximum Life, Armour]
-      runes: ["Soul Core of Tacati: +13% to Chaos Resistance"]
+      mods: [Movement Speed, Elemental Resistances, Armour, +Maximum Life, Armour applies to Elemental Damage]
+      runes: ["Farrul's Rune of the Chase: 5% increased Movement Speed"]
     amulet:
-      base: Amber Amulet
-      mods: [+Level of all Melee Skills, Elemental Resistances]
+      unique: "Surefooted Sigil"
     ring1:
       base: Topaz Ring
       mods: [Elemental Resistances, Adds Physical Damage to Attacks, Adds Lightning Damage to Attacks, +Maximum Life]
     ring2:
       base: Topaz Ring
-      mods: [Elemental Resistances, Adds Physical Damage to Attacks, Adds Lightning Damage to Attacks, +Maximum Life]
+      mods: [Elemental Resistances, Adds Physical Damage to Attacks, Adds Lightning Damage to Attacks, Adds Cold Damage to Attacks, Adds Fire Damage to Attacks, +Maximum Life]
     belt:
       unique: "Goregirdle"
   endgame:
     weapon:
       base: Maji Talisman
       mods: [Increased Physical Damage, Adds Physical Damage, Adds Cold Damage, Adds Lightning Damage, Adds Fire Damage, Critical Hit Chance]
-      runes: ["Saqawal's Rune of the Sky: Gain 5% of Damage as Extra Damage of all Elements", "Astrid's Creativity: Can have 1 additional Crafted Modifier"]
+      runes: ["Saqawal's Rune of the Sky: Gain 5% of Damage as Extra Damage of all Elements", "Farrul's Rune of the Hunt: 50% increased Attack Damage against Rare or Unique Enemies"]
     helmet:
       base: Warmonger Greathelm
       mods: [Elemental Resistances, Armour applies to Elemental Damage, Armour, +Maximum Life, Chaos Resistance]
@@ -314,11 +351,11 @@ gearStages:
     boots:
       base: Ornate Greaves
       mods: [Movement Speed, Armour applies to Elemental Damage, Elemental Resistances, +Maximum Life, Armour]
-      runes: ["Soul Core of Tacati: +13% to Chaos Resistance"]
+      runes: ["Farrul's Rune of the Chase: 5% increased Movement Speed"]
     amulet:
       unique: "Defiance of Destiny"
     ring1:
-      base: Amethyst Ring
+      base: Gold Ring
       mods: [+Maximum Life, Elemental Resistances, Mana Regeneration, Adds Cold Damage to Attacks, Adds Physical Damage to Attacks, Adds Lightning Damage to Attacks]
     ring2:
       unique: "Polcirkeln"
@@ -327,31 +364,35 @@ gearStages:
 passives:
   attribute: str
   path:
+    - "Guardian of the Wilds"
     - "Radial Force"
+    - "Primal Spirit"
     - "Viciousness"
-    - "Among the Hordes"
-    - "Primal Rage"
-    - "Impact Area"
-    - "Impact Force"
-    - "Piercing Claw"
-    - "Swift Claw"
     - "Sharpened Claw"
-    - "Protraction"
-    - "Grounded in the Earth"
-    - "Sigil of Fire"
+    - "Swift Claw"
+    - "Battle Fever"
+    - "Primal Rage"
+    - "Groundbreaking"
+    - "Behemoth"
+    - "Clawed Hammer"
+    - "Craving Slaughter"
+    - "Blood Rush"
+    - "Piercing Claw"
+    - "Vengeful Fury"
+    - "Overheating Blow"
+    - "One With Flame"
+    - "Fulmination"
+    - "Molten Being"
+    - "Self Immolation"
+    - "Molten Carapace"
+    - "Nimble Strength"
+    - "Unyielding"
+    - "Heatproof"
+    - "Honourless"
     - "Prism Guard"
-    - "Spirit of the Bear"
-    - "Hide of the Bear"
-    - "Molten Claw"
-    - "Crushing Verdict"
-    - "Singular Purpose"
-    - "Polished Iron"
-    - "Overwhelming Strike"
-    - "Vulgar Methods"
-    - "Barbaric Strength"
-    - "Direct Approach"
-    - "Chronomancy"
-  ascendancy: [Druidic Champion, Furious Wellspring, Reactive Growth, Avatar of Evolution]
+  ascendancy: [Reactive Growth, Sacred Flow, Avatar of Evolution, Wisdom of the Maji]
+  weaponSet1: [Roaring Cries, Guttural Roar]
+  weaponSet2: [Protraction, Tides of Change]
 farming:
   clear: 3
   single: 3
@@ -360,28 +401,50 @@ farming:
   style: melee
   traits: [armour]
 ---
+
 ## How It Works
 
-In bear form, [[Maul]] and [[Rampage]] generate Rage, and [[Ferocious Roar]] tops it up. [[Walking Calamity]] turns that into large eruptions around you, and [[Savage Fury]] is a large damage boost. Shaman's Druidic Champion, Furious Wellspring, Reactive Growth and Avatar of Evolution reinforce the shapeshifted playstyle.
+[[Walking Calamity]] makes meteors rain around you for more than 20 seconds while you walk. It costs Glory, which you gain by generating Rage while already at maximum Rage. [[Ferocious Roar]] does both jobs: it fills your Rage, then your Glory. [[Savage Fury]] is a damage boost to keep active.
 
-With [[Polcirkeln]] and added cold damage on your gear, Walking Calamity can chill enemies so that kills shatter. The source guide then replaces its Armour Break Herald setup with [[Herald of Ice]]. [[Charge Regulation]] uses the endurance charges from bear form, and [[Scavenged Plating]] adds armour.
+With [[Polcirkeln]] and added cold damage on your gear, the enemies you chill can shatter as though frozen, so [[Herald of Ice]] chains explosions through the pack. [[Rampage]] and [[Furious Slam]] deal with tougher targets.
+
+## Defences
+
+The build turns physical damage into elemental damage, then reduces it. [[Cloak of Flame]] and Avatar of Evolution shift about 65% of physical damage taken to elemental. Three layers then apply: high armour with "Armour also applies to Elemental Damage", [[Goregirdle]], and Reactive Growth, which lowers the damage of an element each time it hits you.
+
+The 1.0 version of the source uses a different ascendancy order:
+
+- **Reactive Growth** first, for the elemental damage reduction.
+- **Sacred Flow** gives 40 Spirit per empty charm slot, so leave enough slots empty to run your reservations.
+- **Avatar of Evolution** adds the damage shift and doubles your adaptations.
+- **Wisdom of the Maji** unlocks the Bonded modifiers of your runes and idols. It gets better with every extra socket.
+
+The source skips Lord of the Wilds: it says the node leaves you with less usable Spirit, even with a 200 Spirit sceptre.
 
 ## Playstyle
 
-**Early.** Maul until you have 30 Rage, then Furious Slam, and repeat. Add Fury of the Mountain once unlocked and pre-place its fissures where the boss will stand.
+**Early.** [[Maul]] until you have 30 Rage, then [[Furious Slam]], and repeat. Use [[Shockwave Totem]], [[Volcano]] or [[Frost Bomb]] on bosses when needed, and [[Pounce]] to move.
 
-**Endgame.** Build Rage with [[Maul]] and [[Rampage]], activate [[Savage Fury]] and Bhatair's Vengeance (it must come before Walking Calamity, it does not apply retroactively), then unleash [[Walking Calamity]].
+**Mapping.** Use [[Ferocious Roar]] to fill Rage and Glory, then [[Walking Calamity]], and walk. Use [[Lunar Assault]] before every second Walking Calamity to trigger Bhatair's Vengeance. [[Rampage]] finishes tanky monsters.
+
+**Bossing.** Same start, then run around the boss with Rampage while the meteors fall. An [[Entangle]] cast can apply Critical Weakness.
+
+## Endgame Progression
+
+**Campaign.** Upgrade your talisman about every 10 levels: base damage makes or breaks the build. Look for physical damage first, then attack speed and flat elemental damage. The body armour gives most of your armour, so take the highest value you can.
+
+**Early maps.** Get high armour on every piece and a good talisman first. Then buy Cloak of Flame and Goregirdle together.
+
+**Endgame.** Look for "Armour also applies to Elemental Damage" on helmet, gloves and boots, and "Armour also applies to Chaos Damage" on the helmet. A Cloak of Flame corrupted above 50% is the upgrade to chase. [[Defiance of Destiny]] makes you very hard to kill, but it costs you resistances. [[Lavianga's Spirits]] replaces the mana flask button with passive regeneration.
+
+**Luxury.** [[Headhunter]] and [[Mageblood]] are strong but very expensive. Headhunter takes the place of Goregirdle, so go back to Goregirdle or Mageblood for difficult bosses.
 
 ## Gear Priorities
 
-The source guide's uniques are [[Cloak of Flame]], [[Defiance of Destiny]], [[Polcirkeln]] and [[Goregirdle]]; rares should bring armour, life and added cold damage.
+The talisman first, then armour, life and resistances. The core uniques are [[Cloak of Flame]], [[Goregirdle]] and [[Polcirkeln]], with [[Defiance of Destiny]] as a costly addition.
 
 ## FAQ
 
 **I'm running into mana issues, what should I check?** A well rolled mana flask, a Sapphire jewel with "Recover 2% of Mana on Kill", and [[Pounce]] linked to [[Mark of Siphoning II]].
 
-**How do I get Glory for Walking Calamity?** [[Walking Calamity]] costs Glory, which you generate by gaining Rage while already at maximum Rage. [[Maul]] gives 5 Rage per hit, and [[Ferocious Roar]] helps build Rage and Glory.
-
-**Why do some support gems do nothing on Walking Calamity?** Supports that say "Skills that you use yourself" have no effect on it.
-
-**Can I use a rare body armour?** Yes: it eases the pressure on your other affixes, at the cost of raw damage mitigation. Never wear a rare body armour together with [[Goregirdle]], though.
+**Can I use a rare body armour?** Yes, once your armour is high enough: it frees up your other affixes, but you take bigger physical hits. Never wear one together with [[Goregirdle]], though.

@@ -3,14 +3,14 @@ title: Falling Thunder Martial Artist
 class: Monk
 ascendancy: Martial Artist
 author: Exile Codex
-updated: 2026-11-07
-patch: "0.5.5"
+updated: 2026-12-25
+patch: "1.0.1"
 source:
   title: "Falling Thunder Martial Artist Build Guide"
   author: "milkybk (Maxroll)"
   url: https://maxroll.gg/poe2/build-guides/falling-thunder-martial-artist-build-guide
-  updated: 2026-09-03
-summary: "Quarterstaff Monk that banks power charges and spends them on massive Falling Thunder strikes, with Herald explosions clearing packs."
+  updated: 2026-12-19
+summary: "Quarterstaff Monk that builds Power Charges with Reaper's Invocation, Killing Palm and Siphoning Strike, then spends them on huge Falling Thunder strikes."
 tags: [quarterstaff, lightning, power charges, melee]
 damage: Lightning
 playstyle: Melee combo
@@ -28,45 +28,23 @@ cons:
   - "Combo-based gameplay"
 skills:
   - gem: "Whirling Assault"
-    supports: [Rage III, Magnified Area II, Efficiency II, Ancestral Call II, Heavy Swing]
+    supports: [Rage III, Magnified Area II, Ancestral Call II, Efficiency II]
   - gem: "Falling Thunder"
-    supports: [Elemental Armament II, Pinpoint Critical, Rageforged II, Culmination II, Nova Projectiles]
+    supports: [Elemental Armament II, Perpetual Charge, Elemental Penetration, Nova Projectiles]
   - gem: "Charged Staff"
-    supports: [Prolonged Duration II, Oisín's Oath, Innervate, Blinding Potency, Blazing Critical]
+    supports: [Prolonged Duration II, Perpetual Charge, Innervate, Heightened Charges]
   - gem: "Tempest Bell"
-    supports: [Ancestral Call II, Concentrated Area, Pinpoint Critical, Heavy Swing, Close Combat II]
-  - gem: "Mantra of Destruction"
-    supports: [Chaos Mastery, Mobility, Delayed Gratification, Ailith's Chimes, Charge Profusion II]
+    supports: [Ancestral Call II, Concentrated Area, Heavy Swing]
   - gem: "Herald of Thunder"
     supports: [Magnified Area II, Elemental Armament II, Elemental Focus]
   - gem: "Wind Dancer"
-    supports: [Maim, Magnified Area II, Pin]
+    supports: [Magnified Area II]
   - gem: "Reaper's Invocation"
-    supports: [Profane Ritual, Overabundance II, Compressed Duration II, Charge Profusion II, Acute Affliction]
+    supports: [Profane Ritual, Overabundance II, Compressed Duration II, Boundless Energy II]
   - gem: "Killing Palm"
-    supports: [Thrill of the Kill II, Charge Profusion II, Frantic Rapid Attacks]
-  - gem: "Rend"
-    supports: [Prolonged Duration II, Frantic Rapid Attacks]
-  - gem: "Hollow Focus"
-    supports: [Concentrated Area, Cooldown Recovery II]
-gemPriority:
-  skills:
-    - label: "Act I"
-      gems: [Frozen Locus, Killing Palm, Frost Bomb, Wing Blast, Wind Blast, Devour]
-    - label: "Act Ii"
-      gems: [Storm Wave, Siphoning Strike]
-  spirit:
-    - label: "Act I"
-      gems: [Herald of Ice]
-    - label: "Act Iii"
-      gems: [Herald of Thunder]
-  supports:
-    - label: "Act I"
-      gems: [Rage I, Rapid Attacks I, Thrill of the Kill I, Lightning Attunement, Elemental Armament I]
-    - label: "Act Ii"
-      gems: [Magnified Area I, Concentrated Area, Ice Bite I]
-    - label: "Act Iii"
-      gems: [Prolonged Duration I, Cooldown Recovery I, Charge Profusion I, Elemental Focus]
+    supports: [Thrill of the Kill II, Blazing Critical, Charge Profusion II, Rapid Attacks II]
+  - gem: "Siphoning Strike"
+    supports: [Charge Profusion II, Rapid Attacks II, Elemental Armament II, Elemental Focus]
 leveling:
   - name: "Campaign"
     steps:
@@ -78,33 +56,32 @@ leveling:
         skills:
           - gem: "Quarterstaff Strike"
           - gem: "Falling Thunder"
-          - gem: "Frozen Locus"
           - gem: "Killing Palm"
+          - gem: "Entangle"
       - name: "Grelwood"
         skills:
           - gem: "Quarterstaff Strike"
-            supports: [Rage I]
           - gem: "Falling Thunder"
+            supports: [Elemental Armament I]
           - gem: "Frozen Locus"
           - gem: "Killing Palm"
-          - gem: "Frost Bomb"
+          - gem: "Entangle"
       - name: "Grim Tangle"
         skills:
           - gem: "Wind Blast"
             supports: [Rage I, Rapid Attacks I]
-          - gem: "Killing Palm"
-            supports: [Thrill of the Kill I]
           - gem: "Falling Thunder"
+            supports: [Elemental Armament I]
           - gem: "Frozen Locus"
           - gem: "Frost Bomb"
           - gem: "Wing Blast"
           - gem: "Rend"
+          - gem: "Killing Palm"
       - name: "Ogham"
         skills:
           - gem: "Wind Blast"
             supports: [Rage I, Rapid Attacks I]
           - gem: "Killing Palm"
-            supports: [Thrill of the Kill I]
           - gem: "Falling Thunder"
             supports: [Elemental Armament I, Lightning Attunement]
           - gem: "Frozen Locus"
@@ -147,11 +124,11 @@ leveling:
           - gem: "Storm Wave"
             supports: [Rapid Attacks I, Rage I]
           - gem: "Falling Thunder"
-            supports: [Elemental Armament I, Lightning Attunement, Concentrated Area]
+            supports: [Lightning Attunement, Concentrated Area, Elemental Armament II]
           - gem: "Siphoning Strike"
             supports: [Charge Profusion I, Concentrated Area]
           - gem: "Frozen Locus"
-            supports: [Elemental Armament I, Cold Attunement]
+            supports: [Cold Attunement, Elemental Armament II]
           - gem: "Devour"
             supports: [Thrill of the Kill I]
           - gem: "Rend"
@@ -160,15 +137,15 @@ leveling:
       - name: "Act 3 to Maps"
         skills:
           - gem: "Storm Wave"
-            supports: [Rapid Attacks I, Rage I, Elemental Armament I]
+            supports: [Elemental Armament I, Shock, Rapid Attacks II]
           - gem: "Falling Thunder"
             supports: [Elemental Armament I, Lightning Attunement, Concentrated Area]
           - gem: "Siphoning Strike"
-            supports: [Charge Profusion I, Concentrated Area, Elemental Focus]
+            supports: [Charge Profusion I, Concentrated Area, Rage I]
           - gem: "Frozen Locus"
             supports: [Elemental Armament I, Cold Attunement, Ice Bite I]
           - gem: "Devour"
-            supports: [Thrill of the Kill I, Rapid Attacks II]
+            supports: [Thrill of the Kill I, Rapid Attacks II, Blazing Critical]
           - gem: "Rend"
             supports: [Prolonged Duration I, Rapid Attacks II]
           - gem: "Herald of Ice"
@@ -177,26 +154,26 @@ leveling:
             supports: [Elemental Armament II, Magnified Area II]
           - gem: "Hollow Focus"
             supports: [Cooldown Recovery II, Concentrated Area]
-      - name: "Early Maps"
+      - name: "Endgame"
         skills:
-          - gem: "Whirling Assault"
-            supports: [Rage III, Magnified Area II, Efficiency II, Ancestral Call II]
           - gem: "Falling Thunder"
-            supports: [Elemental Armament II, Pinpoint Critical, Rageforged II, Culmination II]
+            supports: [Elemental Armament II, Perpetual Charge, Elemental Penetration, Nova Projectiles]
+          - gem: "Whirling Assault"
+            supports: [Rage III, Magnified Area II, Ancestral Call II, Efficiency II]
           - gem: "Charged Staff"
-            supports: [Prolonged Duration II, "Oisín's Oath", Innervate, Blinding Potency]
+            supports: [Prolonged Duration II, Perpetual Charge, Innervate, Heightened Charges]
           - gem: "Tempest Bell"
-            supports: [Ancestral Call II, Concentrated Area, Pinpoint Critical, Heavy Swing]
-          - gem: "Mantra of Destruction"
-            supports: [Chaos Mastery, Mobility]
+            supports: [Ancestral Call II, Concentrated Area, Heavy Swing]
+          - gem: "Killing Palm"
+            supports: [Thrill of the Kill II, Blazing Critical, Charge Profusion II, Rapid Attacks II]
+          - gem: "Siphoning Strike"
+            supports: [Charge Profusion II, Rapid Attacks II, Elemental Armament II, Elemental Focus]
           - gem: "Herald of Thunder"
             supports: [Magnified Area II, Elemental Armament II, Elemental Focus]
           - gem: "Wind Dancer"
-            supports: [Maim, Magnified Area II, Pin]
+            supports: [Magnified Area II]
           - gem: "Reaper's Invocation"
-            supports: [Profane Ritual, Overabundance II, Compressed Duration II, Charge Profusion II]
-          - gem: "Killing Palm"
-            supports: [Thrill of the Kill II, Charge Profusion II, Frantic Rapid Attacks]
+            supports: [Profane Ritual, Overabundance II, Compressed Duration II, Boundless Energy II]
     rotations:
       - name: "Act 1 Bossing"
         steps:
@@ -252,34 +229,29 @@ rotations:
         label: "Maintain"
       - gem: "Falling Thunder"
         label: "Spend Extra Power Charges"
-  - name: "Bosses (No Ailiths)"
+  - name: "Bosses (No Ailith's Chimes)"
     steps:
       - gem: "Killing Palm"
-        label: "Before the Boss"
+        label: "Power Charges"
       - gem: "Hollow Focus"
-      - gem: "Rend"
-      - gem: "Charged Staff"
-      - gem: "Mantra of Destruction"
-        label: "Max Power Charges"
       - gem: "Falling Thunder"
-      - gem: "Whirling Assault"
-        label: "Finish Boss"
+        label: "Consume Charges"
+      - gem: "Siphoning Strike"
+        label: "Build Charges"
       - gem: "Tempest Bell"
-  - name: "Bosses (Ailiths)"
+      - gem: "Whirling Assault"
+        label: "If No Shock"
+  - name: "Bosses (Ailith's Chimes)"
     steps:
-      - gem: "Killing Palm"
-        label: "Before the Boss"
-      - gem: "Hollow Focus"
-      - gem: "Rend"
-      - gem: "Charged Staff"
-      - gem: "Falling Thunder"
-        label: "Max Power Charges"
       - gem: "Whirling Assault"
         label: "Build Combo"
-      - gem: "Mantra of Destruction"
-        label: "Rebuild Power Charges"
+      - gem: "Tempest Bell"
+        label: "Whenever Available"
+      - gem: "Whirling Assault"
+      - gem: "Charged Staff"
+      - gem: "Whirling Assault"
+        label: "Until Max Power Charges"
       - gem: "Falling Thunder"
-        label: "Repeat"
 campaignChoices:
   relics: duration
   venom: stun
@@ -290,36 +262,38 @@ campaignChoices:
   kaimana: defences
 gear:
   weapon:
-    base: Sinister Quarterstaff
-    mods: [Adds Lightning Damage, Adds Cold Damage, Increased Physical Damage, Adds Physical Damage, Critical Hit Chance, +Level of all Melee Skills]
-    runes: ["2× Soul Core of Topotante: Attacks with this Weapon Penetrate 25% Elemental Resistances"]
+    base: Skullcrusher Quarterstaff
+    mods: [Increased Physical Damage, Adds Physical Damage]
+    runes: ["Saqawal's Rune of the Sky: Gain 5% of Damage as Extra Damage of all Elements", "Soul Core of Topotante: Attacks with this Weapon Penetrate 25% Elemental Resistances"]
   helmet:
-    base: Faridun Mask
-    mods: [Critical Hit Chance, Evasion and Energy Shield, +Maximum Life, Elemental Resistances]
-    runes: ["Greater Iron Rune: 18% increased Armour, Evasion and Energy Shield"]
+    base: Soaring Mask
+    mods: [+Maximum Life, Elemental Resistances]
+    runes: ["Idol of Alira: 15% chance when you gain a Power Charge to gain an additional Power Charge"]
   body:
     base: Sleek Jacket
-    mods: [Evasion and Energy Shield, Evasion Rating, Energy Shield, +Maximum Life, Elemental Resistances]
-    runes: ["2× Perfect Iron Rune: 20% increased Armour, Evasion and Energy Shield"]
+    mods: [+Maximum Life, Elemental Resistances]
+    runes: ["Perfect Iron Rune: 20% increased Armour, Evasion and Energy Shield", "Idol of Eramir: Skills have 10% chance to not remove Charges but still count as consuming them", "Rabbit Idol: 12% increased Rarity of Items found"]
   gloves:
-    base: Elegant Wraps
-    mods: [Increased Attack Speed, Adds Cold Damage to Attacks, Adds Lightning Damage to Attacks, Critical Damage Bonus, Evasion Rating, Energy Shield]
+    base: Fists of Stone
+    mods: [Adds Physical Damage to Attacks, Adds Cold Damage to Attacks, Adds Fire Damage to Attacks, Adds Lightning Damage to Attacks, Elemental Resistances]
+    runes: ["Cadigan's Epiphany: Destroys all Augment Sockets on the item to create a Jewel Socket"]
   boots:
     base: Quickslip Shoes
-    mods: [Movement Speed, Evasion and Energy Shield, Elemental Resistances, +Maximum Life, Deflection]
+    mods: [Movement Speed, Elemental Resistances]
+    runes: ["Soul Core of Tacati: +13% to Chaos Resistance"]
   amulet:
     base: Stellar Amulet
-    mods: [+Level of all Melee Skills, +All Attributes, Critical Hit Chance, Elemental Resistances]
+    mods: [+Level of all Melee Skills, +Maximum Life, Elemental Resistances]
   ring1:
     base: Prismatic Ring
-    mods: [Mana Leech, Elemental Resistances, Adds Physical Damage to Attacks, Adds Fire Damage to Attacks]
+    mods: [Adds Lightning Damage to Attacks, Adds Cold Damage to Attacks, Adds Fire Damage to Attacks, Adds Physical Damage to Attacks, Elemental Resistances, +Maximum Life]
   ring2:
-    base: Topaz Ring
-    mods: [Elemental Resistances, +Maximum Life, Adds Fire Damage to Attacks, Fire Resistance]
+    base: Amethyst Ring
+    mods: [Adds Cold Damage to Attacks, Adds Lightning Damage to Attacks, Elemental Resistances, Cold Resistance]
   belt:
     unique: "Shavronne's Satchel"
   weapon2:
-    base: Voltfang Talisman
+    base: Nettle Talisman
     mods: [Increased Attack Speed]
 gearStages:
   campaign:
@@ -355,38 +329,43 @@ gearStages:
       mods: [Lightning Resistance, Cold Resistance, Fire Resistance, +Maximum Life]
   mapping:
     weapon:
-      base: Sinister Quarterstaff
-      mods: [Adds Lightning Damage, Adds Cold Damage, Increased Physical Damage, Adds Physical Damage, Critical Hit Chance, +Level of all Melee Skills]
-      runes: ["2× Soul Core of Topotante: Attacks with this Weapon Penetrate 25% Elemental Resistances"]
+      base: Skullcrusher Quarterstaff
+      mods: [Increased Physical Damage, Adds Physical Damage]
+      runes: ["Saqawal's Rune of the Sky: Gain 5% of Damage as Extra Damage of all Elements", "Soul Core of Topotante: Attacks with this Weapon Penetrate 25% Elemental Resistances"]
     helmet:
-      base: Faridun Mask
-      mods: [Critical Hit Chance, Evasion and Energy Shield, +Maximum Life, Elemental Resistances]
+      base: Soaring Mask
+      mods: [+Maximum Life, Elemental Resistances]
       runes: ["Greater Iron Rune: 18% increased Armour, Evasion and Energy Shield"]
     body:
       base: Sleek Jacket
-      mods: [Evasion and Energy Shield, Evasion Rating, Energy Shield, +Maximum Life, Elemental Resistances]
+      mods: [+Maximum Life, Elemental Resistances]
       runes: ["2× Greater Iron Rune: 18% increased Armour, Evasion and Energy Shield"]
     gloves:
-      base: Elegant Wraps
-      mods: [Increased Attack Speed, Adds Cold Damage to Attacks, Adds Lightning Damage to Attacks, Critical Damage Bonus, Evasion Rating, Energy Shield]
+      base: Fists of Stone
+      mods: [Adds Physical Damage to Attacks, Adds Cold Damage to Attacks, Adds Fire Damage to Attacks, Adds Lightning Damage to Attacks, Elemental Resistances]
+      runes: ["Idol of Sirrius: 8% increased Attack Speed"]
     boots:
       base: Quickslip Shoes
-      mods: [Movement Speed, Evasion and Energy Shield, Elemental Resistances, +Maximum Life, Deflection]
+      mods: [Movement Speed, Elemental Resistances]
+      runes: ["Soul Core of Tacati: +13% to Chaos Resistance"]
     amulet:
       base: Stellar Amulet
-      mods: [+Level of all Melee Skills, +All Attributes, Critical Hit Chance, Elemental Resistances]
+      mods: [+Level of all Melee Skills, +Maximum Life, Elemental Resistances]
     ring1:
       base: Prismatic Ring
-      mods: [Mana Leech, Elemental Resistances, Adds Physical Damage to Attacks, Adds Fire Damage to Attacks]
+      mods: [Adds Lightning Damage to Attacks, Adds Cold Damage to Attacks, Adds Fire Damage to Attacks, Adds Physical Damage to Attacks, Elemental Resistances, +Maximum Life]
     ring2:
-      base: Topaz Ring
-      mods: [Elemental Resistances, +Maximum Life, Adds Fire Damage to Attacks, Fire Resistance]
+      base: Amethyst Ring
+      mods: [Adds Cold Damage to Attacks, Adds Lightning Damage to Attacks, Elemental Resistances, Cold Resistance]
     belt:
       unique: "Shavronne's Satchel"
+    weapon2:
+      base: Nettle Talisman
+      mods: [Increased Attack Speed]
   endgame:
     weapon:
       base: Sinister Quarterstaff
-      mods: [Increased Physical Damage, Adds Physical Damage, Critical Hit Chance, Increased Attack Speed, Critical Damage Bonus]
+      mods: [Increased Physical Damage, Adds Physical Damage, Increased Elemental Damage with Attacks, Critical Hit Chance, Increased Attack Speed, Critical Damage Bonus]
       runes: ["2× Soul Core of Topotante: Attacks with this Weapon Penetrate 25% Elemental Resistances"]
     helmet:
       base: Soaring Mask
@@ -395,7 +374,7 @@ gearStages:
     body:
       base: Sleek Jacket
       mods: [Evasion Rating, Energy Shield, Evasion and Energy Shield, Deflection, Fire Resistance]
-      runes: ["2× Perfect Iron Rune: 20% increased Armour, Evasion and Energy Shield"]
+      runes: ["Perfect Iron Rune: 20% increased Armour, Evasion and Energy Shield", "Idol of Eramir: Skills have 10% chance to not remove Charges but still count as consuming them"]
     gloves:
       base: Secured Wraps
       mods: [Adds Lightning Damage to Attacks, Adds Cold Damage to Attacks, Evasion Rating, Energy Shield, +Level of all Melee Skills, Critical Damage Bonus]
@@ -405,7 +384,7 @@ gearStages:
       mods: [Lightning Resistance, Cold Resistance, Movement Speed, Evasion and Energy Shield, Deflection]
       runes: ["Perfect Iron Rune: 20% increased Armour, Evasion and Energy Shield"]
     amulet:
-      base: Gold Amulet
+      base: Absent Amulet
       mods: [Evasion Rating, Energy Shield, +Level of all Melee Skills, +All Attributes, Grants a Passive Skill]
     ring1:
       base: Prismatic Ring
@@ -420,84 +399,101 @@ passives:
   path:
     - "Flow Like Water"
     - "Crashing Wave"
-    - "Conservative Casting"
+    - "Killer Instinct"
+    - "Concussive Attack"
+    - "Tenfold Attacks"
     - "Dizzying Sweep"
-    - "Frantic Reach"
-    - "Overflowing Power"
-    - "The Power Within"
+    - "Conservative Casting"
     - "Mindful Awareness"
     - "Step Like Mist"
-    - "Martial Artistry"
-    - "One with the Storm"
-    - "Dizzying Hits"
-    - "Stupefy"
-    - "Enhanced Reflexes"
-    - "First Principle of the Hollow"
     - "First Teachings of the Keeper"
+    - "First Principle of the Hollow"
+    - "Whirling Assault"
+    - "Martial Artistry"
+    - "Overflowing Power"
+    - "One with the Storm"
+    - "Frantic Reach"
     - "The Hollowkeeper"
-    - "Exposed to the Storm"
-    - "Killer Instinct"
     - "Immaterial"
-    - "Throatseeker"
-    - "Moment of Truth"
-    - "Echoing Frost"
-    - "Echoing Thunder"
-    - "Echoing Flames"
+    - "Shimmering"
+    - "Exposed to the Storm"
+    - "Wild Storm"
+    - "Blinding Strike"
+    - "Agile Succession"
+    - "Harness the Elements"
+    - "Essence of the Mountain"
+    - "Chakra of Impact"
     - "Life from Death"
-  ascendancy: [Hollow Focus Technique, Runic Meridians, Way of the Stonefist]
+    - "Chakra of Rhythm"
+    - "Stupefy"
+    - "Electrifying Daze"
+    - "Shattering Daze"
+  ascendancy: [Hollow Focus Technique, Way of the Stonefist, Runic Meridians]
 farming:
   clear: 3
   single: 3
   tank: 1
   speed: 2
   style: melee
-  traits: []
+  traits: [evasion, es]
 ---
+
 ## How It Works
 
-[[Falling Thunder]] consumes power charges for a huge lightning strike. The build revolves around generating those charges and spending them at the right moment. [[Devour]] eats corpses for charges, [[Hollow Focus]] spawns bells that can be devoured for an instant three charges, and [[Rend]] spends a charge for a temporary damage bonus. In maps, [[Herald of Thunder]] and [[Whirling Assault]] handle most of the clear.
+[[Falling Thunder]] consumes Power Charges for a huge strike, and Nova Projectiles turns it into a screen clear on open maps. The build is about making those charges and spending them at the right moment. In maps, [[Whirling Assault]] is the filler: its kills give energy to [[Reaper's Invocation]], which releases [[Profane Ritual]] on corpses for more charges. [[Charged Staff]] spends charges on a lightning damage buff that you keep up all the time.
 
-Martial Artist's Runic Meridians lets you socket five extra runes; the source guide uses them for resistances, attributes and utility runes.
+The skills and tree above are the source guide's midgame version, which works without [[Ailith's Chimes]]. The endgame version changes how charges are made: Martial Master lets Charged Staff and Herald of Ice build Combo, and Whirling Assault with [[Culmination II]] and Ailith's Chimes turns that Combo into Power Charges.
 
 ## Leveling
 
-Clear with [[Frozen Locus]] and [[Herald of Ice]], detonating the Locus crystal with Quarterstaff Strike, Wind Blast or [[Storm Wave]] as you progress. For bosses, build power charges and spend them on [[Falling Thunder]].
+- **Level 1 to 10.** Weaken enemies with [[Entangle]], cull them with [[Killing Palm]] for Power Charges, and spend those on Falling Thunder. Add Frost Bomb and Frozen Locus as you find gems.
+- **Rest of Act 1.** Place [[Frozen Locus]] on packs and break it with [[Wind Blast]]. [[Herald of Ice]] (from the King in the Mists) chains the explosion. On bosses, build stun with Wind Blast, Heavy Stun with [[Wing Blast]] for three charges, spend one on [[Rend]], drop [[Frost Bomb]] and use the other two on Falling Thunder.
+- **Hollow Palm Technique** at level 16: unequip the staff. + Melee levels on gloves and amulet are then the best damage. There are two respecs, at levels 10 and 16, so keep some gold.
+- **Act 2 onwards.** [[Storm Wave]] replaces Wind Blast. Take Hollow Focus Technique in the Trial of the Sekhemas around level 22, once you have Storm Wave and [[Siphoning Strike]]. On bosses, [[Devour]] the [[Hollow Focus]] bells first, buff with Rend, shock with Storm Wave, then alternate Siphoning Strike and Falling Thunder: the thunder almost always shocks again.
+- **End of the campaign.** Hollow Palm falls behind. Save Whetstones, Artificer's Orbs and Orbs of Alchemy to craft a Waxing Quarterstaff at level 54.
 
 ## Playstyle
 
-**Clear.** Let the Heralds chain through packs; in big encounters such as Abyss, [[Devour]] corpses to stock up on power charges.
+**Clear.** Spin through packs with Whirling Assault, release Reaper's Invocation when it has energy, keep Charged Staff up, and spend the extra charges on Falling Thunder for bigger packs.
 
-**Bossing.**
+**Bossing without Ailith's Chimes.**
 
-1. [[Devour]] the [[Hollow Focus]] bells before the fight for three power charges.
-2. Apply [[Frost Bomb]] for exposure and keep [[Rend]]'s bonus active.
-3. Wait out the boss's short damage reduction window at the start of the fight, then spend charges on [[Falling Thunder]].
-4. Cull enemies with [[Devour]] or [[Killing Palm]] to trigger Thrill of the Kill.
+1. Use [[Killing Palm]] on the Hollow Focus bells to fill your charges before the fight.
+2. Start Charged Staff if it is down.
+3. Hit with Falling Thunder at maximum charges.
+4. Consume the shock with [[Siphoning Strike]] for a new charge. If the boss is not shocked, shock it with Whirling Assault first.
+5. Weave in [[Tempest Bell]].
+
+Swap Nova Projectiles for Fist of War II for more single target damage; you lose clear.
+
+**Bossing with Ailith's Chimes.** Build Combo with Whirling Assault, place Tempest Bell on the boss whenever you can, and use Falling Thunder each time you reach maximum charges. In the endgame version, open each map with a Tempest Bell to start the charge engine, because Whirling Assault cannot build Combo for itself.
 
 ## Endgame Progression
 
-**End of the campaign.** Hollow Palm Technique carries you from level 16, so you never need to upgrade a weapon: save your Blacksmith's Whetstones, Artificer's Orbs and Orbs of Alchemy. In the interludes Hollow Palm falls behind, so craft a Waxing Quarterstaff at level 54 with that hoard.
-
 **Early maps: offence.**
-- A Sinister Quarterstaff with critical hit chance: your damage comes from one Falling Thunder hit, and a non-crit means building Power Charges again. An elemental damage staff is better at this stage, because Whirling Assault has no conversion of its own.
-- The gloves are a huge source of power for the Martial Artist. Look for flat attack damage (becomes Damage as Extra), critical damage bonus (becomes flat critical chance, also available from an Essence of Hysteria), attack speed (becomes Onslaught chance) and flat defences (become energy shield and evasion per level).
-- Flat damage on rings, + to Melee Skill levels on the amulet, critical chance on helmet and amulet. Use Greater Jeweller's Orbs for extra support sockets.
-- Instill the amulet with a damage notable: Tainted Strike, Vulgar Methods or Overwhelming Strike.
+- At level 75, look for a Skullcrusher Quarterstaff with high elemental damage. It is a source of Daze, which Stupefy, Shattering Daze and Electrifying Daze need: take those three notables only once you have it. An elemental staff is better here because Whirling Assault has no damage conversion.
+- Fists of Stone are a huge source of power. Added damage to attacks becomes damage as extra, critical damage bonus becomes base critical chance, attack speed becomes a chance for Onslaught, and flat defences become energy shield and evasion per level.
+- Flat damage on rings, + Melee levels on the amulet, critical chance on helmet and amulet. Use Greater Jeweller's Orbs for more support sockets.
 
-**Early maps: defence.** High evasion and energy shield on hybrid bases, high life on boots, body armour and helmet, percent evasion and energy shield on the amulet. Shavronne's Satchel with an instant recovery Ultimate Life Flask handles energy shield recovery.
+**Early maps: defence.** High evasion and energy shield on hybrid bases, high life on boots, body armour and helmet, and percent evasion and energy shield on the amulet. Shavronne's Satchel with an instant recovery Ultimate Life Flask handles energy shield recovery. Life from Death is strong until you change to Chaos Inoculation.
 
-**Jewels.** Sapphires with critical chance, maximum energy shield and area of effect. A Time-Lost Sapphire fits next to the Dizzying Hits cluster: buy one where notables grant critical chance or critical damage. A Prism of Belief with + levels to Falling Thunder is the unique option.
+**Jewels.** Sapphires with maximum energy shield, area of effect and attack damage. Prism of Belief with + levels to Falling Thunder is the unique option.
 
-**Chaos Inoculation and endgame.** Switching to CI is simple: swap life modifiers for evasion and energy shield, add defensive modifiers to the amulet and respec into ailment and stun threshold based on energy shield. At that point Whirling Assault only builds combo, so move to a high physical damage quarterstaff with critical chance. Then aim for more energy shield, evasion and rarity, 35% movement speed boots, 3+ modifier jewels, level 20+ gems at 20% quality 6-linked with a Perfect Jeweller's Orb, and top rolls of melee levels and flat elemental damage.
+**Chaos Inoculation and crit.** This version needs Ailith's Chimes and [[Garukhan's Resolve]]. Swap life for evasion and energy shield, and respec into ailment and stun threshold based on energy shield: Abasement and Shimmering Mirage keep you from being permanently stunned or frozen. The ascendancy becomes Martial Adept, Martial Master, Way of the Stonefist and Runic Meridians. Whirling Assault now only builds Combo, so move to a high physical damage Sinister Quarterstaff with critical chance.
+- [[Herald of Ice]] replaces Herald of Thunder. It only works if Falling Thunder deals enough cold damage to freeze: get it from Heart of the Well, Fists of Stone, rings and the weapon. One with the River helps with freeze buildup.
+- Then aim for more energy shield, evasion and rarity, 35% movement speed boots, 3+ modifier jewels, and level 20+ gems at 20% quality in six links.
+- For pinnacle bosses, take Nova Projectiles and the other utility supports off Falling Thunder.
+
+**Runic Meridians runes.** Craiceann's Rune of Warding in the body armour, Rune of Culmination in the gloves, Farrul's Rune of the Chase in the boots, and resistances or attributes in the rest.
 
 ## Gear Priorities
 
-Quarterstaff damage and critical strike first, then hybrid evasion and energy shield armour. [[Shavronne's Satchel]] is the source guide's belt.
+Quarterstaff first: elemental damage while Whirling Assault is your filler, physical damage and critical chance for the crit version. Then Fists of Stone with added damage, + Melee levels on the amulet, and hybrid evasion and energy shield armour. [[Shavronne's Satchel]] is the source guide's belt.
 
 ## FAQ
 
-**How do I generate power charges?** It changes as the build develops: [[Wing Blast]] and [[Killing Palm]] in Act 1, [[Siphoning Strike]] and [[Devour]] from Act 2, [[Reaper's Invocation]] with [[Profane Ritual]] in early maps, then [[Ailith's Chimes]] and Martial Master in the endgame.
+**How do I generate Power Charges?** It changes as the build develops: [[Wing Blast]] and [[Killing Palm]] in Act 1, [[Siphoning Strike]] and [[Devour]] from Act 2, [[Reaper's Invocation]] with [[Profane Ritual]] in early maps, then [[Ailith's Chimes]] and Martial Master in the endgame.
 
-**How do I get more critical hit chance?** The build's damage depends on it. Sources: the Deadly Force, Critical Exploit, Moment of Truth and Struck Through notables, a suffix on the helmet and on the amulet, a Sinister Quarterstaff (the highest base critical chance), Fists of Stone gloves (Way of the Stonefist turns their critical damage bonus modifier into base critical chance), [[Charge Regulation]] (20% more critical chance with a power charge), and the [[Blindside]] and [[Pinpoint Critical]] supports.
+**How do I get more critical hit chance?** Take Moment of Truth on the tree, a suffix on the helmet and on the amulet, and a Sinister Quarterstaff, which has the highest base critical chance. Way of the Stonefist turns the gloves' critical damage bonus into base critical chance. [[Charge Regulation]] adds 27 to 30% increased critical chance at gem levels 14 to 20 while you have a Power Charge. The Blindside and Pinpoint Critical supports named in the source guide can no longer be obtained since 1.0.
 
-**How do I raise my defences?** Cap your elemental resistances and build high energy shield, evasion and deflection, plus high life rolls on the early variants. Energy shield recovery comes from [[Shavronne's Satchel]] and an instant-recovery Ultimate Life Flask.
+**How do I raise my defences?** Cap your elemental resistances and build high energy shield, evasion and deflection, plus high life rolls before Chaos Inoculation. Recovery comes from [[Shavronne's Satchel]] and an instant recovery Ultimate Life Flask, then from Martial Adept in the endgame version, because you spend Combo all the time.

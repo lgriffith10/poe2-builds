@@ -5,6 +5,7 @@ ascendancy: Pathfinder
 author: Exile Codex
 updated: 2026-11-15
 patch: "0.5.5"
+legacy: true
 source:
   title: "Spiral Volley Poison Pathfinder Build Guide"
   author: "Crouching_Tuna (Maxroll)"
@@ -16,10 +17,6 @@ damage: Physical / Chaos
 playstyle: Ranged attack
 difficulty: medium
 budget: low
-tiers:
-  starter: C
-  endgame: A
-  bossing: B
 pros:
   - "Poison spreads from pack to pack on its own"
   - "Immune to slows and heavy stuns while sprinting"

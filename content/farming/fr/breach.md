@@ -2,7 +2,7 @@
 title: "Breach"
 summary: "Des vagues de Hiveborn contre la montre, des Catalysts et l'arbre Genesis : fonctionnement de Breach, ce qu'elle rapporte, comment en tirer de la monnaie et quels builds la farment le mieux."
 hub: "Monastère des Keepers of the Flame, au sud de l'Atlas"
-pinnacle: "Xesht, We That Are One (Breach Splinters) ; les Breachlords Tul et Esh (Breachstones)"
+pinnacle: "It That Was Tul ou Esh dans une Hive Colony, puis Xesht, We That Are One"
 rewards:
   - "Catalysts"
   - "Anneaux de Breach"
@@ -14,6 +14,8 @@ rewards:
 ## Fonctionnement
 
 Marchez sur une main de Breach dans une carte pour ouvrir une Breach instable : les Hiveborn affluent par vagues, et en tuer assez avant la fin du minuteur la stabilise. Un groupe de monstres rares, parfois les Marshals of Xesht, doit ensuite mourir pour la refermer, et lâche un gros tas de butin. Les **Hives** sont une variante où vous défendez Ailith pendant qu'elle referme la Breach (traversez d'abord les murs autour d'elle pour les briser). Le centre de la mécanique est le monastère des Keepers of the Flame, au sud de l'Atlas.
+
+**La route vers Xesht** passe par l'arbre Genesis. 300 Breach Splinters forment un Revelatory Wombgift. Faites-le éclore pour obtenir une Breachstone, puis utilisez-la pour révéler un **Breach Stronghold** sur l'Atlas. Ses cartes donnent vos points d'Atlas Breach. En son cœur, une Hive Colony abrite It That Was Tul ou It That Was Esh, qui lâche un Breachlord Sac. Le Sac permet de rencontrer le Dreamer derrière l'arbre Genesis et d'entrer dans le Twisted Domain, où attend Xesht. Chaque victoire après la première donne 3 points d'Atlas Breach.
 
 ```flow
 caption: "Déroulé d'une Breach"
@@ -27,22 +29,23 @@ steps:
   - title: "Tuer les rares"
     text: "Les tuer referme la Breach et lâche une grosse pile de butin."
   - title: "Faire éclore à l'arbre Genesis"
-    text: "Dépensez le Hiveblood en Wombgifts pour des bijoux ou de la monnaie."
+    text: "Dépensez le Hiveblood en Wombgifts pour des bijoux, de la monnaie ou la Breachstone qui mène aux boss."
 ```
 
 ## Ce qu'on y gagne
 
-- Les **Catalyseurs** augmentent la qualité des anneaux et amulettes, ce qui renforce leurs modificateurs du type correspondant : catalyser un anneau de vie donne plus de vie. Les anneaux Breach montent jusqu'à 40 % de qualité au lieu de 20 %. Ce patch ajoute aussi des Catalyseurs de joyaux (Ruby pour le feu, Quartz pour les sorts, Tourmaline pour les attributs, Mephrite pour la défense).
-- **Hiveblood et Wombgifts** se dépensent à l'**arbre Genesis** : le Hiveblood fait éclore les Wombgifts en anneaux, amulettes, ceintures ou monnaie. Les points de l'arbre orientent ce qui éclot : le type de modificateur (sbires, sorts…), un niveau minimum de modificateur, ou le type de base, y compris des bases introuvables ailleurs (Lament, Portent et Absent) avec des implicites comme des résistances élémentaires maximales ou un pourcentage de vie maximale sur les anneaux.
-- Les **Breach Splinters** ouvrent le Realmgate vers le boss ultime Xesht, qui peut lâcher [[Skin of the Loyal]], [[Xoph's Blood]], [[Choir of the Storm]], [[The Pandemonius]], [[Hand of Wisdom and Action]] et [[Beyond Reach]]. Les **Breachstones**, qu'on fait éclore à l'arbre Genesis, révèlent sur l'Atlas un Breach Domain avec les Breachlords Tul et Esh dans sa forteresse.
-- Des **gemmes de soutien Lineage** comme [[Xoph's Pyre]], [[Tul's Stillness]] et [[Esh's Radiance]].
+- Les **Catalyseurs** augmentent la qualité des anneaux et amulettes, ce qui renforce leurs modificateurs du type correspondant : catalyser un anneau de vie donne plus de vie. Les anneaux Breach montent jusqu'à 40 % de qualité au lieu de 20 %. Les Refined Catalysts font la même chose pour les joyaux.
+- **Hiveblood et Wombgifts** se dépensent à l'**arbre Genesis** : le Hiveblood fait éclore les Wombgifts en anneaux, amulettes, ceintures ou monnaie. Les points de l'arbre orientent ce qui éclot : le type de modificateur (sbires, sorts…), un niveau minimum de modificateur, ou le type de base, y compris des bases d'amulette introuvables ailleurs : Lament, la plus courante, puis Portent, puis Absent, la plus rare. Il existe cinq types : Signet (anneaux), Ornate (amulettes), Banded (ceintures), Lavish (monnaie et Catalyseurs) et Revelatory (Breachstones).
+- Les **Breach Splinters** et les **Breachstones** ouvrent la voie vers les Breachlords et vers Xesht, qui peut lâcher [[Skin of the Loyal]], [[Xoph's Blood]], [[Choir of the Storm]], [[The Pandemonius]], [[Hand of Wisdom and Action]] et [[Beyond Reach]].
+- Des **gemmes de soutien Lineage** comme [[Uul-Netol's Embrace]], [[Xoph's Pyre]], [[Tul's Stillness]] et [[Esh's Radiance]].
+- La **tête de Vruun**, avec le passif d'Atlas Flesh Flower, débloque la Grasping Orchid à l'arbre : elle transforme 60 anneaux Breach en une Grasping Mail.
 
 ## Gagner de la monnaie
 
 - Vendez les Catalyseurs en lot sur le Currency Exchange : chaque Breach en donne plusieurs et les crafteurs en ont toujours besoin.
-- Les Breach Splinters et Breachstones se vendent aux joueurs qui farment les boss. Si vous n'affrontez pas Xesht, vendez-les au fur et à mesure.
+- Un Splinter vaut environ 1 Orbe Exalté, une Breachstone environ 1 Orbe Divin et un Breachlord Sac environ 5. Si vous n'affrontez pas les boss, vendez-les au fur et à mesure.
 - Utilisez l'arbre Genesis pour viser les bijoux recherchés (anneaux de sbires ou de sorts, bases exclusives) et vendez les bons tirages. Catalyser un bon anneau avant de le mettre en vente augmente son prix.
-- Les gemmes Lineage et les uniques de Xesht sont les gros lots.
+- Les gemmes Lineage sont les gros lots : Uul-Netol's Embrace se vend environ 165 Orbes Divins, Tul's Stillness et Xoph's Pyre entre 35 et 40, Esh's Radiance environ 19. Les uniques de Xesht ne valent plus grand-chose ; sa Reliquary Key vaut presque 6.
 
 ```loot
 caption: "Le butin de Breach, du drop à la monnaie"
@@ -56,11 +59,11 @@ items:
     sell: "Les Lavish Wombgifts donnent de la monnaie ; vendez les bons bijoux"
     value: medium
   - item: "Breach Splinters et Breachstones"
-    use: "Ouvrir le Realmgate de Xesht et les domaines des Breachlords"
+    use: "Révéler des Breach Strongholds et atteindre les Breachlords"
     sell: "À vendre aux tueurs de boss si vous ne les affrontez pas"
     value: medium
-  - item: "Lineage Supports et uniques de Xesht"
-    use: "Gemmes et uniques qui définissent un build"
+  - item: "Lineage Supports"
+    use: "Gemmes de soutien qui définissent un build"
     sell: "Les gros lots : vente sur le site d'échange"
     value: high
 ```

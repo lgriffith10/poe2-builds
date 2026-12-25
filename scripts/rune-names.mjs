@@ -9,7 +9,7 @@
 
 import fs from "node:fs";
 import path from "node:path";
-import yaml from "js-yaml";
+import yaml from "yaml";
 
 const ROOT = path.resolve(import.meta.dirname, "..");
 const currency = JSON.parse(fs.readFileSync(path.join(ROOT, "src/data/generated/currency.json"))).items;
@@ -97,10 +97,10 @@ if (import.meta.url === `file://${process.argv[1]}`) {
         continue;
       }
       if (m[2] !== "runes") {
-        piece = { [m[2]]: yaml.load(m[3]) };
+        piece = { [m[2]]: yaml.parse(m[3]) };
         continue;
       }
-      const runes = yaml.load(m[3]);
+      const runes = yaml.parse(m[3]);
       const out = nameRunes(runes, pieceClass(piece), piece.boost);
       total += out.length;
       named += out.filter((l) => !runes.includes(l)).length;

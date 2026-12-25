@@ -1,8 +1,7 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { BeginnerPicks } from "@/components/beginner-picks";
-import { ReleaseCountdown } from "@/components/release-countdown";
-import { RELEASE, releaseMoment } from "@/lib/release";
+import { LATEST_PATCH } from "@/lib/release";
 import { BuildCard } from "@/components/build-card";
 import { GAME, JsonLd, PUBLISHER } from "@/components/json-ld";
 import { ClassEmblem, GemIcon, TierBadge } from "@/components/ui";
@@ -11,7 +10,7 @@ import { pageI18n } from "@/i18n/server";
 import { summarize, type BuildSummary } from "@/lib/build-summary";
 import { getBuilds, tierRank } from "@/lib/builds";
 import { classStyle } from "@/lib/classes";
-import { classes, gems, getGem, meta } from "@/lib/data";
+import { classes, gems, getGem } from "@/lib/data";
 import { getGuides } from "@/lib/guides";
 import { ladder } from "@/lib/ladder";
 import { NAV } from "@/lib/nav";
@@ -107,7 +106,7 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
         <div className="relative mx-auto grid max-w-7xl gap-10 px-4 py-12 sm:py-16 lg:grid-cols-[1fr_26rem] lg:items-center">
           <div>
             <p className="text-xs font-medium uppercase tracking-[0.25em] text-gold sm:text-sm">
-              {fmt(t.home.kicker, { league: ladder.league, v: meta.treeVersion })}
+              {fmt(t.home.kicker, { league: ladder.league, v: LATEST_PATCH })}
             </p>
             <h1 className="poe-title mt-3 font-display text-4xl font-bold leading-tight tracking-wide sm:text-6xl">
               {t.home.title}
@@ -150,11 +149,10 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
         </div>
       </section>
 
-      {/* 1.0 launch (the countdown turns into "Out now" on the day): remove a few weeks after the release. */}
+      {/* Latest patch: remove a few weeks after the release. */}
       {(
         <section className="mx-auto max-w-7xl px-4 pt-8">
           <div className="flex flex-wrap items-center gap-x-6 gap-y-3 rounded-xl border border-gold-soft/60 bg-gold/5 px-5 py-4">
-            <ReleaseCountdown at={releaseMoment().toISOString()} exact={!!RELEASE.launchAt} className="font-display text-2xl font-bold text-gold" />
             <div className="min-w-0 flex-1">
               <p className="font-semibold">{t.release.homeTitle}</p>
               <p className="text-sm text-muted">{t.release.homeText}</p>
@@ -164,7 +162,7 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
                 {t.leagueStart.title}
               </Link>
               <Link href={path("/release")} className="rounded-md border border-line-strong px-4 py-2 font-semibold hover:border-gold-soft hover:text-gold">
-                {t.release.bannerLink}
+                {fmt(t.release.bannerLink, { latest: LATEST_PATCH })}
               </Link>
             </div>
           </div>
@@ -282,7 +280,7 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
         sub={fmt(t.home.metaSub, { n: num(ladder.total), league: ladder.league, date: ladder.fetchedAt })}
         more={{ href: path("/meta"), label: t.home.seeMeta }}
       >
-        <div className="grid gap-4 lg:grid-cols-[3fr_2fr]">
+        <div className={`grid gap-4 ${topSkills.length ? "lg:grid-cols-[3fr_2fr]" : ""}`}>
           <div className="poe-panel p-5">
             <h3 className="mb-4 text-xs font-semibold uppercase tracking-[0.18em] text-muted">{t.home.topAscendancies}</h3>
             <ul className="space-y-3">
@@ -310,7 +308,7 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
               })}
             </ul>
           </div>
-          <div className="poe-panel p-5">
+          {topSkills.length > 0 && <div className="poe-panel p-5">
             <h3 className="mb-4 text-xs font-semibold uppercase tracking-[0.18em] text-muted">{t.home.topSkills}</h3>
             <ul className="grid gap-2 sm:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2">
               {topSkills.map((s) => (
@@ -321,7 +319,7 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
                 </li>
               ))}
             </ul>
-          </div>
+          </div>}
         </div>
       </Section>
 

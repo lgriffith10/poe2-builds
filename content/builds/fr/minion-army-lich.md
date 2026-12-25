@@ -5,62 +5,94 @@ damage: Physique / Foudre
 playstyle: Serviteurs
 pros:
   - "Des serviteurs dès le début de la campagne"
-  - "Très résistante avec bouclier d'énergie, blocage et Eternal Life"
-  - "Beaucoup de serviteurs différents, l'armée n'est jamais vide"
+  - "Gros dégâts, avec un excellent nettoyage en fin de partie"
+  - "Solide : bouclier d'énergie, blocage et Eternal Life"
 cons:
-  - "Beaucoup de gemmes à monter et à lier"
+  - "Beaucoup de boutons au début"
   - "Les explosions des Vaal Guards fatiguent les yeux et l'ordinateur"
   - "Les spectres sont à remplacer vers le niveau 92"
+skillNotes:
+  "Bind Spectre": "Vaal Guards lanceurs d'Explosive Grenades, puis Plague Harvesters vers le niveau 92"
+  "Pain Offering": "Bonus pour toute l'armée contre les rares et les boss"
+  "Despair": "Malédiction pour les rares et les boss"
+  "Skeletal Warrior": "Les deux gratuits du sceptre : première ligne et cible de Pain Offering"
+  "Skeletal Cleric": "Soigne l'armée et renforce Muster"
+  "Skeletal Storm Mage": "Un seul suffit : choc et meilleur Muster"
+  "Wolf Pack": "Première ligne ; Loyalty réduit les dégâts subis au début"
+  "Convalescence": "Relance la recharge du bouclier d'énergie quand vous êtes bas"
+  "Unearth": "Relève des créatures sur les cadavres"
+  "Ravenous Swarm": "Nuée de serviteurs en plus, brise l'armure"
 ---
 
 ## Fonctionnement
 
-Vous jouez des serviteurs dès la première zone. [[Unearth]] relève des constructions d'os à partir des cadavres, [[Skeletal Sniper]] fournit une compétence de commandement qui frappe une zone, et [[Volcano]] ou [[Elemental Weakness]] invoquent des Raging Spirits pendant les premiers actes.
+Vous êtes un build de serviteurs dès le premier acte. Les spectres font l'essentiel des dégâts : des Vaal Guards à partir de la fin de l'acte 3, puis des Plague Harvesters vers le niveau 92. [[Skeletal Warrior]] et [[Wolf Pack]] tiennent le front, [[Skeletal Cleric]] soigne, un [[Skeletal Storm Mage]] applique le choc, et [[Ravenous Swarm]] ajoute des corps.
 
-À partir de la fin de l'acte 3, des spectres Vaal Guard prennent en charge l'essentiel des dégâts. Si leur sol brûlant et leurs explosions sont trop chargés, le guide source propose une variante autour de [[Skeletal Sniper]]. Vers le niveau 92, des Gargantuan Wasps remplacent les Vaal Guards.
+Necromantic Conduit donne Unholy Might à vos serviteurs : 30 % de leurs dégâts en chaos supplémentaire tant qu'ils sont dans votre présence, alors restez près d'eux. Soulless Form compense la perte de mana.
 
-L'armée permanente : [[Skeletal Warrior]] et [[Skeletal Brute]] devant, [[Skeletal Storm Mage]] pour la foudre, [[Skeletal Cleric]] pour relever les morts, plus [[Wolf Pack]]. [[Pain Offering]] les renforce, [[Despair]] affaiblit les boss, et [[Elemental Weakness]] et [[Frost Bomb]] aident pendant la campagne.
+## Montée en niveau
+
+Vous jouez des serviteurs dès l'acte 1. [[Volcano]] brûle d'abord les ennemis ; après The King in the Mists, [[Raging Spirits]] transforme chaque lancer en deux esprits : gardez-en environ 10 contre les boss. Deux [[Skeletal Arsonist]]s lancent des grenades, [[Unearth]] relève des créatures sur les cadavres, et [[Frost Bomb]] applique l'exposition.
+
+Une fois Soulless Form prise, [[Elemental Weakness]] avec [[Spell Cascade]] remplace [[Volcano]] : chaque lancer maudit et invoque deux [[Raging Spirits]].
+
+[[Ravenous Swarm]] arrive à l'acte 2. À la fin de l'acte 3, les spectres Vaal Guard peuvent remplacer les Arsonists, puis [[Wolf Pack]] et [[Skeletal Cleric]] complètent l'armée.
 
 ## Gameplay
 
-**En carte.** Avancez avec l'armée et lancez [[Unearth]] sur les cadavres pour gagner du nombre.
+**Nettoyage.** En premières cartes, enchaînez [[Elemental Weakness]] pour garder les [[Raging Spirits]]. À partir du milieu de partie, avancez avec l'armée et lancez [[Unearth]] sur les cadavres.
 
-**Contre les boss.** [[Pain Offering]] sur les rares et les boss, [[Despair]] sur le boss, et [[Refutation]] pour bloquer un gros coup.
+**Cible unique.** [[Pain Offering]], puis [[Despair]] sur le rare ou le boss, et [[Convalescence]] quand votre bouclier d'énergie est bas.
 
 ## Défenses
 
-Empilez bouclier d'énergie, récupération de bouclier d'énergie et blocage. Soulless Form et Eternal Life se combinent avec Heavy Buffer pour réduire les dégâts subis tant que vous avez du bouclier d'énergie. [[Convalescence]] ajoute de la récupération dans les combats longs.
+Empilez bouclier d'énergie, récupération de bouclier et blocage. Eternal Life avec Soulless Form et Heavy Buffer donne 15 % de dégâts subis en moins, et vous êtes immunisée au poison et au saignement tant que vous avez du bouclier d'énergie. La vie perdue ne revient pas : équipez [[Mask of the Stitched Demon]] dans votre repaire pour couper votre bouclier d'énergie et la remplir. [[Loyalty]] sur [[Wolf Pack]] réduit les coups de 10 % en premières cartes, et [[Convalescence]] ajoute de la récupération plus tard.
 
 ## Progression en endgame
 
 **Premières cartes.**
-- Plafonnez d'abord les résistances et les attributs, avec + niveaux de serviteurs sur le sceptre, le casque et l'amulette, et de l'Esprit augmenté ou + Esprit sur l'armure, l'amulette et le sceptre pour invoquer plus de serviteurs.
-- Un Rattling Sceptre est le meilleur, mais tout Shrine Sceptre convient : il donne des résistances et fait tourner Upwelling II, Strong Hearted, Cool Headed et Vitality II sans Esprit supplémentaire. Sertissez-y un Primate Talisman.
-- Du bouclier d'énergie sur chaque pièce d'armure et l'amulette, le casque en premier. La vitesse de recharge et la recharge plus rapide du bouclier d'énergie sont de bons modificateurs défensifs.
-- Passez Enfolding Dawn au Runeforge. Des Bones of Ullr pour plus de serviteurs (efficacité de réservation d'abord ; l'enclume Verisium ajoute 5 % de vitesse).
-- Onction Essence Infusion sur l'amulette. Talisman of Ralakesh dans le casque (Greater Iron Rune dans un second emplacement). Les Fluxes équilibrent les résistances ; une fois plafonnées, les Greater Iron Runes ajoutent du bouclier d'énergie et un Soul Core of Tacati aide la résistance au chaos.
-- Avec Refutation, passez une ou deux pièces d'armure au Runeforge pour gagner du Ward, en choisissant la base qui perd le moins de bouclier d'énergie.
 
-**Milieu de partie.** Une Sacramental ou Vile Robe, Warlord Leader sur l'amulette, un Amanamu's Gaze dans les bottes à 360+ d'Esprit, et Idol of Egrin ou Greater Iron Rune dans un second emplacement du casque. Utilisez Prism Guardian ou un focus à fort bouclier d'énergie avec +2 niveaux de serviteurs (prenez Warding Fetish avec un focus). Un Evergrasping Ring pour des dégâts de chaos supplémentaires des serviteurs si le reste de l'équipement couvre résistances et attributs ; Ventor's Gamble (Esprit) ou un anneau rare de serviteurs avec résistances fonctionnent aussi.
+- Plafonnez d'abord les résistances et les attributs, avec + niveaux de serviteurs sur le sceptre, le casque et l'amulette. L'Esprit sur l'armure, l'amulette et le sceptre donne plus de serviteurs.
+- Un Rattling Sceptre est le meilleur, mais tout Shrine Sceptre convient et donne des résistances. Sertissez-y un Primate Idol.
+- Trois uniques bon marché portent cette étape : un [[Enfolding Dawn]] passé au Runeforge, un [[Bonemeld]] avec +2 niveaux de serviteurs, et des [[Bones of Ullr]] avec une bonne efficacité de réservation (la Verisium Anvil ajoute 5 % de vitesse de déplacement).
+- Du bouclier d'énergie sur toutes les autres pièces. La vitesse de recharge et le début de recharge plus rapide sont de bons modificateurs défensifs.
+- Faites l'onction Essence Infusion sur l'amulette et placez un Idol of Ralakesh dans le casque. Les Fluxes changent une résistance en une autre. Une fois au plafond, les Greater Iron Runes ajoutent du bouclier d'énergie et un Soul Core of Tacati aide la résistance au chaos.
+- Dépensez l'Esprit en Vaal Guards jusqu'à en avoir cinq, puis ajoutez le [[Skeletal Storm Mage]].
 
-**Fin de partie (guêpes).** Une ceinture avec « Minions' Strikes have Melee Splash » est indispensable : elle libère l'emplacement de Minion Splash II sur les guêpes et les loups pour un autre soutien de dégâts. Cadigan's Epiphany dans les gants et une Craiceann's Rune of Warding dans l'armure.
+**Milieu de partie.**
 
-**Min-max.** Onction Zarokh's Gift sur l'amulette, et The Soul Meridian ou Blood of Rage sur le casque avec un Raven-Touched Shard, selon votre Megalomaniac. Remplacez l'Evergrasping Ring par des anneaux qui ajoutent chance et bonus de dégâts critiques aux serviteurs. Mageblood (Quicksilver, Gold, Bismuth) peut remplacer la ceinture +2 serviteurs : remplacez Amanamu's Gaze par une Farrul's Rune of the Chase pour profiter de la vitesse de Quicksilver, et remettez Minion Splash II sur Wolf Pack et les spectres à la place de Rapid Attacks II.
+- Une Sacramental Robe ou Vile Robe, Warlord Leader sur l'amulette, un [[Prism Guardian]] et une Farrul's Rune of the Chase dans les bottes.
+- Un [[Evergrasping Ring]] pour des dégâts de chaos supplémentaires des serviteurs, si le reste de l'équipement couvre résistances et attributs. [[Ventor's Gamble]] ou un anneau rare avec plusieurs modificateurs de serviteurs conviennent aussi. C'est le signal pour remplacer [[Elemental Weakness]] et [[Raging Spirits]] par [[Despair]] et [[Convalescence]].
+
+**Fin de partie.**
+
+- Une ceinture avec « Minions' Strikes have Melee Splash » est indispensable : elle libère l'emplacement de [[Minion Splash II]] pour un autre soutien de dégâts. Elle ouvre aussi le passage aux Plague Harvesters.
+- Sacramental Robe, Vile Robe ou Corvus Mantle comme base d'armure, avec une Craiceann's Rune of Warding. Cadigan's Epiphany dans les gants. Un [[Prism Guardian]] corrompu (deux emplacements ou +60 Esprit) avec un Ox Idol pour 50 % de blocage.
+- [[Pale Sovereign's Demand]] avec Greater Leadership Affinity est la grosse amélioration. Il faut sept objets avec un modificateur Minion : sceptre, casque, amulette, deux anneaux, ceinture et une Corvus Mantle. Vos serviteurs gagnent alors Gigantic, Last Gasp et d'autres bonus. Ses affinités plus petites sont optionnelles.
+- À 390+ Esprit, un Amanamu's Gaze dans les bottes donne de la vitesse de déplacement ; seule l'efficacité de réservation compte alors sur les [[Bones of Ullr]].
+
+**Min-max.**
+
+- Un Bloodvial of Komaki sur le sceptre peut donner « Allies in your Presence Regenerate 3 Rage per second if you have gained Rage Recently ». Avec Blood of Rage et un flacon [[Blood of the Warrior]], toute l'armée gagne de la Rage et [[Rage III]] devient inutile. Ne buvez jamais le flacon à Rage pleine : rien ne se déclenche.
+- Une Portent Amulet qui donne [[Wolf Pack]] libère une place pour un [[Skeletal Sniper]]. Un [[Skeletal Brute]] remplace [[Unearth]].
+- Un [[Prism Guardian]] à trois emplacements peut accueillir une Legacy of Aegis Aurora : Core of the Guardian n'est alors plus nécessaire, ce qui libère deux points.
+- [[Mageblood]] (Quicksilver, Gold, Bismuth) peut remplacer la ceinture +2 serviteurs. Remplacez alors Amanamu's Gaze par une Farrul's Rune of the Chase pour profiter de la vitesse de Quicksilver, et remettez [[Minion Splash II]] sur les spectres.
+- Avec [[Mageblood]], utilisez un Sacred Focus avec +1 niveau de serviteurs pour garder tout le bonus de [[Pale Sovereign's Demand]].
 
 ## Priorités d'équipement
 
-+Niveau de toutes les compétences de serviteur et esprit sur le sceptre, le casque et l'amulette. [[Prism Guardian]] est le bouclier de choix, avec les bottes [[Bones of Ullr]] et un [[Evergrasping Ring]]. [[Enfolding Dawn]] est l'armure de campagne du guide source.
++Niveau de toutes les compétences de serviteurs sur le sceptre, le casque et l'amulette d'abord, puis l'Esprit, puis le bouclier d'énergie. [[Enfolding Dawn]], [[Bonemeld]] et [[Bones of Ullr]] sont les uniques courants à acheter pendant la campagne, avec [[Soul Mantle]] comme option défensive au niveau 36. [[Prism Guardian]] et un [[Evergrasping Ring]] arrivent en milieu de partie. Sur les joyaux saphir, cherchez le bouclier d'énergie maximum, les dégâts des serviteurs et la zone de présence.
 
 ## FAQ
 
-**Quel Vaal Guard faut-il lier comme spectre ?** À Utzaal, à la fin de l'acte 3, trois monstres différents portent le nom de Vaal Guard. Utilisez [[Bind Spectre]] sur celui qui lance des bombes (50 d'esprit), pas sur celui de mêlée (50 d'esprit) ni sur celui à distance (60 d'esprit). Leurs explosions peuvent faire chuter les performances ; si c'est le cas, restez sur [[Skeletal Arsonist]] ou [[Skeletal Sniper]] avec les mêmes soutiens.
+**Quel Vaal Guard lier comme spectre ?** À Utzaal, à la fin de l'acte 3, trois monstres portent le nom Vaal Guard. Utilisez [[Bind Spectre]] sur celui qui lance des Explosive Grenades : il coûte 32 d'Esprit. Les deux autres sont un modèle de mêlée et un modèle à distance. Ne lancez pas [[Unearth]] pendant la chasse, cela détruit le cadavre. Si les explosions font chuter vos performances, restez sur [[Skeletal Arsonist]] avec les mêmes soutiens.
 
-**Comment régler les problèmes de mana pendant la campagne ?** Placez [[Arcane Surge]] sur [[Volcano]] et [[Efficiency I]] sur [[Elemental Weakness]], et éventuellement un autre [[Efficiency I]] sur [[Pain Offering]]. Dès que votre deuxième ascendance vous donne Soulless Form, le mana ne devrait plus poser problème.
+**Quand passer aux Plague Harvesters, et où les trouver ?** Ils vivent dans The Dreadnought, à l'acte 2. Passez-y au niveau 92 ou plus, avec une ceinture rare qui a « Minions' Strikes have Melee Splash ». Pas besoin d'une nouvelle gemme : le PNJ peut désenchanter votre gemme Vaal Guard en un [[Bind Spectre]] vierge qui garde son niveau et ses emplacements.
 
-**Je meurs trop souvent, que vérifier ?** Montez vos résistances élémentaires à 75 %, visez environ 60 % de résistance au chaos, et portez des bases qui donnent le plus de bouclier d'énergie possible.
+**Comment régler les problèmes de mana en campagne ?** Ne montez jamais [[Volcano]] au-dessus du niveau 5. Mettez [[Arcane Surge]] sur [[Volcano]] et [[Efficiency I]] sur [[Elemental Weakness]]. [[Pain Offering]] peut aussi prendre [[Efficiency I]]. Une fois Soulless Form obtenue avec votre ascendance, le mana ne devrait plus poser de problème.
 
-**Comment obtenir plus de châsses de soutien pour mes Skeletal Warriors ?** Quand ils viennent d'un Rattling Sceptre, leur nombre de châsses dépend du niveau de la compétence sur le sceptre : un [[Skeletal Warrior]] de niveau 20 accepte cinq soutiens. Un Perfect Jeweller's Orb sur le sceptre ajoute des châsses, mais il ne fonctionne pas sur un objet corrompu ou sanctifié.
+**Je meurs trop souvent, que vérifier ?** Plafonnez vos résistances élémentaires à 75 %, visez 60 % de résistance au chaos ou plus, et portez des bases qui donnent un maximum de bouclier d'énergie.
 
-**Combien de serviteurs de chaque type invoquer ?** Cela dépend de votre esprit. Gardez les deux [[Skeletal Warrior]] gratuits du sceptre (n'en invoquez pas davantage), un ou deux [[Skeletal Cleric]], un [[Skeletal Storm Mage]] et [[Wolf Pack]] (dans l'onglet Druid d'une Uncut Spirit Gem), puis mettez tout l'esprit restant dans vos spectres principaux. La configuration tardive ajoute un [[Skeletal Brute]].
+**Comment obtenir plus d'emplacements de soutien pour mes Skeletal Warriors ?** Quand ils viennent d'un Rattling Sceptre, leur nombre d'emplacements suit le niveau de la compétence sur le sceptre : un [[Skeletal Warrior]] de niveau 20 permet cinq soutiens. Un Perfect Jeweller's Orb sur le sceptre ajoute des emplacements, mais il ne fonctionne pas sur les objets corrompus ou sanctifiés.
 
-**Que faut-il avant de passer aux Gargantuan Wasps ?** Être au moins niveau 92 et porter une ceinture rare avec « Minions' Strikes have Melee Splash ». Inutile de trouver une nouvelle gemme : le PNJ peut désenchanter votre gemme de spectre Vaal Guard en un [[Bind Spectre]] vierge qui garde son niveau et ses châsses.
+**Combien de serviteurs de chaque type invoquer ?** Cela dépend de votre Esprit. Gardez les deux [[Skeletal Warrior]]s gratuits du sceptre et n'en invoquez pas plus. Prenez ensuite un ou deux [[Skeletal Cleric]]s, un [[Skeletal Storm Mage]], [[Ravenous Swarm]] et [[Wolf Pack]] (dans l'onglet Druid d'une Uncut Spirit Gem). Tout l'Esprit restant va aux spectres.

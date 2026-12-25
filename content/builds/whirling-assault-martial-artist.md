@@ -3,13 +3,13 @@ title: Whirling Assault Martial Artist
 class: Monk
 ascendancy: Martial Artist
 author: Exile Codex
-updated: 2026-11-07
-patch: "0.5.5"
+updated: 2026-12-25
+patch: "1.0.1"
 source:
   title: Whirling Assault Martial Artist Build Guide
   author: Havoc (Maxroll)
   url: https://maxroll.gg/poe2/build-guides/whirling-assault-martial-artist-build-guide
-  updated: 2026-09-04
+  updated: 2026-12-11
 summary: Quarterstaff Monk that spins through maps with Whirling Assault, boosted by Hollow Focus and a deep crit setup from Martial Artist.
 tags: [quarterstaff, melee, physical, crit, channelling]
 damage: Physical
@@ -26,39 +26,42 @@ cons:
   - Whirling Assault arrives late; the campaign uses a cold spell setup
   - Many buffs and marks to maintain for full boss damage
 skills:
-  - gem: Whirling Assault
-    supports: [Magnified Area II, Heavy Swing, Heft, Pinpoint Critical, Close Combat II]
+  - gem: "Whirling Assault"
+    supports: [Magnified Area II, Heavy Swing, Heft, Close Combat II]
     note: Main skill
-  - gem: Hollow Focus
+  - gem: "Hollow Focus"
     supports: [Cooldown Recovery II, Overabundance II, Prolonged Duration II, Blinding Potency]
     note: Martial Artist buff for the main skill
-  - gem: Rend
+  - gem: "Rend"
     supports: [Prolonged Duration II, Perpetual Charge, Frantic Rapid Attacks, Rage III]
     note: Charge generation and damage
-  - gem: Tempest Bell
+  - gem: "Tempest Bell"
     supports: [Ancestral Call II, Overabundance II, Heavy Swing, Heft]
     note: Bossing tool
-  - gem: Hand of Chayula
+  - gem: "Hand of Chayula"
     supports: [Freezing Mark, Elemental Weakness, Mark of Siphoning II, Charged Mark]
     note: Marks and curse
-  - gem: Charged Staff
+  - gem: "Charged Staff"
     supports: [Prolonged Duration II, Ice Bite II, Embitter, Freeze]
     note: Power charge buff
-  - gem: Devour
+  - gem: "Devour"
     supports: [Charge Profusion II, Blazing Critical, Thrill of the Kill II, Rage III]
     note: Charges and crit
-  - gem: Mantra of Destruction
+  - gem: "Mantra of Destruction"
     supports: [Chaos Mastery, Prolonged Duration II]
     note: Buff
-  - gem: Herald of Ash
+  - gem: "Herald of Ash"
     supports: [Magnified Area II, Swift Affliction II, Compressed Duration II, Fire Mastery]
     note: Clear
-  - gem: Wind Dancer
+  - gem: "Wind Dancer"
     supports: [Magnified Area II, Stun II, Blinding Potency]
     note: Defensive buff
-  - gem: Ghost Dance
+  - gem: "Ghost Dance"
     supports: [Cooldown Recovery II, Clarity I]
     note: Defensive buff
+  - gem: "Spirit Vessel"
+    supports: [Oil Barrage, Potent Exposure, Hulking Minions, Romira's Requital, Amanamu's Tithe]
+    note: Forgotten Warden companion, damage and survival
 leveling:
   - name: "Campaign"
     steps:
@@ -135,7 +138,7 @@ leveling:
         skills:
           - gem: "Pounce"
           - gem: "Storm Wave"
-            supports: [Rage I, Elemental Armament II, Branching Fissures I]
+            supports: [Rage I, Elemental Armament II]
           - gem: "Glacial Cascade"
             supports: [Concentrated Area, Elemental Armament II]
           - gem: "Frozen Locus"
@@ -157,7 +160,7 @@ leveling:
           - gem: "Pounce"
             supports: [Cooldown Recovery II]
           - gem: "Storm Wave"
-            supports: [Rage II, Elemental Armament II, Branching Fissures I]
+            supports: [Rage II, Elemental Armament II]
           - gem: "Glacial Cascade"
             supports: [Concentrated Area, Elemental Armament II, Elemental Focus]
           - gem: "Frozen Locus"
@@ -179,7 +182,7 @@ leveling:
           - gem: "Pounce"
             supports: [Cooldown Recovery II]
           - gem: "Storm Wave"
-            supports: [Rage II, Elemental Armament II, Branching Fissures I]
+            supports: [Rage II, Elemental Armament II]
           - gem: "Glacial Cascade"
             supports: [Concentrated Area, Elemental Armament II, Elemental Focus]
           - gem: "Frozen Locus"
@@ -203,7 +206,7 @@ leveling:
           - gem: "Rend"
             supports: [Prolonged Duration II, Perpetual Charge, Frantic Rapid Attacks]
           - gem: "Whirling Assault"
-            supports: [Magnified Area II, Heavy Swing, Heft, Pinpoint Critical]
+            supports: [Magnified Area II, Heavy Swing, Heft]
           - gem: "Tempest Bell"
             supports: [Ancestral Call II, Overabundance II, Heavy Swing]
           - gem: "Mantra of Destruction"
@@ -441,25 +444,26 @@ gearStages:
 passives:
   attribute: dex
   path:
-    - Flow Like Water
-    - Mindful Awareness
-    - Step Like Mist
-    - Crashing Wave
-    - Shimmering
-    - Killer Instinct
-    - Tenfold Attacks
-    - Overflowing Power
-    - Dizzying Hits
-    - Stupefy
-    - Frantic Reach
-    - First Principle of the Hollow
-    - Patient Barrier
-    - Spectral Ward
-    - Enhanced Reflexes
-    - Chakra of Impact
-    - Chakra of Rhythm
-    - Beastial Skin
+    - "Flow Like Water"
+    - "Mindful Awareness"
+    - "Step Like Mist"
+    - "Crashing Wave"
+    - "Shimmering"
+    - "Killer Instinct"
+    - "Tenfold Attacks"
+    - "Overflowing Power"
+    - "Dizzying Hits"
+    - "Stupefy"
+    - "Frantic Reach"
+    - "First Principle of the Hollow"
+    - "Patient Barrier"
+    - "Spectral Ward"
+    - "Enhanced Reflexes"
+    - "Chakra of Impact"
+    - "Chakra of Rhythm"
+    - "Beastial Skin"
   ascendancy: [Hollow Focus Technique, Way of the Stonefist, Runic Meridians, Way of the Mountain]
+  weaponSet1: [Dizzying Sweep, Moment of Truth]
 farming:
   clear: 3
   single: 2
@@ -471,7 +475,7 @@ farming:
 
 ## How It Works
 
-[[Whirling Assault]] is a channelled quarterstaff attack: you spin forward and hit everything around you as you move. Martial Artist's Hollow Focus Technique lets [[Hollow Focus]] empower the skill, and the rest of the ascendancy plus the tree push critical strike chance and damage. [[Rend]], [[Devour]] and [[Charged Staff]] keep charges flowing, and marks from [[Hand of Chayula]] weaken bosses.
+[[Whirling Assault]] is a channelled quarterstaff attack: you spin forward and hit everything around you as you move. Martial Artist's Hollow Focus Technique adds [[Hollow Focus]] bells that release a shockwave when hit, and the rest of the ascendancy plus the tree push critical strike chance and damage. [[Rend]], [[Devour]] and [[Charged Staff]] keep charges flowing, and marks from [[Hand of Chayula]] weaken bosses. A Forgotten Warden adds a Spirit Vessel companion that helps with both damage and survival.
 
 ## Leveling
 
@@ -479,13 +483,16 @@ farming:
 
 - **Early game:** place [[Frozen Locus]] and detonate it from range with [[Glacial Cascade]]. Almost all of Glacial Cascade's damage is in the large final spike, so aim that spike at the Locus. Add [[Herald of Ice]] around level 10.
 - **From level 22:** detonate [[Frozen Locus]] with [[Storm Wave]] instead. On bosses, apply exposure with [[Frost Bomb]], build up the freeze, then lock it in with [[Wave of Frost]] before consuming it.
-- **Once Whirling Assault is unlocked:** switch to the quarterstaff setup above.
+- **Early maps:** start with the campaign setup, then switch to Whirling Assault. Save the guaranteed Greater Jeweller's Orb from Act 4 for it.
+- Trade league options for early uniques are Horns of Brynden and Luminous Pace.
 
 ## Playstyle
 
 **Mapping.** Keep [[Hollow Focus]] and your buffs up and channel [[Whirling Assault]] through packs; [[Herald of Ash]] spreads fire damage from kills.
 
 **Bossing.** Mark the boss with [[Hand of Chayula]], refresh [[Charged Staff]] and [[Rend]], add [[Tempest Bell]], then channel [[Whirling Assault]] in melee range while dodging telegraphed attacks. [[Ghost Dance]] and [[Wind Dancer]] help you survive the exchanges.
+
+**Charged Staff and talismans.** The source guide warns of a bug: if you swap to a talisman while [[Charged Staff]] is active, it still looks active afterwards but gives nothing. When clearing, only use [[Rend]] or [[Devour]] once Charged Staff has expired, then refresh it. On bosses the buffs are worth the loss.
 
 ## Endgame Progression
 
@@ -498,7 +505,9 @@ farming:
 
 **Late maps to endgame.** A 550+ physical DPS staff with 15%+ critical chance and + levels (many listings show higher DPS because of Greater Iron Runes), 150% increased item rarity, 35%+ movement speed boots with evasion and deflection, a better Forgotten Warden, large-radius Time-Lost jewels, close to 100% critical chance on Whirling Assault, and level 19-20 gems at 20% quality.
 
-**Aspirational.** The best staff you can afford with attack speed, a Raven-Touched Shard instill on the helmet, Zarokh's Gift on the amulet, five-mod Time-Lost jewels at 20% quality, level 21 gems at 20-23% quality. Rite of Passage spirits by priority: Stag, Cat, Wolf, then Owl and Bear.
+**Rakiata's Flow.** When you add it to Whirling Assault, remove Elemental Weakness from Hand of Chayula and Oil Barrage from Spirit Vessel.
+
+**Aspirational.** The best staff you can afford with attack speed, a Raven-Touched Shard in the helmet, Zarokh's Gift instilled on the amulet, five-mod Time-Lost jewels at 20% quality, level 21 gems at 20-23% quality. Rite of Passage spirits by priority: Stag, Cat, Wolf, then Owl and Bear.
 
 ## Gear Priorities
 
@@ -508,6 +517,6 @@ The quarterstaff comes first: physical damage, critical strike chance, +Level of
 
 **When can I stop using Hollow Palm Technique?** You take it at level 13 so you do not need to craft a quarterstaff while leveling. Switch as soon as a quarterstaff raises your damage: equip the candidate and compare your main skill's DPS in the gem menu (default key G).
 
-**Why is my Herald of Ice not chaining in the endgame?** It needs enough physical damage to break armour reliably, enough cold damage from [[Armour Explosion]] to freeze and shatter, and dense maps. That means a higher physical DPS quarterstaff, around 30% damage gained as extra physical and/or cold, high critical chance (40-50% early, eventually 100% with [[Find Weakness]]), lots of area of effect and the right [[Armour Break III]] and Armour Explosion gems. It takes a lot of gear, so stay on [[Herald of Ash]] as long as possible and only switch when the Herald of Ice setup is clearly better for your content.
+**Why is my Herald of Ice not chaining in the endgame?** It needs enough physical damage to break armour reliably, enough cold damage from [[Armour Explosion]] to freeze and shatter, and dense maps. That means a higher physical DPS quarterstaff, around 30% damage gained as extra physical and/or cold, high critical chance (40-50% early, eventually 100%) and lots of area of effect. Armour Break III, which the source guide pairs with it, can no longer be obtained since 1.0. So stay on [[Herald of Ash]] as long as possible and only switch when the Herald of Ice setup is clearly better for your content.
 
 **How do I die less?** Your defences are a large energy shield pool, evasion and deflection, killing monsters with your large area before they reach you, and immobilising them with freeze or stun. If aggressive play is hard, do not dodge roll into packs; clip them with [[Whirling Assault]] from a distance, ideally starting a Herald of Ash chain. Upgrade body armour, helmet and boots bases, take more energy shield, evasion or deflection on the tree, cap elemental resistances and carry the charm that matches the threat (resistance, Amethyst for chaos, Stone for stuns, Thawing for freeze, Dousing for ignites, Staunching for bleeds).

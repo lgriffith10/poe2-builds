@@ -13,7 +13,8 @@ Le craft de Path of Exile 2 ressemble d'abord à un jeu de hasard. Il devient bi
 - **Préfixes et suffixes.** Chaque mod est l'un ou l'autre. Un objet magique en a au plus un de chaque, un rare au plus trois de chaque. Si un rare a déjà trois préfixes, aucune monnaie ne peut lui en ajouter un autre.
 - **Le niveau d'objet** (pas le niveau requis) détermine les paliers de mods possibles. Il suffit du niveau du meilleur palier visé, et les niveaux plus bas coûtent bien moins cher à l'échange.
 - **Le type de base** fixe les défenses et les attributs requis. Les modificateurs implicites viennent avec la base et peuvent la rendre spéciale (certaines arbalètes tirent une grenade de plus, par exemple).
-- **Mod fabriqué.** Tout ce qui garantit un mod précis (une essence, par exemple) ajoute un mod *fabriqué*, et un objet ne peut en porter **qu'un seul**.
+- **Mod fabriqué.** Tout ce qui garantit un mod précis (une essence, par exemple) ajoute un mod *fabriqué*, et un objet ne peut en porter **qu'un seul**. Un mod *profané* compte à part : un objet peut donc avoir un de chaque.
+- **Mod Fractured.** Il est verrouillé : aucun craft suivant ne peut le changer ou le retirer.
 
 Pour voir tous les mods possibles d'un objet, s'ils sont préfixe ou suffixe et le niveau d'objet requis par palier, utilisez **PoE2DB**. Pour simuler un craft et voir vos chances, utilisez **Craft of Exile**, ou essayez notre [simulateur de craft](/craft) : choisissez les modificateurs voulus et il classe les prochaines étapes.
 
@@ -35,9 +36,14 @@ La plupart des bons crafts partent d'un objet **blanc ou magique** : une page bl
 | **Orbes Greater / Perfect** | Exalted, Chaos et autres avec un palier minimum plus élevé | Quand vous en avez les moyens, pour de meilleurs résultats par tentative |
 | **Omens** | Changent le fonctionnement de la prochaine monnaie : choisir préfixe ou suffixe, ajouter deux mods au lieu d'un, choisir ce qu'un Chaos Orb retire | Finir un objet dont un côté (préfixes ou suffixes) est plein |
 | **Profanation** (Abyss) | Ajoute un mod caché que vous révélez au Well of Souls en choisissant parmi trois options. Sur un rare plein (6 mods), il remplace un mod au hasard | Finir un objet, ou sauver un presque-réussi |
-| **Fluxes** | Changent la résistance d'un objet vers un autre élément | L'objet est parfait mais a la mauvaise résistance |
+| **Fluxes** | Convertissent un mod au hasard vers un autre élément : feu (Blazing), froid (Chilling), foudre (Crackling) ou chaos (Void) | L'objet est parfait mais a la mauvaise résistance |
+| **Fracturing Orb** | Verrouille pour toujours un mod au hasard d'un rare. Depuis la 1.0, l'objet doit avoir au moins quatre mods qui peuvent être fracturés, et les mods profanés ne comptent pas | Protéger un excellent mod avant des crafts plus risqués |
 
-> **Astuce d'échange.** Pensez aux fluxes en achetant : un objet avec la « mauvaise » résistance est souvent bien moins cher, et un flux le corrige.
+> **Astuce d'échange.** Pensez aux fluxes en achetant : un objet avec la « mauvaise » résistance est souvent bien moins cher, et un flux le corrige. Depuis la 1.0, un flux change un seul mod au hasard et n'en crée jamais deux du même type : il marche donc mieux quand la mauvaise résistance est le seul mod élémentaire.
+
+### La reforge dans la ligue Conquerors of Wraeclast
+
+Les coffres de trésorerie des batailles de la ligue peuvent contenir des matériaux de reforge. Le Crimson Ore remplace un mod **que vous choisissez** par un mod au hasard, et le nouveau est Fractured. C'est une façon précise de retirer un mauvais mod, mais il faut accepter le résultat. Des matériaux d'endgame plus rares, comme les Bloodvials, remplacent un préfixe ou un suffixe par un mod précis.
 
 ## Étape 3 : finir, et seulement ensuite corrompre
 

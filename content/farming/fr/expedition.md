@@ -7,14 +7,14 @@ rewards:
   - "Runes et Verisium"
   - "Logbooks et Sagas"
   - "Monnaie des Remnants"
-  - "+1 point passif (une fois)"
+  - "Bonus permanents pour le personnage"
 ---
 
 ## Fonctionnement
 
 Posez une ligne d'explosifs (le bouton à gauche de la barre de compétences), puis actionnez le détonateur. Tout ce qui est dans le rayon de l'explosion est déterré : des **monstres runiques** (drapeaux rouges), des **Remnants** (rochers flottants) et des coffres. Un Remnant a de trois à dix runes ; chaque rune ajoute une vague de monstres, et plus il y a de runes, meilleur est le butin proposé. Cliquez d'abord sur un Remnant pour choisir sa récompense. Les modificateurs des Remnants rendent les monstres bien plus dangereux : lisez-les.
 
-Les Ruins of Kingsmarch, sur la côte au sud-est du départ de l'Atlas, mènent à l'océan. Les **Logbooks** révèlent de nouvelles îles ; les Grand Expeditions (palier 6+, bords dentelés) sont un immense site de fouilles avec quinze explosifs, sans monstres tant que vous ne les déterrez pas, et parfois des Mysterious Chests remplis d'un seul type de récompense. Les boss (Medved, Vorana, Uhtred, Olroth, et Styrn dans un tombeau caché) mènent au Shattered Triskelion et au combat ultime contre The Aberration.
+Les Ruins of Kingsmarch, sur la côte au sud-est du départ de l'Atlas, mènent à l'océan. Les **Logbooks** révèlent de nouvelles îles ; les Grand Expeditions (palier 6+, bords dentelés) sont un immense site de fouilles avec quinze explosifs, sans monstres tant que vous ne les déterrez pas, et parfois des Mysterious Chests remplis d'un seul type de récompense. Les boss (Medved, Vorana, Uhtred, Olroth, et Styrn dans un tombeau caché) mènent au Shattered Triskelion et au combat ultime contre The Aberration. Olroth lâche toujours le Shattered Triskelion : reforgez-le à la Verisium Anvil, puis parlez à Makoru.
 
 ```flow
 caption: "Déroulé d'une Expedition"
@@ -33,12 +33,22 @@ steps:
 
 ## Ce qu'on y gagne
 
-Des runes, du Verisium, des Alloys et des Fluxes pour le Runeforging et la Ward, des gemmes de compétence kalguuranes, des Sagas (elles forcent l'apparition d'un boss donné dans votre prochain Logbook) et des Crests. Les Remnants peuvent aussi proposer de la monnaie (jusqu'à dix Orbes Divins d'un coup) ou, une seule fois, un bonus permanent pour le personnage : **+1 point de passif**, +10 d'Esprit ou +5 % aux résistances élémentaires. Expedition est le seul contenu d'endgame qui peut donner un point de passif en plus.
+Des runes, du Verisium, des Alloys et des Fluxes pour le Runeforging et la Ward, des gemmes de compétence kalguuranes, des Sagas (elles forcent l'apparition d'un boss donné dans votre prochain Logbook) et des Crests. Les Remnants peuvent aussi proposer de la monnaie (jusqu'à dix Orbes Divins d'un coup).
+
+**Les bonus permanents.** Les Remnants à dix runes peuvent proposer un bonus que votre personnage garde pour toujours. Vous pouvez tous les obtenir avec le temps :
+
+- Olroth : **+1 point de passif**
+- Vorana : +5 % aux résistances élémentaires
+- Uhtred : +10 d'Esprit
+- Medved : 5 % de vie et de mana en plus
+
+> **Les Fluxes ont changé en 1.0.** Un Flux convertit maintenant un modificateur au hasard vers son élément, et ne peut plus donner plusieurs modificateurs du même type.
 
 ## Gagner de la monnaie
 
 - Choisissez la monnaie sur les Remnants quand rien de mieux n'est proposé, et privilégiez les Remnants à beaucoup de runes et à runes violettes pré-serties.
-- Vendez Logbooks, Sagas, Alloys, Fluxes et Verisium en lot.
+- Vendez Logbooks, Sagas, Alloys, Fluxes et Verisium en lot. Un Logbook vaut environ 23 Orbes Exaltés et un Void Flux environ 30. Un Perfect Flux part à environ 27 Orbes Divins.
+- Les Lineage Supports sont les gros lots : [[Uhtred's Exodus]] se vend environ 47 Orbes Divins, [[Vorana's Siege]] 37, [[Uhtred's Augury]] 20 et [[Uhtred's Omen]] 10.
 - Dans une Grand Expedition sans bon Remnant, faites sauter un explosif près du départ et passez à la suite : elle ne vaut pas le temps passé.
 - Les coffres rares et les monstres runiques des cartes normales donnent aussi des Logbooks : déterrez-les en chemin.
 
@@ -46,7 +56,7 @@ Des runes, du Verisium, des Alloys et des Fluxes pour le Runeforging et la Ward,
 caption: "Le butin d'Expedition, du drop à la monnaie"
 items:
   - item: "Récompenses des Remnants"
-    use: "Monnaie (jusqu'à dix Divine Orbs) ou bonus permanent comme +1 point passif"
+    use: "Monnaie (jusqu'à dix Divine Orbs) ou l'un des quatre bonus permanents, comme +1 point passif"
     sell: "Prenez la monnaie quand rien de mieux n'apparaît ; préférez beaucoup de runes"
     value: high
   - item: "Runes, Verisium, Alloys, Fluxes"
@@ -57,6 +67,10 @@ items:
     use: "Révéler des îles ; forcer un boss précis"
     sell: "Vente en gros, ou à faire vous-même"
     value: medium
+  - item: "Lineage Supports"
+    use: "Gemmes de soutien qui définissent un build"
+    sell: "Uhtred's Exodus, Vorana's Siege et Uhtred's Augury sont les jackpots"
+    value: high
   - item: "Gemmes de compétence kalguuranes"
     use: "Compétences propres à Expedition"
     sell: "Vendez celles que vous n'utilisez pas"

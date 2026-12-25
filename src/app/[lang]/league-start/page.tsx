@@ -1,11 +1,9 @@
 import type { Metadata } from "next";
 import { BeginnerPicks } from "@/components/beginner-picks";
 import { LeagueChecklist, type ChecklistGroup } from "@/components/league-checklist";
-import { ReleaseCountdown } from "@/components/release-countdown";
 import { PageHeader } from "@/components/ui";
 import { getDictionary } from "@/i18n";
 import { alternates, pageI18n, resolveLang } from "@/i18n/server";
-import { RELEASE, releaseMoment } from "@/lib/release";
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/league-start">): Promise<Metadata> {
   const lang = await resolveLang(params);
@@ -34,11 +32,7 @@ export default async function LeagueStartPage({ params }: PageProps<"/[lang]/lea
   }));
   return (
     <>
-      <PageHeader title={tl.title} sub={tl.intro}>
-        <p className="mt-5 font-display text-2xl font-bold text-gold">
-          <ReleaseCountdown at={releaseMoment().toISOString()} exact={!!RELEASE.launchAt} />
-        </p>
-      </PageHeader>
+      <PageHeader title={tl.title} sub={tl.intro} />
       <div className="mx-auto max-w-4xl space-y-10 px-4 py-8">
         <LeagueChecklist groups={groups} />
         <p className="text-xs text-faint">{tl.note}</p>

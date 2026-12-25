@@ -5,6 +5,7 @@ ascendancy: Oracle
 author: Exile Codex
 updated: 2026-11-07
 patch: "0.5.5"
+legacy: true
 source:
   title: Grim Pillars Spell Totem Oracle Build Guide
   author: Palsteron (Maxroll)
@@ -16,8 +17,6 @@ damage: Cold / Lightning
 playstyle: Totems
 difficulty: medium
 budget: low
-tiers:
-  starter: S
 pros:
   - One of the best league starters, with very high damage on little gear
   - Totems fight for you, keeping you at a safe distance

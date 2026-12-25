@@ -3,13 +3,13 @@ title: Ice Shot Amazon
 class: Huntress
 ascendancy: Amazon
 author: Exile Codex
-updated: 2026-11-07
-patch: "0.5.5"
+updated: 2026-12-25
+patch: "1.0.1"
 source:
   title: "Ice Shot Amazon Build Guide"
   author: "aer0 (Maxroll)"
   url: https://maxroll.gg/poe2/build-guides/ice-shot-amazon-build-guide
-  updated: 2026-09-02
+  updated: 2026-12-24
 summary: "Huntress take on Ice Shot: bow shards and Tornado Shot for clear, freezes into Snipe for bosses, with Amazon's crit and penetration."
 tags: [bow, cold, crit, freeze]
 damage: Cold
@@ -32,11 +32,11 @@ skills:
   - gem: "Ice Shot"
     supports: [Elemental Armament II, Ricochet II, Ice Bite II, Stoicism II, Rapid Attacks II]
   - gem: "Herald of Ice"
-    supports: [Cold Attunement, Overreach, Longshot II, Elemental Armament II]
+    supports: [Cold Attunement, Longshot II, Elemental Armament II]
   - gem: "Tornado Shot"
     supports: [Prolonged Duration II, Durability I, Blinding Potency, Overabundance II]
   - gem: "Snipe"
-    supports: [Window of Opportunity II, Elemental Armament II, Concentrated Area, Inexorable Critical, Blindside]
+    supports: [Window of Opportunity II, Elemental Armament II, Concentrated Area, Elemental Focus, Close Combat II]
   - gem: "Barrage"
     supports: [Perpetual Charge, Cooldown Recovery II, Heightened Charges, Rapid Casting II]
   - gem: "Freezing Mark"
@@ -47,34 +47,6 @@ skills:
     supports: [Compressed Duration II]
   - gem: "Rhoa Mount"
     supports: [Loyalty, Meat Shield II, Elemental Army]
-gemPriority:
-  skills:
-    - label: ""
-      gems: [Escape Shot]
-    - label: ""
-      gems: [Frost Bomb]
-    - label: ""
-      gems: [Stormcaller Arrow]
-    - label: ""
-      gems: [Snipe, Ice-Tipped Arrows]
-    - label: ""
-      gems: [Barrage]
-    - label: ""
-      gems: [Freezing Salvo]
-    - label: ""
-      gems: [Ice Shot]
-  spirit:
-    - label: ""
-      gems: [Herald of Ice]
-    - label: ""
-      gems: [Combat Frenzy]
-    - label: ""
-      gems: [Wind Dancer]
-  supports:
-    - label: "Level 1-5"
-      gems: [Rapid Attacks I, Cold Attunement]
-    - label: ""
-      gems: [Ice Bite I, Cold Attunement, Freeze, Window of Opportunity I, Concentrated Area, Magnified Area I, Elemental Armament I]
 leveling:
   - name: "Campaign"
     steps:
@@ -103,8 +75,8 @@ leveling:
           - gem: "Frost Bomb"
       - name: "Level 15-31"
         skills:
-          - gem: "Lightning Arrow"
-            supports: [Rapid Attacks I, Elemental Armament I]
+          - gem: "Ice Shot"
+            supports: [Elemental Armament II, Rapid Attacks I, Gambleshot]
           - gem: "Escape Shot"
             supports: [Freeze, Cold Attunement]
           - gem: "Freezing Salvo"
@@ -126,7 +98,7 @@ leveling:
           - gem: "Freezing Salvo"
             supports: [Cold Attunement, Ice Bite I, Elemental Armament II]
           - gem: "Herald of Ice"
-            supports: [Cold Attunement, Overreach]
+            supports: [Cold Attunement]
           - gem: "Tornado Shot"
             supports: [Overabundance I]
           - gem: "Snipe"
@@ -144,7 +116,7 @@ leveling:
           - gem: "Ice Shot"
             supports: [Gambleshot, Elemental Armament II, Ice Bite I, Rapid Attacks II]
           - gem: "Herald of Ice"
-            supports: [Cold Attunement, Overreach, Longshot II]
+            supports: [Cold Attunement, Longshot II]
           - gem: "Tornado Shot"
             supports: [Overabundance I, Prolonged Duration II, Durability I]
           - gem: "Snipe"
@@ -164,11 +136,11 @@ leveling:
           - gem: "Ice Shot"
             supports: [Elemental Armament II, Ricochet II, Ice Bite II, Stoicism II, Rapid Attacks II]
           - gem: "Herald of Ice"
-            supports: [Cold Attunement, Overreach, Longshot II, Elemental Armament II]
+            supports: [Cold Attunement, Longshot II, Elemental Armament II]
           - gem: "Tornado Shot"
             supports: [Prolonged Duration II, Durability I, Blinding Potency, Overabundance II]
           - gem: "Snipe"
-            supports: [Window of Opportunity II, Elemental Armament II, Concentrated Area, Inexorable Critical, Blindside]
+            supports: [Window of Opportunity II, Elemental Armament II, Concentrated Area, Elemental Focus, Close Combat II]
           - gem: "Barrage"
             supports: [Perpetual Charge, Cooldown Recovery II, Heightened Charges, Rapid Casting II]
           - gem: "Freezing Mark"
@@ -205,11 +177,11 @@ campaignChoices:
   kaimana: conversion
 gear:
   weapon:
-    base: Twin Bow
+    base: Obliterator Bow
     mods: [Adds Physical Damage, Accuracy Rating, Critical Hit Chance, Increased Physical Damage, Critical Damage Bonus, Additional Arrow]
-    runes: ["2× Greater Vision Rune: +120 to Accuracy Rating"]
   offhand:
-    unique: "Cadiro's Gambit"
+    base: Two-Point Quiver
+    mods: [Adds Cold Damage to Attacks, Increased Damage with Bow Skills, Projectile Speed, Attack Critical Hit Chance, Critical Damage Bonus, Increased Attack Speed]
   helmet:
     unique: "The Black Insignia"
     runes: ["2× Greater Iron Rune: 18% increased Armour, Evasion and Energy Shield"]
@@ -237,12 +209,6 @@ gear:
   belt:
     base: Linen Belt
     mods: [Charm Slots, +Maximum Life]
-  weapon2:
-    base: Obliterator Bow
-    mods: [Increased Physical Damage, Adds Physical Damage, Accuracy Rating, Critical Hit Chance, +Level of all Attack Skills]
-  offhand2:
-    base: Visceral Quiver
-    mods: [Adds Physical Damage to Attacks, Adds Cold Damage to Attacks, +Level of all Projectile Skills, Attack Critical Hit Chance, Critical Damage Bonus]
 gearStages:
   campaign:
     weapon:
@@ -251,7 +217,7 @@ gearStages:
       runes: ["2× Iron Rune: 16% increased Physical Damage"]
     offhand:
       base: Two-Point Quiver
-      mods: [Adds Physical Damage to Attacks, Attack Critical Hit Chance, Accuracy Rating]
+      mods: [Adds Physical Damage to Attacks, Attack Critical Hit Chance, Accuracy Rating, Increased Damage with Bow Skills]
     helmet:
       base: Oak Mask
       mods: [Evasion and Energy Shield, Critical Hit Chance, +Maximum Life, +Maximum Mana]
@@ -278,11 +244,44 @@ gearStages:
     belt:
       base: Linen Belt
       mods: [+Maximum Life, +Maximum Mana]
+  mapping:
+    weapon:
+      base: Obliterator Bow
+      mods: [Adds Physical Damage, Accuracy Rating, Critical Hit Chance, Increased Physical Damage, Critical Damage Bonus, Additional Arrow]
+    offhand:
+      base: Two-Point Quiver
+      mods: [Adds Cold Damage to Attacks, Increased Damage with Bow Skills, Projectile Speed, Attack Critical Hit Chance, Critical Damage Bonus, Increased Attack Speed]
+    helmet:
+      unique: "The Black Insignia"
+      runes: ["2× Greater Iron Rune: 18% increased Armour, Evasion and Energy Shield"]
+    body:
+      base: Sacramental Robe
+      mods: [Energy Shield, +Maximum Life]
+      runes: ["2× Greater Iron Rune: 18% increased Armour, Evasion and Energy Shield"]
+    gloves:
+      base: Barbed Bracers
+      mods: [Evasion Rating, Accuracy Rating]
+      runes: ["Greater Iron Rune: 18% increased Armour, Evasion and Energy Shield"]
+    boots:
+      base: Dragonscale Boots
+      mods: [Movement Speed, Evasion Rating]
+      runes: ["Greater Iron Rune: 18% increased Armour, Evasion and Energy Shield"]
+    amulet:
+      base: Jade Amulet
+      mods: [Energy Shield, +Maximum Life, +Level of all Projectile Skills]
+    ring1:
+      base: Prismatic Ring
+      mods: [+Maximum Life, Life Leech, Accuracy Rating]
+    ring2:
+      base: Amethyst Ring
+      mods: [+Maximum Life, Mana Leech, Adds Cold Damage to Attacks]
+    belt:
+      base: Linen Belt
+      mods: [Charm Slots, +Maximum Life]
   endgame:
     weapon:
-      base: Twin Bow
+      base: Obliterator Bow
       mods: [Adds Physical Damage, Accuracy Rating, Critical Hit Chance, Increased Physical Damage, Critical Damage Bonus, Additional Arrow]
-      runes: ["2× Greater Vision Rune: +120 to Accuracy Rating"]
     offhand:
       unique: "Cadiro's Gambit"
     helmet:
@@ -312,38 +311,42 @@ gearStages:
     belt:
       base: Linen Belt
       mods: [Charm Slots, +Maximum Life]
-    weapon2:
-      base: Obliterator Bow
-      mods: [Increased Physical Damage, Adds Physical Damage, Accuracy Rating, Critical Hit Chance, +Level of all Attack Skills]
-    offhand2:
-      base: Visceral Quiver
-      mods: [Adds Physical Damage to Attacks, Adds Cold Damage to Attacks, +Level of all Projectile Skills, Attack Critical Hit Chance, Critical Damage Bonus]
 passives:
   attribute: dex
   path:
+    - "Primal Instinct"
+    - "Eagle Eye"
     - "Escape Velocity"
-    - "Catalysis"
-    - "Acceleration"
-    - "Feathered Fletching"
-    - "Sniper"
-    - "Coming Calamity"
-    - "Enhanced Reflexes"
-    - "Maiming Strike"
-    - "Cooked"
     - "Precision Salvo"
     - "Blinding Strike"
-    - "Moment of Truth"
     - "Crashing Wave"
     - "Flow Like Water"
     - "Mindful Awareness"
     - "Step Like Mist"
     - "Shimmering"
+    - "Harness the Elements"
+    - "Catalysis"
     - "Stand and Deliver"
+    - "Maiming Strike"
+    - "Acceleration"
     - "The Wild Cat"
-    - "Dizzying Hits"
-    - "Stupefy"
+    - "Enduring Deflection"
     - "Marked for Sickness"
     - "Marked for Death"
+    - "Avoiding Deflection"
+    - "Sniper"
+    - "Feathered Fletching"
+    - "Pierce the Heart"
+    - "Deep Freeze"
+    - "Cooked"
+    - "Enhanced Reflexes"
+    - "First Principle of the Hollow"
+    - "First Teachings of the Keeper"
+    - "The Hollowkeeper"
+    - "Coming Calamity"
+    - "Agile Succession"
+    - "Flow State"
+    - "Essence of the Mountain"
   ascendancy: [Critical Strike, Penetrate, Predatory Instinct, Stalking Panther]
 farming:
   clear: 3
@@ -363,7 +366,7 @@ The same core as the [Ice Shot Deadeye](/builds/ice-shot-deadeye), on the Huntre
 
 ## Leveling
 
-Start with [[Frost Bomb]], [[Escape Shot]] to freeze and reposition, and [[Lightning Arrow]] to finish packs. [[Stormcaller Arrow]] handles single target until [[Snipe]]. At level 14, combine [[Freezing Salvo]] with Escape Shot for boss freezes, and use [[Ice-Tipped Arrows]] on cooldown. Add [[Ice Shot]] at level 31.
+Start with [[Frost Bomb]], [[Escape Shot]] to freeze and reposition, and [[Lightning Arrow]] to finish packs. [[Bow Shot]] costs no mana and is strong for the first few levels. [[Stormcaller Arrow]] handles single target until [[Snipe]]. Then combine [[Freezing Salvo]] with Escape Shot for boss freezes, and use [[Ice-Tipped Arrows]] on cooldown. Swap to [[Ice Shot]] when you get your first tier 5 gem, around level 31, and give it 20% quality as soon as you can: that is 20% more damage.
 
 ## Playstyle
 
@@ -376,15 +379,14 @@ Start with [[Frost Bomb]], [[Escape Shot]] to freeze and reposition, and [[Light
 **Early maps.**
 - First cap resistances and meet attribute requirements. As much evasion as possible on armour pieces, and above all movement speed on boots: the source guide calls it the most vital stat on your gear.
 - The quiver is a big damage source: stack offensive stats on it.
+- [[The Black Insignia]] gives movement speed, skill speed and evasion through Tailwind. You need enough evasion to avoid hits, or you lose the stacks.
 - When you take Critical Strike, find a bow with a big accuracy roll. A physical damage bow with high accuracy is the largest DPS upgrade; extra arrows help clear. When in doubt, upgrade the bow.
 - Stalking Panther boosts evasion from helmet, gloves and boots and lets you wear an energy shield body armour: switch to a pure energy shield chest when you take it. Deflection on gear builds on your evasion.
 - A Sapphire with 2% mana gained on kill fixes mana while clearing.
 
-**Two weapon sets.** In the endgame, run two bows and two quivers: Ice Shot on the main set, Snipe on the second. The clear set wants a bow with extra arrows and a Cadiro's Gambit, once the bow hits hard enough. The single-target set ignores attack speed and arrows: flat damage, critical chance and gem levels, with a rare quiver.
+**Jewels.** A Time-Lost Emerald with a good "increased effect of Notable Passive Skills in Radius" roll, plus attack damage, critical, projectile damage, evasion or terrain chain modifiers. Sapphires with cold penetration, critical chance and damage, cold damage, or life and mana on kill.
 
-**Jewels.** A Time-Lost Emerald next to Struck Through with a good "increased effect of Notable Passive Skills in Radius" roll, plus attack damage, critical, projectile damage, evasion or terrain chain modifiers. Sapphires with cold penetration, critical chance and damage, cold damage, or life and mana on kill.
-
-**Endgame uniques.** The Black Insignia (movement speed, skill speed and evasion through Tailwind, as long as you avoid hits), Headhunter for mapping, especially when farming rares in Breaches, Cadiro's Gambit for clear, Garukhan's Resolve for Snipe as soon as possible, and Rakiata's Flow as a very expensive best-in-slot against cold-resistant enemies.
+**Endgame uniques.** Headhunter for mapping, especially when farming rares in Breaches, Cadiro's Gambit for clear once the rest of your gear carries enough damage, and [[Rakiata's Flow]] on Snipe against cold-resistant enemies. Rakiata's Flow only works on Empowered skills, which Barrage takes care of.
 
 ## Gear Priorities
 
@@ -396,7 +398,7 @@ Bow damage and critical strike, then evasion and life. The source guide uses [[C
 
 **I don't have enough attributes to level all my gems.** You do not need to level every gem at every stage, especially those asking for a lot of Intelligence or Dexterity; hybrid Dexterity and Intelligence gems are always fine to upgrade. Get most of your attributes from gear and plan for them when buying or crafting, then move attribute points on the tree as your gear changes. Runes can patch a shortfall, but only temporarily.
 
-**What should I anoint?** Serrated Edges is by far the strongest anoint. Very early in a league, when Distilled Emotions are expensive, Critical Exploit is a cheaper option for a little damage.
+**What should I anoint?** Heavy Frost is the strongest anoint, with a lot of damage against frozen enemies. Very early in a league, when Distilled Emotions are expensive, Killer Instinct is a cheaper option for a little damage.
 
 **How do I fix mana while clearing?** A Sapphire jewel with 2% of mana gained on kill solves it completely.
 

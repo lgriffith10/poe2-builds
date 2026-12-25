@@ -28,11 +28,12 @@ Donc quand tous vos bons modificateurs sont des suffixes, toute action qui ne to
 | Orb of Annulment | rien | 1 mod au hasard | **Élevé** sans omen |
 | Perfect Essence | 1 mod garanti | 1 mod au hasard | **Moyen** (voir plus bas) |
 | Profanation sur un objet plein | 1 mod, au choix parmi 3 | 1 mod au hasard | **Moyen** |
-| Vaal Orb | — | peut relancer la moitié des mods | **Très élevé** : seulement sur un objet terminé |
+| Fracturing Orb | rien | rien | **Aucun**, mais vous ne choisissez pas quel modificateur est verrouillé |
+| Vaal Orb | rien | peut relancer la moitié des mods | **Très élevé** : seulement sur un objet terminé |
 
 > **Règle simple.** Utilisez d'abord les monnaies sans risque, tant que l'objet a des places libres. Ne passez au retrait que quand l'objet est plein et qu'un modificateur est clairement mauvais, et toujours avec un omen qui l'éloigne de votre bon côté.
 
-## Quatre façons de sécuriser un modificateur
+## Cinq façons de sécuriser un modificateur
 
 ### 1. L'avoir avant toute action risquée
 
@@ -69,9 +70,13 @@ cards:
 
 Une **Perfect Essence** retire un modificateur et ajoute le sien. Sur un objet plein, le modificateur retiré doit venir du **même côté** que celui de l'essence, puisque c'est la seule façon de faire de la place. Sur des bottes avec trois excellents suffixes, une essence de vitesse de déplacement (un préfixe) ne peut retirer qu'un préfixe.
 
+### 5. Le verrouiller avec une fracture
+
+Un **Fracturing Orb** verrouille un modificateur au hasard d'un rare : plus rien ne peut le retirer ensuite. Depuis la 1.0, l'objet doit avoir au moins **quatre** modificateurs qui peuvent être fracturés, et un modificateur profané ne compte pas. Plus vos modificateurs sont bons, plus vous avez de chances d'en verrouiller un que vous voulez.
+
 ## La profanation : sûre ou pas ?
 
-La profanation ajoute un modificateur caché, révélé au Well of Souls sous la forme d'un **choix entre trois**. Sur un objet avec une place libre, elle ne retire rien : c'est l'une des façons les plus sûres de finir un rare. Sur un objet **plein**, elle retire d'abord un modificateur au hasard : ne le faites que si l'objet vaut la peine d'être sauvé. Un objet ne peut avoir qu'un seul modificateur profané.
+La profanation ajoute un modificateur caché, révélé au Well of Souls sous la forme d'un **choix entre trois**. Sur un objet avec une place libre, elle ne retire rien : c'est l'une des façons les plus sûres de finir un rare. Sur un objet **plein**, elle retire d'abord un modificateur au hasard : ne le faites que si l'objet vaut la peine d'être sauvé. Un objet ne peut avoir qu'un seul modificateur profané, en plus de son unique modificateur fabriqué. Si le résultat vous déçoit, un Orb of Annulment avec un Omen of Light retire le modificateur profané et rien d'autre.
 
 ## Lire les pourcentages du simulateur
 

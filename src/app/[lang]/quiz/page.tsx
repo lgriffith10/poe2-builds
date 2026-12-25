@@ -29,7 +29,7 @@ export default async function QuizPage({ params }: PageProps<"/[lang]/quiz">) {
   // The style family is read from the English playstyle; translated guides show "Serviteurs", "Corps à corps"…
   const englishStyle = new Map(getBuilds("en").map((b) => [b.slug, b.playstyle]));
   const builds: QuizBuild[] = getBuilds(lang)
-    .filter((b) => !b.sample)
+    .filter((b) => !b.sample && !b.legacy)
     .map((b) => {
       const g = b.skills[0] ? getGem(b.skills[0].gem) : undefined;
       return {

@@ -16,8 +16,8 @@ demands:
 loot:
   exchange: ["Ritual"]
   items: ["Call of the Shadows"]
-  exclude: ["Omen of Abyssal Echoes", "Omen of Light", "Omen of Sinistral Necromancy", "Omen of Dextral Necromancy", "Omen of Putrefaction"]
-updated: 2026-11-18
+  exclude: ["Omen of Abyssal Echoes", "Omen of Light", "Omen of Sinistral Necromancy", "Omen of Dextral Necromancy", "Omen of Putrefaction", "Omen of Chaotic Rarity", "Omen of Chaotic Quantity", "Omen of Chaotic Monsters", "Omen of Chaotic Effectiveness"]
+updated: 2026-12-25
 sources:
   - title: "Ritual (Maxroll)"
     url: https://maxroll.gg/poe2/resources/ritual
@@ -27,6 +27,10 @@ sources:
     url: https://maxroll.gg/poe2/resources/currency-guide
   - title: "Atlas passive tree data (RePoE)"
     url: https://repoe-fork.github.io/poe2/passive_skill_trees/Atlas.json
+  - title: "Patch 1.0 notes (Grinding Gear Games)"
+    url: https://pathofexile2.com/community/post/683
+  - title: "League prices (poe.ninja)"
+    url: https://poe.ninja/poe2/economy
 ---
 
 ## How It Works
@@ -50,15 +54,17 @@ steps:
 
 Tribute buys rewards from the Ritual page, made of uniques and **Omens**. Omens sit in your inventory and change the next use of a crafting currency: [[Omen of Greater Exaltation]] makes the next Exalted Orb add two modifiers, [[Omen of Dextral Annulment]] makes the next Orb of Annulment remove only a suffix. They are how expensive items get crafted.
 
-You can spend Tribute four ways: take an item, **defer** it (pay a little to lock it, and it comes back cheaper in a later Ritual), **reroll** the page, or **offer** the rest to the King in the Mist. Filling his bar gives An Audience with the King: find the Crux of Nothingness on the Atlas to fight him. His Head starts the **Rite of the Nameless** at Caer Tarth: a chain of maps with guaranteed Rituals where you choose a reward for each map, currency included (Divine Orbs, or even a [[Mageblood]] with the right Atlas passive). Each map of the chain drops a Call of the Shadows; five of them open the fight with the pinnacle boss, The Bodach.
+You can spend Tribute four ways: take an item, **defer** it (pay a little to lock it, and it comes back cheaper in a later Ritual), **reroll** the page, or **offer** the rest to the King in the Mist. Filling his bar gives An Audience with the King: find the Crux of Nothingness on the Atlas to fight him. Place his Head on the effigy at Caer Tarth to start the **Rite of the Nameless**: a chain of five maps (six with Ongoing Chants) with guaranteed Rituals where you choose a reward for each map, currency included (Divine Orbs, or even a [[Mageblood]] with the right Atlas passive). Each map of the chain drops a Call of the Shadows; five of them open the fight with the pinnacle boss, The Bodach. Beating him gives 3 Ritual Atlas points since 1.0.
 
 ## Making Currency
 
-- Always take the Omens that sell for a lot: [[Omen of Sinistral Annulment]], [[Omen of Dextral Annulment]], [[Omen of Sinistral Erasure]], [[Omen of Dextral Erasure]], [[Omen of Whittling]] and [[Omen of Chance]].
+- Always take the Omens that sell for a lot: [[Omen of Sinistral Annulment]], [[Omen of Dextral Annulment]], [[Omen of Sinistral Erasure]], [[Omen of Dextral Erasure]], [[Omen of Whittling]] and [[Omen of Chance]]. They sell for 4 to 10 Divine Orbs each. Maxroll adds Omen of Homogenising Exaltation to the list.
+- Omen of Greater Exaltation is only worth about 4 Exalted Orbs, so do not spend a lot of Tribute on it.
+- The four Chaotic Omens (Rarity, Quantity, Monsters, Effectiveness) no longer drop since 1.0. If you still own one, it is now a rare leftover: check its price before you use it.
 - Skip cheap items on the first pages and reroll to see more of them. Keep 1,000 to 1,500 Tribute after your last reroll so you can defer a rare item if one shows up.
 - Only take uniques you can use or sell: the rest of the Tribute is worth more as offerings to the King.
-- An Audience with the King, the Head of the King and Call of the Shadows can all be sold if you do not want to fight.
-- Ritual scales with the number of monsters in the map: pack size on Waystones and Tablets, Distilled Emotions, and Delirium, whose monsters (including its bosses) are revived by the altars too.
+- An Audience with the King, the Head of the King and Call of the Shadows can all be sold if you do not want to fight, but a Call is only worth about 6 Exalted Orbs.
+- Ritual scales with the number of monsters in the map: pack size on Waystones and Tablets, Liquid Emotions, and Delirium, whose monsters (including its bosses) are revived by the altars too.
 
 ```loot
 caption: "Ritual loot, from Tribute to currency"
@@ -83,7 +89,7 @@ items:
 
 ## Farming Strategy and Atlas Tree
 
-This is Maxroll's order. Start with the nodes that make revived monsters Magic or Rare more often and add a boss to some altars. Then take the King's bar and the Rite of the Nameless nodes: Hour of the Nameless is what lets the Rite offer a [[Mageblood]]. Next come Traveller's Woe and Spreading Darkness, which steer unique drops, and the Tribute and reroll nodes come last. Maxroll leaves Royal Lenience out. In maps, add pack size wherever you can (Waystones, Tablets, Distilled Emotions) and run Delirium alongside, since the altars revive everything that died in the circle.
+This is Maxroll's order. Start with the nodes that make revived monsters Magic or Rare more often and add a boss to some altars. Then take the King's bar and the Rite of the Nameless nodes: Hour of the Nameless is what lets the Rite offer a [[Mageblood]]. Next come Traveller's Woe and Spreading Darkness, which steer unique drops, and the Tribute and reroll nodes come last. Maxroll leaves Royal Lenience out. In maps, add pack size wherever you can (Waystones, Tablets, Liquid Emotions) and run Delirium alongside, since the altars revive everything that died in the circle.
 
 How to read the tree: the numbers give the order to take the notables in as your points come in, and the gold path marks the small nodes on the way. Hover a node for its exact effect; keystones (dashed rings) make you pick one option, given by the arrow in the list.
 
@@ -105,7 +111,7 @@ order:
     note: "With Spreading Darkness, Tainted Rituals favour belts, charms and flasks: Maxroll's pick for hunting Headhunter and Mageblood."
   - Spreading Darkness
   - node: Mysterious Rites
-    note: "Queen's Rituals: more Omens and a special Idol."
+    note: "8% of Rituals become the Queen's: many more Omens and a special Idol."
   - From the Mists
   - node: Invigorated Sacrifices
     choice: 10% increased number of Favours

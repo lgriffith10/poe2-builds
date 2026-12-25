@@ -17,7 +17,7 @@ import { LevelingTimeline, type TimelinePath } from "@/components/leveling-timel
 import { PlayView, type PlayGearStage } from "@/components/play-view";
 import { BuildTabs } from "@/components/build-tabs";
 import { ReleaseBanner } from "@/components/release-banner";
-import { beforeRelease, patch as releasePatch, releaseMoment } from "@/lib/release";
+import { isBefore, LATEST_PATCH, RELEASE } from "@/lib/release";
 import { buildChanges } from "@/lib/release-builds";
 import { classStyle } from "@/lib/classes";
 import { GemCheck, SkillGroupDone, SkillsProgress } from "@/components/gem-checklist";
@@ -94,6 +94,7 @@ export default async function BuildPage({ params }: PageProps<"/[lang]/builds/[s
   const sources = skillSources(build);
   const sourceLabel = (src: SkillSource) => fmt(tr.build.skillFrom[src.kind], { from: "from" in src ? src.from : "" });
   const popularity = ladderPopularity(build);
+  const changed = [...new Set(buildChanges(build).map((c) => c.name))];
   const farming = build.farming && rankMechanics(build.farming, lang, build.farmingNotes);
 
   const gemView = (name: string): RotationGem => {
@@ -298,12 +299,15 @@ export default async function BuildPage({ params }: PageProps<"/[lang]/builds/[s
               </span>
             )}
           </div>
-          {beforeRelease(build.patch) && (
+          {/* A 1.0 guide untouched by a later patch is still right: no banner. */}
+          {(build.legacy || isBefore(build.patch, RELEASE.version) || changed.length > 0) && (
             <ReleaseBanner
+              t={tr}
+              href={path(build.legacy ? "/tier-list" : "/release")}
               patch={build.patch}
-              releaseAt={releaseMoment().toISOString()}
-              published={releasePatch.published}
-              changed={[...new Set(buildChanges(build).map((c) => c.name))]}
+              latest={LATEST_PATCH}
+              legacy={build.legacy}
+              changed={changed}
             />
           )}
           {build.sample && (

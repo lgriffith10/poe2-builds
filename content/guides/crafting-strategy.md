@@ -2,10 +2,12 @@
 title: "Crafting Strategy: Protect Good Modifiers and Read the Odds"
 summary: "Why crafting feels random, how to make sure a good modifier never gets removed, and what the percentages in our crafting simulator really mean."
 order: 4
-updated: 2026-11-08
+updated: 2026-12-25
 sources:
   - title: "How to Craft in Path of Exile 2 (Maxroll)"
     url: https://maxroll.gg/poe2/resources/how-to-craft-in-path-of-exile-2
+  - title: "Patch 1.0 notes (Grinding Gear Games)"
+    url: https://pathofexile2.com/community/post/683
 ---
 
 This guide follows [Crafting Basics](/guides/crafting-basics). It answers two questions: *how do I stop losing the good stats I already have?* and *what do the percentages in the [crafting simulator](/craft) mean?*
@@ -33,11 +35,12 @@ So when all your good modifiers are suffixes, any action that only touches prefi
 | Orb of Annulment | nothing | 1 random mod | **High** without an omen |
 | Perfect Essence | 1 guaranteed mod | 1 random mod | **Medium** (see below) |
 | Desecration on a full item | 1 mod, you pick among 3 | 1 random mod | **Medium** |
-| Vaal Orb | — | may reroll half the mods | **Very high**: only on finished items |
+| Fracturing Orb | nothing | nothing | **None**, but you cannot choose which modifier it locks |
+| Vaal Orb | nothing | may reroll half the mods | **Very high**: only on finished items |
 
 > **Rule of thumb.** Use the safe currencies first, while the item still has free slots. Only reach for removal when the item is full and one modifier is clearly bad, and then always with an omen that keeps it away from your good side.
 
-## Four Ways to Secure a Modifier
+## Five Ways to Secure a Modifier
 
 ### 1. Get it before anything risky
 
@@ -74,9 +77,13 @@ cards:
 
 A **Perfect Essence** removes a modifier and adds its own. On a full item, the removed one must come from the **same side** as the essence's modifier, since that's the only way to make room. On boots with three great suffixes, a movement speed essence (a prefix) can only remove a prefix.
 
+### 5. Lock it with a fracture
+
+A **Fracturing Orb** locks one random modifier of a rare: nothing can remove it afterwards. Since 1.0 the item needs at least **four** modifiers that can be fractured, and a desecrated modifier does not count. The more of your modifiers are good, the better your odds of locking one you want.
+
 ## Desecration: Safe or Not?
 
-Desecration adds a hidden modifier, revealed at the Well of Souls as **a choice of three**. On an item with a free slot it removes nothing, so it is one of the safest ways to finish a rare. On a **full** item it first removes a random modifier: only do that when the item is worth saving. An item can only hold one desecrated modifier.
+Desecration adds a hidden modifier, revealed at the Well of Souls as **a choice of three**. On an item with a free slot it removes nothing, so it is one of the safest ways to finish a rare. On a **full** item it first removes a random modifier: only do that when the item is worth saving. An item can only hold one desecrated modifier, next to its one crafted modifier. If the result disappoints you, an Orb of Annulment with an Omen of Light removes the desecrated modifier and nothing else.
 
 ## Reading the Percentages in the Simulator
 

@@ -3,19 +3,20 @@ title: Boneshatter Warbringer
 class: Warrior
 ascendancy: Warbringer
 author: Exile Codex
-updated: 2026-12-12
-patch: "1.0"
+updated: 2026-12-25
+patch: "1.0.1"
 source:
   title: "Boneshatter Warbringer Build Guide"
   author: "cptngarbage (Maxroll)"
   url: https://maxroll.gg/poe2/build-guides/boneshatter-warbringer-leveling-guide
-  updated: 2026-12-11
+  updated: 2026-12-16
 summary: "Mace Warbringer that primes packs for stun with Leap Slam and shatters them with Boneshatter, while Earthshatter pillars detonate on their own through stacked Aftershock chance. Two-handed in the campaign, then mace and shield."
 tags: [melee, mace, stun, slam, league start, ssf]
 damage: Physical / Fire
 playstyle: Melee
 difficulty: medium
 budget: low
+tiers: {endgame: B, bossing: B}
 pros:
   - "Needs no uniques: fine for SSF and Hardcore"
   - "Huge stun explosions on packs"
@@ -145,116 +146,49 @@ leveling:
             supports: [Magnified Area II, Prolonged Duration II, Mobility]
           - gem: "Charge Regulation"
     rotations:
-      - name: "Clear"
+      - name: "Early Clear"
         steps:
-          - gem: "Leap Slam"
-            label: "Either or"
-          - gem: "Mace Strike"
+          - gem: "Rolling Slam"
+            label: "Only use the first half"
           - gem: "Boneshatter"
-            label: "On Primed"
-      - name: "Single Target Very Early"
+            label: "As soon as Rolling Slam primes"
+          - gem: "Mace Strike"
+            label: "If a monster survives on low life"
+      - name: "Early Single Target"
         steps:
-          - gem: "Mace Strike"
-            label: "Until Primed"
-          - gem: "Shockwave Totem"
-          - gem: "Boneshatter"
-            label: "To Stun"
           - gem: "Infernal Cry"
-            label: "2 to 3 times"
-          - gem: "Earthquake"
-          - gem: "Mace Strike"
-            label: "repeat"
-          - gem: "Shockwave Totem"
-      - name: "Single Target Perfect Strike"
-        steps:
-          - gem: "Mace Strike"
-            label: "Until Primed"
-          - gem: "Boneshatter"
-            label: "To Stun"
-          - gem: "Infernal Cry"
-            label: "Whenever Possible (Always on Stun)"
+            label: "Empower Perfect Strike"
+          - gem: "Frost Bomb"
+            label: "Slow the boss"
           - gem: "Perfect Strike"
-          - gem: "Mace Strike"
-            label: "Whenever Perfect Strike is unsafe"
-      - name: "Single Target Forge Hammer"
+            label: "Infernal Cry again when empowerment runs out"
+      - name: "Act 2+ Single Target"
         steps:
           - gem: "Forge Hammer"
+            label: "Throw at the boss"
           - gem: "Shockwave Totem"
-            label: "2x"
+            label: "x2"
           - gem: "Infernal Cry"
-            label: "Trigger Hammer"
-          - gem: "Leap Slam"
-            label: "Leap on Boss or Mace Strike"
-          - gem: "Mace Strike"
-      - name: "Single Target Late"
-        steps:
+            label: "Detonate Forge Hammer"
           - gem: "Earthshatter"
-            label: "x3"
+            label: "Spam"
           - gem: "Seismic Cry"
-            label: "Pop Spikes"
-          - gem: "Infernal Cry"
-            label: "Trigger Hammer"
-          - gem: "Earthshatter"
-            label: "Repeat Until Stunned"
-          - gem: "Seismic Cry"
-          - gem: "Infernal Cry"
-            label: "Hammertime"
+            label: "Before the hammer"
           - gem: "Hammer of the Gods"
 rotations:
   - name: "Clear"
     steps:
       - gem: "Leap Slam"
-        label: "Either or"
-      - gem: "Mace Strike"
       - gem: "Boneshatter"
-        label: "On Primed"
-  - name: "Single Target Very Early"
-    steps:
+        label: "On a primed enemy"
       - gem: "Mace Strike"
-        label: "Until Primed"
-      - gem: "Shockwave Totem"
-      - gem: "Boneshatter"
-        label: "To Stun"
-      - gem: "Infernal Cry"
-        label: "2 to 3 times"
-      - gem: "Earthquake"
-      - gem: "Mace Strike"
-        label: "repeat"
-      - gem: "Shockwave Totem"
-  - name: "Single Target Perfect Strike"
-    steps:
-      - gem: "Mace Strike"
-        label: "Until Primed"
-      - gem: "Boneshatter"
-        label: "To Stun"
-      - gem: "Infernal Cry"
-        label: "Whenever Possible (Always on Stun)"
-      - gem: "Perfect Strike"
-      - gem: "Mace Strike"
-        label: "Whenever Perfect Strike is unsafe"
-  - name: "Single Target Forge Hammer"
-    steps:
-      - gem: "Forge Hammer"
-      - gem: "Shockwave Totem"
-        label: "2x"
-      - gem: "Infernal Cry"
-        label: "Trigger Hammer"
-      - gem: "Leap Slam"
-        label: "Leap on Boss or Mace Strike"
-      - gem: "Mace Strike"
-  - name: "Single Target Late"
+        label: "If nothing got primed"
+  - name: "Single Target"
     steps:
       - gem: "Earthshatter"
-        label: "x3"
-      - gem: "Seismic Cry"
-        label: "Pop Spikes"
-      - gem: "Infernal Cry"
-        label: "Trigger Hammer"
-      - gem: "Earthshatter"
-        label: "Repeat Until Stunned"
+        label: "Until the boss is Heavy Stunned"
       - gem: "Seismic Cry"
       - gem: "Infernal Cry"
-        label: "Hammertime"
       - gem: "Hammer of the Gods"
 campaignChoices:
   relics: charges
@@ -274,15 +208,19 @@ gear:
   helmet:
     base: Guardian Greathelm
     mods: [Armour, +Maximum Life, +Strength, Fire Resistance]
+    runes: ["Glacial Rune: +14% to Cold Resistance"]
   body:
     base: Soldier Cuirass
     mods: [Armour, +Strength]
+    runes: ["2× Iron Rune: 16% increased Armour, Evasion and Energy Shield"]
   gloves:
     base: Knightly Mitts
     mods: [Increased Attack Speed, Adds Physical Damage to Attacks, Mana Leech, Life Leech]
+    runes: ["Soul Core of Tacati: +13% to Chaos Resistance"]
   boots:
     base: Bulwark Greaves
     mods: [Movement Speed, +Maximum Life, Armour]
+    runes: ["Soul Core of Tacati: +13% to Chaos Resistance"]
   amulet:
     unique: "Surefooted Sigil"
   ring1:
@@ -294,12 +232,106 @@ gear:
   belt:
     base: Utility Belt
     mods: [Chaos Resistance, +Strength, +Maximum Life]
-  weapon2:
-    base: Solemn Maul
-    mods: [Adds Physical Damage, Increased Physical Damage, Increased Attack Speed]
-  offhand2:
-    base: Solemn Maul
-    mods: [Adds Physical Damage, Increased Physical Damage, Increased Attack Speed]
+gearStages:
+  campaign:
+    weapon:
+      base: Leaden Greathammer
+      mods: [Adds Physical Damage, Increased Physical Damage, Increased Attack Speed]
+      runes: ["2× Lesser Iron Rune: 14% increased Physical Damage"]
+    helmet:
+      base: Warrior Greathelm
+      mods: [Armour, +Strength, Cold Resistance]
+      runes: ["Desert Rune: +14% to Fire Resistance"]
+    body:
+      base: Vaal Cuirass
+      mods: [+Maximum Life, Cold Resistance, Lightning Resistance, Armour]
+      runes: ["Desert Rune: +14% to Fire Resistance"]
+    gloves:
+      base: Moulded Mitts
+      mods: [Increased Attack Speed, Adds Physical Damage to Attacks]
+      runes: ["Glacial Rune: +14% to Cold Resistance"]
+    boots:
+      base: Stone Greaves
+      mods: [Movement Speed, +Maximum Life]
+      runes: ["Storm Rune: +14% to Lightning Resistance"]
+    amulet:
+      base: Jade Amulet
+      mods: [+Level of all Melee Skills, +Intelligence, Elemental Resistances]
+    ring1:
+      base: Topaz Ring
+      mods: [Adds Lightning Damage to Attacks, Adds Physical Damage to Attacks, +Maximum Life]
+    ring2:
+      base: Topaz Ring
+      mods: [Adds Lightning Damage to Attacks, Adds Physical Damage to Attacks, +Maximum Life]
+    belt:
+      base: Rawhide Belt
+      mods: [+Maximum Life, Lightning Resistance, Fire Resistance]
+  mapping:
+    weapon:
+      base: Flanged Mace
+      mods: [Adds Physical Damage, Increased Physical Damage, Increased Attack Speed]
+    offhand:
+      base: Fortress Tower Shield
+      mods: [+Maximum Life, +Strength, Fire Resistance, Cold Resistance]
+    helmet:
+      base: Guardian Greathelm
+      mods: [Armour, +Maximum Life, +Strength, Fire Resistance]
+      runes: ["Glacial Rune: +14% to Cold Resistance"]
+    body:
+      base: Soldier Cuirass
+      mods: [Armour, +Strength]
+      runes: ["2× Iron Rune: 16% increased Armour, Evasion and Energy Shield"]
+    gloves:
+      base: Knightly Mitts
+      mods: [Increased Attack Speed, Adds Physical Damage to Attacks, Mana Leech, Life Leech]
+      runes: ["Soul Core of Tacati: +13% to Chaos Resistance"]
+    boots:
+      base: Bulwark Greaves
+      mods: [Movement Speed, +Maximum Life, Armour]
+      runes: ["Soul Core of Tacati: +13% to Chaos Resistance"]
+    amulet:
+      unique: "Surefooted Sigil"
+    ring1:
+      base: Topaz Ring
+      mods: [Elemental Resistances, Adds Physical Damage to Attacks, Adds Lightning Damage to Attacks]
+    ring2:
+      base: Topaz Ring
+      mods: [Elemental Resistances, Adds Physical Damage to Attacks, Adds Lightning Damage to Attacks]
+    belt:
+      base: Utility Belt
+      mods: [Chaos Resistance, +Strength, +Maximum Life]
+  endgame:
+    weapon:
+      unique: "Sadist's Mercy"
+      runes: ["Saqawal's Rune of the Sky: Gain 5% of Damage as Extra Damage of all Elements", "Fenumus' Rune of Agony: Gain 13% of Damage as Extra Chaos Damage"]
+    offhand:
+      unique: "Svalinn"
+    helmet:
+      unique: "Thrillsteel"
+      runes: ["Greater Body Rune: +75 to maximum Life", "Tzamoto's Soul Core of Ferocity: +4 to Maximum Rage"]
+    body:
+      base: Abyssal Cuirass
+      mods: [Armour, +Maximum Life, +Strength, Cold Resistance, Armour applies to Elemental Damage]
+      runes: ["2× Soul Core of Jiquani: 5% increased maximum Life"]
+    gloves:
+      base: Vaal Mitts
+      mods: [Adds Lightning Damage to Attacks, Increased Attack Speed, +Maximum Life, Lightning Resistance, Armour applies to Elemental Damage]
+      runes: ["Greater Glacial Rune: +18% to Cold Resistance"]
+    boots:
+      base: Vaal Greaves
+      mods: [Movement Speed, Cold Resistance, Chaos Resistance, +Maximum Life, Armour applies to Elemental Damage]
+      runes: ["Greater Body Rune: +75 to maximum Life"]
+    amulet:
+      base: Amber Amulet
+      mods: [+Level of all Melee Skills, +Maximum Life, Elemental Resistances, +Strength]
+    ring1:
+      base: Breach Ring
+      mods: [Cold Resistance, Fire Resistance, +Strength, +Maximum Life]
+    ring2:
+      unique: "Kalandra's Touch"
+    belt:
+      base: Utility Belt
+      mods: [+Maximum Life, Chaos Resistance, +Strength, Fire Resistance]
 passives:
   attribute: str
   path:
@@ -324,8 +356,8 @@ passives:
     - "Clawed Hammer"
     - "Honourless"
   ascendancy: [Anvil's Weight, Warcaller's Bellow, Imploding Impacts, Renly's Training]
-  weaponSet1: [Unyielding, Crushing Verdict, Tribal Fury, Devastation, Ruination, Groundbreaking]
-  weaponSet2: [Admonisher, Vocal Empowerment, Escalation, Roaring Cries, Cacophony, Inherited Strength, Guttural Roar, Deafening Cries]
+  weaponSet1: [Unyielding, Crushing Verdict, Devastation, Ruination, Groundbreaking]
+  weaponSet2: [Admonisher, Vocal Empowerment, Escalation, Roaring Cries, Inherited Strength, Guttural Roar, Deafening Cries, Cremating Cries]
 farming:
   clear: 2
   single: 2
@@ -342,6 +374,10 @@ The Warbringer version adds a second engine: [[Earthshatter]] raises up to nine 
 
 The ascendancy takes Anvil's Weight first (armour break everywhere, which enables Armour Explosion), then Warcaller's Bellow for warcries, Imploding Impacts for damage, and Renly's Training with the one-handed mace and shield. Swap Warcaller's Bellow for Turtle Charm once you have Svalinn. The build plays a two-handed mace through the campaign before moving to mace and shield.
 
+## What Changed in 1.0.1
+
+Aftershocks of Molten Fissures now deal 40% less damage instead of 70% less. The fissures of [[Forge Hammer]] benefit from it. Earthshatter's pillars are not Molten Fissures, so they are unchanged.
+
 ## Playstyle
 
 **Packs.** [[Leap Slam]], dodge roll out of the landing, [[Boneshatter]] a primed enemy, roll again. [[Mace Strike]] anything that did not get primed.
@@ -350,16 +386,16 @@ The ascendancy takes Anvil's Weight first (armour break everywhere, which enable
 
 ## Gear Priorities
 
-Resistances and life first, then attributes. Most of your physical damage reduction comes from the body armour: wear the highest armour chest you can. On the mace: high base physical damage, then added elemental damage, Iron Runes in empty sockets, and upgrade about every 10 levels. Movement speed on boots, attack speed on gloves. No uniques required; Sadist's Mercy is a cheap, strong weapon later and Kaom's Madness replaces Upheaval II.
+Resistances and life first, then attributes. Most of your physical damage reduction comes from the body armour: wear the highest armour chest you can. On the mace: high base physical damage, then added elemental damage, Iron Runes in empty sockets, and upgrade about every 10 levels. Movement speed on boots, attack speed on gloves. No uniques required; Sadist's Mercy is a cheap, strong weapon later and Kaom's Madness is a big upgrade for Earthshatter in place of Seismic Upheaval. Blocking is a real layer here: up to 75% with Turtle Charm, and over 90% with Svalinn.
 
 ## FAQ
 
-**Why doesn't Leap Slam prime enemies?** Keep it at a low level so it does not kill them, link it to Brink (it stops the heavy stun so they stay primed) and to Overpower so a low level Leap Slam still builds enough stun.
+**Why doesn't Leap Slam prime enemies?** Keep it at a low level so it does not kill them, link it to Brink (it stops the heavy stun so they stay primed) and to Stun I or II so a low level Leap Slam still builds enough stun.
 
 **Bosses take too long.** Follow the rotation: without warcries Hammer of the Gods deals a fraction of its damage. Infernal Cry has a short cooldown and boosts Earthshatter too.
 
-**How do I fix mana?** One mana leech roll on a ring or the gloves. Do not level Leap Slam, Infernal Cry or Seismic Cry unless you have a fifth socket for Lifetap.
+**How do I fix mana?** One mana leech roll on a ring or the gloves. Do not level Leap Slam, Infernal Cry or Seismic Cry unless you have a fifth socket for Lifetap. If it is still too low, the source suggests Constricting Command with [[Defy II]].
 
 **I die after leaping into packs.** Most levelling damage is physical, so wear the highest armour chest, and dodge roll right after landing so monsters swing at nothing.
 
-**Perfect Strike deals no damage.** Release it as the mace flashes during the backswing; if the timing does not click, replace Window of Opportunity with Fire Infusion.
+**Perfect Strike deals no damage.** Release it as the mace flashes during the backswing; if the timing does not click, replace Window of Opportunity with Fire Attunement.

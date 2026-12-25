@@ -5,6 +5,7 @@ ascendancy: Acolyte of Chayula
 author: Exile Codex
 updated: 2026-11-07
 patch: "0.5.5"
+legacy: true
 source:
   title: "Infernal Legion Acolyte of Chayula Build Guide"
   author: "shayd (Maxroll)"
@@ -16,10 +17,6 @@ damage: Fire
 playstyle: Companion
 difficulty: medium
 budget: low
-tiers:
-  starter: A
-tierChanges:
-  starter: new
 pros:
   - "High damage from a constant burning aura"
   - "Very tanky in the endgame"
@@ -303,7 +300,7 @@ gearStages:
     offhand:
       base: Tasalian Focus
       mods: [+Level of all Minion Skills, Energy Shield, Elemental Resistances]
-      runes: ["Greater Iron Rune: 18% increased Physical Damage"]
+      runes: ["Greater Iron Rune: 18% increased Armour, Evasion and Energy Shield"]
     helmet:
       base: Ancestral Tiara
       mods: [+Level of all Minion Skills, Energy Shield, Elemental Resistances]
@@ -337,7 +334,7 @@ gearStages:
     offhand2:
       base: Tasalian Focus
       mods: []
-      runes: ["Greater Desert Rune: Adds 13 to 16 Fire Damage"]
+      runes: ["Greater Desert Rune: +18% to Fire Resistance"]
   minmax:
     weapon:
       base: Shrine Sceptre
@@ -346,7 +343,7 @@ gearStages:
     offhand:
       base: Tasalian Focus
       mods: [+Level of all Minion Skills, Energy Shield, Elemental Resistances]
-      runes: ["2× Perfect Iron Rune: 20% increased Physical Damage"]
+      runes: ["2× Perfect Iron Rune: 20% increased Armour, Evasion and Energy Shield"]
     helmet:
       base: Ancestral Tiara
       mods: [+Level of all Minion Skills, Energy Shield, +Intelligence]
@@ -379,7 +376,7 @@ gearStages:
     offhand2:
       base: Tasalian Focus
       mods: [Energy Shield, Elemental Resistances]
-      runes: ["Perfect Glacial Rune: Adds 16 to 20 Cold Damage"]
+      runes: ["Perfect Glacial Rune: +22% to Cold Resistance"]
 passives:
   attribute: dex
   path:

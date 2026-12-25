@@ -1,6 +1,6 @@
 ---
 summary: "Build à l'arc dont les Lightning Arrows rebondissent entre les packs et déclenchent les éclairs d'Herald of Thunder, avec des Lightning Rods empilées pour les boss."
-tags: [arc, foudre, critique, choc, distance]
+tags: [arc, foudre, choc, évasion, distance]
 damage: Foudre
 playstyle: Attaque à distance
 pros:
@@ -10,7 +10,7 @@ pros:
 cons:
   - La cible unique demande d'abord de poser les Lightning Rods
   - Les défenses basées sur l'évasion laissent passer les dégâts sur la durée
-  - Demande beaucoup d'esprit pour toutes les réservations
+  - Fragile avec peu d'équipement, et cher à terminer
 skillNotes:
   Lightning Arrow: Compétence principale de nettoyage ; tirez-la sur les Lightning Rods et les tornades contre les boss
   Lightning Rod: Principale source de dégâts sur cible unique ; empilez les tiges sous le boss
@@ -32,9 +32,13 @@ farmingNotes:
 
 Sur cible unique, la vraie source de dégâts est [[Lightning Rod]] : les tiges plantées sous un boss explosent dès qu'une autre attaque de foudre les touche, et chaque flèche supplémentaire ajoute une tige. [[Tornado Shot]] et [[Voltaic Mark]] ajoutent des dégâts et des chocs plus forts.
 
-Gathering Winds, Endless Munitions et Mirage Deadeye du Deadeye apportent plus de projectiles et un mirage qui copie votre Lightning Arrow.
+L'ordre d'ascendance est Gathering Winds à l'acte 2 (vitesse de déplacement, vitesse d'attaque et évasion), Point Blank à l'acte 3 (plus de dégâts aux ennemis proches), Endless Munitions à l'acte 5 (un projectile en plus), puis [[Mirage Deadeye]] en endgame, un mirage qui copie votre Lightning Arrow.
+
+En 1.0, le guide source joue la version de référence sans coups critiques. Elle mise sur les dégâts fixes et les + niveaux de projectiles.
 
 ## Gameplay
+
+**Campagne.** [[Freezing Salvo]] abat les ennemis coriaces dans les premiers actes. Lightning Arrow nettoie, et Lightning Rod avec [[Barrage]] tue les boss. Cherchez des dégâts fixes sur l'arc, le carquois, les bijoux et les gants, et sertissez des Storm Runes dans l'arc.
 
 **En carte.** Montez sur [[Rhoa Mount]] et tirez [[Lightning Arrow]] sur chaque pack ; [[Herald of Thunder]] finit le travail.
 
@@ -42,11 +46,19 @@ Gathering Winds, Endless Munitions et Mirage Deadeye du Deadeye apportent plus d
 
 ## Défenses
 
-L'évasion de [[Wind Dancer]] et de l'arbre évite la plupart des coups, et [[Ghost Dance]] rend du bouclier d'énergie quand l'un d'eux passe. Les effets au sol et les dégâts sur la durée passent quand même : restez en mouvement.
+L'évasion de [[Wind Dancer]] et de l'arbre évite la plupart des coups, et [[Ghost Dance]] rend du bouclier d'énergie quand l'un d'eux passe. Wind Ward réduit les dégâts des coups qui passent. En cartes, passez à des pièces hybrides évasion et bouclier d'énergie, avec un casque à fort bouclier d'énergie pour Subterfuge Mask. Les effets au sol et les dégâts sur la durée passent quand même : restez en mouvement.
+
+## Progression en endgame
+
+**Hybrid.** Plafonnez d'abord les résistances et atteignez les prérequis d'attributs, puis améliorez l'arc, votre principale source de dégâts. Ensuite, montez la vie, le bouclier d'énergie et l'évasion avant les cartes rouges.
+
+**Hybrid Endgame.** Passez à [[Hand of Wisdom and Action]] quand vous avez quelques lignes d'Intelligence sur l'équipement. Avant cela, des gants rares avec beaucoup de dégâts fixes sont meilleurs. Les coups critiques ne valent le coup qu'avec un arc qui a à la fois de gros dégâts et une bonne ligne de chance de critique.
+
+**Mana Aspirational.** Une variante chère, encore en test chez l'auteur du guide source. [[The Thaumic Draw]] applique les bonus d'[[Archmage]] aux attaques : accumuler de la mana devient alors des dégâts. Hand of Wisdom and Action s'y prête bien, puisque l'Intelligence donne aussi de la mana. Il faut un bon [[Morior Invictus]] pour la mana, l'Esprit et les résistances, et le plus de bouclier d'énergie et de mana possible ailleurs. Headhunter est la meilleure ceinture pour les cartes.
 
 ## Priorités d'équipement
 
-Il faut environ 95 points d'esprit sur l'armure de corps et l'amulette pour toutes les réservations. Cherchez des dégâts de foudre et physiques ajoutés, de la vitesse d'attaque et +niveau des compétences de projectile sur l'arc et le carquois, puis de la vie et des résistances partout ailleurs.
+L'arc fait tout : gros dégâts physiques et élémentaires, une flèche supplémentaire et des + niveaux de projectiles. Ensuite, des dégâts fixes aux attaques, de la vitesse d'attaque et de la vitesse de projectile sur le carquois, avec des dégâts fixes sur les gants et les anneaux. L'amulette doit apporter de l'Esprit pour les réservations. Complétez avec de la vie et des résistances.
 
 ## FAQ
 
@@ -58,6 +70,4 @@ Il faut environ 95 points d'esprit sur l'armure de corps et l'amulette pour tout
 
 **Quels joyaux acheter ?** Des joyaux Emerald, chacun avec des bonus augmentés du carquois équipé, associés à des stats comme la vitesse d'attaque à l'arc, les dégâts de projectile, la chance de rebondir sur le terrain, la vitesse de déplacement, les dégâts élémentaires ou les dégâts contre les ennemis rares et uniques. Il vous faut aussi au moins un Sapphire avec Recover 2% of mana on kill.
 
-**Quelle priorité pour les attributs ?** D'abord les prérequis des gemmes, ensuite ceux des bases d'objets, puis le reste en Intelligence pour Hand of Wisdom and Action. Vous voulez le plus de Dextérité possible pour les dégâts ajoutés et la vitesse d'attaque, mais gardez assez de Force pour vos gemmes de support.
-
-**Quelles récompenses de campagne choisir ?** Relique de l'acte 2 : 30 % de charges de charme gagnées augmentées. Venom Draught de l'acte 3 : 25 % de seuil d'étourdissement augmenté. Acte 4, Halls of the Dead : Tawhoa's Test pour 5 % de résistance à la foudre, Tasalio's Test pour 5 % de résistance au froid ou Ngamahu's Test pour 5 % de résistance au feu. Ces bonus sont mineurs : un autre choix ne pose pas de problème.
+**Quelle priorité pour les attributs ?** D'abord les prérequis des gemmes, ensuite ceux des bases d'objets, puis le reste en Intelligence pour Hand of Wisdom and Action. Gardez assez de Force pour vos gemmes de support.

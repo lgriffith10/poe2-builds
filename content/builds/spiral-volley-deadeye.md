@@ -5,6 +5,7 @@ ascendancy: Deadeye
 author: Exile Codex
 updated: 2026-11-15
 patch: "0.5.5"
+legacy: true
 source:
   title: "Spiral Volley Deadeye Build Guide"
   author: "cptngarbage (Maxroll)"
@@ -16,8 +17,6 @@ damage: Lightning / Physical
 playstyle: Ranged attack
 difficulty: medium
 budget: low
-tiers:
-  starter: C
 pros:
   - "One of the most efficient one-click screen clears"
   - "Huge single-target burst with Lightning Rods"

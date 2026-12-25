@@ -7,7 +7,7 @@ rewards:
   - "Runes and Verisium"
   - "Logbooks and Sagas"
   - "Remnant currency"
-  - "+1 passive point (once)"
+  - "Permanent character bonuses"
 demands:
   clear: 2
   single: 3
@@ -16,7 +16,7 @@ demands:
 loot:
   exchange: ["Expedition"]
   items: ["Olroth's Reliquary Key", "Shattered Triskelion", "The Triskelion Reforged", "Medved's Felling", "Vorana's Siege", "Uhtred's Exodus", "Uhtred's Augury", "Uhtred's Omen", "Uhtred's Rite", "Uhtred's Constellation", "Olroth's Conviction", "Olroth's Hubris", "Styrn's Ferocity", "Styrn's Mountain"]
-updated: 2026-11-18
+updated: 2026-12-25
 sources:
   - title: "Expedition (Maxroll)"
     url: https://maxroll.gg/poe2/resources/expedition
@@ -26,13 +26,19 @@ sources:
     url: https://maxroll.gg/poe2/resources/currency-guide
   - title: "Atlas passive tree data (RePoE)"
     url: https://repoe-fork.github.io/poe2/passive_skill_trees/Atlas.json
+  - title: "Patch 1.0 notes (Grinding Gear Games)"
+    url: https://pathofexile2.com/community/post/683
+  - title: "Boss Loot Table Cheat Sheet (Maxroll)"
+    url: https://maxroll.gg/poe2/resources/boss-loot-table-cheat-sheet
+  - title: "League prices (poe.ninja)"
+    url: https://poe.ninja/poe2/economy
 ---
 
 ## How It Works
 
 Place a fuse line of explosives (the button left of the skill bar), then hit the detonator. Everything inside the blast radius is unearthed: **Runic monsters** (red flags), **Remnants** (floating rocks) and chests. A Remnant has three to ten runes; each rune adds a wave of monsters, and higher rune counts offer better loot. Click a Remnant first to pick which reward it gives. Remnant modifiers make the monsters much more dangerous, so read them.
 
-The Ruins of Kingsmarch, on the coast south-east of the Atlas start, lead to the ocean. **Logbooks** reveal new islands; Grand Expeditions (tier 6+, jagged edges) are one huge dig site with fifteen explosives, with no monsters until you unearth them and sometimes Mysterious Chests full of a single reward type. Bosses (Medved, Vorana, Uhtred, Olroth, and Styrn in a hidden tomb) lead to the Shattered Triskelion and the pinnacle fight with The Aberration.
+The Ruins of Kingsmarch, on the coast south-east of the Atlas start, lead to the ocean. **Logbooks** reveal new islands; Grand Expeditions (tier 6+, jagged edges) are one huge dig site with fifteen explosives, with no monsters until you unearth them and sometimes Mysterious Chests full of a single reward type. Bosses (Medved, Vorana, Uhtred, Olroth, and Styrn in a hidden tomb) lead to the Shattered Triskelion and the pinnacle fight with The Aberration. Olroth always drops the Shattered Triskelion: reforge it at the Verisium Anvil, then talk to Makoru.
 
 ```flow
 caption: "How an Expedition plays out"
@@ -51,12 +57,22 @@ steps:
 
 ## What You Get
 
-Runes, Verisium, Alloys and Fluxes for Runeforging and Ward, Kalguuran skill gems, Sagas (they force a given boss to appear in your next Logbook) and Crests. Remnants can also offer currency (up to ten Divine Orbs at once) or, once, a permanent character bonus: **+1 passive skill point**, +10 Spirit or +5% to elemental resistances. Expedition is the only endgame content that can give an extra passive point.
+Runes, Verisium, Alloys and Fluxes for Runeforging and Ward, Kalguuran skill gems, Sagas (they force a given boss to appear in your next Logbook) and Crests. Remnants can also offer currency (up to ten Divine Orbs at once).
+
+**Permanent bonuses.** Ten-rune Remnants can offer a bonus your character keeps for good. You can collect them all over time:
+
+- Olroth: **+1 passive skill point**
+- Vorana: +5% to elemental resistances
+- Uhtred: +10 Spirit
+- Medved: 5% increased life and mana
+
+> **Fluxes changed in 1.0.** A Flux now converts one random modifier to its element, and can no longer give you several modifiers of the same type.
 
 ## Making Currency
 
 - Pick currency on Remnants when nothing better is offered, and favour Remnants with many runes and purple pre-socketed runes.
-- Sell Logbooks, Sagas, Alloys, Fluxes and Verisium in bulk.
+- Sell Logbooks, Sagas, Alloys, Fluxes and Verisium in bulk. A Logbook is worth about 23 Exalted Orbs and a Void Flux about 30. A Perfect Flux goes for about 27 Divine Orbs.
+- The Lineage Supports are the jackpots: [[Uhtred's Exodus]] sells for about 47 Divine Orbs, [[Vorana's Siege]] for 37, [[Uhtred's Augury]] for 20 and [[Uhtred's Omen]] for 10.
 - In a Grand Expedition without a good Remnant, detonate one explosive near the start and move on: it is not worth the time.
 - Rare chests and Runic monsters in normal maps also drop Logbooks: unearth them on the way.
 
@@ -64,7 +80,7 @@ Runes, Verisium, Alloys and Fluxes for Runeforging and Ward, Kalguuran skill gem
 caption: "Expedition loot, from drop to currency"
 items:
   - item: "Remnant rewards"
-    use: "Currency (up to ten Divine Orbs) or a permanent bonus such as +1 passive point"
+    use: "Currency (up to ten Divine Orbs) or one of four permanent bonuses, such as +1 passive point"
     sell: "Take currency when nothing better shows; favour many runes"
     value: high
   - item: "Runes, Verisium, Alloys, Fluxes"
@@ -75,6 +91,10 @@ items:
     use: "Reveal islands; force a given boss"
     sell: "Sell in bulk, or run them yourself"
     value: medium
+  - item: "Lineage Supports"
+    use: "Build-defining support gems"
+    sell: "Uhtred's Exodus, Vorana's Siege and Uhtred's Augury are the jackpots"
+    value: high
   - item: "Kalguuran skill gems"
     use: "Expedition-only skills"
     sell: "Sell what you do not use"

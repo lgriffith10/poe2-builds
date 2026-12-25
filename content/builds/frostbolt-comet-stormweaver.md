@@ -5,6 +5,7 @@ ascendancy: Stormweaver
 author: Exile Codex
 updated: 2026-11-07
 patch: "0.5.5"
+legacy: true
 source:
   title: "Frostbolt Cast On Crit Comet Stormweaver Endgame Build Guide"
   author: "zen_m (Maxroll)"
@@ -16,9 +17,6 @@ damage: Cold
 playstyle: Caster
 difficulty: medium
 budget: high
-tiers:
-  endgame: A
-  bossing: A
 pros:
   - Chain reactions of Frostbolts and ice crystals clear screens
   - Comets give strong single target
@@ -253,7 +251,7 @@ gearStages:
     offhand:
       base: Sacred Focus
       mods: [+Level of all Spell Skills, Spell Critical Hit Chance, Increased Spell Damage, Energy Shield]
-      runes: ["Greater Iron Rune: 18% increased Physical Damage"]
+      runes: ["Greater Iron Rune: 18% increased Armour, Evasion and Energy Shield"]
     helmet:
       base: Kamasan Tiara
       mods: [Energy Shield, Fire Resistance, Cold Resistance, Lightning Resistance]

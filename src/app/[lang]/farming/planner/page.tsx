@@ -16,7 +16,7 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/farming/pl
 export default async function AtlasPlannerPage({ params }: PageProps<"/[lang]/farming/planner">) {
   const { lang, t, path } = await pageI18n(params);
   const builds: PlannerBuild[] = getBuilds(lang)
-    .filter((b) => b.farming && !b.sample)
+    .filter((b) => b.farming && !b.sample && !b.legacy)
     .map((b) => ({ slug: b.slug, title: b.title, ascendancy: b.ascendancy, className: b.className, profile: b.farming!, notes: b.farmingNotes }))
     .sort((a, b) => a.title.localeCompare(b.title));
   const mechanics: PlannerMechanic[] = getMechanics(lang).map((m) => ({

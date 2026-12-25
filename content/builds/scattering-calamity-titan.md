@@ -5,6 +5,7 @@ ascendancy: Titan
 author: Exile Codex
 updated: 2026-11-08
 patch: 0.5.5
+legacy: true
 source:
   title: "Forbidden Rites ladder: Titan using His Scattering Calamity"
   author: 샤닝타이탄오오 (poe.ninja)

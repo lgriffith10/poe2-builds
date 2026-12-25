@@ -68,6 +68,11 @@ export interface Build {
   origin: "guide" | "ladder" | "creator";
   /** Game patch the guide was written for, e.g. "0.5.5". */
   patch: string;
+  /**
+   * The build no longer has a maintained guide for the current version (its source dropped it, or it was drawn from an
+   * older ladder). It stays readable, but gets no tiers and is left out of tier lists, picks and mechanic rankings.
+   */
+  legacy: boolean;
   /** Guide this build is based on, credited on the page. */
   source: {
     title: string;
@@ -336,6 +341,8 @@ function parseBuild(file: string): { build: Build; markdown: string } {
     if (bad !== undefined) fail(`${key} item ${JSON.stringify(bad)} is not text (quote items that contain ": ")`);
   }
 
+  const legacy = fm.legacy === true;
+  if (legacy && fm.tiers) fail("a legacy build has no tiers");
   const tiers: Build["tiers"] = {};
   for (const [cat, tier] of Object.entries(fm.tiers ?? {})) {
     if (!TIER_CATEGORIES.includes(cat as TierCategory)) fail(`Unknown tier category "${cat}"`);
@@ -491,6 +498,7 @@ function parseBuild(file: string): { build: Build; markdown: string } {
     sample: Boolean(fm.sample),
     origin: fm.origin === "ladder" || fm.origin === "creator" ? fm.origin : fm.origin === undefined || fm.origin === "guide" ? "guide" : fail(`Invalid origin "${fm.origin}"`),
     patch: String(fm.patch ?? ""),
+    legacy,
     source: fm.source
       ? {
           title: fm.source.title ?? fail("source.title is required"),
@@ -508,7 +516,7 @@ function parseBuild(file: string): { build: Build; markdown: string } {
       : fail(`Invalid difficulty "${fm.difficulty}" (expected ${DIFFICULTIES.join(", ")})`),
     budget: fm.budget ?? "medium",
     tiers,
-    ratings: buildRatings(tiers, farming, fm.budget ?? "medium"),
+    ratings: legacy ? {} : buildRatings(tiers, farming, fm.budget ?? "medium"),
     tierChanges,
     pros: fm.pros ?? [],
     cons: fm.cons ?? [],
@@ -596,13 +604,13 @@ function localizeBuild(file: string, base: { build: Build; markdown: string }, l
 // The cache lives on globalThis to survive dev module reloads.
 type Parsed = { build: Build; markdown: string };
 const store = globalThis as typeof globalThis & {
-  __buildCacheV18?: {
+  __buildCacheV19?: {
     files: Map<string, { stamp: string; parsed: Parsed }>;
     lists: Map<Locale, { key: string; list: Build[] }>;
   };
 };
 // Versioned key: a dev server still holding a cache in an older shape (hot reload keeps globalThis) gets a fresh one.
-const cache = (store.__buildCacheV18 ??= { files: new Map(), lists: new Map() });
+const cache = (store.__buildCacheV19 ??= { files: new Map(), lists: new Map() });
 
 const mtime = (p: string) => (fs.existsSync(p) ? fs.statSync(p).mtimeMs : 0);
 
@@ -616,7 +624,9 @@ export function getBuilds(lang: Locale = DEFAULT_LOCALE, all = false): Build[] {
 }
 
 function getAllBuilds(lang: Locale): Build[] {
-  const files = fs.readdirSync(CONTENT_DIR).filter((f) => f.endsWith(".md"));
+  // BUILDS_ONLY=slug,slug limits validation to some guides (scripts/validate-builds.ts with arguments).
+  const only = process.env.BUILDS_ONLY?.split(",");
+  const files = fs.readdirSync(CONTENT_DIR).filter((f) => f.endsWith(".md") && (!only || only.includes(f.slice(0, -3))));
   // A guide is re-parsed when its file or its trees file (content/builds/trees) changes.
   const stamps = files.map(
     (f) => [f, `${mtime(path.join(CONTENT_DIR, f))}/${mtime(treesFile(f))}`, mtime(path.join(CONTENT_DIR, lang, f))] as const,

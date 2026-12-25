@@ -142,21 +142,21 @@ export function LadderMeta({
             </div>
           )}
         </div>
-        <div className="grid gap-8 xl:grid-cols-2">
-          <div>
-            <h3 className="mb-2 font-semibold">{t.ladderMeta.skills}</h3>
-            <Bars rows={scope.skills} of={scope.count} unit={t.ladderMeta.unit} f={f} />
-          </div>
-          <div>
-            <h3 className="mb-2 font-semibold">{t.ladderMeta.uniques}</h3>
-            <Bars rows={scope.uniques} of={scope.count} unit={t.ladderMeta.unit} f={f} />
-          </div>
-          <div>
-            <h3 className="mb-2 font-semibold">{t.ladderMeta.keystones}</h3>
-            <Bars rows={scope.keystones} of={scope.count} unit={t.ladderMeta.unit} f={f} />
-          </div>
-        </div>
-        <p className="text-xs text-faint">{t.ladderMeta.shareNote}</p>
+        {scope.skills.length + scope.uniques.length + scope.keystones.length > 0 ? (
+          <>
+            <div className="grid gap-8 xl:grid-cols-2">
+              {(["skills", "uniques", "keystones"] as const).map((k) => (
+                <div key={k}>
+                  <h3 className="mb-2 font-semibold">{t.ladderMeta[k]}</h3>
+                  <Bars rows={scope[k]} of={scope.count} unit={t.ladderMeta.unit} f={f} />
+                </div>
+              ))}
+            </div>
+            <p className="text-xs text-faint">{t.ladderMeta.shareNote}</p>
+          </>
+        ) : (
+          <p className="max-w-2xl rounded-xl border border-dashed border-line p-5 text-sm text-muted">{t.ladderMeta.sharesOnly}</p>
+        )}
       </section>
     </div>
   );

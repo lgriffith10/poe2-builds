@@ -20,13 +20,13 @@ npm run dev          # http://localhost:3000
 | `npm run build` / `npm start` | Production build and server |
 | `npm run preview` | Build then serve in production mode: use this to judge speed (dev mode is several times slower) |
 | `npm run data:sync` | Downloads game data and regenerates `src/data/generated/*.json`, `public/data/tree.json` and the passive icon atlas `public/data/tree-icons.webp` (add `-- --force` to re-download) |
-| `npm run builds:check` | Validates every guide in `content/builds` against the game data and point budgets |
+| `npm run builds:check [-- slug...]` | Validates every guide in `content/builds` (or only the given ones) against the game data and point budgets |
 | `npm run test:planner` | Sanity checks for the passive tree logic and share codes |
 | `npm run draft:maxroll -- <guide-slug> [profile]` | Drafts a guide's front matter (skills, ascendancy order, key passives, gear) from a public Maxroll guide; prints to stdout, notes to stderr |
 | `npm run draft:maxroll -- <guide-slug> --stages [--map "campaign=Name,endgame=Name"]` | Prints a `gearStages` block from every equipment set of the guide's planner; without `--map`, stages are picked from the set names |
 | `npm run prices:sync [-- "League name"]` | Snapshots unique prices from poe.ninja into `src/data/generated/prices.json` (gear panel, compare page) |
 | `npm run sources:check` | Lists build guides whose Maxroll source was updated after our version |
-| `npm run data:refresh` | `ladder:sync` + `prices:sync` + `sources:check` |
+| `npm run data:refresh` | `ladder:sync` + `prices:sync` + `loot:sync` + `sources:check` |
 | `npm run ladder:sync [-- leagueUrl]` | Snapshots ladder statistics from poe.ninja into `src/data/generated/ladder.json` (ascendancy, skill, unique and key passive popularity) |
 | `npm run draft:ninja -- "<Ascendancy>" "<Main skill>" [pick]` | Drafts a "ladder build" from a representative poe.ninja character (the `pick`-th in poe.ninja's list for that filter); ladder statistics for the write-up go to stderr |
 | `npm run skills:granted` | Lists skills granted by base types, uniques and ascendancy notables (`src/data/generated/granted-skills.json`), shown as each skill's origin on build pages |
@@ -47,6 +47,11 @@ npm run dev          # http://localhost:3000
 - Passive tree icons are decoded from PoB's sprite textures (zstd-compressed DDS arrays, BC1) by `scripts/tree-icons.mjs`
   and packed into one WebP atlas.
 
+`scripts/extra-uniques.json` holds uniques the game drops before Path of Building lists them; drop an entry once it does.
+
+Patch notes live in `content/patch/<version>.json` and are listed in `PATCHES` (`src/lib/release.ts`): `/release` shows them,
+and a build page shows the changes published after the `patch` its guide was written for.
+
 Raw downloads are cached in `.cache/raw` (git-ignored). The generated JSON is committed so the site builds offline.
 
 ## Writing a build guide
@@ -66,7 +71,8 @@ damage: Lightning
 playstyle: Ranged attack
 difficulty: easy              # easy | medium | hard
 budget: low                   # low | medium | high
-patch: "0.5.5"
+patch: "1.0.1"
+legacy: true                  # optional: no guide for the current version; keeps the page, removes it from every ranking (no tiers)
 source:                       # optional: credit the guide this build is based on
   title: Ice Shot Deadeye Build Guide
   author: aer0 (Maxroll)
@@ -106,7 +112,8 @@ The guides shipped in `content/builds` are based on public Maxroll guides for pa
 a link). Skills, ascendancy order, key passives and gear follow the source; the text is original and the passive tree is
 re-pathed from the listed notables, so point totals can differ slightly from the source.
 
-Tiers: League Start follows Maxroll's League Starter Build Tier List (3 November 2026). Endgame and Bossing are derived
+Tiers: League Start follows Maxroll's League Starter Build Tier List (23 December 2026). Builds in its "RIP" tier, and ladder
+or creator builds from 0.5, are marked `legacy`. Endgame and Bossing are derived
 from the source guide's own ratings out of 5 (on the guide page or in its planner): endgame = (2 x clear speed + defence) / 3,
 bossing = (2 x bossing + defence) / 3, rounded, 5 = S … 1 = D. Guides without ratings get no Endgame/Bossing tier.
 
@@ -115,6 +122,10 @@ on the build page. When a guide has no stages, the page shows `gear`.
 `sample: true` shows a "Sample" badge for placeholder guides.
 
 ## Ladder data (poe.ninja)
+
+Since PoE2 1.0, poe.ninja only publishes ladder sizes and the ten most played ascendancies without a browser check: the
+snapshot then holds shares only (no skills, uniques or characters), `/meta` says so, and `draft:ninja` and `meta:history`
+do not work.
 
 The site never calls poe.ninja at runtime: `npm run ladder:sync` writes a snapshot to `src/data/generated/ladder.json`,
 which feeds the `/meta` page and the "x% of players" line on build pages. `scripts/ninja-lib.mjs` decodes poe.ninja's

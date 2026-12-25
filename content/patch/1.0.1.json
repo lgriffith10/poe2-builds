@@ -1,0 +1,691 @@
+{
+  "version": "1.0.1",
+  "published": true,
+  "notesUrl": "https://pathofexile2.com/community/post/24252",
+  "changes": [
+    {
+      "kind": "gem",
+      "name": "Toxic Residue",
+      "type": "new",
+      "text": {
+        "en": "New support: poisonous gas clouds coat projectiles that pass through them, and coated projectiles poison on hit.",
+        "fr": "Nouveau support : les nuages de gaz empoisonnés enduisent les projectiles qui les traversent, et ces projectiles empoisonnent au contact."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Scattered Fragments",
+      "type": "new",
+      "text": {
+        "en": "New support: fragments fly out at highly variable angles and speeds, covering a wider area.",
+        "fr": "Nouveau support : les fragments partent avec un angle et une vitesse très variables et couvrent une zone plus large."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Fragmentation Rounds",
+      "type": "buff",
+      "text": {
+        "en": "Mana cost reduced by about 10%.",
+        "fr": "Coût en mana réduit d'environ 10 %."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Ice Shards",
+      "type": "buff",
+      "text": {
+        "en": "Mana cost reduced by about 33%.",
+        "fr": "Coût en mana réduit d'environ 33 %."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Rapid Shot",
+      "type": "buff",
+      "text": {
+        "en": "Mana cost reduced by about 50%.",
+        "fr": "Coût en mana réduit d'environ 50 %."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Galvanic Rounds",
+      "type": "buff",
+      "text": {
+        "en": "Mana cost reduced by about 62%.",
+        "fr": "Coût en mana réduit d'environ 62 %."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Armour Piercing Rounds",
+      "type": "buff",
+      "text": {
+        "en": "Mana cost reduced by about 59%.",
+        "fr": "Coût en mana réduit d'environ 59 %."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Shockburst Shards",
+      "type": "buff",
+      "text": {
+        "en": "Mana cost reduced by about 20%.",
+        "fr": "Coût en mana réduit d'environ 20 %."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Streamlined Rounds",
+      "type": "buff",
+      "text": {
+        "en": "No more mana cost multiplier (was 120%).",
+        "fr": "Plus de multiplicateur de coût en mana (120 % avant)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Cyclone",
+      "type": "buff",
+      "text": {
+        "en": "About 28% more base damage at all levels, a much shorter minimum channel time and a shorter delay before your next action.",
+        "fr": "Environ 28 % de dégâts de base en plus à tous les niveaux, un temps de canalisation minimum bien plus court et moins d'attente avant l'action suivante."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Worldcutter",
+      "type": "buff",
+      "text": {
+        "en": "15% more damage at all levels; the Blood Pools it leaves when Blood Enhanced deal 40% more damage.",
+        "fr": "15 % de dégâts en plus à tous les niveaux ; les Blood Pools créées en version Blood Enhanced infligent 40 % de dégâts en plus."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Herald of Plague",
+      "type": "buff",
+      "text": {
+        "en": "Spreads Poison to 3-5 enemies at gem levels 8-20 (was 1).",
+        "fr": "Propage le poison à 3-5 ennemis aux niveaux de gemme 8-20 (1 avant)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Contagion",
+      "type": "buff",
+      "text": {
+        "en": "Spreads Poison to 3-5 enemies at gem levels 1-20 (was 1).",
+        "fr": "Propage le poison à 3-5 ennemis aux niveaux de gemme 1-20 (1 avant)."
+      }
+    },
+    {
+      "kind": "mechanic",
+      "name": "Traps",
+      "type": "rework",
+      "text": {
+        "en": "Base limit of 7 active traps (was 5). Throwing several traps at once uses a single cooldown and spreads them in an arc. Rearmed traps explode at once when triggered.",
+        "fr": "Limite de base de 7 pièges actifs (5 avant). Lancer plusieurs pièges à la fois ne consomme qu'un temps de recharge et les répartit en arc. Les pièges réarmés explosent dès qu'ils sont déclenchés."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Multitrap",
+      "type": "rework",
+      "text": {
+        "en": "+2 traps thrown (was +1) with 20% less damage (was 30%), but -1 cooldown use: a skill with no use to spare cannot be cast.",
+        "fr": "+2 pièges lancés (+1 avant) avec 20 % de dégâts en moins (30 % avant), mais -1 utilisation du temps de recharge : une compétence sans utilisation de réserve devient inutilisable."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Contingency Plan",
+      "type": "buff",
+      "text": {
+        "en": "+2 traps thrown (was +1).",
+        "fr": "+2 pièges lancés (+1 avant)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Concussive Trap",
+      "type": "rework",
+      "text": {
+        "en": "Hitting an ignited target fires explosive projectiles instead of a cone of embers, with the same damage and ignited ground, plus an explosion on the target.",
+        "fr": "Toucher une cible enflammée lance des projectiles explosifs au lieu d'un cône de braises, avec les mêmes dégâts et le même sol enflammé, plus une explosion sur la cible."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Cluster Trap",
+      "type": "buff",
+      "text": {
+        "en": "Its bombs can be detonated immediately.",
+        "fr": "Ses bombes peuvent être déclenchées immédiatement."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Freezing Trap",
+      "type": "buff",
+      "text": {
+        "en": "Creates one more Ice Fragment per additional Impale extracted by the hit.",
+        "fr": "Crée un Ice Fragment de plus par Impale supplémentaire extrait par le coup."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Fire Trap",
+      "type": "buff",
+      "text": {
+        "en": "160-449% of attack damage at gem levels 5-20 (was 158-398%).",
+        "fr": "160-449 % des dégâts d'attaque aux niveaux 5-20 (158-398 % avant)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Poison Trap",
+      "type": "buff",
+      "text": {
+        "en": "Its Gas Explosion has 100% more Flammability Magnitude.",
+        "fr": "Sa Gas Explosion a 100 % de Flammability Magnitude en plus."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Detonate",
+      "type": "rework",
+      "text": {
+        "en": "Now a spell that triggers the traps in a large radius around a target location, not all your traps.",
+        "fr": "Devient un sort qui déclenche les pièges dans un grand rayon autour du point visé, et non plus tous vos pièges."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Cobra Lash",
+      "type": "rework",
+      "text": {
+        "en": "Spreads regular poison from the first poisoned target to the next ones instead of removing it, and gains chains by hitting a poisoned target rather than from stealth.",
+        "fr": "Propage le poison normal de la première cible empoisonnée aux suivantes au lieu de le retirer, et gagne ses ricochets en touchant une cible empoisonnée plutôt que depuis la furtivité."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Blade Vortex",
+      "type": "buff",
+      "text": {
+        "en": "35% movement penalty while channelling (was 70%). Blades last one more hit and more than twice as many against Normal and Magic enemies.",
+        "fr": "Pénalité de déplacement de 35 % en canalisant (70 % avant). Les lames tiennent un coup de plus, et plus de deux fois plus de coups contre les ennemis normaux et magiques."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Shadow Extraction",
+      "type": "buff",
+      "text": {
+        "en": "Backstab deals 197-374% of attack damage at gem levels 7-20 (was 147-281%).",
+        "fr": "Backstab inflige 197-374 % des dégâts d'attaque aux niveaux 7-20 (147-281 % avant)."
+      }
+    },
+    {
+      "kind": "mechanic",
+      "name": "Buried Blades",
+      "type": "buff",
+      "text": {
+        "en": "Default limit of 12 (was 10).",
+        "fr": "Limite par défaut de 12 (10 avant)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Intimidate",
+      "type": "buff",
+      "text": {
+        "en": "Its shockwaves have 100% more Stun Buildup (was 70%) and their number grows with level, up to 7 at level 20 (was always 5).",
+        "fr": "Ses ondes de choc ont 100 % de Stun Buildup en plus (70 % avant) et leur nombre augmente avec le niveau, jusqu'à 7 au niveau 20 (toujours 5 avant)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Living Bomb",
+      "type": "buff",
+      "text": {
+        "en": "Quality gives 30% more Ignite Magnitude (was 20% more Flammability Magnitude).",
+        "fr": "La qualité donne 30 % d'Ignite Magnitude en plus (20 % de Flammability Magnitude avant)."
+      }
+    },
+    {
+      "kind": "mechanic",
+      "name": "Ancestral Boost",
+      "type": "buff",
+      "text": {
+        "en": "Spirits spawn like those of Echoing Strikes, so fewer of them appear out of reach of a target.",
+        "fr": "Les esprits apparaissent comme ceux d'Echoing Strikes : ils sont moins souvent hors de portée d'une cible."
+      }
+    },
+    {
+      "kind": "mechanic",
+      "name": "Molten Fissures",
+      "type": "buff",
+      "text": {
+        "en": "Aftershocks of Molten Fissures deal 40% less damage (was 70% less).",
+        "fr": "Les Aftershocks des Molten Fissures infligent 40 % de dégâts en moins (70 % avant)."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Incinerate",
+      "type": "buff",
+      "text": {
+        "en": "Fixed: its movement speed penalty was higher than intended.",
+        "fr": "Corrigé : sa pénalité de déplacement était plus forte que prévu."
+      }
+    },
+    {
+      "kind": "gem",
+      "name": "Flameblast",
+      "type": "buff",
+      "text": {
+        "en": "Fixed: Spell Totems can cast Flameblast again.",
+        "fr": "Corrigé : les Spell Totems peuvent de nouveau lancer Flameblast."
+      }
+    },
+    {
+      "kind": "passive",
+      "name": "Infinite Incantation",
+      "type": "new",
+      "text": {
+        "en": "New notable near the Witch and Sorceress start: 6% increased cast speed per Spell Echoed recently, up to 30%.",
+        "fr": "Nouveau notable près du départ Witch et Sorceress : 6 % de vitesse d'incantation par sort Echoed récemment, jusqu'à 30 %."
+      }
+    },
+    {
+      "kind": "passive",
+      "name": "Harmony of Elements",
+      "type": "new",
+      "text": {
+        "en": "New notable at the outer edge of the Witch and Sorceress area: +1% to all maximum elemental resistances and 25% increased Exposure effect.",
+        "fr": "Nouveau notable au bord extérieur de la zone Witch et Sorceress : +1 % à toutes les résistances élémentaires maximales et 25 % d'effet d'Exposure."
+      }
+    },
+    {
+      "kind": "passive",
+      "name": "Explosives Expert",
+      "type": "new",
+      "text": {
+        "en": "New notable on the main trap cluster: 40% increased Critical Damage Bonus with Traps and 15% reduced Trap Detonation Time.",
+        "fr": "Nouveau notable du groupe principal de pièges : 40 % de Critical Damage Bonus avec les pièges et 15 % de Trap Detonation Time en moins."
+      }
+    },
+    {
+      "kind": "passive",
+      "name": "Prospero's Pact",
+      "type": "rework",
+      "text": {
+        "en": "Moved off the main trap cluster, next to Throatseeker.",
+        "fr": "Déplacé hors du groupe principal de pièges, à côté de Throatseeker."
+      }
+    },
+    {
+      "kind": "passive",
+      "name": "Potent Incantation",
+      "type": "rework",
+      "text": {
+        "en": "No cast speed penalty any more; 25% increased spell damage (was 30%) and 25% increased mana cost efficiency of spells on low mana.",
+        "fr": "Plus de malus de vitesse d'incantation ; 25 % de dégâts des sorts (30 % avant) et 25 % d'efficacité du coût en mana des sorts à faible mana."
+      }
+    },
+    {
+      "kind": "passive",
+      "name": "Adaptive Skin",
+      "type": "buff",
+      "text": {
+        "en": "+2% to the maximum resistance of each element that hit you recently (was +1%).",
+        "fr": "+2 % à la résistance maximale de chaque élément qui vous a touché récemment (+1 % avant)."
+      }
+    },
+    {
+      "kind": "passive",
+      "name": "Burnout",
+      "type": "buff",
+      "text": {
+        "en": "Also gives +1 to the level of all Fire skills.",
+        "fr": "Donne aussi +1 au niveau de toutes les compétences de feu."
+      }
+    },
+    {
+      "kind": "passive",
+      "name": "Firestarter",
+      "type": "buff",
+      "text": {
+        "en": "Enemies you Ignite have -15% fire resistance (was -5%).",
+        "fr": "Les ennemis que vous enflammez ont -15 % de résistance au feu (-5 % avant)."
+      }
+    },
+    {
+      "kind": "passive",
+      "name": "Flamewalker",
+      "type": "buff",
+      "text": {
+        "en": "Also gives 5% reduced movement speed penalty from using Fire skills while moving.",
+        "fr": "Réduit aussi de 5 % la pénalité de déplacement des compétences de feu utilisées en mouvement."
+      }
+    },
+    {
+      "kind": "passive",
+      "name": "Frostwalker",
+      "type": "buff",
+      "text": {
+        "en": "Also gives 5% reduced movement speed penalty from using Cold skills while moving.",
+        "fr": "Réduit aussi de 5 % la pénalité de déplacement des compétences de froid utilisées en mouvement."
+      }
+    },
+    {
+      "kind": "passive",
+      "name": "Stormwalker",
+      "type": "buff",
+      "text": {
+        "en": "Also gives 5% reduced movement speed penalty from using Lightning skills while moving.",
+        "fr": "Réduit aussi de 5 % la pénalité de déplacement des compétences de foudre utilisées en mouvement."
+      }
+    },
+    {
+      "kind": "passive",
+      "name": "Breath of Fire",
+      "type": "buff",
+      "text": {
+        "en": "Its cluster also gives increased fire damage.",
+        "fr": "Son groupe donne aussi des dégâts de feu augmentés."
+      }
+    },
+    {
+      "kind": "passive",
+      "name": "Breath of Ice",
+      "type": "buff",
+      "text": {
+        "en": "Its cluster also gives increased cold damage.",
+        "fr": "Son groupe donne aussi des dégâts de froid augmentés."
+      }
+    },
+    {
+      "kind": "passive",
+      "name": "Breath of Lightning",
+      "type": "buff",
+      "text": {
+        "en": "Its cluster also gives increased lightning damage.",
+        "fr": "Son groupe donne aussi des dégâts de foudre augmentés."
+      }
+    },
+    {
+      "kind": "passive",
+      "name": "Cataclysm",
+      "type": "nerf",
+      "text": {
+        "en": "Fixed: Molten Fissures could aftershock more often than once every 4 seconds.",
+        "fr": "Corrigé : les Molten Fissures pouvaient déclencher un Aftershock plus d'une fois toutes les 4 secondes."
+      }
+    },
+    {
+      "kind": "passive",
+      "name": "Soul Collector",
+      "type": "rework",
+      "text": {
+        "en": "Hidden damage and movement speed from Killstreaks are gone. New milestones: 30% increased damage at 150 kills, 10% movement speed at 450; Haunted moves to 200 and Intimidate to 350. Killstreaks are saved per instance.",
+        "fr": "Les bonus cachés de dégâts et de vitesse des Killstreaks disparaissent. Nouveaux paliers : 30 % de dégâts à 150 éliminations, 10 % de vitesse de déplacement à 450 ; Haunted passe à 200 et Intimidate à 350. Les Killstreaks sont gardés par instance."
+      }
+    },
+    {
+      "kind": "passive",
+      "name": "First Blood",
+      "type": "buff",
+      "text": {
+        "en": "Bloodstalker triggers Death's Dagger even if someone else kills your Deathtouched target.",
+        "fr": "Bloodstalker déclenche Death's Dagger même si quelqu'un d'autre tue votre cible Deathtouched."
+      }
+    },
+    {
+      "kind": "mechanic",
+      "name": "Reaper's Touch",
+      "type": "buff",
+      "text": {
+        "en": "Stacks last 15 seconds (was 10) and are refreshed when you gain more.",
+        "fr": "Les cumuls durent 15 secondes (10 avant) et se renouvellent quand vous en gagnez."
+      }
+    },
+    {
+      "kind": "mechanic",
+      "name": "Prospero's Coin",
+      "type": "buff",
+      "text": {
+        "en": "The Assassin's coin modifiers roll higher values (dozens of them). Coins you already own do not change.",
+        "fr": "Les modificateurs de la pièce de l'Assassin ont de meilleures valeurs (des dizaines). Les pièces déjà obtenues ne changent pas."
+      }
+    },
+    {
+      "kind": "passive",
+      "name": "Vassal of K'Tash",
+      "type": "buff",
+      "text": {
+        "en": "The Demon Magus casts while moving, follows you while doing so, and no longer gets stuck against distant enemies.",
+        "fr": "Le Demon Magus lance ses sorts en se déplaçant, vous suit en même temps et ne se bloque plus face aux ennemis lointains."
+      }
+    },
+    {
+      "kind": "passive",
+      "name": "Target: Cadigan's Forge",
+      "type": "nerf",
+      "text": {
+        "en": "Only removes the base reservation of the chosen skill: what its supports add is reserved again.",
+        "fr": "Ne retire que la réservation de base de la compétence choisie : celle ajoutée par ses supports compte de nouveau."
+      }
+    },
+    {
+      "kind": "mechanic",
+      "name": "Squire",
+      "type": "buff",
+      "text": {
+        "en": "The Knight's Squire uses its skills more intelligently and falls back less often on default attacks and parries.",
+        "fr": "Le Squire du Knight utilise mieux ses compétences et retombe moins souvent sur les attaques de base et les parades."
+      }
+    },
+    {
+      "kind": "passive",
+      "name": "Entwined Realities",
+      "type": "buff",
+      "text": {
+        "en": "Allocates passives in a Very Large radius around your Keystones (was Medium), close to its size before 1.0.",
+        "fr": "Permet d'allouer des passifs dans un rayon Very Large autour de vos Keystones (Medium avant), proche de sa taille d'avant la 1.0."
+      }
+    },
+    {
+      "kind": "passive",
+      "name": "Devotion to the King",
+      "type": "rework",
+      "text": {
+        "en": "The Queen's Procession scales with your weapon (was unarmed) and inflicts 2 Impales with 200% more magnitude in a 3.5 m radius, but its hits on you build 300% more Stun.",
+        "fr": "The Queen's Procession utilise les dégâts de votre arme (à mains nues avant) et inflige 2 Impales avec 200 % de magnitude en plus dans un rayon de 3,5 m, mais ses coups sur vous accumulent 300 % de Stun en plus."
+      }
+    },
+    {
+      "kind": "passive",
+      "name": "Shaper of Storms",
+      "type": "rework",
+      "text": {
+        "en": "Merged with Shaper of Winter into one node, connected to Heavy Snows and Strike Twice. You have to reallocate the points you had there.",
+        "fr": "Fusionné avec Shaper of Winter en un seul nœud, relié à Heavy Snows et Strike Twice. Les points placés là sont à réallouer."
+      }
+    },
+    {
+      "kind": "unique",
+      "name": "Goldshaper",
+      "type": "new",
+      "text": {
+        "en": "Unique mace, can now drop.",
+        "fr": "Masse unique, peut désormais tomber."
+      }
+    },
+    {
+      "kind": "unique",
+      "name": "Gatecrasher",
+      "type": "new",
+      "text": {
+        "en": "Unique crossbow, can now drop.",
+        "fr": "Arbalète unique, peut désormais tomber."
+      }
+    },
+    {
+      "kind": "unique",
+      "name": "Zalatl's Ire",
+      "type": "new",
+      "text": {
+        "en": "Unique talisman, can now drop.",
+        "fr": "Talisman unique, peut désormais tomber."
+      }
+    },
+    {
+      "kind": "unique",
+      "name": "Redbeak",
+      "type": "buff",
+      "text": {
+        "en": "Now has a Verisium upgrade.",
+        "fr": "Dispose désormais d'une amélioration au Verisium."
+      }
+    },
+    {
+      "kind": "unique",
+      "name": "Bluetongue",
+      "type": "buff",
+      "text": {
+        "en": "Now has a Verisium upgrade.",
+        "fr": "Dispose désormais d'une amélioration au Verisium."
+      }
+    },
+    {
+      "kind": "unique",
+      "name": "Greentusk",
+      "type": "buff",
+      "text": {
+        "en": "Now has a Verisium upgrade.",
+        "fr": "Dispose désormais d'une amélioration au Verisium."
+      }
+    },
+    {
+      "kind": "unique",
+      "name": "Edge of Confluence",
+      "type": "buff",
+      "text": {
+        "en": "Now has a Verisium upgrade.",
+        "fr": "Dispose désormais d'une amélioration au Verisium."
+      }
+    },
+    {
+      "kind": "unique",
+      "name": "Seske's Spoon",
+      "type": "buff",
+      "text": {
+        "en": "Now has a Verisium upgrade.",
+        "fr": "Dispose désormais d'une amélioration au Verisium."
+      }
+    },
+    {
+      "kind": "unique",
+      "name": "Viper's Pledge",
+      "type": "buff",
+      "text": {
+        "en": "Now has a Verisium upgrade.",
+        "fr": "Dispose désormais d'une amélioration au Verisium."
+      }
+    },
+    {
+      "kind": "unique",
+      "name": "Ancestral Arbalest",
+      "type": "buff",
+      "text": {
+        "en": "Now has a Verisium upgrade.",
+        "fr": "Dispose désormais d'une amélioration au Verisium."
+      }
+    },
+    {
+      "kind": "unique",
+      "name": "Winter's Bite",
+      "type": "rework",
+      "text": {
+        "en": "Now has a Verisium upgrade, but its guaranteed freeze works only once per enemy.",
+        "fr": "Dispose désormais d'une amélioration au Verisium, mais son gel garanti ne marche qu'une fois par ennemi."
+      }
+    },
+    {
+      "kind": "unique",
+      "name": "Pragmatism",
+      "type": "rework",
+      "text": {
+        "en": "Its Runemastered upgrade uses a level 65 base.",
+        "fr": "Sa version Runemastered utilise une base de niveau 65."
+      }
+    },
+    {
+      "kind": "unique",
+      "name": "Irongrasp",
+      "type": "buff",
+      "text": {
+        "en": "40% more Ward on its Runemastered upgrade.",
+        "fr": "40 % de Ward en plus sur sa version Runemastered."
+      }
+    },
+    {
+      "kind": "unique",
+      "name": "Caged Mammoth",
+      "type": "buff",
+      "text": {
+        "en": "Gets the Way of the Stonefist modifiers.",
+        "fr": "Reçoit les modificateurs de Way of the Stonefist."
+      }
+    },
+    {
+      "kind": "unique",
+      "name": "Candlemaker",
+      "type": "buff",
+      "text": {
+        "en": "Fixed: the Incinerate it grants can gain stages.",
+        "fr": "Corrigé : son Incinerate peut gagner des paliers."
+      }
+    },
+    {
+      "kind": "unique",
+      "name": "The Whispering Ice",
+      "type": "buff",
+      "text": {
+        "en": "Fixed: Heart of Ice can be supported by damage supports.",
+        "fr": "Corrigé : Heart of Ice accepte les supports de dégâts."
+      }
+    },
+    {
+      "kind": "unique",
+      "name": "The Pandemonius",
+      "type": "buff",
+      "text": {
+        "en": "Fixed: Heart of Ice can be supported by damage supports.",
+        "fr": "Corrigé : Heart of Ice accepte les supports de dégâts."
+      }
+    },
+    {
+      "kind": "unique",
+      "name": "The Last Lament",
+      "type": "rework",
+      "text": {
+        "en": "Fixed: Requiem could last forever, and life is no longer sacrificed on the second to last bolt.",
+        "fr": "Corrigé : Requiem pouvait durer sans fin, et la vie n'est plus sacrifiée dès l'avant-dernier carreau."
+      }
+    },
+    {
+      "kind": "mechanic",
+      "name": "Rings and amulets",
+      "type": "buff",
+      "text": {
+        "en": "Higher low and mid tiers for elemental and chaos damage on rings and spell damage on amulets (a Divine Orb updates existing items). Ring damage modifiers appear about 50% more often, cast speed 25% more often.",
+        "fr": "Paliers bas et moyens relevés pour les dégâts élémentaires et de chaos sur les anneaux et les dégâts des sorts sur les amulettes (un Divine Orb met à jour un objet existant). Les dégâts sur anneaux apparaissent environ 50 % plus souvent, la vitesse d'incantation 25 % plus souvent."
+      }
+    }
+  ]
+}

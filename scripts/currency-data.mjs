@@ -153,7 +153,7 @@ async function icon(b, name) {
 const items = [];
 const seen = new Set();
 for (const cat of CATEGORIES) {
-  const text = await cached(`ninja/${cat.type}.json`, async () => JSON.stringify(await economy(LEAGUE, "exchange", cat.type)));
+  const text = await cached(`ninja/${slugify(LEAGUE)}/${cat.type}.json`, async () => JSON.stringify(await economy(LEAGUE, "exchange", cat.type)));
   const data = JSON.parse(text);
   const names = data.items.map((i) => i.name).filter((n) => !SKIP.has(n) && !seen.has(n) && (!cat.keep || cat.keep(n)));
   let missing = 0;

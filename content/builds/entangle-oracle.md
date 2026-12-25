@@ -3,13 +3,13 @@ title: Entangle Oracle
 class: Druid
 ascendancy: Oracle
 author: Exile Codex
-updated: 2026-11-15
-patch: "0.5.5"
+updated: 2026-12-25
+patch: "1.0"
 source:
   title: "Entangle Oracle Build Guide"
   author: "velyna (Maxroll)"
   url: https://maxroll.gg/poe2/build-guides/entangle-oracle-build-guide
-  updated: 2026-09-02
+  updated: 2026-12-11
 summary: "Druid Oracle who spreads Entangle vines, overgrows them with Thunderstorm and crushes bosses with Thrashing Vines, casting with Life in the endgame."
 tags: [caster, physical, league starter, mind over matter]
 damage: Physical / Lightning
@@ -27,9 +27,9 @@ cons:
   - "Pinnacle bosses need investment"
 skills:
   - gem: "Entangle"
-    supports: [Malignant Growth, Branching Fissures II, Atalui's Bloodletting, Uruk's Smelting, Rapid Casting II]
+    supports: [Malignant Growth, Atalui's Bloodletting, Uruk's Smelting, Rapid Casting II]
   - gem: "Thrashing Vines"
-    supports: [Lifetap, Malignant Growth, Blindside, Exploit Weakness, Prolonged Duration II]
+    supports: [Lifetap, Malignant Growth, Exploit Weakness, Prolonged Duration II]
   - gem: "Thunderstorm"
     supports: [Shock, Living Lightning II, Concussive Spells, Lifetap, Prolonged Duration II]
   - gem: "Temporal Chains"
@@ -54,10 +54,8 @@ gemPriority:
       gems: [Unleash, Burgeon I, Concentrated Area]
     - label: "Act Ii"
       gems: [Accelerated Growth, Armour Break, Considered Casting, Shock Conduction I, Living Lightning I]
-    - label: "Act Iii"
-      gems: [Branching Fissures I]
     - label: "Act Iv"
-      gems: [Armour Break III, Prolonged Duration II]
+      gems: [Prolonged Duration II]
 leveling:
   - name: "Campaign"
     steps:
@@ -83,7 +81,7 @@ leveling:
       - name: "Act 3"
         skills:
           - gem: "Entangle"
-            supports: [Accelerated Growth, Armour Break, Branching Fissures I]
+            supports: [Accelerated Growth, Armour Break]
           - gem: "Thrashing Vines"
             supports: [Accelerated Growth, Considered Casting]
           - gem: "Thunderstorm"
@@ -93,7 +91,7 @@ leveling:
       - name: "Act 4"
         skills:
           - gem: "Entangle"
-            supports: [Accelerated Growth, Armour Break III, Branching Fissures I]
+            supports: [Accelerated Growth]
           - gem: "Thrashing Vines"
             supports: [Accelerated Growth, Considered Casting, Prolonged Duration II]
           - gem: "Thunderstorm"
@@ -103,7 +101,7 @@ leveling:
       - name: "Act 5-7"
         skills:
           - gem: "Entangle"
-            supports: [Accelerated Growth, Rapid Casting II, Branching Fissures I, Physical Mastery]
+            supports: [Accelerated Growth, Rapid Casting II, Physical Mastery]
           - gem: "Thrashing Vines"
             supports: [Heft, Concentrated Area, Prolonged Duration II, Physical Mastery]
           - gem: "Thunderstorm"
@@ -113,9 +111,9 @@ leveling:
       - name: "Endgame"
         skills:
           - gem: "Entangle"
-            supports: [Malignant Growth, Branching Fissures II, Atalui's Bloodletting, Physical Mastery, Rapid Casting II]
+            supports: [Malignant Growth, Atalui's Bloodletting, Physical Mastery, Rapid Casting II]
           - gem: "Thrashing Vines"
-            supports: [Prolonged Duration II, Concentrated Area, Physical Mastery, Blindside, Efficiency II]
+            supports: [Prolonged Duration II, Concentrated Area, Physical Mastery, Efficiency II]
           - gem: "Thunderstorm"
             supports: [Shock, Living Lightning II, Prolonged Duration II, Concussive Spells]
           - gem: "Attrition"
@@ -157,7 +155,7 @@ gear:
   weapon:
     base: Reaping Staff
     mods: [+Level of all Physical Spell Skills, Archon of Nature on Overgrowing Plant, Increased Spell physical Damage, Spell Damage with Spells that Cost Life, Spell Critical Hit Chance]
-    runes: ["Hedgewitch Assandra's Rune of Wisdom: +1 to Level of all Spell Skills", "Perfect Iron Rune: 35% increased Spell Damage"]
+    runes: ["Hedgewitch Assandra's Rune of Wisdom: +1 to Level of all Spell Skills", "Perfect Iron Rune: 60% increased Spell Damage"]
   helmet:
     base: Cryptic Crown
     mods: [Armour and Energy Shield, Life Cost Efficiency, +Maximum Life, Life Regeneration, +Maximum Mana]
@@ -173,7 +171,7 @@ gear:
   boots:
     base: Cryptic Leggings
     mods: [Armour and Energy Shield, +Maximum Life, Movement Speed, +Maximum Mana]
-    runes: ["Idol of Yeena: 30% increased Skill Effect Duration with Plant Skills", "Soul Core of Quipolatl: 15% reduced Slowing Potency of Debuffs on You"]
+    runes: ["Idol of Yeena: 30% increased Skill Effect Duration for Plant Skills", "Soul Core of Quipolatl: 15% reduced Slowing Potency of Debuffs on You"]
   amulet:
     base: Gold Amulet
     mods: [+Maximum Life, +Spirit, Critical Hit Chance, Life Regeneration, Damage Taken from Mana before Life]
@@ -189,6 +187,7 @@ gear:
   weapon2:
     base: Acrid Wand
     mods: [+Level of all Lightning Spell Skills, Increased Spell Damage, Increased Cast Speed, Critical Damage Bonus, Gain Damage as Extra Lightning]
+    runes: ["3× Perfect Storm Rune: Gain 18% of Damage as Extra Lightning Damage"]
   offhand2:
     unique: Effigy of Cruelty
 gearStages:
@@ -241,7 +240,7 @@ gearStages:
     boots:
       base: Warlock Leggings
       mods: [Armour and Energy Shield, +Maximum Life, Movement Speed, +Maximum Mana]
-      runes: ["Idol of Yeena: 30% increased Skill Effect Duration with Plant Skills"]
+      runes: ["Idol of Yeena: 30% increased Skill Effect Duration for Plant Skills"]
     amulet:
       base: Stellar Amulet
       mods: [+Maximum Life]
@@ -259,11 +258,12 @@ gearStages:
       mods: [+Level of all Lightning Spell Skills, Increased Spell Damage, Increased Lightning Damage, Gain Damage as Extra Lightning, Increased Cast Speed]
     offhand2:
       unique: Effigy of Cruelty
+      runes: ["Greater Inspiration Rune: 18% increased Mana Regeneration Rate"]
   endgame:
     weapon:
       base: Reaping Staff
       mods: [+Level of all Physical Spell Skills, Archon of Nature on Overgrowing Plant, Increased Spell physical Damage, Spell Damage with Spells that Cost Life, Spell Critical Hit Chance]
-      runes: ["2× Perfect Vision Rune: 28% increased Critical Hit Chance for Spells", "Hedgewitch Assandra's Rune of Wisdom: +1 to Level of all Spell Skills"]
+      runes: ["2× Perfect Vision Rune", "Hedgewitch Assandra's Rune of Wisdom: +1 to Level of all Spell Skills"]
     helmet:
       base: Cryptic Crown
       mods: [Armour and Energy Shield, Life Cost Efficiency, +Maximum Life, Life Regeneration, +Maximum Mana]
@@ -279,7 +279,7 @@ gearStages:
     boots:
       base: Cryptic Leggings
       mods: [Armour and Energy Shield, +Maximum Life, Movement Speed, +Maximum Mana]
-      runes: ["Idol of Yeena: 30% increased Skill Effect Duration with Plant Skills", "Soul Core of Quipolatl: 15% reduced Slowing Potency of Debuffs on You"]
+      runes: ["Idol of Yeena: 30% increased Skill Effect Duration for Plant Skills", "Soul Core of Quipolatl: 15% reduced Slowing Potency of Debuffs on You"]
     amulet:
       base: Gold Amulet
       mods: [+Maximum Life, +Spirit, Critical Hit Chance, Life Regeneration, Damage Taken from Mana before Life]
@@ -295,13 +295,15 @@ gearStages:
     weapon2:
       base: Acrid Wand
       mods: [+Level of all Lightning Spell Skills, Increased Spell Damage, Increased Cast Speed, Critical Damage Bonus, Gain Damage as Extra Lightning]
+      runes: ["3× Perfect Storm Rune: Gain 18% of Damage as Extra Lightning Damage"]
     offhand2:
       unique: Effigy of Cruelty
+      runes: ["Greater Inspiration Rune: 18% increased Mana Regeneration Rate"]
   minmax:
     weapon:
       base: Reaping Staff
       mods: [+Level of all Physical Spell Skills, Archon of Nature on Overgrowing Plant, Increased Spell physical Damage, Spell Damage with Spells that Cost Life, Spell Critical Hit Chance]
-      runes: ["Hedgewitch Assandra's Rune of Wisdom: +1 to Level of all Spell Skills", "Perfect Iron Rune: 35% increased Spell Damage"]
+      runes: ["Hedgewitch Assandra's Rune of Wisdom: +1 to Level of all Spell Skills", "Perfect Iron Rune: 60% increased Spell Damage"]
     helmet:
       base: Cryptic Crown
       mods: [Armour and Energy Shield, Life Cost Efficiency, +Maximum Life, Life Regeneration, +Maximum Mana]
@@ -317,7 +319,7 @@ gearStages:
     boots:
       base: Cryptic Leggings
       mods: [Armour and Energy Shield, +Maximum Life, Movement Speed, Slow Effect, +Maximum Mana]
-      runes: ["Idol of Yeena: 30% increased Skill Effect Duration with Plant Skills", "Soul Core of Quipolatl: 15% reduced Slowing Potency of Debuffs on You"]
+      runes: ["Idol of Yeena: 30% increased Skill Effect Duration for Plant Skills", "Soul Core of Quipolatl: 15% reduced Slowing Potency of Debuffs on You"]
     amulet:
       base: Gold Amulet
       mods: [+Level of all Spell Skills, +Spirit, +Maximum Life, Life Regeneration, Damage Taken from Mana before Life]
@@ -333,7 +335,7 @@ gearStages:
     weapon2:
       base: Acrid Wand
       mods: [+Level of all Lightning Spell Skills, Increased Spell Damage, Increased Cast Speed, Critical Damage Bonus, Gain Damage as Extra Lightning]
-      runes: ["3× Perfect Storm Rune: Gain 12% of Damage as Extra Lightning Damage"]
+      runes: ["3× Perfect Storm Rune: Gain 18% of Damage as Extra Lightning Damage"]
     offhand2:
       unique: "Effigy of Cruelty"
 passives:
@@ -364,7 +366,7 @@ passives:
     - "Erraticism"
     - "Full Recovery"
   ascendancy: [The Unseen Path, Entwined Realities, The Lesser Harm, Forced Outcome]
-  weaponSet1: [Deadly Thorns, Calculated Hunter, Wasting Casts, Cut to the Bone]
+  weaponSet1: [Deadly Thorns, Calculated Hunter, Wasting Casts, Cut to the Bone, Ossification]
   weaponSet2: [Power Conduction]
 farming:
   clear: 3
@@ -378,6 +380,8 @@ farming:
 
 [[Entangle]] spreads vines under enemies (it stacks up to 12) and [[Thunderstorm]] on top makes them Overgrown, so Accelerated Growth II blows them up and blinds. [[Thrashing Vines]] grows bigger vines that slam rares and bosses, and [[Temporal Chains]] slows them down. Oracle's Entwined Realities lets you allocate strong notables near your allocated keystones, for more power with fewer points.
 
+The source page still carries its 0.5.5 label and its planner predates the 1.0 tree. The passives above are our own path through the notables that still exist, and the supports removed in 1.0 (Branching Fissures, Blindside, Armour Break III) are left out. Entwined Realities reaches a Very Large radius since 1.0.1 (Medium in 1.0), so check which extra notables you can take around your keystones.
+
 The campaign plays as a standard life-based caster stacking armour and "Armour applies to Elemental Damage". In the endgame you cast with Life (Atalui's Bloodletting, Lifetap, Blood Transfusion on the tree), which lets you run both Mind Over Matter and Eldritch Battery: your energy shield and mana take damage before your life.
 
 ## Leveling
@@ -388,7 +392,7 @@ In Act 1, Entangle only slows and gathers enemies near Volcano: charge Volcano f
 
 **Mapping.** Cast [[Entangle]] a few times on packs and [[Thunderstorm]] over it to trigger the overgrowth.
 
-**Bossing.** Cast [[Temporal Chains]] just before the boss becomes active, stack Entangle, Thunderstorm on top, and [[Thrashing Vines]] for big bursts.
+**Bossing.** Cast [[Temporal Chains]] just before the boss becomes active, stack Entangle, Thunderstorm on top, and [[Thrashing Vines]] for big bursts. Since 1.0, cast speed also makes the vines lock onto targets more often.
 
 ## Endgame Progression
 
@@ -414,5 +418,7 @@ Atalui's Bloodletting should be among your first big purchases. Lifetap goes on 
 ## FAQ
 
 **What is Undying Hate for?** It converts the keystones in its radius into a new one depending on its name. "In tribute to Tecrod" gives Sacrifice of Blood: life regeneration scaling with life spent recently. It also changes small and medium nodes, so the socket near Blackflame Covenant is ideal: nothing useful is lost.
+
+**Why not Cast on Critical for Thunderstorm?** It costs a lot of Spirit for little benefit on a build that only presses a few buttons.
 
 **How do I sustain life and mana in the endgame?** Life costs plus mana taking damage through Mind Over Matter and Eldritch Battery make sustain essential. Use Clarity II and Vitality II, Mana Remnants with Harmonic Remnants II and Remnant Potency I, keep Thunderstorm at a low level for a lower cost (as long as it can still Drench enemies of your level), get Arcane Surge from Aspiring Genius turned into life by Sanguimantic Rituals, and Sacrifice of Blood from a Tecrod Undying Hate.

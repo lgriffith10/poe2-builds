@@ -17,17 +17,17 @@ export const BEGINNER_PICKS: BeginnerPick[] = [
     },
   },
   {
-    slug: "minion-army-spirit-walker",
+    slug: "explosive-grenade-tactician",
     why: {
-      en: "Your minions and your companion do the killing while you place a mark and a few buffs from a safe distance. Cheap, and rated A in all three tier lists.",
-      fr: "Vos sbires et votre compagnon tuent pendant que vous posez une marque et quelques buffs à distance. Peu cher, et classé A dans les trois tier lists.",
+      en: "You throw grenades and let them explode, for huge area damage and very high boss damage. Its source calls it beginner-friendly, and it gears itself from what drops.",
+      fr: "Vous lancez des grenades et les laissez exploser : énormes dégâts de zone et très gros dégâts sur les boss. Sa source le conseille aux débutants, et il s'équipe avec ce qui tombe.",
     },
   },
   {
     slug: "permafrost-bolt-witchhunter",
     why: {
-      en: "No unique at any stage: every piece is a rare you can find or buy cheaply. Two buttons to clear, four against bosses.",
-      fr: "Aucun unique à aucune étape : chaque pièce est un rare que l'on trouve ou achète pour pas cher. Deux touches pour nettoyer, quatre contre les boss.",
+      en: "No unique before the late endgame: every piece is a rare you can find or buy cheaply. The same skills from level 1, two buttons to clear, four against bosses.",
+      fr: "Aucun unique avant la fin de l'endgame : chaque pièce est un rare que l'on trouve ou achète pour pas cher. Les mêmes compétences dès le niveau 1, deux touches pour nettoyer, quatre contre les boss.",
     },
   },
 ];

@@ -64,8 +64,8 @@ export const GLOSSARY: GlossaryTerm[] = [
     "Ressources stockées (3 de chaque au maximum, pendant 15 secondes) que des compétences consomment pour devenir plus fortes. Dans PoE2, elles ne donnent rien par elles-mêmes.",
   ]),
   term("combo", "resource", ["Combo", "Combo"], [["Combo"], ["Combo"]], [
-    "Counter of your melee strikes over the last 8 seconds, spent by some Monk skills and supports.",
-    "Compteur de vos frappes au corps à corps des 8 dernières secondes, dépensé par certaines compétences et supports du Monk.",
+    "Counter of your melee strikes over the last 6 seconds, spent by some Monk skills and supports.",
+    "Compteur de vos frappes au corps à corps des 6 dernières secondes, dépensé par certaines compétences et supports du Monk.",
   ]),
   term("leech", "resource", ["Leech", "Vol (Leech)"], [["Leech", "leech"], ["Leech", "vol de vie"]], [
     "Recovers life, mana or energy shield over a short time based on the damage your hits deal.",

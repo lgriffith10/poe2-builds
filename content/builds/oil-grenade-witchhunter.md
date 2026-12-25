@@ -5,6 +5,7 @@ ascendancy: Witchhunter
 author: Exile Codex
 updated: 2026-11-15
 patch: "0.5.5"
+legacy: true
 source:
   title: "Oil Grenade Witchhunter Build Guide"
   author: "Crouching_Tuna (Maxroll)"
@@ -16,8 +17,6 @@ damage: Fire / Physical
 playstyle: Ranged attack
 difficulty: medium
 budget: low
-tiers:
-  starter: B
 pros:
   - "Grenade gameplay from level 1"
   - "Forgiving on bosses thanks to Sorcery Ward"

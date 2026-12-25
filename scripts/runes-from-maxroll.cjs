@@ -5,7 +5,7 @@
 /* eslint-disable @typescript-eslint/no-require-imports -- plain CommonJS dev script */
 const fs = require("fs");
 const { guidePlanner } = require("./maxroll-planner.cjs");
-const yaml = require("js-yaml");
+const yaml = require("yaml");
 
 const P = __dirname + "/../";
 const bases = JSON.parse(fs.readFileSync(P + ".cache/raw/base_items.json"));
@@ -19,18 +19,21 @@ const STAGE_RE = {
   endgame: /end ?game|late|^maps$/i,
   minmax: /min.?max|aspir|high budget|\+\+\+/i,
 };
-const ARMOUR = new Set(["Helmet", "Body Armour", "Gloves", "Boots", "Shield", "Buckler"]);
+// Shields have their own classes since 1.0, but take the same armour runes.
+const SHIELDS = new Set(["Shield", "Buckler", "TowerShield", "CrestShield", "Targe"]);
+const ARMOUR = new Set(["Helmet", "Body Armour", "Gloves", "Boots", ...SHIELDS]);
 const CASTER = new Set(["Wand", "Staff", "Sceptre", "Focus"]);
 
 /** "Greater Rune of Leadership: Minions gain ..." — the effect for this item's class, when the rune has one. */
 function runeLine(name, count, itemClass) {
   const c = currency.find((x) => x.name === name);
-  const cls = itemClass.toLowerCase();
+  const cls = itemClass.replace(/([a-z])([A-Z])/g, "$1 $2").toLowerCase(); // "TowerShield" -> "tower shield"
   const group = ARMOUR.has(itemClass) ? "armour" : CASTER.has(itemClass) ? "caster" : "weapon";
   const s =
     c?.socket?.find((e) => e.slots.includes(cls)) ??
+    (SHIELDS.has(itemClass) ? c?.socket?.find((e) => e.slots.includes("shield")) : undefined) ??
     c?.socket?.find((e) => e.slots.includes(group)) ??
-    (group === "caster" ? c?.socket?.find((e) => e.slots.includes("weapon")) : undefined);
+    (group === "caster" ? c?.socket?.find((e) => e.slots.includes(itemClass === "Focus" ? "armour" : "weapon")) : undefined);
   const prefix = count > 1 ? `${count}× ` : "";
   const effect = s?.lines.join(", ");
   // Some shards only carry a keyword ("Raven-Touched"): the name says it all.
@@ -76,7 +79,7 @@ async function run(slug) {
   const file = `${P}content/builds/${slug}.md`;
   const text = fs.readFileSync(file, "utf8");
   const fmEnd = text.indexOf("\n---", 4);
-  const fm = yaml.load(text.slice(4, fmEnd));
+  const fm = yaml.parse(text.slice(4, fmEnd));
   if (fm.origin === "ladder" || !/maxroll\.gg\/poe2\/build-guides/.test(fm.source?.url ?? "")) return console.log(`${slug}: skipped`);
   const d = await planner(fm.source.url);
 

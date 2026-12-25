@@ -6,7 +6,7 @@ playstyle: Corps à corps
 pros:
   - Gameplay très mobile, fait de ruées
   - Blood Hunt élimine les boss après assez de saignement
-  - Herald of Blood et la peste font exploser les packs
+  - Herald of Blood fait exploser les packs
 cons:
   - Défenses faibles par rapport aux autres builds
   - Le nettoyage repose sur Spearfield et demande de la pratique
@@ -16,7 +16,7 @@ skillNotes:
   Blood Hunt: Finisher qui dépend des dégâts de saignement subis par la cible
   Spearfield: Compétence principale de nettoyage ; aussi les meilleurs dégâts sur les gros boss
   Bloodhound's Mark: Le saignement accumule de l'étourdissement lourd sur la cible marquée
-  Herald of Blood: Explosions de sang ; avec Bursting Plague, les ennemis empoisonnés explosent aussi
+  Herald of Blood: Explosions de sang à la mort des ennemis qui saignent
   Disengage: Ruée de repli qui frappe en cône
   Wind Dancer: Bonus d'évasion
   War Banner: Bannière de dégâts
@@ -24,11 +24,15 @@ skillNotes:
 
 ## Fonctionnement
 
+**Pas encore mis à jour pour la 1.0.** Le guide source a été revu pour la dernière fois au patch 0.5.5, tout comme ses gemmes, son équipement et son arbre. Nous avons retiré les soutiens qui n'existent plus (Bleed, Poison, Incision, Overreach, Armour Break III). Le reste risque de changer.
+
+Le patch 1.0 a beaucoup changé le saignement. Son ampleur de base passe de 15 % à 30 % des dégâts physiques du coup par seconde, et il dure 8 secondes sur les monstres au lieu de 5. En échange, Rake perd ses 100 % d'ampleur de saignement en plus, mais sa qualité donne maintenant jusqu'à 40 % de dégâts en plus selon la distance. Herald of Blood augmente aussi l'ampleur du saignement.
+
 [[Rake]] fonce vers les ennemis et inflige d'autant plus de saignement que la ruée est longue. [[Disengage]] vous ramène en arrière en frappant en cône, prêt pour le Rake suivant. Une fois qu'une cible a subi assez de dégâts de saignement, [[Blood Hunt]] l'achève d'un coup qui dépend de ce saignement.
 
-[[Spearfield]] nettoie à distance et, sur les gros boss, ses coups superposés en font la meilleure source de dégâts du build. [[Herald of Blood]] fait éclater les ennemis qui saignent ; le lier à Poison et Bursting Plague ajoute des explosions de poison. [[Bloodhound's Mark]] transforme le saignement en étourdissement lourd sur sa cible.
+[[Spearfield]] nettoie à distance et, sur les gros boss, ses coups superposés en font la meilleure source de dégâts du build. [[Herald of Blood]] fait éclater les ennemis qui saignent. [[Bloodhound's Mark]] transforme le saignement en étourdissement lourd sur sa cible.
 
-Critical Strike, Penetrate, Predatory Instinct et In for the Kill de l'Amazon complètent la configuration : Blood Hunt doit tomber pendant Predatory Instinct.
+Critical Strike, Penetrate, Predatory Instinct et In for the Kill de l'Amazon complètent la configuration : Blood Hunt doit tomber pendant Predatory Instinct. Penetrate ne marche qu'avec de la précision sur la lance : préférez les Greater Vision Runes aux Greater Iron Runes.
 
 ## Gameplay
 
@@ -38,7 +42,7 @@ Critical Strike, Penetrate, Predatory Instinct et In for the Kill de l'Amazon co
 
 ## Priorités d'équipement
 
-La lance a besoin de dégâts physiques, de vitesse d'attaque et de précision. Vie et résistances partout ailleurs, avec de la vitesse de déplacement sur les bottes. Horns of Bynden aide pendant la campagne, et la configuration endgame ajoute la ceinture Ryslatha's Coil.
+La lance a besoin de dégâts physiques, de vitesse d'attaque et de précision. Vie et résistances partout ailleurs, avec de la vitesse de déplacement sur les bottes. Horns of Brynden aide pendant la campagne, et la configuration endgame ajoute la ceinture Ryslatha's Coil.
 
 ## FAQ
 

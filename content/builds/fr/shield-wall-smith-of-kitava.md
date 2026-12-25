@@ -1,71 +1,81 @@
 ---
-summary: "La configuration Smith of Kitava la plus jouée du ladder : Shield Wall lié pour le saignement et le poison, avec les explosions d'Herald of Blood et des cris de guerre pour le burst."
-tags: [corps à corps, bouclier, saignement, poison, armure]
-damage: Physique / Chaos
+summary: "Smith of Kitava très résistant, pensé pour le hardcore et le solo self-found : Shield Wall dresse des murs que Fortifying Cry, Infernal Cry et Shield Charge font exploser, et l'ascendance plafonne vos résistances élémentaires dès la campagne."
+tags: [corps à corps, bouclier, cri de guerre, armure, résistant, début de ligue, ssf]
+damage: Physique
 playstyle: Corps à corps
 pros:
-  - "La compétence principale la plus populaire de l'ascendance : la moitié des joueurs Smith of Kitava l'utilisent"
-  - Bouclier, armure et Scavenged Plating le rendent solide
-  - Le saignement et le poison continuent d'agir pendant que vous vous replacez
+  - "Résistances élémentaires faciles à plafonner dès l'acte 3 avec quatre points d'ascendance"
+  - "Très résistant en campagne comme en endgame"
+  - "Les dégâts augmentent avec l'armure du bouclier"
+  - "Fortifying Cry garde la Garde active presque en permanence"
+  - "Shield Charge devient plus rapide que le sprint en endgame"
 cons:
-  - "Tiré d'un personnage du ladder niveau 98 : Headhunter et Mageblood coûtent cher"
-  - "Pas de guide rédigé à la source : la campagne vient d'un guide de leveling Maxroll d'un autre build"
-  - Les builds de dégâts sur la durée tuent les boss un peu moins vite que les gros coups
+  - "Frappes lentes et lourdes"
+  - "Shield Wall est difficile à placer quand on est encerclé ou dans un couloir étroit"
+  - "La rage demande de l'attention au début"
 skillNotes:
-  Shield Wall: Compétence principale, liée pour le saignement et le poison (utilisée par tous les personnages de l'échantillon)
-  Herald of Blood: Bursting Plague fait exploser les ennemis empoisonnés
-  Resonating Shield: Compétence de bouclier canalisée ; utilisée par 53 % de ces joueurs
-  Fortifying Cry: Cri de guerre pour la Garde et des coups supplémentaires ; utilisé par 60 % de ces joueurs
-  Raise Shield: Bloque les coups lourds
-  Scavenged Plating: Bonus d'armure
-  Magma Barrier: Bonus défensif
+  Shield Wall: "Compétence principale : des murs qui explosent quand vos autres compétences les brisent"
+  Fortifying Cry: "Brise les murs, inflige des dégâts et donne de la Garde ; Enraged Warcry II dépense de la rage pour ignorer sa recharge"
+  Infernal Cry: "Renforce les attaques, brise les murs et génère de la rage"
+  Sunder: "À utiliser une fois l'armure du boss brisée"
+  Shield Charge: "Déplacement rapide qui brise aussi les murs"
+  Scavenged Plating: "Armure gagnée en brisant celle des ennemis"
+  Berserk: "Rage plus forte, financée par l'esprit et la régénération de vie de l'ascendance"
+  Shroud: "Ruée supplémentaire ; il lui faut la dague du set d'armes 2"
+  Intimidate: "Les ennemis subissent plus de dégâts ; relancez-le quand il expire"
+  Mace Strike: "Placez-y vos gemmes de soutien vertes en trop pour Gem Enthusiast"
+gearNotes:
+  body: "Doit être un torse normal (blanc). La qualité, les châsses et la corruption sont autorisées."
 ---
 
 ## Fonctionnement
 
-Cette page vient du ladder poe.ninja et non d'un guide rédigé : 637 personnages Smith of Kitava utilisent [[Shield Wall]], et le personnage de référence est niveau 98. Les liaisons varient plus que sur la plupart des builds : Heft (35 %), Close Combat II (33 %), Bleed III (29 %), Poison III (19 %) et Atalui's Bloodletting (18 %) sont les plus courantes. Le personnage de référence joue saignement et poison, qui continuent de faire effet pendant que vous vous replacez.
+[[Shield Wall]] dresse des murs devant vous, et ils explosent quand vos propres compétences les brisent. Ses dégâts viennent de l'armure de votre bouclier : c'est lui, votre vraie arme. [[Fortifying Cry]], [[Infernal Cry]] et [[Intimidate]] brisent les murs tout en renforçant vos attaques et en générant de la rage, et [[Shield Charge]] les brise en se déplaçant. En endgame, les soutiens de lignée [[Ahn's Citadel]] et [[Kaom's Madness]] transforment les murs en fissures qui traversent l'écran.
 
-[[Herald of Blood]] avec Bursting Plague fait exploser les ennemis empoisonnés, [[Resonating Shield]] (53 %) est une attaque au bouclier canalisée, et [[Fortifying Cry]] (59 %) ajoute de la Guard et des coups plus forts. [[Infernal Cry]] (73 %) et Detonate Dead (43 %) sont d'autres choix courants. [[Scavenged Plating]], [[Magma Barrier]] et [[Raise Shield]] cumulent armure et blocage.
+Avec [[Enraged Warcry II]], Fortifying Cry dépense de la rage pour ignorer sa recharge. Raging Cry sur les autres cris entretient la rage : il suffit d'alterner murs et cris.
 
-L'ascendance Smith of Kitava reforge votre armure corporelle :
-- **Coal Stoker (94 %)** : les modificateurs de résistance au feu donnent aussi la résistance au froid et à la foudre à moitié de leur valeur.
-- **Smith's Masterwork (59 %)** : armure corporelle normale (blanche) uniquement, mais +200 d'armure par notable connecté alloué.
-- **Heatproofing (51 %)** : l'armure corporelle vous rend insensible aux altérations à dégâts.
-- Le personnage de référence prend aussi Internal Layer (pas de bonus de dégâts critiques contre vous), Leather Bindings (3 % de régénération de vie par seconde), Flowing Metal (la moitié de votre armure s'applique aussi aux dégâts élémentaires) et Tribute to Utula (30 % d'Esprit en plus).
+L'ascendance Smith of Kitava fait le travail défensif :
+- **Smith's Masterwork** n'autorise qu'un torse normal (blanc), et les notables qui y sont reliés placent leurs bonus dessus.
+- **Tantalum Alloy** donne 75 % de résistance au feu, et **Coal Stoker** transmet la moitié de vos bonus de résistance au feu au froid et à la foudre. Ensemble, ils plafonnent vos résistances élémentaires avec très peu d'équipement.
+- **Molten Symbol** convertit 25 % des dégâts physiques des coups subis en dégâts de feu.
+- **Kitavan Engraving** donne 15 % de vie augmentée, et **Dedication to Kitava** applique l'armure aux dégâts de chaos.
+- **Heatproofing** vous protège des effets des altérations infligeant des dégâts, et **Internal Layer** supprime les dégâts en plus des coups critiques.
 
 ## Montée en niveau
 
-Aucun personnage du ladder ne montre de campagne : les étapes de montée en niveau de cette page viennent du guide de leveling Boneshatter Titan de Maxroll, une route Warrior avec masses, Boneshatter et Shockwave Totem. L'arbre et l'ascendance ci-dessus sont des choix d'endgame : suivez l'arbre du guide de leveling pendant la campagne.
+Ce guide couvre toute la campagne.
 
-Prenez un bouclier et passez à Shield Wall dès que vous l'avez avec des soutiens de saignement et de poison. Prenez Coal Stoker en premier pour faciliter les résistances, puis Smith's Masterwork quand vous pouvez porter une armure corporelle normale, et Heatproofing.
+1. **Jusqu'au niveau 21.** Rolling Slam prépare les packs et [[Boneshatter]] les tue. Gardez Rolling Slam au niveau 1 pour qu'il n'étourdisse pas et ne tue pas. Les boss se font avec [[Mace Strike]], puis [[Perfect Strike]] à partir du niveau 14. Un Changeling Talisman dans le set 2 génère de la rage.
+2. **Niveau 22.** Utilisez votre première gemme de niveau 7 pour Shield Wall, avec une masse à une main et votre meilleur bouclier d'armure. La deuxième gemme de niveau 7 va à [[Ferocious Roar]]. Une petite réattribution vous fait quitter les passifs à deux mains.
+3. **Niveau 31.** Fortifying Cry arrive. Avant cela, brisez les murs avec Ferocious Roar, Infernal Cry, [[Whispers of the Damned]] et Intimidate.
+4. **Acte 5 et après.** Mettez les passifs de zone et de vitesse d'attaque sur le set 1 et ceux de cri de guerre sur le set 2, et arrêtez les compétences de talisman.
 
-## Gameplay
+Prenez Smith's Masterwork, Tantalum Alloy et Molten Symbol à la première épreuve, puis Coal Stoker à la deuxième. Gardez un torse normal de côté avant l'ascension : un torse magique ou rare désactive l'ascendance.
 
-**En carte.** Levez Shield Wall dans les packs, laissez le saignement et le poison agir, et laissez les explosions de Herald of Blood propager les morts. [[Leap Slam]] vous déplace d'un pack à l'autre.
+Sur Shield Wall, utilisez [[Concentrated Area]] pour les boss et [[Magnified Area II]] pour tout le reste.
 
-**Contre les boss.** Fortifying Cry et [[Berserk]], puis Shield Wall et Resonating Shield sur le boss pendant que les dégâts sur la durée montent. Raise Shield bloque les gros coups.
+## Style de jeu
 
-## Progression en endgame
+**Packs.** Placez [[Shield Wall]] devant le pack, puis brisez-le avec [[Fortifying Cry]]. Alternez avec Infernal Cry, Intimidate ou Shield Charge.
 
-**Premières cartes.**
-- Constricting Command (74 %) est bon marché et ajoute de la vie, des attributs et de la régénération de vie.
-- Un bouclier tour avec chance de blocage et armure, et un équipement d'armure avec de la vie sur chaque emplacement.
-- La résistance au feu est la priorité avec Coal Stoker : elle couvre aussi la moitié du froid et de la foudre.
+**Boss.** Ouvrez avec [[Intimidate]] et Fortifying Cry, puis un mur, puis [[Infernal Cry]]. Continuez à poser des murs et à les briser avec le cri disponible, et relancez Intimidate quand il expire. Une fois l'armure brisée, frappez avec [[Sunder]].
 
-**Endgame.**
-- Heart of the Well (65 %) est le joyau courant, Rite of Passage (47 %) et The Fall of the Axe (43 %) les charmes courants.
-- [[Sacred Flame]] (41 %), Against the Darkness (39 %) et [[Nebuloch]] (39 %) sont des améliorations fréquentes.
-- Blood Magic (45 %) supprime la mana : les compétences coûtent de la vie à la place.
-- [[Headhunter]] et [[Mageblood]] (42 %) sont des luxes ; le personnage de référence porte Headhunter.
+**Sets d'armes.** Shield Wall, Shield Charge et Sunder utilisent la masse du set 1. Les cris de guerre et [[Shroud]] vont sur le set 2, qui contient une dague avec de la vitesse d'attaque.
 
 ## Priorités d'équipement
 
-Vie, armure et blocage sur le bouclier et les pièces d'armure, la résistance au feu en premier grâce à Coal Stoker, puis dégâts physiques ajoutés et chance de saignement ou de poison. De la vitesse de déplacement sur les bottes.
+- **Bouclier :** le plus d'armure possible. Visez 800 ou plus pour les cartes de palier 15, puis 1 000 ou plus avec de la vie. Tawhoan Tower Shield est la meilleure base au final.
+- **Torse :** une Ornate Plate normale avec un gros jet de régénération de vie.
+- **Arme :** ses dégâts ne comptent pas. Prenez +3 ou +4 aux niveaux des compétences de mêlée, puis de la vitesse d'attaque et du bris d'armure.
+- **Le reste :** vie, résistances et Force, avec « Armour applies to Elemental Damage » sur le casque, les gants et les bottes. Les bottes ont d'abord besoin de vitesse de déplacement.
+- **Anneaux :** des Vitalic Rings avec de la vie, plus un vol de vie et un vol de mana.
+
+Aucun unique n'est requis. [[Thrillsteel]] est une bonne option pour avoir Onslaught facilement. La source aime aussi la rareté des objets en début de ligue, car l'ascendance libère les emplacements que vous auriez dépensés en résistances.
 
 ## FAQ
 
-**Saignement ou poison ?** Les deux existent : le personnage de référence joue les deux. Choisissez-en un si votre équipement penche d'un côté, et liez Herald of Blood en conséquence.
+**Peut-on le jouer en Titan ou en Warbringer ?** Oui, et les deux ont leur page ici : [Shield Wall Titan](/fr/builds/shield-wall-titan) et [Shield Wall Warbringer](/fr/builds/shield-wall-warbringer). Les cris du Warbringer ne dépensent pas leur recharge : pas de rage à gérer. Le Titan tire 50 % de plus des petits passifs. La source recommande le Smith pour le hardcore.
 
-**Pourquoi une armure corporelle blanche ?** Smith's Masterwork n'autorise qu'une armure corporelle normale, en échange de beaucoup d'armure grâce aux notables.
+**Mes dégâts sur cible unique sont faibles.** Remplacez Magnified Area par Concentrated Area. Plus tard, remplacez Ahn's Citadel et Kaom's Madness par Concentrated Area et [[Close Combat II]] sur les boss. Brisez l'armure et utilisez Sunder, et vérifiez que chaque compétence est sur le bon set d'armes.
 
-**Pourquoi les liaisons varient autant d'un joueur à l'autre ?** Shield Wall se joue de plusieurs façons (saignement, poison, Detonate Dead) ; cette page suit le personnage de référence.
+**Faut-il Berserk ?** C'est ce que la source joue en endgame. Il draine la vie selon votre rage : il compte donc sur la régénération de vie de votre torse.

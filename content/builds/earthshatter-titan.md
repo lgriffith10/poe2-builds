@@ -3,143 +3,107 @@ title: Earthshatter Titan
 class: Warrior
 ascendancy: Titan
 author: Exile Codex
-updated: 2026-11-08
-patch: 0.5.5
+updated: 2026-12-25
+patch: "1.0.1"
 source:
-  title: "Forbidden Rites ladder: Titan using Earthshatter"
-  author: Zigulbeer (poe.ninja)
-  url: https://poe.ninja/poe2/builds/forbiddenrites/character/ZiGul-6428/Zigulbeer
-  updated: 2026-10-06
-origin: ladder
-summary: "The most common Titan setup on the ladder: Earthshatter fissures that keep erupting thanks to Aftershock and Branching Fissures, with heralds for clearing."
-tags: [melee, mace, slam, physical, cold]
-damage: Physical / Cold
+  title: "Earthshatter Titan Build Guide"
+  author: "Palsteron (Maxroll)"
+  url: https://maxroll.gg/poe2/build-guides/earthshatter-titan-build-guide
+  updated: 2026-12-23
+summary: "Fast, tanky mace Titan for maps: overlapping Earthshatter fissures and their aftershocks do the work of the pillar explosions, with Sunder on broken armour and Shroud from a dagger set to dash around."
+tags: [melee, mace, slam, physical, armour]
+damage: Physical / Fire
 playstyle: Melee
 difficulty: medium
-budget: high
+budget: low
 pros:
-  - "The Titan's most played main skill: 754 of 3,374 Titan characters use it"
-  - "Very consistent links: more than 90% of players share the same supports"
-  - Titan size and armour notables make it tanky
+  - "Very high damage with little gear investment"
+  - "Aftershocks deal the pillar explosion damage: no need to detonate"
+  - "Tanky, with heavy armour, block and Strength"
+  - "Shroud keeps it mobile"
 cons:
-  - "Drawn from a level 99 ladder character: Mageblood is out of reach for most players"
-  - "No written source guide: the campaign comes from a Maxroll leveling guide for another build"
-  - Slow, heavy slams compared to ranged builds
+  - "Endgame only: needs level 68 and a finished campaign"
+  - "Pillars misbehave at point blank range or next to walls and rocks"
+  - "Needs two weapon sets set up correctly"
 skills:
-  - gem: Earthshatter
-    supports: [Rapid Attacks II, Life Leech III, Aftershock II, Branching Fissures II, Tul's Stillness]
-    note: Main skill; Rapid Attacks II, Aftershock II and Branching Fissures II on more than 90% of these players
-  - gem: Mace Strike
-    supports: [Rage I, Fire Attunement, Rapid Attacks I, Stoicism II, Close Combat I]
-  - gem: Harbinger of Madness
-    supports: [Heft, Uruk's Smelting, Armour Break III, Cold Attunement, Elemental Penetration]
-  - gem: Herald of Ice
-    supports: [Elemental Armament II, Magnified Area II, Cold Mastery, Cold Attunement, Freeze]
-    note: Shatters frozen enemies for clear
-  - gem: War Banner
-    supports: [Prolonged Duration II, Magnified Area II, Expanse, Daresso's Passion]
-    note: Extra damage for bosses
-  - gem: Leap Slam
-    supports: [Frantic Rapid Attacks, Rage III, Heightened Accuracy I, Close Combat I]
-    note: Movement
-  - gem: Magma Barrier
-    supports: [Charge Profusion II, Fire Mastery, Vitality II, Cannibalism I]
-    note: Defensive buff
-  - gem: Boneshatter
-    supports: [Frantic Rapid Attacks, Rage III, Rigwald's Ferocity]
-    note: Second slam for packs; used by half of these players
-  - gem: Herald of Ash
-    supports: [Magnified Area II, Fire Mastery, Concentrated Area]
-    note: Burning explosions for clear
-  - gem: Combat Frenzy
-    supports: [Charge Profusion II, Polar Sparks]
-  - gem: Berserk
-    supports: []
-  - gem: Raise Shield
-    supports: []
-  - gem: Charge Regulation
-    supports: []
-gemPriority:
-  skills:
-    - label: "Act I"
-      gems: [Boneshatter, Shockwave Totem, Perfect Strike, Infernal Cry, Frost Bomb]
-    - label: "Act Ii"
-      gems: [Leap Slam, Forge Hammer]
-    - label: "Act Iii"
-      gems: [Hammer of the Gods, Earthshatter, Seismic Cry]
-  spirit:
-    - label: "Act I"
-      gems: [Herald of Ash]
-    - label: "Act Iii"
-      gems: [Scavenged Plating]
-  supports:
-    - label: "ACT I (Rapid Twice)"
-      gems: [Impact Shockwave, Concentrated Area, Rapid Attacks I, Magnified Area I, Overabundance I, Window of Opportunity I]
-    - label: "Act Ii"
-      gems: [Execute I, Brink I, Rapid Attacks I, Fist of War I, Crater]
-    - label: "Act Iii+"
-      gems: [Branching Fissures I, Fist of War II, Execute II, Urgent Totems II, Cannibalism I, Rapid Attacks II]
+  - gem: "Earthshatter"
+    supports: [Aftershock II, Heavy Swing, Rapid Attacks II, Vorana's Siege, Armour Explosion]
+    weaponSet: 2
+    note: "Main skill: overlapping fissures whose aftershocks hit for the explosion damage"
+  - gem: "Sunder"
+    supports: [Rage III, Rapid Attacks II, Magnified Area II, Efficiency II]
+    weaponSet: 2
+    note: "Hit once the armour is broken to add Sundered Armour"
+  - gem: "Shroud"
+    supports: [Cooldown Recovery II, Rapid Attacks II, Rage III, Cadence]
+    weaponSet: 1
+    note: "Dash; kills reset its cooldown. Needs the dagger set"
+  - gem: "Herald of Ash"
+    supports: [Magnified Area II, Fire Attunement, Elemental Armament II, Fire Mastery]
+    note: "Burning explosions for clear"
+  - gem: "Seismic Cry"
+    supports: [Tireless, Echoing Cry, Magnified Area II, Raging Cry, Exposing Cry]
+    weaponSet: 1
+    note: "Power and Rage. Keep it on the dagger set only, with Redblade Banner"
+  - gem: "Scavenged Plating"
+    supports: [Prolonged Duration II]
+    note: "Armour from breaking enemy armour"
+  - gem: "Magma Barrier"
+    supports: [Clarity I]
+    note: "Defensive buff"
 levelingSource:
-  title: "Boneshatter Titan Build Guide"
-  url: https://maxroll.gg/poe2/build-guides/boneshatter-titan-leveling-guide
+  title: "Earthquake Titan Twink Leveling Guide"
+  url: https://maxroll.gg/poe2/build-guides/earthquake-titan-twink-leveling-guide
 leveling:
   - steps:
-      - name: "Act 1"
+      - name: "Level 1-44"
         skills:
-          - gem: "Mace Strike"
-            supports: [Concentrated Area, Rapid Attacks I]
-          - gem: "Boneshatter"
-            supports: [Impact Shockwave, Magnified Area I]
-          - gem: "Rolling Slam"
-            supports: [Rapid Attacks I]
-          - gem: "Shockwave Totem"
-            supports: [Overabundance I, Execute I]
-          - gem: "Infernal Cry"
-          - gem: "Perfect Strike"
-            supports: [Rapid Attacks I, Window of Opportunity I]
+          - gem: "Earthquake"
+            supports: [Short Fuse II, Rapid Attacks II, Brutality II, Aftershock II, Rage III]
+          - gem: "Pounce"
+            supports: [Cooldown Recovery II, Rapid Attacks II, Rage III]
           - gem: "Herald of Ash"
-          - gem: "Frost Bomb"
-      - name: "Act 2"
+            supports: [Magnified Area II, Fire Attunement, Fire Mastery, Elemental Armament II]
+      - name: "Level 45+"
         skills:
-          - gem: "Mace Strike"
-            supports: [Concentrated Area, Rapid Attacks I]
-          - gem: "Boneshatter"
-            supports: [Impact Shockwave, Magnified Area I]
-          - gem: "Rolling Slam"
-            supports: [Rapid Attacks I]
-          - gem: "Forge Hammer"
-            supports: [Fist of War I, Execute I]
-          - gem: "Shockwave Totem"
-            supports: [Overabundance I, Execute I]
-          - gem: "Infernal Cry"
-            supports: [Raging Cry]
-          - gem: "Leap Slam"
-            supports: [Brink I, Crater]
+          - gem: "Earthquake"
+            supports: [Short Fuse II, Rapid Attacks II, Aftershock II, Armour Explosion, Rage III]
           - gem: "Herald of Ash"
-      - name: "Act 3+"
-        skills:
-          - gem: "Mace Strike"
-            supports: [Rapid Attacks I, Armour Break, Armour Demolisher I]
-          - gem: "Boneshatter"
-            supports: [Impact Shockwave, Magnified Area I]
-          - gem: "Forge Hammer"
-            supports: [Fist of War II, Execute II, Branching Fissures I]
-          - gem: "Shockwave Totem"
-            supports: [Overabundance I, Urgent Totems III]
-          - gem: "Infernal Cry"
-            supports: [Raging Cry]
-          - gem: "Leap Slam"
-            supports: [Brink I, Crater, Rapid Attacks II]
-          - gem: "Herald of Ash"
-            supports: [Cannibalism I]
+            supports: [Magnified Area II, Elemental Armament II, Fire Attunement, Fire Mastery]
+          - gem: "Pounce"
+            supports: [Cooldown Recovery II, Rapid Attacks II, Rage III]
+          - gem: "Sunder"
+            supports: [Rapid Attacks II, Rage III, Efficiency II, Magnified Area II]
           - gem: "Scavenged Plating"
-            supports: [Prolonged Duration I]
-          - gem: "Hammer of the Gods"
-            supports: [Fist of War I, Heavy Swing]
-          - gem: "Seismic Cry"
-            supports: [Raging Cry]
+      - name: "Level 54+"
+        skills:
+          - gem: "Earthquake"
+            supports: [Rapid Attacks II, Brutality II, Aftershock II, Armour Explosion, Short Fuse I]
+          - gem: "Herald of Ash"
+            supports: [Magnified Area II, Elemental Armament II, Fire Attunement, Fire Mastery]
+          - gem: "Pounce"
+            supports: [Cooldown Recovery II, Rapid Attacks II, Rage III]
+          - gem: "Sunder"
+            supports: [Rapid Attacks II, Rage III, Efficiency II, Magnified Area II]
+          - gem: "Scavenged Plating"
+rotations:
+  - name: "Clear"
+    steps:
+      - gem: "Seismic Cry"
+        label: "For Rage and empowered attacks"
+      - gem: "Earthshatter"
+        label: "Aim a little away from you"
+      - gem: "Shroud"
+        label: "Dash to the next pack"
+  - name: "Bosses"
+    steps:
+      - gem: "Seismic Cry"
+      - gem: "Earthshatter"
+        label: "Until armour is broken"
+      - gem: "Sunder"
+        label: "Once, to apply Sundered Armour"
+      - gem: "Earthshatter"
 campaignChoices:
-  relics: charges
   venom: stun
   tawhoa: lightning
   tasalio: cold
@@ -147,223 +111,249 @@ campaignChoices:
   justice: life
   kaimana: conversion
 gear:
-  gloves:
-    base: Massive Mitts
-    mods: [+22% to Chaos Resistance, +183 to Armour, Adds 6 to 12 Physical Damage to Attacks, 16% increased Attack Speed, +41% of Armour also applies to Elemental Damage, 37% increased Armour, +39 to maximum Life]
-    runes: ["Atziri's Soul Core of Alacrity: 1% increased Skill Speed for each Corrupted Item Equipped, Corrupting will always result in change", "The Greatwolf's Rune of Claws: Adds 5 to 12 Physical Damage to Attacks", "Idol of Sirrius: 8% increased Attack Speed"]
-    ladder:
-      - name: Rare Gloves
-        pct: 73
-      - name: Horror's Flight
-        pct: 17
-      - name: Hateforge
-        pct: 4
-      - name: Maligaro's Virtuosity
-        pct: 2
-  weapon2:
-    unique: Sadist's Mercy
-    runes: ["Soul Core of Quipolatl: 5% increased Attack Speed"]
-    ladder:
-      - name: Sadist's Mercy
-        pct: 47
-      - name: Mjölner
-        pct: 23
-      - name: Amor Mandragora
-        pct: 9
-      - name: Sacred Flame
-        pct: 9
-  amulet:
-    base: Lament Amulet
-    implicits: [-1 Prefix Modifier allowed]
-    mods: [+50 to Spirit, +4 to Level of all Melee Skills, +31 to Dexterity, 6% increased Skill Speed, "28% increased Global Armour, Evasion and Energy Shield"]
-    ladder:
-      - name: Rare Amulet
-        pct: 84
-      - name: Astramentis
-        pct: 6
-      - name: Defiance of Destiny
-        pct: 5
-      - name: Immaculate Adherence
-        pct: 3
-  helmet:
-    unique: Vestige of Darkness
-    runes: ["Perfect Body Rune: +75 to maximum Life", "+50 to all Attributes"]
-    ladder:
-      - name: Constricting Command
-        pct: 35
-      - name: Vestige of Darkness
-        pct: 23
-      - name: Rare Helmet
-        pct: 21
-      - name: Thrillsteel
-        pct: 12
-  belt:
-    unique: Mageblood
-    ladder:
-      - name: Mageblood
-        pct: 44
-      - name: Rare Belt
-        pct: 36
-      - name: Headhunter
-        pct: 14
-      - name: Darkness Enthroned
-        pct: 2
-  ring1:
-    base: Prismatic Ring
-    implicits: [+9% to all Elemental Resistances]
-    mods: [+91 to maximum Life, 32% increased Rarity of Items found, +11% to all Elemental Resistances, Leech 8.16% of Physical Attack Damage as Mana, Adds 15 to 25 Physical Damage to Attacks]
-    ladder:
-      - name: Rare Ring
-        pct: 99
-      - name: Kalandra's Touch
-        pct: 15
-      - name: Polcirkeln
-        pct: 4
-      - name: Andvarius
-        pct: 0
-  ring2:
-    base: Gold Ring
-    implicits: [12% increased Rarity of Items found]
-    mods: [+112 to maximum Life, 18% increased Rarity of Items found, +18% to Chaos Resistance, Leech 8.26% of Physical Attack Damage as Mana, Adds 22 to 26 Physical Damage to Attacks, 10% increased Attack Speed]
-    ladder:
-      - name: Rare Ring
-        pct: 99
-      - name: Kalandra's Touch
-        pct: 15
-      - name: Polcirkeln
-        pct: 4
-      - name: Andvarius
-        pct: 0
-  body:
-    base: Ornate Plate
-    implicits: [Regenerate 2.37% of maximum Life per second]
-    mods: [+176 to maximum Life, +61 to Spirit, +23% to Lightning Resistance, +47% of Armour also applies to Elemental Damage, +25% to Chaos Resistance, 10% increased maximum Life]
-    runes: ["Soul Core of Jiquani: 5% increased maximum Life", "Tecrod's Gaze: Regenerate 2% of maximum Life per second"]
-    ladder:
-      - name: Morior Invictus
-        pct: 49
-      - name: Rare Body Armour
-        pct: 33
-      - name: The Brass Dome
-        pct: 11
-      - name: Reverie
-        pct: 2
-  offhand2:
-    base: Tawhoan Tower Shield
-    mods: [28% increased Block chance, 99% increased Armour, +187 to maximum Life, 8% additional Physical Damage Reduction, +45% to Cold Resistance, +40% of Armour also applies to Elemental Damage]
-    runes: ["Ox Idol: 15% increased Block chance", "Idol of Greust: +25% of Armour also applies to Elemental Damage"]
-    ladder:
-      - name: Chernobog's Pillar
-        pct: 27
-      - name: Rare Shield
-        pct: 12
-      - name: Svalinn
-        pct: 5
-      - name: Nightfall
-        pct: 3
-  boots:
-    base: Vaal Greaves
-    mods: [+178 to Armour, +141 to maximum Life, +37% to Fire Resistance, +37% to Lightning Resistance, +40% of Armour also applies to Elemental Damage, +26% to Chaos Resistance, 30% increased Movement Speed]
-    runes: ["Serle's Triumph: +1 Suffix Modifier allowed", "Perfect Body Rune: +75 to maximum Life"]
-    ladder:
-      - name: Rare Boots
-        pct: 98
-      - name: Atziri's Step
-        pct: 1
-      - name: Decree of Flight
-        pct: 1
-      - name: Trampletoe
-        pct: 0
   weapon:
+    base: Simple Dagger
+    mods: [Adds Physical Damage, Life on Kill, Increased Attack Speed]
+    runes: ["Greater Robust Rune: +12 to Strength"]
+  offhand:
+    unique: "Redblade Banner"
+  helmet:
+    unique: "The Honoured Dead"
+    runes: ["Soul Core of Tacati: +13% to Chaos Resistance"]
+  body:
+    base: Warlord Cuirass
+    mods: [Cold Resistance, +Maximum Life, Armour, Life Regeneration, Armour applies to Elemental Damage]
+    runes: ["2× Greater Iron Rune: 18% increased Armour, Evasion and Energy Shield"]
+  gloves:
+    base: Ornate Mitts
+    mods: [Fire Resistance, +Maximum Life, Armour, Increased Attack Speed, Chaos Resistance]
+    runes: ["Idol of Sirrius: 8% increased Attack Speed"]
+  boots:
+    base: Bulwark Greaves
+    mods: [Cold Resistance, Lightning Resistance, +Maximum Life, Armour, Movement Speed, Immune to Chill]
+    runes: ["Farrul's Rune of the Chase: 5% increased Movement Speed"]
+  amulet:
+    unique: "Hinekora's Sight"
+  ring1:
+    base: Gold Ring
+    mods: [Fire Resistance, Cold Resistance, +Maximum Life, Adds Physical Damage to Attacks]
+  ring2:
+    base: Prismatic Ring
+    mods: [Lightning Resistance, +Maximum Life, +Maximum Mana, Life Leech]
+  belt:
+    base: Double Belt
+    mods: [Fire Resistance, Cold Resistance, Lightning Resistance, +Maximum Life, +Maximum Mana, Mana Flask Recovery]
+  weapon2:
     base: Flanged Mace
-    mods: [Adds 26 to 35 Cold Damage, Adds 1 to 59 Lightning Damage, 35% reduced Attribute Requirements, Causes 80% increased Stun Buildup, +330 to Accuracy Rating, 31% increased Attack Speed]
-    runes: ["3× Soul Core of Quipolatl: 15% increased Attack Speed"]
-    ladder:
-      - name: Sadist's Mercy
-        pct: 47
-      - name: Mjölner
-        pct: 23
-      - name: Amor Mandragora
-        pct: 9
-      - name: Sacred Flame
-        pct: 9
+    mods: [Adds Physical Damage, Increased Physical Damage, Accuracy Rating, Mana Leech, Life on Kill, Increased Attack Speed]
+    runes: ["Soul Core of Quipolatl: 5% increased Attack Speed"]
+  offhand2:
+    unique: Chernobog's Pillar
+    runes: ["Ox Idol: 15% increased Block chance"]
+gearStages:
+  mapping:
+    weapon:
+      base: Simple Dagger
+      mods: [Adds Physical Damage, Life on Kill, Increased Attack Speed]
+      runes: ["Greater Robust Rune: +12 to Strength"]
+    offhand:
+      unique: "Redblade Banner"
+    helmet:
+      base: Imperial Greathelm
+      mods: [Armour, +Maximum Life, Lightning Resistance, Cold Resistance]
+      runes: ["Raven-Touched Shard", "Legacy of Keeper of the Arc"]
+    body:
+      base: Warlord Cuirass
+      mods: [Cold Resistance, +Maximum Life, Armour, Armour applies to Elemental Damage]
+      runes: ["2× Greater Iron Rune: 18% increased Armour, Evasion and Energy Shield"]
+    gloves:
+      base: Massive Mitts
+      mods: [Adds Physical Damage to Attacks, Increased Attack Speed, +Maximum Life, Cold Resistance]
+      runes: ["Idol of Sirrius: 8% increased Attack Speed"]
+    boots:
+      base: Vaal Greaves
+      mods: [Movement Speed, Armour, +Maximum Life, Chaos Resistance, Fire Resistance]
+      runes: ["Farrul's Rune of the Chase: 5% increased Movement Speed"]
+    amulet:
+      base: Gold Amulet
+      mods: [+Level of all Melee Skills, +Maximum Life]
+    ring1:
+      base: Gold Ring
+      mods: [Fire Resistance, Cold Resistance, +Maximum Life, Adds Physical Damage to Attacks]
+    ring2:
+      base: Prismatic Ring
+      mods: [Lightning Resistance, +Maximum Life, +Maximum Mana, Life Leech, Adds Physical Damage to Attacks]
+    belt:
+      base: Double Belt
+      mods: [Fire Resistance, Cold Resistance, Lightning Resistance, +Maximum Life, +Maximum Mana, Mana Flask Recovery]
+    weapon2:
+      unique: Sadist's Mercy
+    offhand2:
+      unique: Chernobog's Pillar
+      runes: ["Ox Idol: 15% increased Block chance"]
+  endgame:
+    weapon:
+      base: Simple Dagger
+      mods: [Adds Physical Damage, Life on Kill, Increased Attack Speed]
+      runes: ["Greater Robust Rune: +12 to Strength"]
+    offhand:
+      unique: "Redblade Banner"
+    helmet:
+      unique: "The Honoured Dead"
+      runes: ["Soul Core of Tacati: +13% to Chaos Resistance"]
+    body:
+      base: Warlord Cuirass
+      mods: [Cold Resistance, +Maximum Life, Armour, Life Regeneration, Armour applies to Elemental Damage]
+      runes: ["2× Greater Iron Rune: 18% increased Armour, Evasion and Energy Shield"]
+    gloves:
+      base: Ornate Mitts
+      mods: [Fire Resistance, +Maximum Life, Armour, Increased Attack Speed, Chaos Resistance]
+      runes: ["Idol of Sirrius: 8% increased Attack Speed"]
+    boots:
+      base: Bulwark Greaves
+      mods: [Cold Resistance, Lightning Resistance, +Maximum Life, Armour, Movement Speed, Immune to Chill]
+      runes: ["Farrul's Rune of the Chase: 5% increased Movement Speed"]
+    amulet:
+      unique: "Hinekora's Sight"
+    ring1:
+      base: Gold Ring
+      mods: [Fire Resistance, Cold Resistance, +Maximum Life, Adds Physical Damage to Attacks]
+    ring2:
+      base: Prismatic Ring
+      mods: [Lightning Resistance, +Maximum Life, +Maximum Mana, Life Leech]
+    belt:
+      base: Double Belt
+      mods: [Fire Resistance, Cold Resistance, Lightning Resistance, +Maximum Life, +Maximum Mana, Mana Flask Recovery]
+    weapon2:
+      base: Flanged Mace
+      mods: [Adds Physical Damage, Increased Physical Damage, Accuracy Rating, Mana Leech, Life on Kill, Increased Attack Speed]
+      runes: ["Soul Core of Quipolatl: 5% increased Attack Speed"]
+    offhand2:
+      unique: Chernobog's Pillar
+      runes: ["Ox Idol: 15% increased Block chance"]
+  minmax:
+    weapon:
+      base: Simple Dagger
+      mods: [Adds Physical Damage, Life on Kill, Increased Attack Speed]
+      runes: ["Greater Robust Rune: +12 to Strength"]
+    offhand:
+      unique: "Redblade Banner"
+    helmet:
+      base: Imperial Greathelm
+      mods: [+Maximum Life, Armour, Armour applies to Elemental Damage, +Strength, Lightning Resistance]
+      runes: ["Raven-Touched Shard", "Legacy of Keeper of the Arc"]
+    body:
+      base: Warlord Cuirass
+      mods: [Cold Resistance, +Maximum Life, Armour, Life Regeneration, Armour applies to Elemental Damage]
+      runes: ["2× Greater Iron Rune: 18% increased Armour, Evasion and Energy Shield"]
+    gloves:
+      base: Ornate Mitts
+      mods: [Fire Resistance, +Maximum Life, Armour, Increased Attack Speed, Chaos Resistance]
+      runes: ["Idol of Sirrius: 8% increased Attack Speed"]
+    boots:
+      base: Bulwark Greaves
+      mods: [Cold Resistance, Lightning Resistance, +Maximum Life, Armour, Movement Speed, Immune to Chill]
+      runes: ["Farrul's Rune of the Chase: 5% increased Movement Speed"]
+    amulet:
+      base: Gold Amulet
+      mods: [+Level of all Melee Skills, +Maximum Life, Elemental Resistances, +Strength]
+    ring1:
+      base: Gold Ring
+      mods: [Fire Resistance, +Maximum Life, Adds Physical Damage to Attacks, Mana Leech]
+    ring2:
+      base: Prismatic Ring
+      mods: [Lightning Resistance, +Maximum Life, +Maximum Mana, Life Leech]
+    belt:
+      unique: "Headhunter"
+    weapon2:
+      base: Flanged Mace
+      mods: [Adds Physical Damage, Increased Physical Damage, Accuracy Rating, Increased Attack Speed]
+      runes: ["Soul Core of Quipolatl: 5% increased Attack Speed"]
+    offhand2:
+      unique: Chernobog's Pillar
+      runes: ["Ox Idol: 15% increased Block chance"]
 passives:
   attribute: str
   path:
-    - "Blood Rush"
+    - "Relentless"
+    - "Defender's Resolve"
+    - "Sturdy Metal"
+    - "Devastation"
     - "Blade Catcher"
-    - "Unforgiving"
+    - "Beef"
+    - "Aftershocks"
+    - "Prism Guard"
+    - "Groundbreaking"
+    - "Battle Fever"
+    - "Impact Force"
+    - "Impact Area"
+    - "Behemoth"
+    - "Honourless"
+    - "Clawed Hammer"
+    - "Breaking Blows"
+    - "Unimpeded"
     - "Made to Last"
-    - "Tempered Defences"
-    - "Goring"
-    - "Battle Trance"
-    - "Ignore Pain"
-    - "Unyielding"
-    - "Gem Enthusiast"
-    - "Sand in the Eyes"
-    - "Versatile Arms"
-    - "Price of Freedom"
-    - "Bestial Rage"
-    - "Projectile Bulwark"
-    - "Voracious"
-    - "Vengeful Fury"
-  ascendancy: [Ancestral Empowerment, Hulking Form, Earthbreaker, Colossal Capacity]
-  weaponSet1: [Brutal, Bond of the Wolf, Sturdy Metal, Relentless, Mass Hysteria, Blurred Motion]
-  weaponSet2: [Acceleration, Split the Earth, Crushing Verdict, Channelled Heritage]
+    - "Split the Earth"
+    - "Skullcrusher"
+    - "Giants Bellow"
+    - "Pile On"
+  ascendancy: [Earthbreaker, Colossal Capacity, Hulking Form, Crushing Impacts]
+  weaponSet1: [Admonisher, Bolstering Yell, Deafening Cries, Guttural Roar, Urgent Call]
+  weaponSet2: [Splitting Ground, Breakage, Ruination, Punctured Lung, The Molten One's Gift]
 farming:
   clear: 3
-  single: 2
+  single: 3
   tank: 3
-  speed: 1
+  speed: 2
   style: melee
-  traits: [armour, physical]
+  traits: [armour, block, physical]
 ---
 
 ## How It Works
 
-This page is drawn from the poe.ninja ladder rather than a written guide: 782 Titan characters use [[Earthshatter]], and the reference character is level 99. Its links barely change between players: **Aftershock II (93%), Rapid Attacks II (92%) and Branching Fissures II (92%)**. Earthshatter slams a fissure into the ground, Branching Fissures II splits it into secondary fissures and Aftershock II gives it a chance to hit again. The reference character adds Life Leech III for sustain.
+[[Earthshatter]] sends out a fissure and leaves an earth pillar that explodes for far more damage than the slam itself. Its aftershocks count that explosion damage, so you never need to detonate the pillars. It is also a fissure skill: passives that add fissures or make them branch create overlapping pillars, and each one multiplies your damage.
 
-Half of these players (49%) also slam with [[Boneshatter]], and many use [[Harbinger of Madness]] (41%), [[Herald of Ice]] (40%) or Herald of Thunder (19%) to finish packs. The reference character runs Herald of Ice and [[Herald of Ash]], with [[War Banner]] for bosses.
+So the build scales with aftershock chance, extra fissures, fissure branching, attack speed, damage and armour break.
 
 The Titan ascendancy:
-- **Earthbreaker (94%)** gives slams you use yourself a 25% chance to cause an additional aftershock, which stacks with Aftershock II.
-- **Hulking Form (92%)** gives 50% increased effect of small passive skills, so every small node on the tree is worth more.
-- **Ancestral Empowerment (84%)** makes every second slam you use Ancestrally Boosted.
-- **Colossal Capacity (94%)** adds a chest with 20 inventory slots: a comfort pick for mapping.
+- **Earthbreaker** gives your slams a 35% surpassing chance to cause an aftershock.
+- **Crushing Impacts** gives very consistent stuns and 25% more damage against heavy stunned enemies.
+- **Hulking Form** makes every small passive 50% stronger. **Colossal Capacity** is the step before it.
+
+Take Earthbreaker first, then Crushing Impacts. For the third trial, take Ancestral Empowerment, because Colossal Capacity alone adds no power. After the fourth, respec it into Colossal Capacity and Hulking Form.
+
+Patch 1.0.1 buffed the aftershocks of Molten Fissures. Earthshatter does not create Molten Fissures, so nothing changes for this build.
 
 ## Leveling
 
-No ladder character shows a campaign, so the leveling steps on this page come from Maxroll's Boneshatter Titan leveling guide, which levels with Boneshatter and maces. Our [Boneshatter Titan](/builds/boneshatter-titan) guide also uses Earthshatter for bosses, so moving over is easy. The tree and ascendancy above are endgame choices: follow the leveling guide's tree during the campaign.
+The source guide starts at level 68. For the campaign it recommends its author's Earthquake twink guide, which the leveling steps on this page follow: [[Earthquake]] as the only damage button, [[Pounce]] to move and [[Herald of Ash]] to clear, then [[Sunder]] and [[Scavenged Plating]] from level 45.
 
-Switch to Earthshatter once it has Aftershock II and Branching Fissures II. Take Ancestral Empowerment and Earthbreaker first for damage, Hulking Form next, and Colossal Capacity last.
+That guide is meant for a second character with a few uniques and some currency. If this is your first character of the league, follow our [Boneshatter Titan](/builds/boneshatter-titan) guide, which needs no unique and already uses Earthshatter from Act 3.
 
 ## Playstyle
 
-**Mapping.** Slam Earthshatter into packs: the fissures and their branches cover a wide area, and Herald of Ice and Herald of Ash spread the kills. [[Leap Slam]] moves you between packs.
+**Weapon sets.** Set 1 holds a dagger with attack speed and [[Redblade Banner]]. Use it for [[Shroud]] and [[Seismic Cry]]. Set 2 holds the mace and [[Chernobog's Pillar]], for Earthshatter and Sunder. Redblade Banner doubles the power your warcry counts, so Seismic Cry on the wrong set loses half of its empowered attacks.
 
-**Bossing.** Plant [[War Banner]], use [[Berserk]] and [[Magma Barrier]], then slam the boss with Earthshatter. Every second slam is Ancestrally Boosted, so keep slamming rather than waiting. [[Raise Shield]] blocks heavy hits.
+**Mapping.** Aim [[Earthshatter]] a little away from your character and keep slamming. Dash with Shroud, which resets when you kill monsters. Use Seismic Cry on the move for Rage.
+
+**Bossing.** Once the armour is broken, hit with [[Sunder]] to apply Sundered Armour, then go back to Earthshatter.
 
 ## Endgame Progression
 
-**First maps.**
-- A two-handed mace with high physical damage, life and capped resistances is enough to start. [[Sadist's Mercy]] (46%) is cheap, with physical damage, critical chance and attack speed.
-- Lavianga's Spirits (52%) is a cheap unique flask.
-- Armour gear with life on every slot: Hulking Form makes the armour and life nodes stronger.
+**First maps.** [[Sadist's Mercy]] is only there as a good cheap mace. Chernobog's Pillar gives a lot of damage and resistances. Check your block chance and cap it at 50%. Earthshatter uses Seismic Upheaval at this stage.
 
-**Endgame.**
-- Heart of the Well (73%), Megalomaniac (54%) and From Nothing (53%) are the common jewels.
-- [[Morior Invictus]] (51%) is the common body armour, and Rite of Passage (45%) the common charm.
-- Iron Reflexes (46%) and Dance with Death (37%) are frequent keystones. Dance with Death needs an empty off-hand and a one-handed weapon, which is why the reference character uses a second weapon set.
-- [[Mageblood]] (46%) is a luxury, worn by the reference character but not required.
+**Endgame.** [[The Honoured Dead]] with [[Hinekora's Sight]] is the key combo. Hinekora's Sight guarantees critical hits, and the helmet makes critical hits break armour. That sets off Armour Explosion, which replaces Seismic Upheaval on Earthshatter. Then swap Sadist's Mercy for a rare one-handed mace with more damage and good attack speed. [[Vorana's Siege]] is a strong midgame upgrade over Magnified Area II.
+
+**Late upgrades.** [[Uul-Netol's Embrace]] breaks armour on its own, so you can wear a rare helmet and amulet and get much tankier. Do not swap them before you own that gem. Headhunter or Mageblood depends on what you farm.
 
 ## Gear Priorities
 
-Physical damage and attack speed on the mace, then life, armour and capped resistances. + to melee skill levels and Spirit on the amulet, added damage to attacks on gloves and rings, and movement speed on boots.
+Capped resistances first, then as much armour and life as possible. Get exactly one mana leech roll and one life leech roll, on rings or gloves. The mace wants high physical damage and attack speed, and the dagger only attack speed. For charms, take freeze, ignite and bleed immunity.
 
 ## FAQ
 
-**Why do some slams hit harder?** Ancestral Empowerment boosts every second slam you use yourself, and Earthbreaker adds extra aftershocks.
+**My damage is inconsistent, why?** You are standing too close. Fissure branches bug out at point blank range. Pillars also fail to appear next to rocks and other impassable terrain.
 
-**Is it fast enough for mapping?** The fissures cover a lot of ground, and the heralds kill the rest. It is still slower than ranged builds, so use Leap Slam to move.
+**Armour Explosion does nothing, what is wrong?** Check that you did not socket Armour Implosion by mistake.
 
-**What is Colossal Capacity for?** It only adds inventory space. Most Titans take it because the other ascendancy notables are already covered.
+**Shroud does not work.** It needs a dagger, so assign it to the dagger set only.

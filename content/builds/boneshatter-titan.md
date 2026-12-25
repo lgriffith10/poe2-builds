@@ -3,79 +3,71 @@ title: Boneshatter Titan
 class: Warrior
 ascendancy: Titan
 author: Exile Codex
-updated: 2026-11-07
-patch: "0.5.5"
+updated: 2026-12-25
+patch: "1.0.1"
 source:
   title: "Boneshatter Titan Build Guide"
   author: "cptngarbage (Maxroll)"
   url: https://maxroll.gg/poe2/build-guides/boneshatter-titan-leveling-guide
-  updated: 2026-09-04
-summary: "Two-handed mace Titan that primes packs for stun with Leap Slam, shatters them with Boneshatter and drops Hammer of the Gods on bosses."
-tags: [melee, mace, stun, slam, league start]
+  updated: 2026-12-16
+summary: "Mace Titan that primes packs for stun with Leap Slam and shatters them with Boneshatter, while Earthshatter aftershocks take care of rares and bosses. Two-handed in the campaign, then mace and shield."
+tags: [melee, mace, stun, slam, league start, ssf]
 damage: Physical / Fire
 playstyle: Melee
 difficulty: medium
 budget: low
-tiers:
-  starter: C
+tiers: {starter: S, endgame: B, bossing: B}
+tierChanges:
+  starter: up
 pros:
-  - "Works with no uniques from the start of the campaign"
-  - "Huge stun-based explosions on packs"
-  - "Hammer of the Gods hits very hard on bosses"
+  - "Needs no uniques: fine for SSF and Hardcore"
+  - "Huge stun explosions on packs"
+  - "Earthbreaker aftershocks set off Earthshatter damage without warcries"
+  - "Very solid defence with mace and shield"
 cons:
-  - "Needs enemies primed for stun before Boneshatter shines"
+  - "Boneshatter needs enemies primed for stun first"
+  - "Animation cancelling with dodge roll is needed to feel smooth"
   - "Slow, heavy attacks compared to ranged builds"
-  - "Bosses need a short setup before the big hit"
 skills:
+  - gem: "Earthshatter"
+    supports: [Aftershock II, Heavy Swing, Close Combat II, Heft]
+    weaponSet: 1
+    note: "Pillars whose aftershocks deal the explosion damage"
   - gem: "Boneshatter"
-    supports: [Impact Shockwave, Magnified Area I, Heavy Swing, Close Combat II, Ancestral Call II]
+    supports: [Impact Shockwave, Heavy Swing, Close Combat II, Magnified Area II]
+    weaponSet: 1
     note: "Main clear skill; explodes on enemies primed for stun"
   - gem: "Infernal Cry"
-    supports: [Enraged Warcry I, Raging Cry, Lifetap, Tireless, Magnified Area II]
-    note: "Empowers attacks and detonates spikes"
+    supports: [Enraged Warcry I, Lifetap, Tireless]
+    weaponSet: 2
+    note: "Empowers attacks and detonates pillars"
   - gem: "Herald of Ash"
-    supports: []
+    supports: [Cannibalism I, Magnified Area II]
     note: "Fire damage and burning explosions"
   - gem: "Leap Slam"
-    supports: [Brink II, Frantic Rapid Attacks, Holy Descent, Crater, Branching Fissures II]
-    note: "Movement that primes enemies for stun"
-  - gem: "Scavenged Plating"
-    supports: [Prolonged Duration II, Physical Mastery]
-    note: "Armour buff"
+    supports: [Brink II, Frantic Rapid Attacks, Holy Descent, Crater]
+    weaponSet: 1
+    note: "Primes enemies for stun; keep it low level with Brink II"
   - gem: "Hammer of the Gods"
-    supports: [Heavy Swing, Exploit Weakness, Rageforged II, Fist of War III, Close Combat II]
-    note: "Big single-target hit; empower it with Infernal Cry first"
+    supports: [Fist of War I, Heavy Swing, Rageforged I, Close Combat I]
+    weaponSet: 1
+    note: "Heavy finisher; empower it with Infernal Cry first"
   - gem: "Seismic Cry"
-    supports: [Raging Cry, Enraged Warcry II, Lifetap, Tireless, Magnified Area II]
-    note: "Detonates Earthshatter spikes"
-  - gem: "Earthshatter"
-    supports: [Branching Fissures II, Armour Break III, Close Combat II, Aftershock II, Heft]
-    note: "Spikes that explode when you warcry"
+    supports: [Raging Cry, Overpowering Fury, Enraged Warcry II, Lifetap]
+    weaponSet: 2
+    note: "Detonates Earthshatter pillars"
+  - gem: "Forge Hammer"
+    supports: [Close Combat II, Elemental Armament II, Fire Penetration II]
+    weaponSet: 1
+    note: "Extra burst on bosses; its fissures erupt when you use a warcry"
   - gem: "War Banner"
-    supports: [Magnified Area II, Prolonged Duration II, Daresso's Passion]
-    note: "Extra single-target damage"
-gemPriority:
-  skills:
-    - label: "Act I"
-      gems: [Boneshatter, Shockwave Totem, Perfect Strike, Infernal Cry, Frost Bomb]
-    - label: "Act Ii"
-      gems: [Leap Slam, Forge Hammer]
-    - label: "Act Iii"
-      gems: [Hammer of the Gods, Earthshatter, Seismic Cry]
-  spirit:
-    - label: "Act I"
-      gems: [Herald of Ash]
-    - label: "Act Iii"
-      gems: [Scavenged Plating]
-  supports:
-    - label: "ACT I (Rapid Twice)"
-      gems: [Impact Shockwave, Concentrated Area, Rapid Attacks I, Magnified Area I, Overabundance I, Window of Opportunity I]
-    - label: "Act Ii"
-      gems: [Execute I, Brink I, Rapid Attacks I, Fist of War I, Crater]
-    - label: "Act Iii+"
-      gems: [Branching Fissures I, Fist of War II, Execute II, Urgent Totems II, Cannibalism I, Rapid Attacks II]
+    supports: [Magnified Area II, Prolonged Duration II, Mobility]
+    note: "Extra damage on bosses"
+  - gem: "Charge Regulation"
+    supports: []
 leveling:
-  - steps:
+  - name: "Campaign"
+    steps:
       - name: "Act 1"
         skills:
           - gem: "Mace Strike"
@@ -83,13 +75,15 @@ leveling:
           - gem: "Boneshatter"
             supports: [Impact Shockwave, Magnified Area I]
           - gem: "Rolling Slam"
-            supports: [Rapid Attacks I]
+            supports: [Rapid Attacks I, Brink I]
           - gem: "Shockwave Totem"
             supports: [Overabundance I, Execute I]
           - gem: "Infernal Cry"
+            supports: [Infernal Empowerment]
           - gem: "Perfect Strike"
             supports: [Rapid Attacks I, Window of Opportunity I]
           - gem: "Herald of Ash"
+            supports: [Magnified Area I]
           - gem: "Frost Bomb"
       - name: "Act 2"
         skills:
@@ -101,10 +95,12 @@ leveling:
             supports: [Rapid Attacks I]
           - gem: "Forge Hammer"
             supports: [Fist of War I, Execute I]
+          - gem: "Earthshatter"
+            supports: [Rapid Attacks I, Upheaval]
           - gem: "Shockwave Totem"
             supports: [Overabundance I, Execute I]
           - gem: "Infernal Cry"
-            supports: [Raging Cry]
+            supports: [Raging Cry, Infernal Empowerment]
           - gem: "Leap Slam"
             supports: [Brink I, Crater]
           - gem: "Herald of Ash"
@@ -113,96 +109,89 @@ leveling:
           - gem: "Mace Strike"
             supports: [Rapid Attacks I, Armour Break, Armour Demolisher I]
           - gem: "Boneshatter"
-            supports: [Impact Shockwave, Magnified Area I]
+            supports: [Impact Shockwave, Magnified Area I, Heavy Swing]
           - gem: "Forge Hammer"
-            supports: [Fist of War II, Execute II, Branching Fissures I]
+            supports: [Fist of War II, Execute II, Upheaval]
           - gem: "Shockwave Totem"
             supports: [Overabundance I, Urgent Totems III]
+          - gem: "Earthshatter"
+            supports: [Rapid Attacks II, Upheaval, Close Combat I]
           - gem: "Infernal Cry"
-            supports: [Raging Cry]
+            supports: [Raging Cry, Infernal Empowerment]
           - gem: "Leap Slam"
             supports: [Brink I, Crater, Rapid Attacks II]
           - gem: "Herald of Ash"
             supports: [Cannibalism I]
-          - gem: "Scavenged Plating"
-            supports: [Prolonged Duration I]
           - gem: "Hammer of the Gods"
             supports: [Fist of War I, Heavy Swing]
           - gem: "Seismic Cry"
             supports: [Raging Cry]
+          - gem: "War Banner"
       - name: "Early Maps"
         skills:
+          - gem: "Earthshatter"
+            supports: [Aftershock II, Heavy Swing, Close Combat II, Heft]
           - gem: "Boneshatter"
-            supports: [Impact Shockwave, Magnified Area I, Heavy Swing, Close Combat II]
+            supports: [Impact Shockwave, Heavy Swing, Close Combat II, Magnified Area II]
           - gem: "Infernal Cry"
-            supports: [Enraged Warcry I, Lifetap]
+            supports: [Enraged Warcry I, Lifetap, Tireless]
           - gem: "Herald of Ash"
-            supports: [Cannibalism I]
+            supports: [Cannibalism I, Magnified Area II]
           - gem: "Leap Slam"
             supports: [Brink II, Frantic Rapid Attacks, Holy Descent, Crater]
-          - gem: "Scavenged Plating"
-            supports: [Prolonged Duration I]
           - gem: "Hammer of the Gods"
             supports: [Fist of War I, Heavy Swing, Rageforged I, Close Combat I]
           - gem: "Seismic Cry"
-            supports: [Raging Cry]
+            supports: [Raging Cry, Overpowering Fury, Enraged Warcry II, Lifetap]
+          - gem: "Forge Hammer"
+            supports: [Close Combat II, Elemental Armament II, Fire Penetration II]
+          - gem: "War Banner"
+            supports: [Magnified Area II, Prolonged Duration II, Mobility]
+          - gem: "Charge Regulation"
+    rotations:
+      - name: "Early Clear"
+        steps:
+          - gem: "Rolling Slam"
+            label: "Only use the first half"
+          - gem: "Boneshatter"
+            label: "As soon as Rolling Slam primes"
+          - gem: "Mace Strike"
+            label: "If a monster survives on low life"
+      - name: "Early Single Target"
+        steps:
+          - gem: "Infernal Cry"
+            label: "Empower Perfect Strike"
+          - gem: "Frost Bomb"
+            label: "Slow the boss"
+          - gem: "Perfect Strike"
+            label: "Infernal Cry again when empowerment runs out"
+      - name: "Act 2+ Single Target"
+        steps:
+          - gem: "Forge Hammer"
+            label: "Throw at the boss"
+          - gem: "Shockwave Totem"
+            label: "x2"
+          - gem: "Infernal Cry"
+            label: "Detonate Forge Hammer"
           - gem: "Earthshatter"
-            supports: [Branching Fissures II, Armour Break III, Heavy Swing, Close Combat II]
+            label: "Spam"
+          - gem: "Seismic Cry"
+            label: "Before the hammer"
+          - gem: "Hammer of the Gods"
 rotations:
   - name: "Clear"
     steps:
       - gem: "Leap Slam"
-        label: "Either or"
-      - gem: "Mace Strike"
       - gem: "Boneshatter"
-        label: "On Primed"
-  - name: "Single Target Very Early"
-    steps:
+        label: "On a primed enemy"
       - gem: "Mace Strike"
-        label: "Until Primed"
-      - gem: "Shockwave Totem"
-      - gem: "Boneshatter"
-        label: "To Stun"
-      - gem: "Infernal Cry"
-        label: "2 to 3 times"
-      - gem: "Earthquake"
-      - gem: "Mace Strike"
-        label: "repeat"
-      - gem: "Shockwave Totem"
-  - name: "Single Target Perfect Strike"
-    steps:
-      - gem: "Mace Strike"
-        label: "Until Primed"
-      - gem: "Boneshatter"
-        label: "To Stun"
-      - gem: "Infernal Cry"
-        label: "Whenever Possible (Always on Stun)"
-      - gem: "Perfect Strike"
-      - gem: "Mace Strike"
-        label: "Whenever Perfect Strike is unsafe"
-  - name: "Single Target Forge Hammer"
-    steps:
-      - gem: "Forge Hammer"
-      - gem: "Shockwave Totem"
-        label: "2x"
-      - gem: "Infernal Cry"
-        label: "Trigger Hammer"
-      - gem: "Leap Slam"
-        label: "Leap on Boss or Mace Strike"
-      - gem: "Mace Strike"
-  - name: "Single Target Late"
+        label: "If nothing got primed"
+  - name: "Single Target"
     steps:
       - gem: "Earthshatter"
-        label: "x3"
-      - gem: "Seismic Cry"
-        label: "Pop Spikes"
-      - gem: "Infernal Cry"
-        label: "Trigger Hammer"
-      - gem: "Earthshatter"
-        label: "Repeat Until Stunned"
+        label: "Until the boss is Heavy Stunned"
       - gem: "Seismic Cry"
       - gem: "Infernal Cry"
-        label: "Hammertime"
       - gem: "Hammer of the Gods"
 campaignChoices:
   relics: charges
@@ -214,40 +203,38 @@ campaignChoices:
   kaimana: conversion
 gear:
   weapon:
-    base: Sacred Maul
-    mods: [Increased Physical Damage, Adds Physical Damage, Accuracy Rating, Increased Attack Speed, +Level of all Melee Skills]
-    runes: ["2× Greater Iron Rune: 18% increased Physical Damage"]
+    base: Flanged Mace
+    mods: [Adds Physical Damage, Increased Physical Damage, Increased Attack Speed]
   offhand:
-    base: Tawhoan Tower Shield
-    mods: [Armour, +Maximum Life, Armour applies to Elemental Damage]
-    runes: ["Greater Body Rune: +60 to maximum Life"]
+    base: Fortress Tower Shield
+    mods: [+Maximum Life, +Strength, Fire Resistance, Cold Resistance]
   helmet:
-    unique: "Thrillsteel"
-    runes: ["Greater Body Rune: +60 to maximum Life", "Tzamoto's Soul Core of Ferocity: +4 to Maximum Rage"]
+    base: Guardian Greathelm
+    mods: [Armour, +Maximum Life, +Strength, Fire Resistance]
+    runes: ["Glacial Rune: +14% to Cold Resistance"]
   body:
-    base: Abyssal Cuirass
-    mods: [Armour, +Maximum Life, +Strength, Cold Resistance, Armour applies to Elemental Damage]
-    runes: ["2× Soul Core of Jiquani: 5% increased maximum Life"]
+    base: Soldier Cuirass
+    mods: [Armour, +Strength]
+    runes: ["2× Iron Rune: 16% increased Armour, Evasion and Energy Shield"]
   gloves:
-    base: Vaal Mitts
-    mods: [Adds Lightning Damage to Attacks, Increased Attack Speed, +Maximum Life, Lightning Resistance, Armour applies to Elemental Damage]
-    runes: ["Idol of Sirrius: 8% increased Attack Speed"]
+    base: Knightly Mitts
+    mods: [Increased Attack Speed, Adds Physical Damage to Attacks, Mana Leech, Life Leech]
+    runes: ["Soul Core of Tacati: +13% to Chaos Resistance"]
   boots:
-    base: Vaal Greaves
-    mods: [Movement Speed, Cold Resistance, Chaos Resistance, +Maximum Life, Armour applies to Elemental Damage]
-    runes: ["Greater Body Rune: +60 to maximum Life"]
+    base: Bulwark Greaves
+    mods: [Movement Speed, +Maximum Life, Armour]
+    runes: ["Soul Core of Tacati: +13% to Chaos Resistance"]
   amulet:
-    base: Amber Amulet
-    mods: [+Level of all Melee Skills, +Maximum Life, Elemental Resistances, +Strength]
+    unique: "Defiance of Destiny"
   ring1:
     base: Topaz Ring
-    mods: [Cold Resistance, Fire Resistance, +Strength, +Maximum Life]
+    mods: [Elemental Resistances, Adds Physical Damage to Attacks, Adds Lightning Damage to Attacks]
   ring2:
     base: Topaz Ring
-    mods: [Cold Resistance, Fire Resistance, +Strength, +Maximum Life]
+    mods: [Elemental Resistances, Adds Physical Damage to Attacks, Adds Lightning Damage to Attacks]
   belt:
     base: Utility Belt
-    mods: [+Maximum Life, Chaos Resistance, +Strength, Fire Resistance]
+    mods: [Chaos Resistance, +Strength, +Maximum Life]
 gearStages:
   campaign:
     weapon:
@@ -284,13 +271,11 @@ gearStages:
       mods: [+Maximum Life, Lightning Resistance, Fire Resistance]
   mapping:
     weapon:
-      base: Solemn Maul
+      base: Flanged Mace
       mods: [Adds Physical Damage, Increased Physical Damage, Increased Attack Speed]
-      runes: ["2× Iron Rune: 16% increased Physical Damage"]
     offhand:
-      base: Glowering Crest Shield
+      base: Fortress Tower Shield
       mods: [+Maximum Life, +Strength, Fire Resistance, Cold Resistance]
-      runes: ["Storm Rune: +14% to Lightning Resistance"]
     helmet:
       base: Guardian Greathelm
       mods: [Armour, +Maximum Life, +Strength, Fire Resistance]
@@ -308,8 +293,7 @@ gearStages:
       mods: [Movement Speed, +Maximum Life, Armour]
       runes: ["Soul Core of Tacati: +13% to Chaos Resistance"]
     amulet:
-      base: Amber Amulet
-      mods: [+Level of all Melee Skills, Elemental Resistances]
+      unique: "Defiance of Destiny"
     ring1:
       base: Topaz Ring
       mods: [Elemental Resistances, Adds Physical Damage to Attacks, Adds Lightning Damage to Attacks]
@@ -319,22 +303,16 @@ gearStages:
     belt:
       base: Utility Belt
       mods: [Chaos Resistance, +Strength, +Maximum Life]
-    weapon2:
-      base: Solemn Maul
-      mods: [Adds Physical Damage, Increased Physical Damage, Increased Attack Speed]
-      runes: ["2× Iron Rune: 16% increased Physical Damage"]
   endgame:
     weapon:
-      base: Sacred Maul
-      mods: [Increased Physical Damage, Adds Physical Damage, Accuracy Rating, Increased Attack Speed, +Level of all Melee Skills]
-      runes: ["2× Greater Iron Rune: 18% increased Physical Damage"]
+      unique: "Sadist's Mercy"
+      runes: ["Saqawal's Rune of the Sky: Gain 5% of Damage as Extra Damage of all Elements", "Fenumus' Rune of Agony: Gain 13% of Damage as Extra Chaos Damage"]
     offhand:
-      base: Tawhoan Tower Shield
-      mods: [Armour, +Maximum Life, Armour applies to Elemental Damage]
-      runes: ["Greater Body Rune: +60 to maximum Life"]
+      unique: "Chernobog's Pillar"
+      runes: ["Ancient Rune of Retaliation: 8% increased Attack Speed if you have Blocked Recently"]
     helmet:
-      unique: "Thrillsteel"
-      runes: ["Greater Body Rune: +60 to maximum Life", "Tzamoto's Soul Core of Ferocity: +4 to Maximum Rage"]
+      unique: "The Honoured Dead"
+      runes: ["Tzamoto's Soul Core of Ferocity: +4 to Maximum Rage", "Perfect Body Rune: +90 to maximum Life"]
     body:
       base: Abyssal Cuirass
       mods: [Armour, +Maximum Life, +Strength, Cold Resistance, Armour applies to Elemental Damage]
@@ -342,93 +320,100 @@ gearStages:
     gloves:
       base: Vaal Mitts
       mods: [Adds Lightning Damage to Attacks, Increased Attack Speed, +Maximum Life, Lightning Resistance, Armour applies to Elemental Damage]
-      runes: ["Idol of Sirrius: 8% increased Attack Speed"]
+      runes: ["Greater Glacial Rune: +18% to Cold Resistance"]
     boots:
       base: Vaal Greaves
       mods: [Movement Speed, Cold Resistance, Chaos Resistance, +Maximum Life, Armour applies to Elemental Damage]
-      runes: ["Greater Body Rune: +60 to maximum Life"]
+      runes: ["Greater Body Rune: +75 to maximum Life"]
     amulet:
-      base: Amber Amulet
-      mods: [+Level of all Melee Skills, +Maximum Life, Elemental Resistances, +Strength]
+      unique: "Defiance of Destiny"
     ring1:
-      base: Topaz Ring
+      base: Breach Ring
       mods: [Cold Resistance, Fire Resistance, +Strength, +Maximum Life]
     ring2:
-      base: Topaz Ring
-      mods: [Cold Resistance, Fire Resistance, +Strength, +Maximum Life]
+      unique: "Kalandra's Touch"
     belt:
       base: Utility Belt
       mods: [+Maximum Life, Chaos Resistance, +Strength, Fire Resistance]
-    weapon2:
-      base: Sacred Maul
-      mods: [Increased Physical Damage, Adds Physical Damage, Accuracy Rating, Increased Attack Speed, +Level of all Melee Skills]
-      runes: ["2× Greater Iron Rune: 18% increased Physical Damage"]
 passives:
   attribute: str
   path:
-    - "Brutal"
-    - "Smash"
-    - "Reverberating Impact"
-    - "Blood Rush"
-    - "Singular Purpose"
-    - "Shockwaves"
-    - "Polished Iron"
-    - "Crushing Verdict"
-    - "Tribal Fury"
-    - "Skullcrusher"
-    - "Vocal Empowerment"
     - "Sturdy Metal"
+    - "Blood Rush"
     - "Relentless"
-    - "Beef"
+    - "Polished Iron"
     - "Blade Catcher"
-    - "Brute Strength"
-    - "Giant's Blood"
-    - "Polymathy"
-    - "Authority"
     - "Split the Earth"
-    - "Unstoppable Barrier"
+    - "Skullcrusher"
+    - "Made to Last"
+    - "Giants Bellow"
+    - "Hunker Down"
     - "Vigilance"
-    - "Admonisher"
-    - "Sand in the Eyes"
-    - "Aftershocks"
+    - "Lay Siege"
+    - "Splitting Ground"
     - "Defender's Resolve"
-  ascendancy: [Colossal Capacity, Hulking Form, Stone Skin, Mysterious Lineage]
+    - "Primal Growth"
+    - "Battle Fever"
+    - "Impact Force"
+    - "Impact Area"
+    - "Clawed Hammer"
+    - "Honourless"
+  ascendancy: [Colossal Capacity, Hulking Form, Earthbreaker, Stone Skin]
+  weaponSet1: [Unyielding, Crushing Verdict, Devastation, Ruination, Groundbreaking]
+  weaponSet2: [Admonisher, Vocal Empowerment, Escalation, Roaring Cries, Inherited Strength, Guttural Roar, Deafening Cries, Cremating Cries]
 farming:
   clear: 2
   single: 2
   tank: 3
-  speed: 1
+  speed: 2
   style: melee
-  traits: [armour, physical]
+  traits: [armour, physical, block]
 ---
+
 ## How It Works
 
-Enemies that are primed for stun explode when [[Boneshatter]] hits them, so the core loop is simple: prime packs with [[Leap Slam]] (with Crater it also deals real damage), then Boneshatter the whole group.
+Enemies primed for stun explode when [[Boneshatter]] hits them. [[Leap Slam]] into a pack primes it, then Boneshatter shatters the whole group. A glowing orb above a monster shows that it is primed.
 
-For tougher targets, [[Earthshatter]] raises spikes that burst when you use [[Seismic Cry]] or [[Infernal Cry]], and [[Hammer of the Gods]] is the heavy finisher. [[Herald of Ash]] adds fire damage on top.
+[[Earthshatter]] is the second engine. It raises up to nine rock pillars that explode when you use [[Infernal Cry]] or [[Seismic Cry]]. An aftershock repeats a slam, and Earthshatter's aftershocks use the damage of the pillar explosion, not the weak first hit. Once you have enough aftershock chance you can hold the button and skip the warcries.
 
-The Titan's Colossal Capacity, Hulking Form, Stone Skin and Mysterious Lineage add size, armour and defences. The source guide also covers the campaign (Rolling Slam, Mace Strike, Perfect Strike and Shockwave Totem before the main skills arrive).
+The Titan ascendancy feeds both. Hulking Form makes every small passive 50% stronger, and Earthbreaker gives your slams a 35% surpassing chance to cause an aftershock. Colossal Capacity is the step before Hulking Form and adds inventory space. The last pick is Stone Skin for armour or Ancestral Empowerment for single target damage.
+
+[[Sunder]] was buffed in 1.0. In the endgame the source also offers a version where it replaces Boneshatter for clearing.
+
+## What Changed in 1.0.1
+
+Aftershocks of Molten Fissures now deal 40% less damage instead of 70% less. The fissures of [[Forge Hammer]] benefit from it. Earthshatter's pillars are not Molten Fissures, so they are unchanged.
+
+## Leveling
+
+The campaign is played with a two-handed mace. Rolling Slam primes packs for Boneshatter early on, and [[Perfect Strike]] with Infernal Cry kills Act 1 bosses. Forge Hammer and Leap Slam join in Act 2, then Earthshatter, Hammer of the Gods and Seismic Cry in Act 3. Move to mace and shield when you reach maps.
+
+For the ascendancy, start with Stone Skin. Respec it after your second trial to go through Colossal Capacity into Hulking Form, then take Earthbreaker.
 
 ## Playstyle
 
-**Mapping.** [[Leap Slam]] into a pack, then [[Boneshatter]].
+**Packs.** [[Leap Slam]], dodge roll out of the landing, [[Boneshatter]] a primed enemy, roll again. Use [[Infernal Cry]] first when a rare is in the pack.
 
-**Bossing.** Use [[Earthshatter]] until the boss is heavy stunned, then [[Seismic Cry]] and [[Infernal Cry]] to detonate the spikes, and drop [[Hammer of the Gods]]. Pre-place spikes while a boss spawns or before opening an essence. Put the warcries on weapon set 2.
+**Bosses.** [[Earthshatter]] until the boss is heavy stunned, then [[Seismic Cry]] and [[Infernal Cry]], then [[Hammer of the Gods]]. Place pillars early while a boss spawns or before you open an essence.
+
+**Weapon sets.** Attacks go on set 1 with the mace and shield. The warcries go on set 2, where the warcry passives are allocated.
 
 ## Gear Priorities
 
-A big two-handed mace with physical damage first, then life, armour and resistances. The build needs no uniques; Thrillsteel is a common upgrade.
+Cap elemental resistances, then stack life. Most of your physical damage reduction comes from the body armour, so wear the highest armour chest you can. On the mace, look for high base physical damage, then increased and added physical damage and attack speed. Put movement speed on boots and attack speed on gloves.
+
+No unique is required. Defiance of Destiny is a common early upgrade, and Surefooted Sigil is the pick for mobility. Later, Sadist's Mercy is a cheap mace that is hard to beat, and Kaom's Madness is a big upgrade for Earthshatter in place of Seismic Upheaval.
 
 ## FAQ
 
-**Why doesn't Leap Slam prime enemies for Boneshatter?** Keep [[Leap Slam]] at a low level so it does not kill the monsters, and link it to Brink, which stops it from heavy stunning them so they stay primed, and to Overpower, which lets even a low level Leap Slam build enough stun. Never allocate Crushing Impacts: it removes your ability to prime enemies entirely. If you took it, respec it right away at the Hooded One.
+**Why doesn't Leap Slam prime enemies?** Keep it at a low level so it does not kill them. Link it to Brink, which stops the heavy stun so they stay primed, and to Stun I or II so a low level Leap Slam still builds enough stun.
 
-**How do I get enough Strength for Giant's Blood?** Take Strength on every travel node and path to the Polymathy cluster, whose small reduced attribute requirement nodes cut how much Strength you need. Look for as much Strength as possible on gear, and do not hesitate to use a lower tier weapon: a well rolled mid tier mace lasts until you can wield the best bases.
+**Bosses take too long.** Follow the rotation: without warcries, Hammer of the Gods deals a fraction of its damage. Infernal Cry has a fairly short cooldown and boosts Earthshatter too, so use it even when the hammer is not ready.
 
-**How do I fix mana problems?** One mana leech roll on a ring or the gloves solves them. Do not level [[Leap Slam]], [[Infernal Cry]] or [[Seismic Cry]]; levelling Infernal Cry for warcry speed is only worth it once your mana feels comfortable or you have a fifth socket to link [[Lifetap]].
+**How do I fix mana?** One mana leech roll on a ring or the gloves is enough. Do not level [[Leap Slam]], [[Infernal Cry]] or [[Seismic Cry]]. Infernal Cry is the exception if your mana is comfortable or you have a fifth socket for [[Lifetap]].
 
-**I keep dying after leaping into packs. What can I do?** Most of the damage you take while levelling is physical, and most of your physical damage reduction comes from the body armour, so always wear the highest armour chest you can. Better still, avoid the hits: dodge roll right after landing so the monsters swing and miss, then [[Boneshatter]] them.
+**I die after leaping into packs.** Most levelling damage is physical, so wear the highest armour chest you find. Dodge roll right after landing so monsters swing at nothing, then Boneshatter them.
 
-**Why does the build feel sluggish?** Animation cancelling is a core part of the build. Hold the dodge roll button shortly before [[Leap Slam]] lands to roll out of the heavy landing, then chain Leap Slam, dodge roll, [[Mace Strike]] and another roll if nothing got primed, [[Boneshatter]] on a primed enemy and a final roll. Boneshatter hits early in its swing, so experiment with how soon you can roll out while still dealing damage.
+**The build feels sluggish.** Hold dodge roll shortly before Leap Slam lands to roll out of the heavy landing. Boneshatter hits early in its swing, so you can roll out of it as well.
 
-**Why does Perfect Strike deal no damage?** It needs precise timing to get its big damage multiplier: watch the mace flash as your character winds up and release the button as it blinks during the backswing. If you still struggle, replace Window of Opportunity with Fire Infusion.
+**Perfect Strike deals no damage.** Release it as the mace flashes during the backswing. If the timing does not click, replace Window of Opportunity with Fire Attunement.

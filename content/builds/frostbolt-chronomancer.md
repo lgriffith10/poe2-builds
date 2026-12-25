@@ -5,6 +5,7 @@ ascendancy: Chronomancer
 author: Exile Codex
 updated: 2026-11-08
 patch: 0.5.5
+legacy: true
 source:
   title: "Forbidden Rites ladder: Chronomancer using Frostbolt"
   author: 三百六十度原地轉一圈 (poe.ninja)

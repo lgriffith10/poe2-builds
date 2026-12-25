@@ -5,6 +5,7 @@ ascendancy: Invoker
 author: Exile Codex
 updated: 2026-11-08
 patch: 0.5.5
+legacy: true
 source:
   title: "Forbidden Rites ladder: Invoker using Flicker Strike"
   author: ADIDAPHAT_PHOPHO (poe.ninja)

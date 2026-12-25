@@ -16,8 +16,8 @@ demands:
   speed: 1
 loot:
   exchange: ["SoulCores"]
-  exclude: ["Soul Core of Azcapa", "Soul Core of Quipolatl"]
-updated: 2026-11-18
+  exclude: ["Soul Core of Azcapa", "Soul Core of Quipolatl", "Raven-Touched Shard"]
+updated: 2026-12-25
 sources:
   - title: "Vaal Temple Basics (Maxroll)"
     url: https://maxroll.gg/poe2/resources/vaal-temple-basics
@@ -27,11 +27,21 @@ sources:
     url: https://maxroll.gg/poe2/resources/currency-guide
   - title: "Atlas passive tree data (RePoE)"
     url: https://repoe-fork.github.io/poe2/passive_skill_trees/Atlas.json
+  - title: "Vaal Temple Atziri Farming (Maxroll)"
+    url: https://maxroll.gg/poe2/currency/vaal-temple-atziri-farming
+  - title: "Patch 1.0 notes (Grinding Gear Games)"
+    url: https://pathofexile2.com/community/post/683
+  - title: "Patch 1.0.1 notes (Grinding Gear Games)"
+    url: https://pathofexile2.com/community/post/24252
+  - title: "League prices (poe.ninja)"
+    url: https://poe.ninja/poe2/economy
 ---
 
 ## How It Works
 
-Kill the corrupted monsters in the Vaal circles that appear in maps to collect Energized Crystals; six open a portal to the Vaal ruins. The Lira Vaal city, north on the Atlas, has guaranteed beacons and gives Fate of the Vaal Atlas points. In the temple console you place six rooms per run on an 80-square board and connect them. Rooms upgrade each other when placed next to the right neighbour (hold ALT on a room to see which), up to tier 3: higher tiers are harder and pay more. After each run part of the temple **destabilises** and disappears, much more after killing the Architect or Atziri.
+Kill the corrupted monsters in the Vaal circles that appear in maps to collect Energized Crystals; six open a portal to the Vaal ruins. The Lira Vaal city, north on the Atlas, has guaranteed beacons and gives Fate of the Vaal Atlas points. In the temple console you place six rooms per run on an 80-square board and connect them. Rooms upgrade each other when placed next to the right neighbour (hold ALT on a room to see which), up to tier 3 (tier 4 with the Transcendent Progress Atlas passive): higher tiers are harder and pay more. After each run about 10% of the rooms **destabilise** and disappear, and about 30% if you kill the Architect or Atziri.
+
+**Reaching Atziri** takes at least two runs. In the first, kill the Architect to receive the Royal Access Chamber; the temple must be area level 75 or higher. In a later run, connect your path to that chamber and fight her. Since 1.0, beating Atziri gives 3 Fate of the Vaal points.
 
 ```flow
 caption: "How a temple run works"
@@ -41,7 +51,7 @@ steps:
   - title: "Place six rooms"
     text: "On the 80-square board, place and connect six rooms per run."
   - title: "Upgrade by adjacency"
-    text: "Rooms next to the right neighbour upgrade, up to tier 3 (hold ALT to see which)."
+    text: "Rooms next to the right neighbour upgrade, up to tier 3, or 4 with an Atlas passive (hold ALT to see which)."
   - title: "Run the temple"
     text: "Higher tiers are harder and pay more; bonuses stack over the whole temple."
   - title: "Survive destabilisation"
@@ -59,7 +69,8 @@ steps:
 
 - Build a long chain of rooms (a "snake") around rarity and monster rooms, and lock its end with a Juatalotli's Medallion so the whole chain survives destabilisation.
 - Place the Architect early in a good spot, then skip him and Atziri while the temple is growing: both wipe large parts of it.
-- Sell what the vaults give: Lineage Support gems, uniques, Tablets and Soul Cores.
+- **Or rush Atziri.** Maxroll's plan is a straight line of Path tiles to the far side of the temple, with extra rooms at its end and along it to take the destabilisation. Avoid the Architect until the line is built. She can then be fought about every other run, for a chance at Lineage Supports such as Atziri's Communion.
+- Sell what the vaults give: Lineage Support gems, uniques, Tablets and Soul Cores. Most cores are worth less than 1 Divine Orb. The exceptions are [[Jiquani's Thesis]] at about 75, [[Guatelitzi's Thesis]] at 60 and [[Quipolatl's Thesis]] at 7.
 - Double corruption is a gamble: use it on items you can afford to lose, or on cheap uniques that become valuable with the right outcome.
 
 ```loot
@@ -75,7 +86,7 @@ items:
     value: medium
   - item: "Soul Cores"
     use: "Sockets with strong modifiers"
-    sell: "Sell the valuable ones"
+    sell: "The Thesis cores are the valuable ones"
     value: medium
   - item: "Medallions"
     use: "Lock, upgrade, reroll or add rooms"
@@ -110,7 +121,8 @@ order:
     note: "Or a Medallion while you are still building your board."
   - Protected Treasures
   - Expanded Designs
-  - Secrets of the Ancients
+  - node: Secrets of the Ancients
+    note: "Since 1.0.1, each Terraforming Research Room lets you place one more Restricted Room of any type."
   - Royal Prerogative
   - Offerings to the Queen
   - Military Reinforcements

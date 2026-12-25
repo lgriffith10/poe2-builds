@@ -3,13 +3,13 @@ title: Oil Barrage Martial Artist
 class: Monk
 ascendancy: Martial Artist
 author: Exile Codex
-updated: 2026-11-15
-patch: "0.5.5"
+updated: 2026-12-25
+patch: "1.0"
 source:
   title: "Oil Barrage Martial Artist Build Guide"
   author: "havoc (Maxroll)"
   url: https://maxroll.gg/poe2/build-guides/oil-barrage-martial-artist-build-guide
-  updated: 2026-09-04
+  updated: 2026-12-11
 summary: "Monk Martial Artist who spends Power Charges on Oil Barrage's chaining, forking nova projectiles for screen-wide clear, refilled by Devour on Hollow Focus bells."
 tags: [talisman, elemental, crit, projectile, energy shield]
 damage: Elemental
@@ -40,8 +40,6 @@ skills:
     supports: [Practiced Combo, Rage III, Frantic Rapid Attacks, Magnified Area II]
   - gem: "Hand of Chayula"
     supports: [Freezing Mark, Elemental Weakness, Mark of Siphoning II, Charged Mark, Mark for Death II]
-  - gem: "Refutation"
-    supports: [Cooldown Recovery II, Efficiency II, Prolonged Duration II, Mobility, Rapid Casting II]
   - gem: "Wind Dancer"
     supports: [Magnified Area II, Relentless Stun, Enduring Impact II, Rage III, Blinding Potency]
   - gem: "Ghost Dance"
@@ -126,7 +124,7 @@ leveling:
         skills:
           - gem: "Pounce"
           - gem: "Storm Wave"
-            supports: [Rage I, Elemental Armament II, Branching Fissures I]
+            supports: [Rage I, Elemental Armament II]
           - gem: "Glacial Cascade"
             supports: [Concentrated Area, Elemental Armament II]
           - gem: "Frozen Locus"
@@ -146,7 +144,7 @@ leveling:
           - gem: "Pounce"
             supports: [Cooldown Recovery II]
           - gem: "Storm Wave"
-            supports: [Rage II, Elemental Armament II, Branching Fissures I]
+            supports: [Rage II, Elemental Armament II]
           - gem: "Glacial Cascade"
             supports: [Concentrated Area, Elemental Armament II, Elemental Focus]
           - gem: "Frozen Locus"
@@ -166,7 +164,7 @@ leveling:
           - gem: "Pounce"
             supports: [Cooldown Recovery II]
           - gem: "Storm Wave"
-            supports: [Rage II, Elemental Armament II, Branching Fissures I]
+            supports: [Rage II, Elemental Armament II]
           - gem: "Glacial Cascade"
             supports: [Concentrated Area, Elemental Armament II, Elemental Focus]
           - gem: "Frozen Locus"
@@ -197,8 +195,6 @@ leveling:
             supports: [Practiced Combo, Rage III, Frantic Rapid Attacks]
           - gem: "Hand of Chayula"
             supports: [Freezing Mark, Elemental Weakness, Mark of Siphoning II]
-          - gem: "Refutation"
-            supports: [Cooldown Recovery II, Mobility, Efficiency II]
           - gem: "Wind Dancer"
             supports: [Magnified Area II, Relentless Stun, Enduring Impact II]
           - gem: "Ghost Dance"
@@ -253,9 +249,8 @@ rotations:
       - gem: "Devour"
         label: "Damage Buffs"
       - gem: "Rend"
-      - gem: "Refutation"
-        label: "As the Boss Spawns"
       - gem: "Hand of Chayula"
+        label: "As the Boss Spawns"
       - gem: "Whirling Assault"
       - gem: "Tempest Bell"
       - gem: "Oil Barrage"
@@ -303,6 +298,7 @@ gear:
   weapon2:
     base: Lunar Quarterstaff
     mods: [Increased Attack Speed, Additional Combo Gain]
+    runes: ["3× Soul Core of Quipolatl: 5% increased Attack Speed"]
 gearStages:
   campaign:
     helmet:
@@ -343,7 +339,7 @@ gearStages:
       mods: [Energy Shield, +Maximum Life]
       runes: ["Greater Desert Rune: +18% to Fire Resistance"]
     body:
-      base: Sleek Jacket
+      base: Reckoner Jacket
       mods: [Evasion Rating, Energy Shield, Evasion and Energy Shield]
       runes: ["2× Greater Iron Rune: 18% increased Armour, Evasion and Energy Shield"]
     gloves:
@@ -369,6 +365,7 @@ gearStages:
     weapon2:
       base: Lunar Quarterstaff
       mods: [Increased Attack Speed]
+      runes: ["3× Soul Core of Quipolatl: 5% increased Attack Speed"]
   endgame:
     weapon:
       base: Spiny Talisman
@@ -403,6 +400,7 @@ gearStages:
     weapon2:
       base: Lunar Quarterstaff
       mods: [Increased Attack Speed, Additional Combo Gain]
+      runes: ["2× Soul Core of Quipolatl: 5% increased Attack Speed"]
   minmax:
     weapon:
       base: Spiny Talisman
@@ -438,6 +436,7 @@ gearStages:
     weapon2:
       base: Lunar Quarterstaff
       mods: [Increased Attack Speed, Additional Combo Gain]
+      runes: ["3× Soul Core of Quipolatl: 5% increased Attack Speed"]
 passives:
   attribute: str
   path:
@@ -460,6 +459,7 @@ passives:
     - "The Hollowkeeper"
     - "Shimmering"
   ascendancy: [Hollow Focus Technique, Way of the Stonefist, Runic Meridians, Way of the Mountain]
+  weaponSet1: [Killer Instinct, Moment of Truth, Blinding Strike]
 farming:
   clear: 3
   single: 3
@@ -470,33 +470,35 @@ farming:
 ---
 ## How It Works
 
-[[Oil Barrage]] consumes Power Charges to fire chaining, forking nova projectiles across the screen. To sustain the charges, [[Devour]] the bells from [[Hollow Focus]] or the corpses of slain enemies; later, Thaumaturgic Generator, Way of the Stonefist gloves with Power Charge on crit and Ailith's Chimes on Hollow Focus automate it. Hollow Focus Technique is mandatory: you Devour a bell to start each map. [[Hand of Chayula]] applies Freezing Mark and Elemental Weakness, and [[Frost Bomb]] applies Exposure.
+[[Oil Barrage]] consumes Power Charges to fire chaining, forking nova projectiles across the screen. To sustain the charges, [[Devour]] the bells from [[Hollow Focus]] or the corpses of slain enemies; later, Thaumaturgic Generator, Way of the Stonefist gloves with Power Charge on crit and Ailith's Chimes on Hollow Focus automate it. Hollow Focus Technique is mandatory: you Devour a bell to start each map. Since 1.0, an empowered Oil Barrage gains no Power Charges while you are using it, so refill between volleys. [[Hand of Chayula]] applies Freezing Mark and Elemental Weakness, and [[Frost Bomb]] applies Exposure.
 
 Defences are a large energy shield pool layered with evasion and deflection, and killing monsters off-screen before they reach you. No unique is required; Forgotten Warden is a common pick to shore up defences.
+
+The source guide still carries its 0.5.5 label. This version leaves out the gems that 1.0 removed: Refutation, Pinpoint Critical and Branching Fissures I.
 
 ## Leveling
 
 Level with the strongest Monk skills and swap to Oil Barrage in early maps. Rush Hollow Palm Technique by level 13 so you do not need a quarterstaff.
 - **Act 1.** [[Frozen Locus]] from level 2, detonated from a distance by the large final spike of [[Glacial Cascade]].
-- **Act 2.** [[Storm Wave]] detonates Frozen Locus for clear. On bosses, build freeze with Frozen Locus and Storm Wave, freeze with [[Wave of Frost]], then consume the freeze with Glacial Cascade's spike: 250% or 425% more damage.
+- **Act 2.** [[Storm Wave]] detonates Frozen Locus for clear. On bosses, build freeze with Frozen Locus and Storm Wave, freeze with [[Wave of Frost]], then consume the freeze with Glacial Cascade's spike: 250% more damage at gem level 1, up to 345% at level 20.
 - [[Herald of Ice]] at level 10 and [[Herald of Thunder]] in Act 3. [[Pounce]] (from a Changeling Talisman in Act 1) gives mobility and Predator's Mark.
 - Save the guaranteed Greater Jeweller's Orb from Act 4 for Oil Barrage.
-- Gear: + Melee levels on gloves and amulet, flat elemental damage to attacks on gloves and rings, life and resistances, 20-30% movement speed boots. Horns of Bynden and Luminous Pace in trade leagues.
+- Gear: + Melee levels on gloves and amulet, flat elemental damage to attacks on gloves and rings, life and resistances, 20-30% movement speed boots. Horns of Brynden and Luminous Pace in trade leagues.
 
 ## Playstyle
 
 **Mapping.** Devour a bell at the start of the map, then clear with Oil Barrage, Devouring bells and corpses as needed. If playing aggressively is hard, avoid rolling into packs and let the projectiles chain and fork from a distance.
 
-**Bossing.** Hand of Chayula and Frost Bomb, then channel Oil Barrage. Avoid [[Refutation]] while clearing to prevent heavy stuns.
+**Bossing.** Take your charges and buffs first with [[Devour]] and [[Rend]], then use Hand of Chayula as the boss spawns. Build combo with [[Whirling Assault]] to place [[Tempest Bell]]: the bells give Oil Barrage more targets to chain and fork from. Then channel Oil Barrage.
 
 ## Endgame Progression
 
 **Swapping to Oil Barrage (early maps).** Basic upgrades cost 1 to 2 Exalted Orbs per slot. Get a 300+ elemental DPS Spiny Talisman (or one with similar critical chance) for 5 to 20 Exalted Orbs, plus 10 to 20 for augments or a Perfect Essence of Battle. To craft it, use Transmutation and Augmentation on normal bases, then a Regal Orb once you hit an elemental damage modifier. Uncut Skill Gems (level 14) and Uncut Support Gems (level 5) drop more often in maps.
 - Use Nova Projectiles I on Oil Barrage: Nova Projectiles II stops you from socketing all your gems.
 - Until Thaumaturgic Generator or Power Charge gloves, Blasphemy with Repulsion, Living Lightning II, Culmination II and Ailith's Chimes generates more charges, at the cost of Charge Regulation and Ghost Dance.
-- Gloves after Way of the Stonefist, in this order: critical damage bonus (becomes base critical chance), attack speed (becomes Onslaught on hit), flat damage (becomes damage as extra), percent defences (become more global evasion and energy shield). Arcane Surge on crit (becomes Power Charge on crit) comes in the endgame. Runeforge the Fists of Stone at the Verisium Anvil to cast Refutation.
+- Gloves after Way of the Stonefist, in this order: critical damage bonus (becomes base critical chance), attack speed (becomes Onslaught on hit), flat damage (becomes damage as extra), percent defences (become more global evasion and energy shield). Arcane Surge on crit (becomes Power Charge on crit) comes in the endgame.
 
-**Level 77+.** Upgrades of 5 to 10 Exalted Orbs per slot, a talisman with + Melee or Attack levels and 380+ elemental DPS (10 to 50 Exalted Orbs, or 1 to 2 Divine Orbs), level 17-18 uncut gems, and the third and fourth ascendancies. **Instill Thaumaturgic Generator on the amulet** for charge generation (again whenever you change amulets). A Forgotten Warden for survivability: link Oil Barrage in its Spirit Vessel for single target, plus Romira's Requital and, last, Amanamu's Tithe. Time-Lost jewels with critical chance and damage. At 50%+ critical chance, swap Pinpoint Critical for Elemental Armament II.
+**Level 77+.** Upgrades of 5 to 10 Exalted Orbs per slot, a talisman with + Melee or Attack levels and 380+ elemental DPS (10 to 50 Exalted Orbs, or 1 to 2 Divine Orbs), level 17-18 uncut gems, and the third and fourth ascendancies. **Instill Thaumaturgic Generator on the amulet** for charge generation (again whenever you change amulets). A Forgotten Warden for survivability: link Oil Barrage in its Spirit Vessel for single target, plus Romira's Requital and, last, Amanamu's Tithe. Time-Lost jewels with critical chance and damage. Elemental Armament II goes on Oil Barrage at this stage.
 
 **Late maps to endgame.** A 490+ elemental DPS talisman with 15%+ critical chance and + levels, 150% increased item rarity, 35%+ movement speed boots with evasion and deflection, a better Forgotten Warden, 3-4 mod Time-Lost jewels, close to 100% critical chance on Oil Barrage, and level 19-20 gems at 20% quality.
 

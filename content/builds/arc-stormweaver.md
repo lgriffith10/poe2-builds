@@ -3,13 +3,13 @@ title: Arc Stormweaver
 class: Sorceress
 ascendancy: Stormweaver
 author: Exile Codex
-updated: 2026-11-07
-patch: "0.5.5"
+updated: 2026-12-25
+patch: "1.0"
 source:
   title: "Arc Stormweaver Build Guide"
   author: "havoc (Maxroll)"
   url: https://maxroll.gg/poe2/build-guides/arc-stormweaver-build-guide
-  updated: 2026-09-04
+  updated: 2026-12-11
 summary: "Lightning Sorceress chaining Arc through packs, amplified by Orb of Storms' Lightning Infusions and Mana Tempest, on a large energy shield pool."
 tags: [caster, lightning, energy shield, self-found]
 damage: Lightning
@@ -47,9 +47,9 @@ skills:
   - gem: "Archmage"
     supports: [Lightning Mastery]
   - gem: "Siphon Elements"
-    supports: [Harmonic Remnants II, Remnant Potency III, Clarity I]
+    supports: [Harmonic Remnants II, Clarity I]
   - gem: "Mana Remnants"
-    supports: [Harmonic Remnants II, Remnant Potency III]
+    supports: [Harmonic Remnants II]
 leveling:
   - name: "Campaign"
     steps:
@@ -153,7 +153,7 @@ leveling:
           - gem: "Arctic Armour"
             supports: [Deep Freeze, Freeze]
           - gem: "Mana Remnants"
-            supports: [Harmonic Remnants II, Remnant Potency III]
+            supports: [Harmonic Remnants II]
       - name: "Act 5 / End of Campaign"
         skills:
           - gem: "Sigil of Power"
@@ -173,9 +173,9 @@ leveling:
           - gem: "Arctic Armour"
             supports: [Deep Freeze, Freeze]
           - gem: "Mana Remnants"
-            supports: [Harmonic Remnants II, Remnant Potency III]
+            supports: [Harmonic Remnants II]
           - gem: "Siphon Elements"
-            supports: [Harmonic Remnants II, Remnant Potency III, Clarity I]
+            supports: [Harmonic Remnants II, Clarity I]
       - name: "Early Maps"
         skills:
           - gem: "Sigil of Power"
@@ -193,9 +193,9 @@ leveling:
           - gem: "Archmage"
             supports: [Lightning Mastery]
           - gem: "Siphon Elements"
-            supports: [Harmonic Remnants II, Remnant Potency III, Clarity I]
+            supports: [Harmonic Remnants II, Clarity I]
           - gem: "Mana Remnants"
-            supports: [Harmonic Remnants II, Remnant Potency III]
+            supports: [Harmonic Remnants II]
     rotations:
       - name: "Arc Clear"
         steps:
@@ -260,7 +260,7 @@ gear:
   offhand:
     base: Sacred Focus
     mods: [Energy Shield, +Level of all Spell Skills, Lightning Resistance, +Maximum Mana]
-    runes: ["Soul Core of Citaqualotl: 40% increased Elemental Damage with Attacks"]
+    runes: ["Soul Core of Citaqualotl: +6% to all Elemental Resistances"]
   helmet:
     base: Kamasan Tiara
     mods: [Energy Shield, Fire Resistance, Critical Hit Chance]
@@ -291,18 +291,18 @@ gear:
     mods: [+Maximum Mana, Cold Resistance, Lightning Resistance]
   weapon2:
     base: Chiming Staff
-    mods: [Increased Cast Speed, +Level of all Spell Skills]
+    mods: [Increased Cast Speed, +Maximum Mana, +Level of all Spell Skills]
     runes: ["2× Greater Inspiration Rune: 30% increased Mana Regeneration Rate"]
 gearStages:
   campaign:
     weapon:
       base: Voltaic Staff
       mods: [+Level of all Lightning Spell Skills, Increased Spell Damage, Increased Lightning Damage, Gain Damage as Extra Lightning]
-      runes: ["Greater Storm Rune: Gain 10% of Damage as Extra Lightning Damage", "Greater Glacial Rune: Gain 10% of Damage as Extra Cold Damage"]
+      runes: ["Greater Storm Rune: Gain 16% of Damage as Extra Lightning Damage", "Greater Glacial Rune: Gain 16% of Damage as Extra Cold Damage"]
     helmet:
       base: Vermeil Circlet
       mods: [Energy Shield]
-      runes: ["Mind Rune"]
+      runes: ["Mind Rune: +30 to maximum Mana"]
     body:
       base: Altar Robe
       mods: [+Spirit, Energy Shield]
@@ -334,11 +334,11 @@ gearStages:
     weapon:
       base: Attuned Wand
       mods: [Increased Spell Damage, +Level of all Lightning Spell Skills, Gain Damage as Extra Lightning]
-      runes: ["Greater Iron Rune: 30% increased Spell Damage"]
+      runes: ["Greater Iron Rune: 50% increased Spell Damage"]
     offhand:
       base: Sacred Focus
       mods: [Energy Shield, +Level of all Spell Skills, Lightning Resistance, +Maximum Mana]
-      runes: ["Soul Core of Citaqualotl: 40% increased Elemental Damage with Attacks"]
+      runes: ["Soul Core of Citaqualotl: +6% to all Elemental Resistances"]
     helmet:
       base: Kamasan Tiara
       mods: [Energy Shield, Fire Resistance, Critical Hit Chance]
@@ -379,7 +379,7 @@ gearStages:
     offhand:
       base: Tasalian Focus
       mods: [Lightning Resistance, +Maximum Mana, Energy Shield, Spell Critical Hit Chance, +Level of all Spell Skills]
-      runes: ["Soul Core of Citaqualotl: 40% increased Elemental Damage with Attacks"]
+      runes: ["Soul Core of Citaqualotl: +6% to all Elemental Resistances"]
     helmet:
       base: Ancestral Tiara
       mods: [Energy Shield, Critical Hit Chance, Fire Resistance]
@@ -420,7 +420,7 @@ gearStages:
     offhand:
       base: Tasalian Focus
       mods: [Energy Shield, Increased Spell Damage, +Maximum Mana, Increased Cast Speed, Critical Damage Bonus, +Level of all Spell Skills]
-      runes: ["2× Greater Mind Rune: Leeches 4% of Physical Damage as Mana"]
+      runes: ["2× Greater Mind Rune: +40 to maximum Mana"]
     helmet:
       base: Ancestral Tiara
       mods: [Energy Shield, +Maximum Mana, Critical Hit Chance, +Intelligence]
@@ -430,7 +430,7 @@ gearStages:
       runes: ["4× Soul Core of Citaqualotl: +6% to all Elemental Resistances"]
     gloves:
       base: Sirenscale Gloves
-      mods: [Energy Shield, +Maximum Mana, Critical Damage Bonus, Fire Resistance]
+      mods: [Energy Shield, +Maximum Mana, Critical Damage Bonus, Fire Resistance, Increased Effect of Socketed Items]
       runes: ["Kurgal's Gaze: 40% increased effect of Arcane Surge on you", "Thane Grannell's Rune of Mastery: 30% increased Magnitude of Non-Damaging Ailments you inflict", "Fenumus' Rune of Spinning: 8% increased Cast Speed"]
     boots:
       base: Sekhema Sandals
@@ -471,6 +471,7 @@ passives:
     - "Everlasting Infusions"
     - "Empowering Infusions"
   ascendancy: [Strike Twice, Constant Gale, Storm's Recollection]
+  weaponSet1: [Critical Overload, Anticipation, Moment of Truth]
 farming:
   clear: 3
   single: 3
@@ -485,15 +486,23 @@ farming:
 ---
 ## How It Works
 
-[[Arc]] is both the clear and the single-target skill: it chains between enemies. [[Orb of Storms]] adds damage on its own and generates Lightning Infusions that greatly amplify Arc. On weapon set 1, [[Mana Tempest]] grants extra lightning damage and makes spells split to more targets, at the cost of a higher mana drain inside its radius; pick up remnants from [[Mana Remnants]] to sustain it. On weapon set 2, [[Frost Bomb]] applies exposure (link Long Fuse and Prolonged Duration to apply more of it) and [[Elemental Weakness]] lowers resistances further.
+[[Arc]] is both the clear and the single-target skill: it chains between enemies. [[Orb of Storms]] adds damage on its own and leaves a Lightning Infusion when it expires. An Arc that consumes one deals 100% more damage and chains more. Since 1.0 the base damage of Arc is higher, the infusion bonus is lower (it was 200%), and Orb of Storms infusions come to you on their own. On weapon set 1, [[Mana Tempest]] grants extra lightning damage and makes spells split to more targets, at the cost of a higher mana drain inside its radius; pick up remnants from [[Mana Remnants]] to sustain it. On weapon set 2, [[Frost Bomb]] applies exposure (link Long Fuse and Prolonged Duration to apply more of it) and [[Elemental Weakness]] lowers resistances further.
 
-Stormweaver's Strike Twice, Constant Gale and Storm's Recollection complete the setup.
+Stormweaver's Strike Twice, Constant Gale and Storm's Recollection complete the setup. Strike Twice lets you shock an enemy twice. For the fourth point, the source guide takes Heavy Snows, which chills twice and gives you more time to dodge. Refracted Infusion (more infusions) and Force of Will (mana recovery) are the alternatives. In 1.0.1, Shaper of Winter was merged into Shaper of Storms, which now connects to both Heavy Snows and Strike Twice. This build uses neither version, so its points do not change.
+
+## Leveling
+
+- **Start.** Use [[Spark]], with [[Flame Wall]] and [[Frost Bomb]] on bosses. A Voltaic Staff gives Lightning Bolt: link it to Unleash for a burst. Add [[Orb of Storms]] when it becomes available.
+- **Level 14.** Switch to Arc. Cast Orb of Storms, then Arc. Before a boss spawns, cast Orb of Storms twice and let it expire for infusions.
+- **Level 22.** Add [[Elemental Weakness]] and [[Mana Tempest]].
+- **Level 25.** Put a Chiming Staff on weapon set 2 for [[Sigil of Power]].
+- **Ascendancy.** Take Constant Gale from the Trial of the Sekhemas early in Act 2, then Strike Twice around level 40.
 
 ## Playstyle
 
-**Mapping.** Place [[Orb of Storms]] and cast [[Arc]] into packs.
+**Mapping.** Place [[Orb of Storms]] and cast [[Arc]] into packs. Add [[Mana Tempest]] for large ones. Cast only Arc, Orb of Storms and Mana Tempest on weapon set 1, and everything else on set 2.
 
-**Bossing.** Curse with [[Elemental Weakness]], drop [[Frost Bomb]], activate [[Mana Tempest]] and [[Sigil of Power]], then alternate [[Orb of Storms]] and [[Arc]].
+**Bossing.** Before the boss spawns, place [[Sigil of Power]] and let two casts of [[Orb of Storms]] expire. As it spawns, curse with [[Elemental Weakness]], drop [[Frost Bomb]], recast Orb of Storms and attack with [[Arc]]. Start [[Mana Tempest]] only after you have picked up a few Mana Remnants.
 
 ## Endgame Progression
 
@@ -508,13 +517,13 @@ Stormweaver's Strike Twice, Constant Gale and Storm's Recollection complete the 
 - Gems: equip Archmage as soon as possible and stack mana for its damage. 5-link Arc with a Greater Jeweller's Orb and 4-link everything else.
 
 **Endgame.**
-- Arbiter's Ignition linked to Living Bomb generates Elemental Archon, so Archon of the Storm can go. 6-link Arc with a Perfect Jeweller's Orb, 5-link the rest.
+- Arbiter's Ignition linked to Living Bomb generates Elemental Archon, so Archon of the Storm can go. In 1.0, Living Bomb can be active on several enemies at once. 6-link Arc with a Perfect Jeweller's Orb, 5-link the rest.
 - Wand with more + levels, socketed with Hedgewitch Assandra's Rune of Wisdom. Amulet instilled with Lightning Rod, 20% quality from Neural Catalysts.
 - Rings with mana from Perfect Essence of the Mind. Helmet with 300+ energy shield, critical chance, the desecrated "increased effect of Arcane Surge on You" modifier and a Soul Core of Zalatl.
 - From Nothing (Eldritch Battery) saves many passive points: high priority.
 - Lavianga's Spirits removes mana flask spam, but needs 30%+ critical chance to keep generating Mana Remnants.
 
-**Aspirational and min-max.** Breach rings for maximum mana, a focus with + Spell levels and mana, Headhunter for clear and attributes, a Megalomaniac with useful notables (Frazzled, The Spring Hare, Calibration, Momentum), Dialla's Desire on Archmage and Uhtred's Augury on Mana Remnants. Min-max moves to Atziri's Splendour and sanctified, corrupted items. The source guide calls the aspirational set a league-long goal.
+**Aspirational and min-max.** Breach rings for maximum mana, a focus with + Spell levels and mana, Headhunter for clear and attributes, a Megalomaniac with useful notables (Frazzled, The Spring Hare, Momentum), Dialla's Desire on Archmage and Uhtred's Augury on Mana Remnants. Min-max moves to Atziri's Splendour and sanctified, corrupted items. The source guide calls the aspirational set a league-long goal.
 
 ## Gear Priorities
 
@@ -526,8 +535,8 @@ The source guide eventually six-links Arc with a Perfect Jeweller's Orb and five
 
 **How do I improve my mana sustain?** Cost efficiency is the strongest fix: take Efficient Casting and Conservative Casting on the tree, or temporarily link [[Efficiency II]] if your damage can spare a link. If remnants run short in boss fights, take Storm's Recollection as your third ascendancy point, aim for 30% or more critical hit chance, and consider Arcane Remnants and Empowering Remnants. If [[Mana Tempest]] is the drain, only activate it after you have picked up several [[Mana Remnants]]. Force of Will as the fourth ascendancy point, pressing a mana flask, mana regeneration and mana on kill (for clearing) are the next options.
 
-**How do I get more Lightning Infusions?** Make sure [[Orb of Storms]] is linked to [[Harmonic Remnants II]]. Refracted Infusion (fourth ascendancy point) makes [[Frost Bomb]], [[Living Bomb]] and [[Siphon Elements]] generate many more, and the Infusing Power, Everlasting Infusions, Shocking Limit and Infused Limits notables add more or keep them longer. If a boss is slow to appear, pre-cast Orb of Storms and let it expire so you start the fight with maximum infusions.
+**How do I get more Lightning Infusions?** Keep [[Orb of Storms]] rolling: each one leaves an infusion when it expires. [[Harmonic Remnants II]] now only helps you pick up remnants from further away (60%); it lost its chance for an extra remnant in 1.0. Refracted Infusion (fourth ascendancy point) makes [[Frost Bomb]], [[Living Bomb]] and [[Siphon Elements]] generate many more, and the Infusing Power, Everlasting Infusions, Shocking Limit and Infused Limits notables add more or keep them longer. If a boss is slow to appear, pre-cast Orb of Storms and let it expire so you start the fight with maximum infusions.
 
-**What combo mistakes cost the most damage?** Skills on the wrong weapon set, not walking over Lightning Infusions and Mana Remnants, activating Mana Tempest too early, skipping [[Sigil of Power]], letting [[Orb of Storms]] or [[Frost Bomb]] lapse, and mistiming [[Elemental Weakness]]. Elemental Archon should be triggered with Elemental Weakness early on and with [[Living Bomb]] later.
+**What combo mistakes cost the most damage?** Skills on the wrong weapon set, not picking up Mana Remnants, activating Mana Tempest too early, skipping [[Sigil of Power]], letting [[Orb of Storms]] or [[Frost Bomb]] lapse, and mistiming [[Elemental Weakness]]. Elemental Archon should be triggered with Elemental Weakness early on and with [[Living Bomb]] later.
 
 **How do I die less?** Your defences are a large energy shield pool, staying at range, and Heavy Snows (which needs gain as extra cold damage) to slow monsters. Weave in and out of combat so energy shield can recharge, and take more faster start of energy shield recharge if needed. Upgrade armour bases for energy shield, cap elemental resistances, and carry the charm that matches the threat (resistance, Amethyst for chaos, Stone for stuns, Thawing for freeze, Dousing for ignites, Staunching for bleeds).

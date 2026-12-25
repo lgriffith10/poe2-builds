@@ -1,5 +1,5 @@
 ---
-summary: "Huntress commandante de serviteurs qui combine le Wild Protector du Spirit Walker et une armée de squelettes, très résistante après Chaos Inoculation."
+summary: "Huntress commandante de serviteurs qui réunit le Wild Protector du Spirit Walker, un boss unique apprivoisé et quelques squelettes, très résistante après Chaos Inoculation."
 tags: [serviteurs, compagnon, bouclier d'énergie, début de ligue]
 damage: Physique
 playstyle: Serviteurs
@@ -9,61 +9,85 @@ pros:
   - Résistante avec Chaos Inoculation
   - Passe aux serviteurs tôt, dès l'acte 2
 cons:
-  - Tout le monde n'aime pas les builds de serviteurs
-  - Montée en niveau sans serviteurs aux actes 1 et 2
-  - Nécessite un compagnon apprivoisé précis
+  - "Tout le monde n'aime pas les builds de serviteurs"
+  - "Montée en niveau sans serviteurs à l'acte 1 et au début de l'acte 2"
+  - "Nécessite des compagnons apprivoisés précis"
+skillNotes:
+  "Tame Beast": "Soutiens du compagnon principal (Mighty Silverfist, puis Zekoa). La bête Haste Aura prend les mêmes avec Minion Splash II"
+  "Wild Protector": "Compagnon permanent de votre première ascendance"
+  "Pain Offering": "À lancer sur un Skeletal Warrior : plus de dégâts et de vitesse d'attaque pour les compagnons"
+  "Sniper's Mark": "Applique un choc à la cible et brise son armure plus vite"
+  "Wind Dancer": "Défense en plus dès les premières cartes"
+  "Despair": "Malédiction ; plus forte avec l'Evergrasping Ring"
+  "Skeletal Warrior": "Corps en première ligne et cible de Pain Offering"
+  "Skeletal Cleric": "Soigne l'armée et renforce Muster"
+  "Ghost Dance": "Récupération de bouclier d'énergie"
+  "Convalescence": "Remplace Ravenous Swarm une fois Chaos Inoculation pris"
 ---
 
 ## Fonctionnement
 
-Le [[Wild Protector]] du Spirit Walker et les notables d'ascendance The Natural Order et The Catha's Balance renforcent vos compagnons, tandis qu'une armée de squelettes ([[Skeletal Warrior]], [[Skeletal Sniper]], [[Skeletal Cleric]]) et un compagnon apprivoisé se chargent du combat. [[Pain Offering]] renforce l'armée, [[Despair]] et [[Sniper's Mark]] affaiblissent les cibles.
+Le [[Wild Protector]] du Spirit Walker et le notable The Natural Order confient les dégâts à vos compagnons. Le premier porte la campagne. Le second permet à [[Tame Beast]] de capturer des boss bêtes uniques, et The Mórrigan's Balance donne ensuite à chaque compagnon des dégâts d'attaque égaux à 60 % de ceux de votre arme principale. Quelques squelettes ([[Skeletal Warrior]], [[Skeletal Cleric]]) bloquent les ennemis, soignent et servent de cible à [[Pain Offering]]. [[Despair]] et [[Sniper's Mark]] affaiblissent les boss.
 
 ## Montée en niveau
 
-Les premiers niveaux se jouent avec [[Twister]] et [[Whirling Slash]]. Dès que vous trouvez une arbalète, passez aux grenades : [[Explosive Grenade]] pour de gros dégâts de feu en zone (ajoutez [[Multishot I]] tôt) et Flash Grenade pour les groupes faibles et les étourdissements. [[Frost Bomb]] applique l'exposition, et [[War Banner]] est un gros bonus sur cible unique dès que vous avez une gemme d'esprit. Le guide source passe aux serviteurs à l'acte 2.
+Les deux ou trois premiers niveaux se jouent avec [[Whirling Slash]] et [[Twister]] : lancez [[Twister]] à l'intérieur du tourbillon. Trouvez une Makeshift Crossbow ou achetez-la à Renly dès que possible, puis passez aux grenades. [[Explosive Grenade]] inflige des dégâts de feu en zone, [[Flash Grenade]] avec [[Lightning Attunement]] tue les groupes faibles et étourdit, [[Permafrost Bolts]] nettoie les packs, et [[War Banner]] est un gros bonus contre les boss.
+
+Vers le niveau 22, juste après votre première ascendance à l'acte 2, réattribuez tout vers les serviteurs (environ 7 000 pièces d'or). Abandonnez les grenades, prenez [[Wild Protector]], [[Ravenous Swarm]], [[Pain Offering]], [[Freezing Mark]] et autant de [[Skeletal Sniper]]s que votre Esprit le permet. Aux actes 5 et 6, échangez les Snipers contre des [[Skeletal Cleric]]s, et [[Freezing Mark]] contre [[Sniper's Mark]] dès que vous avez [[Charged Mark]].
 
 ## Gameplay
 
-**Serviteurs.** Lancez [[Pain Offering]] sur un [[Skeletal Warrior]] ou un [[Skeletal Sniper]] pour renforcer toute l'armée, marquez les boss avec [[Sniper's Mark]] et laissez les serviteurs travailler.
+Lancez [[Pain Offering]] sur un [[Skeletal Warrior]] pour accélérer vos compagnons, puis posez [[Sniper's Mark]] et [[Despair]] sur les rares et les boss. Les compagnons font le reste.
 
 ## Compagnons
 
-Votre plus gros dégât vient d'une bête capturée avec [[Tame Beast]] : affaiblissez une bête rare, utilisez la compétence sur elle, et elle devient une gemme « Companion » qui garde les modificateurs rares de la bête. Désactivez vos serviteurs avant de commencer, sinon ils la tueront avant que vous puissiez l'apprivoiser.
+Votre plus gros dégât vient d'une bête capturée avec [[Tame Beast]] : affaiblissez-la, utilisez la compétence sur elle, et elle devient une gemme « Companion » qui garde ses modificateurs rares. Désactivez d'abord vos serviteurs, sinon ils la tueront.
 
-**Compagnon principal.** The Natural Order (deuxième ascension) permet à [[Tame Beast]] de capturer des boss bêtes uniques. Une fois que vous avez aussi le notable Easy Going et le keystone Trusted Kinship, apprivoisez le **Mighty Silverfist** dans les **Ruines de la jungle** (Jungle Ruins, acte 3). En cartes, remplacez-le par **Zekoa, the Headcrusher** (cartes Rupture et Riverside), idéalement avec plusieurs modificateurs rares, « Extra Crits » en priorité.
+**Compagnon principal.** Avec The Natural Order (deuxième ascendance), le notable Easy Going et le keystone Trusted Kinship, apprivoisez le **Mighty Silverfist** dans les **Ruines de la jungle** (Jungle Ruins, acte 3). En cartes, remplacez-le par **Zekoa, the Headcrusher** (cartes Rupture et Riverside).
 
-**Obtenir un bon Zekoa.** Placez une Cruel Hegemony et deux tablettes rares différentes avec « Unique Monsters have 1 additional Rare Modifier » dans le Map Device avec la carte : Zekoa a alors au moins trois modificateurs. Lisez-les sous sa barre de vie avant de l'apprivoiser. Les bons modificateurs, du meilleur au moins bon : Extra Crits, Extra Physical Damage Aura, Enraged, Hasted, et dégâts de feu, froid, foudre ou chaos supplémentaires. Les cartes Vaal City acceptent quatre tablettes rares : associez le modificateur de monstre unique à celui qui garantit un boss vaal unique, et cherchez le **Croilla Sergeant**, du même type de boss que le Silverfist et Zekoa.
+**Obtenir un bon Zekoa.** Utilisez trois ou quatre tablettes rares différentes avec « Unique Monsters have 1 additional Rare Modifier » sur la carte : Zekoa a alors au moins trois modificateurs. Enraged et Extra Crits sont les meilleurs, puis Extra Physical Damage Aura, puis Hasted et les dégâts de feu, froid, foudre ou chaos supplémentaires. Les cartes Vaal City acceptent quatre tablettes rares : associez ce modificateur à celui qui garantit un boss vaal unique, et cherchez le **Croilla Sergeant**, du même type de boss.
 
-**Second compagnon.** Pendant la campagne, [[Wolf Pack]] est le choix simple. Après la campagne, allez au « Troubled Camp » des **Landes infestées** (Infested Barrens) : une ou deux bêtes rares apparaissent près du checkpoint. Utilisez « Respawn at checkpoint » pour relancer leurs modificateurs jusqu'à en obtenir une avec **Haste Aura** (pas « Hasted »), apprivoisez-la et soutenez-la avec [[Loyalty]].
+**Second compagnon.** Pendant la campagne, [[Wolf Pack]] est le choix simple. En premières cartes, allez au « Troubled Camp » des **Landes infestées** (Infested Barrens) : une ou deux bêtes rares apparaissent près du checkpoint. Utilisez « Respawn at checkpoint » pour les relancer jusqu'à en avoir une avec **Haste Aura** (pas « Hasted »). Une bête de mêlée rapide est idéale. En fin de partie, [[Wolf Pack]] revient pour la vitesse de nettoyage : 9 ou 10 loups avec [[Tecrod's Revenge]].
 
 Des Gemcutter's Prisms sur les deux gemmes Companion réduisent l'Esprit qu'elles réservent. Les emplacements de soutien du [[Wild Protector]] viennent avec votre niveau : quatre au niveau 65, le dernier au niveau 90.
 
+## Défenses
+
+Bouclier d'énergie et évasion sur l'armure, bouclier d'énergie sur le reste. [[Ghost Dance]] et [[Wind Dancer]] arrivent en premières cartes. [[Loyalty]] sur le [[Wild Protector]] et Captivating Companionship réduisent les dégâts subis. Vers le niveau 92, avec environ 3 500 de bouclier d'énergie, prenez Chaos Inoculation et remplacez [[Ravenous Swarm]] par [[Convalescence]].
+
 ## Progression en endgame
 
-**Premières cartes.** Avec The Catha's Balance, vos compagnons utilisent les dégâts de votre arme : prenez un [[Tyranny's Grip]] Runemastered avec le plus de dégâts physiques possible (achetez-le, ou passez-le deux fois au Runemaster avec du Verisium Ore à l'établi de Dannig, à Kingsmarch) et placez-y une Greater Iron Rune. Faites l'onction de votre amulette avec High Alert, ou avec Warlord Leader si vous en avez les moyens (les alliés dans votre présence infligent 40 % de dégâts en plus). Les Fluxes (Blazing, Chilling, Crackling, Void) transforment une résistance en une autre pour les équilibrer.
+**Premières cartes.** The Mórrigan's Balance demande une arme à gros dégâts physiques : prenez un [[Tyranny's Grip]] Runemastered (achetez-le, ou passez-le deux fois au Runemaster avec du Verisium Ore à l'établi de Dannig, à Kingsmarch) et placez-y une Greater Iron Rune. Faites l'onction Armed Force ou Essence Infusion sur l'amulette. Les Fluxes (Blazing, Chilling, Crackling, Void) transforment une résistance en une autre pour les équilibrer.
 
-**Milieu et fin de partie.**
-- Trouvez une ceinture rare avec « Minion strikes have melee splash », puis remplacez [[Minion Splash II]] par [[Rapid Attacks II]].
-- Passez à un Trenchtimbre +2 Runeforged avec deux Greater Runes of Leadership.
-- Une fois Refutation obtenu, passez une ou deux pièces d'armure au Runeforge pour gagner du Ward, en choisissant la base qui perd le moins de bouclier d'énergie.
-- Faites l'onction Blood of Rage quand vous avez un joyau From Nothing avec le keystone Bulwark et un flacon de vie Blood of the Warrior.
-- Remplacez le compagnon Haste Aura par [[Wolf Pack]] pour la vitesse de nettoyage, et soutenez le compagnon principal avec [[Minion Mastery]]. [[Amanamu's Tithe]] sur le [[Skeletal Warrior]] est optionnel s'il est bon marché.
+**Milieu de partie (Chaos Inoculation).** Un [[Tyranny's Grip]] Runemastered à deux emplacements avec 195 à 200 % de dégâts physiques, un [[Evergrasping Ring]] et un anneau avec des modificateurs de serviteurs, une Falconer's Jacket ou Sleek Jacket, et Warlord Leader sur l'amulette. S'il vous reste de l'Esprit, soutenez le compagnon principal avec [[Tangmazu's Thurible]].
+
+**Fin de partie.**
+
+- Trouvez une ceinture avec « Minions' Strikes have Melee Splash », puis remplacez [[Minion Splash II]] par [[Rapid Attacks II]].
+- [[Pale Sovereign's Demand]] avec Greater Leadership Affinity est la grosse amélioration. Il faut sept objets avec un modificateur Minion : sceptre, casque, amulette, deux anneaux, ceinture et Trenchtimbre. Vos serviteurs gagnent alors Gigantic, Last Gasp et d'autres bonus. Ses affinités plus petites sont optionnelles.
+- Passez à un [[Trenchtimbre]] +2 Runeforged avec deux Greater Runes of Leadership.
+- [[Lavianga's Spirits]], [[The Fall of the Axe]] à la place d'un Stone Charm, Cadigan's Epiphany dans les gants et une Craiceann's Rune of Warding dans l'armure.
 - Les gemmes d'Intelligence peuvent rester au niveau 18 pour réduire les prérequis d'attributs.
 
-**Min-max.** Soit un sceptre avec de l'Esprit et une armure à trois préfixes défensifs (le choix du guide source, plus cher), soit une armure avec de l'Esprit et un sceptre avec un gros modificateur de dégâts élémentaires (plus de dégâts). Utilisez un Trenchtimbre +2 Runeforged à trois emplacements ou, mieux mais bien plus cher, une Grand Spear à très hauts dégâts. Blood of Rage et Gigantic Following sont tous deux indispensables : l'un en onction sur l'amulette, l'autre sur un Megalomaniac. Faites l'onction du casque avec Zarokh's Gift grâce à un Raven-Touched Shard.
+**Min-max.**
+
+- Soit un sceptre avec de l'Esprit et une armure à trois préfixes défensifs (le choix du guide source, plus cher), soit une armure avec de l'Esprit et un sceptre avec un gros modificateur de dégâts physiques (plus de dégâts).
+- Un [[Trenchtimbre]] +2 Runeforged à trois emplacements, ou une lance à gros dégâts, bien plus chère.
+- Blood of Rage et Warlord Berserker, l'un sur l'amulette et l'autre sur le casque avec un Raven-Touched Shard, donnent de la Rage à l'armée à chaque gorgée d'un flacon [[Blood of the Warrior]]. [[Rage III]] devient alors inutile. Ne buvez jamais à Rage pleine : rien ne se déclenche.
+- [[Uul-Netol's Embrace]] va sur [[Wolf Pack]] en cartes et sur le compagnon boss contre les boss ultimes.
 
 ## Priorités d'équipement
 
-Niveaux des serviteurs et bouclier d'énergie. Modificateurs de joyaux recommandés : chance et dégâts critiques des serviteurs, bouclier d'énergie maximum augmenté, zone d'effet de la présence et dégâts des serviteurs. [[Tyranny's Grip]] est l'arme du guide source.
++Niveau de toutes les compétences de serviteurs sur le sceptre, le casque et l'amulette d'abord, puis le bouclier d'énergie, l'évasion sur l'armure et les résistances. Les dégâts fixes pour les alliés sur le sceptre aident aussi beaucoup le [[Wild Protector]]. Sur les joyaux, cherchez le bouclier d'énergie maximum, la zone de présence, la vitesse d'attaque et d'incantation des serviteurs, et les dégâts des compagnons ou des serviteurs. [[Enfolding Dawn]] est l'unique utile en campagne, avec [[Soul Mantle]] comme option plus sûre au niveau 36.
 
 ## FAQ
 
-**Je meurs plus que je le voudrais. Que faire ?** Gardez les résistances élémentaires à 75 % et la résistance au chaos à +60 % ou plus (ignorez-la une fois Chaos Inoculation pris), et portez les bases avec le plus de bouclier d'énergie.
+**Je meurs trop souvent, que vérifier ?** Gardez les résistances élémentaires à 75 % et la résistance au chaos à +60 % ou plus (ignorez-la une fois Chaos Inoculation pris), et portez les bases avec le plus de bouclier d'énergie.
 
-**Pourquoi Wild Protector en première ascendance plutôt que The Natural Order ?** Le Wild Protector nettoie bien plus vite et encaisse bien mieux que les boss Crowbell ou Rathbreaker que vous pourriez apprivoiser tôt : leurs compétences ralentissent leur nettoyage et ils meurent facilement.
+**Pourquoi Wild Protector en première ascendance plutôt que The Natural Order ?** Le [[Wild Protector]] nettoie bien plus vite et encaisse bien mieux que les boss Crowbell ou Rathbreaker que vous pourriez apprivoiser tôt : leurs compétences ralentissent leur nettoyage et ils meurent facilement.
 
 **Le compagnon Haste Aura est-il obligatoire ?** Non. C'est le meilleur second compagnon, mais il peut être long à trouver ; pendant la campagne, [[Wolf Pack]] évite de perdre ce temps.
 
-**Combien de serviteurs de chaque type ?** Cela dépend de votre Esprit. À titre indicatif : à l'acte 2, 0-4 Skeletal Warriors, 1-5 Skeletal Snipers et le Wild Protector ; aux actes 3-4, 0-2 Warriors, 1-4 Snipers, le Silverfist et Wolf Pack ou la bête Haste Aura ; en début de cartes, 0-2 Warriors, 1 Sniper, le Wild Protector, le boss apprivoisé, la bête Haste Aura et 1-3 Skeletal Clerics. Les configurations milieu et fin de partie retirent le Sniper, et le min-max remplace la bête Haste Aura par Wolf Pack.
+**Combien de serviteurs de chaque type ?** Cela dépend de votre Esprit. À l'acte 2 : 0-4 Skeletal Warriors, 1-5 Skeletal Snipers, [[Ravenous Swarm]] et le Wild Protector. Aux actes 3-4 : 0-3 Warriors, 1-3 Snipers, la nuée, le Silverfist et Wolf Pack ou la bête Haste Aura. Aux actes 5-6, 1-4 Clerics remplacent les Snipers. En cartes : 0-2 Warriors, le Wild Protector, le boss apprivoisé, la bête Haste Aura et 1-3 Clerics. La configuration de fin de partie échange la bête Haste Aura contre Wolf Pack.
 
 **Que faut-il éviter avec Chaos Inoculation ?** Tout modificateur qui dit « Damage taken bypasses Energy Shield », comme le notable Heavy Buffer. Et n'utilisez jamais de flacon de mana avec « Removes 15% of Mana Recovered from Life when used ».

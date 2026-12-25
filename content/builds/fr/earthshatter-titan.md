@@ -1,71 +1,72 @@
 ---
-summary: "La configuration Titan la plus courante du ladder : des fissures d'Earthshatter qui éclatent encore et encore grâce à Aftershock et Branching Fissures, avec des hérauts pour nettoyer."
-tags: [corps à corps, masse, frappe au sol, physique, froid]
-damage: Physique / Froid
+summary: "Titan à la masse rapide et résistant pour les cartes : les fissures superposées d'Earthshatter et leurs répliques font le travail des explosions de piliers, avec Sunder sur l'armure brisée et Shroud, grâce à un set avec dague, pour se déplacer."
+tags: [corps à corps, masse, frappe au sol, physique, armure]
+damage: Physique / Feu
 playstyle: Corps à corps
 pros:
-  - "La compétence principale la plus jouée du Titan : 754 des 3 374 personnages Titan l'utilisent"
-  - "Liens très homogènes : plus de 90 % des joueurs partagent les mêmes soutiens"
-  - Les notables de taille et d'armure du Titan le rendent résistant
+  - "Très gros dégâts avec peu d'investissement"
+  - "Les répliques infligent les dégâts d'explosion des piliers : pas besoin de les faire exploser"
+  - "Résistant, avec beaucoup d'armure, du blocage et de la Force"
+  - "Shroud le rend mobile"
 cons:
-  - "Tiré d'un personnage du ladder niveau 99 : Mageblood est hors de portée de la plupart des joueurs"
-  - "Pas de guide rédigé à la source : la campagne vient d'un guide de leveling Maxroll d'un autre build"
-  - Frappes au sol lentes et lourdes par rapport aux builds à distance
+  - "Réservé à l'endgame : niveau 68 et campagne terminée"
+  - "Les piliers fonctionnent mal à bout portant ou près des murs et des rochers"
+  - "Demande deux sets d'armes bien configurés"
 skillNotes:
-  Earthshatter: Compétence principale ; Rapid Attacks II, Aftershock II et Branching Fissures II chez plus de 90 % de ces joueurs
-  Boneshatter: Seconde frappe pour les packs ; utilisée par la moitié de ces joueurs
-  Herald of Ice: Brise les ennemis gelés pour le nettoyage
-  Herald of Ash: Explosions enflammées pour le nettoyage
-  Leap Slam: Déplacement
-  War Banner: Dégâts supplémentaires contre les boss
-  Magma Barrier: Bonus défensif
+  Earthshatter: "Compétence principale : fissures superposées dont les répliques infligent les dégâts d'explosion"
+  Sunder: "Frappez une fois l'armure brisée pour ajouter Sundered Armour"
+  Shroud: "Ruée ; tuer des ennemis réinitialise sa recharge. Il faut le set avec la dague"
+  Seismic Cry: "Puissance et rage. Gardez-le uniquement sur le set de la dague, avec Redblade Banner"
+  Herald of Ash: "Explosions enflammées pour nettoyer"
+  Scavenged Plating: "Armure gagnée en brisant celle des ennemis"
+  Magma Barrier: "Bonus défensif"
 ---
 
 ## Fonctionnement
 
-Cette page vient du ladder poe.ninja et non d'un guide rédigé : 782 personnages Titan utilisent [[Earthshatter]], et le personnage de référence est niveau 99. Ses liaisons changent à peine d'un joueur à l'autre : **Aftershock II (93 %), Rapid Attacks II (92 %) et Branching Fissures II (92 %)**. Earthshatter frappe le sol et crée une fissure, Branching Fissures II la divise en fissures secondaires, et Aftershock II lui donne une chance de frapper à nouveau. Le personnage de référence ajoute Life Leech III pour la survie.
+[[Earthshatter]] projette une fissure et laisse un pilier de terre dont l'explosion fait bien plus de dégâts que la frappe elle-même. Ses répliques (Aftershock) comptent ces dégâts d'explosion : vous n'avez jamais besoin de faire exploser les piliers. C'est aussi une compétence de fissure : les passifs qui ajoutent des fissures ou les font se ramifier créent des piliers superposés, et chacun multiplie vos dégâts.
 
-La moitié de ces joueurs (49 %) frappe aussi avec [[Boneshatter]], et beaucoup utilisent [[Harbinger of Madness]] (41 %), [[Herald of Ice]] (40 %) ou Herald of Thunder (19 %) pour finir les packs. Le personnage de référence joue Herald of Ice et [[Herald of Ash]], avec [[War Banner]] pour les boss.
+Le build progresse donc avec les chances de réplique, les fissures supplémentaires, leur ramification, la vitesse d'attaque, les dégâts et le bris d'armure.
 
 L'ascendance Titan :
-- **Earthbreaker (94 %)** donne aux frappes au sol que vous utilisez vous-même 25 % de chance de provoquer une réplique supplémentaire, qui s'ajoute à Aftershock II.
-- **Hulking Form (92 %)** donne 50 % d'effet en plus aux petits passifs : chaque petit nœud de l'arbre vaut davantage.
-- **Ancestral Empowerment (84 %)** rend une frappe au sol sur deux Ancestrally Boosted.
-- **Colossal Capacity (94 %)** ajoute un coffre de 20 emplacements d'inventaire : un choix de confort pour les cartes.
+- **Earthbreaker** donne à vos frappes au sol 35 % de chances (surpassing) de provoquer une réplique.
+- **Crushing Impacts** donne des étourdissements très réguliers et 25 % de dégâts en plus contre les ennemis fortement étourdis.
+- **Hulking Form** rend chaque petit passif 50 % plus fort. **Colossal Capacity** est l'étape qui y mène.
+
+Prenez Earthbreaker d'abord, puis Crushing Impacts. À la troisième épreuve, prenez Ancestral Empowerment, car Colossal Capacity seul n'apporte aucune puissance. Après la quatrième, remplacez-le par Colossal Capacity et Hulking Form.
+
+Le patch 1.0.1 a renforcé les répliques des Molten Fissures. Earthshatter n'en crée pas : rien ne change pour ce build.
 
 ## Montée en niveau
 
-Aucun personnage du ladder ne montre de campagne : les étapes de montée en niveau de cette page viennent du guide de leveling Boneshatter Titan de Maxroll, qui monte avec Boneshatter et des masses. Notre guide [Boneshatter Titan](/builds/boneshatter-titan) utilise aussi Earthshatter contre les boss, donc la transition est simple. L'arbre et l'ascendance ci-dessus sont des choix d'endgame : suivez l'arbre du guide de leveling pendant la campagne.
+Le guide source commence au niveau 68. Pour la campagne, il recommande le guide twink Earthquake de son auteur, que suivent les étapes de cette page : [[Earthquake]] comme seule touche de dégâts, [[Pounce]] pour se déplacer et [[Herald of Ash]] pour nettoyer, puis [[Sunder]] et [[Scavenged Plating]] à partir du niveau 45.
 
-Passez à Earthshatter dès qu'il a Aftershock II et Branching Fissures II. Prenez Ancestral Empowerment et Earthbreaker en premier pour les dégâts, puis Hulking Form, et Colossal Capacity en dernier.
+Ce guide vise un second personnage avec quelques uniques et un peu de monnaie. Si c'est votre premier personnage de la ligue, suivez notre guide [Boneshatter Titan](/fr/builds/boneshatter-titan), qui ne demande aucun unique et utilise déjà Earthshatter dès l'acte 3.
 
-## Gameplay
+## Style de jeu
 
-**En carte.** Frappez les packs avec Earthshatter : les fissures et leurs branches couvrent une large zone, et Herald of Ice et Herald of Ash propagent les morts. [[Leap Slam]] vous déplace d'un pack à l'autre.
+**Sets d'armes.** Le set 1 contient une dague avec de la vitesse d'attaque et [[Redblade Banner]]. Il sert à [[Shroud]] et [[Seismic Cry]]. Le set 2 contient la masse et [[Chernobog's Pillar]], pour Earthshatter et Sunder. Redblade Banner double la puissance comptée par votre cri : sur le mauvais set, Seismic Cry perd la moitié de ses attaques renforcées.
 
-**Contre les boss.** Plantez [[War Banner]], utilisez [[Berserk]] et [[Magma Barrier]], puis frappez le boss avec Earthshatter. Une frappe sur deux est Ancestrally Boosted : continuez de frapper plutôt que d'attendre. [[Raise Shield]] bloque les gros coups.
+**En carte.** Visez avec [[Earthshatter]] un peu à l'écart de votre personnage et continuez à frapper. Déplacez-vous avec Shroud, qui se réinitialise quand vous tuez des monstres. Lancez Seismic Cry en mouvement pour la rage.
+
+**Contre les boss.** Une fois l'armure brisée, frappez avec [[Sunder]] pour appliquer Sundered Armour, puis revenez à Earthshatter.
 
 ## Progression en endgame
 
-**Premières cartes.**
-- Une masse à deux mains avec beaucoup de dégâts physiques, de la vie et les résistances plafonnées suffit pour commencer. [[Sadist's Mercy]] (46 %) est bon marché, avec dégâts physiques, chance de critique et vitesse d'attaque.
-- Lavianga's Spirits (52 %) est un flacon unique bon marché.
-- De l'équipement d'armure avec de la vie sur chaque emplacement : Hulking Form renforce les nœuds d'armure et de vie.
+**Premières cartes.** [[Sadist's Mercy]] n'est là que comme bonne masse peu chère. Chernobog's Pillar donne beaucoup de dégâts et de résistances. Vérifiez vos chances de blocage et plafonnez-les à 50 %. Earthshatter utilise Seismic Upheaval à ce stade.
 
-**Endgame.**
-- Heart of the Well (73 %), Megalomaniac (54 %) et From Nothing (53 %) sont les joyaux courants.
-- [[Morior Invictus]] (51 %) est l'armure corporelle courante, et Rite of Passage (45 %) le charme courant.
-- Iron Reflexes (46 %) et Dance with Death (37 %) sont des keystones fréquents. Dance with Death demande une main secondaire vide et une arme à une main, d'où le second set d'armes du personnage de référence.
-- [[Mageblood]] (46 %) est un luxe, porté par le personnage de référence mais pas indispensable.
+**Endgame.** [[The Honoured Dead]] avec [[Hinekora's Sight]] est le combo clé. Hinekora's Sight garantit les coups critiques, et le casque fait briser l'armure par les coups critiques. Cela déclenche Armour Explosion, qui remplace Seismic Upheaval sur Earthshatter. Remplacez ensuite Sadist's Mercy par une masse rare à une main avec plus de dégâts et une bonne vitesse d'attaque. [[Vorana's Siege]] est une bonne amélioration de milieu de jeu à la place de Magnified Area II.
+
+**Dernières améliorations.** [[Uul-Netol's Embrace]] brise l'armure à lui seul : vous pouvez alors porter un casque et une amulette rares et devenir bien plus résistant. Ne les changez pas avant d'avoir cette gemme. Headhunter ou Mageblood selon ce que vous farmez.
 
 ## Priorités d'équipement
 
-Dégâts physiques et vitesse d'attaque sur la masse, puis vie, armure et résistances plafonnées. + aux niveaux des compétences de mêlée et de l'Esprit sur l'amulette, des dégâts ajoutés aux attaques sur les gants et les anneaux, et de la vitesse de déplacement sur les bottes.
+Résistances plafonnées d'abord, puis le plus d'armure et de vie possible. Prenez exactement un vol de mana et un vol de vie, sur les anneaux ou les gants. La masse veut de gros dégâts physiques et de la vitesse d'attaque, la dague seulement de la vitesse d'attaque. Pour les charmes, prenez l'immunité au gel, à l'embrasement et au saignement.
 
 ## FAQ
 
-**Pourquoi certaines frappes font plus mal ?** Ancestral Empowerment renforce une frappe sur deux que vous utilisez vous-même, et Earthbreaker ajoute des répliques.
+**Mes dégâts sont irréguliers, pourquoi ?** Vous êtes trop près. Les ramifications des fissures buguent à bout portant. Les piliers n'apparaissent pas non plus près des rochers et autres terrains infranchissables.
 
-**Est-ce assez rapide en carte ?** Les fissures couvrent beaucoup de terrain et les hérauts tuent le reste. Ça reste plus lent qu'un build à distance : utilisez Leap Slam pour vous déplacer.
+**Armour Explosion ne fait rien, où est le problème ?** Vérifiez que vous n'avez pas mis Armour Implosion par erreur.
 
-**À quoi sert Colossal Capacity ?** Il ajoute seulement de l'inventaire. La plupart des Titans le prennent parce que les autres notables d'ascendance sont déjà pris.
+**Shroud ne marche pas.** Il lui faut une dague : assignez-le uniquement au set de la dague.

@@ -1,67 +1,101 @@
 ---
-summary: "Monk invocateur qui monte en niveau à l'arbalète, puis combat avec des spectres lanceurs de foudre et une armée de squelettes, derrière bouclier d'énergie et évasion."
+summary: "Monk invocateur qui monte en niveau à l'arbalète, puis partage ses Remnants de chaos avec des spectres Chaos Zealot qui remplissent l'écran de Spark."
 tags: [serviteurs, spectre, foudre, bouclier d'énergie, début de ligue]
-damage: Foudre / Physique
+damage: Foudre / Chaos
 playstyle: Serviteurs
 pros:
-  - Très sûr une fois l'armée en place
-  - Les spectres Spark nettoient vite les packs
-  - Aucun unique nécessaire pour la campagne
+  - "Très gros dégâts"
+  - "Les spectres Spark nettoient les packs à distance"
+  - "Résistant et simple à jouer à partir du milieu de partie"
 cons:
-  - Se joue à l'arbalète et aux grenades jusqu'à la fin de l'acte 3
-  - Beaucoup de gemmes de serviteurs à monter
-  - Les spectres changent entre la campagne et les cartes
+  - "Se joue à l'arbalète et aux grenades jusqu'à l'acte 5"
+  - "Peut être fragile jusqu'au milieu de partie"
+  - "Le bon Chaos Zealot n'apparaît que parfois, dans le Trial of Chaos"
+skillNotes:
+  "Bind Spectre": "Chaos Zealots qui lancent Spark : dégâts principaux"
+  "Pain Offering": "Bonus pour toute l'armée contre les rares et les boss"
+  "Despair": "Malédiction pour les rares et les boss"
+  "Skeletal Brute": "Commandez-le pour intimider les rares et les boss"
+  "Skeletal Cleric": "Soigne l'armée et renforce Muster"
+  "Skeletal Warrior": "Les deux gratuits du sceptre : première ligne et cible de Pain Offering"
+  "Into the Breach": "Remnants que Selfless Remnants partage avec l'armée"
+  "Convalescence": "Relance la recharge du bouclier d'énergie quand vous êtes bas"
+  "Keeper of the Flame": "Compagnon d'Order of the Keepers ; les premières gemmes sont les compétences qu'il utilise"
+  "Raging Spirits": "Invoqués par Volcano"
+  "Volcano": "À relancer sans cesse pour les Raging Spirits ; gardez-le au niveau 3 à 5"
+  "Ravenous Swarm": "Nuée de serviteurs en plus, brise l'armure"
 ---
 
 ## Fonctionnement
 
-Jusqu'à la fin de l'acte 3, vous jouez le même Monk à distance que dans le guide [Minion Army Acolyte of Chayula](/builds/minion-army-acolyte-of-chayula) : [[Crossbow Shot]] et [[Explosive Grenade]], avec [[Frost Bomb]] et [[Flash Grenade]] en soutien. Une fois les spectres débloqués, les Vaal Guards prennent le relais, puis des spectres Zealot qui lancent Spark dès les premières cartes.
+Jusqu'à l'acte 5, vous jouez le même Monk à distance que dans le guide [Minion Army Acolyte of Chayula](/builds/minion-army-acolyte-of-chayula). Les spectres Vaal Guard prennent ensuite le relais, puis, en premières cartes, vous les remplacez par des Chaos Zealots qui lancent Spark. Ce sont vos dégâts principaux.
 
-L'armée permanente : [[Skeletal Warrior]], [[Skeletal Storm Mage]], [[Skeletal Cleric]] et [[Wolf Pack]]. [[Pain Offering]] et [[Blasphemy]] renforcent l'armée depuis l'arrière, et [[Into the Breach]] fait apparaître des Remnants.
+L'armée permanente se compose de [[Skeletal Warrior]] devant, [[Skeletal Cleric]] pour soigner, un [[Skeletal Brute]] pour intimider et [[Ravenous Swarm]].
+
+**Le moteur de Remnants.** Waking Dream crée des Remnants, Choice of Power ne garde que les violets qui ajoutent des dégâts de chaos, et [[Selfless Remnants]] sur [[Into the Breach]] transmet ces dégâts à vos serviteurs. Order of the Keepers ajoute un compagnon [[Keeper of the Flame]].
+
+## Montée en niveau
+
+Les niveaux 1 à 3 se jouent avec [[Quarterstaff Strike]], [[Falling Thunder]] et [[Killing Palm]]. Dès que vous avez une Makeshift Crossbow, taillez [[Explosive Grenade]], puis [[Flash Grenade]] avec [[Lightning Attunement]]. [[Permafrost Bolts]] nettoie les packs, [[Crossbow Shot]] comble les trous, et [[War Banner]] se lance avant les boss. À l'acte 3, prenez une Bombard Crossbow et maudissez avec [[Elemental Weakness]]. [[Wolf Pack]] remplace [[War Banner]] après l'Azak Bog Witch.
+
+Au début de l'acte 5, tout le build change : spectres Vaal Guard, [[Raging Spirits]] invoqués par un [[Flame Wall]] de bas niveau (puis [[Volcano]] en cartes), [[Pain Offering]], [[Despair]], [[Wolf Pack]] et [[Ravenous Swarm]].
 
 ## Gameplay
 
-**En carte.** Avancez et laissez les spectres lancer Spark à travers le pack.
+**Nettoyage.** Avancez, laissez les Zealots lancer Spark à travers le pack, et relancez [[Volcano]] pour les [[Raging Spirits]].
 
-**Contre les boss.** Gardez la malédiction de [[Blasphemy]] sur le boss, relancez [[Pain Offering]], et utilisez [[Refutation]] contre les gros coups.
+**Cible unique.** Lancez [[Pain Offering]], commandez le [[Skeletal Brute]] et maudissez avec [[Despair]]. Contre les boss ultimes, remplacez [[Projectile Acceleration]] par [[Feeding Frenzy I]] sur les spectres. Utilisez [[Convalescence]] quand votre bouclier d'énergie est bas.
 
 ## Défenses
 
-Bouclier d'énergie et évasion, avec la réduction de dégâts de Wolf Pack et [[Refutation]] pour bloquer dans les moments dangereux. [[Convalescence]] ajoute de la récupération.
+Le bouclier d'énergie d'abord, avec Mind Over Matter et Heavy Buffer pour répartir les coups sur le mana. [[Convalescence]] arrive en milieu de partie. En milieu de partie, [[Sacrosanctum]] apporte un énorme gain de survie, même sans Esprit dessus. Chayula's Gift double votre résistance au chaos, et [[Loyalty]] sur [[Wolf Pack]] réduit les dégâts subis avant le milieu de partie.
 
 ## Progression en endgame
 
 **Premières cartes.**
-- Plafonnez d'abord les résistances et les attributs, avec + niveaux de serviteurs sur le sceptre, le casque et l'amulette. Un bon jet de « Allies in your Presence deal added attack damage » sur le sceptre vaut beaucoup : Choice of Power et Waking Dream le multiplient.
-- Un Rattling Sceptre est le meilleur, mais tout Shrine Sceptre convient : il donne des résistances et fait tourner Upwelling II, Strong Hearted, Cool Headed et Vitality II sans Esprit supplémentaire.
-- Des Bones of Ullr pour invoquer plus de serviteurs (efficacité de réservation et vitesse de déplacement d'abord ; l'enclume Verisium ajoute 5 % de vitesse). Alpha's Howl pour l'Esprit et un rayon de présence doublé avec Selfless Remnants et Waking Dream ; s'il est trop cher au début, portez un casque +2 niveaux de serviteurs.
-- Faites l'onction Essence Infusion sur l'amulette. Warding Rune of Bodyguards dans le sceptre (Primate Idol dans un second emplacement), Talisman of Ralakesh dans le casque. Les Fluxes équilibrent les résistances ; une fois plafonnées, utilisez des Greater Iron Runes pour le bouclier d'énergie ou un Soul Core of Tacati pour la résistance au chaos.
-- Avec Refutation et Wardbound Minions, passez les bottes et Enfolding Dawn au Runeforge pour gagner du Ward, en choisissant la base qui perd le moins de bouclier d'énergie.
+
+- Plafonnez d'abord les résistances et les attributs, avec + niveaux de serviteurs sur le sceptre, le casque et l'amulette. L'Esprit sur l'armure, l'amulette et le sceptre donne plus de serviteurs.
+- Un Rattling Sceptre est le meilleur, mais tout Shrine Sceptre convient et donne des résistances. Sertissez-y un Primate Idol.
+- Trois uniques bon marché portent cette étape : un [[Enfolding Dawn]] passé au Runeforge, un [[Bonemeld]] avec +2 niveaux de serviteurs, et des [[Bones of Ullr]] avec une bonne efficacité de réservation (la Verisium Anvil ajoute 5 % de vitesse de déplacement).
+- Faites l'onction Essence Infusion sur l'amulette et placez un Idol of Ralakesh dans le casque. Les Fluxes changent une résistance en une autre. Une fois au plafond, les Greater Iron Runes ajoutent du bouclier d'énergie et un Soul Core of Tacati aide la résistance au chaos.
 
 **Milieu de partie.**
-- Bouclier d'énergie et évasion sur l'armure (Rambler ou Sleek Jacket) et les gants, idéalement avec de la déflexion. Des gants Opulent, Gold ou Elegant Runeforged (les bases Vaal demandent un Prism Guardian Runeforged).
-- Onction Warlord Leader. Prism Guardian pour l'Esprit, et un Alpha's Howl corrompu avec +1 niveau de serviteurs.
-- À 450+ d'Esprit, un Amanamu's Gaze dans les bottes pour la vitesse ; seule l'efficacité de réservation compte alors sur les Bones of Ullr. Un flacon de mana Lavianga's Spirits, et des anneaux de serviteurs (dégâts, vitesse d'attaque et d'incantation, résistances).
-- Wardbound Minions veut environ +100 de Ward venant des bottes et gants Runeforged, ou aussi du Prism Guardian.
 
-**Fin de partie.** Une ceinture rare avec « Minions have +#% Surpassing chance to fire an additional Projectile » est indispensable. Deux anneaux de serviteurs (deux fois corrompus avec de l'Esprit ou un emplacement en plus si possible), un focus à fort bouclier d'énergie avec +2 niveaux de serviteurs, Cadigan's Epiphany dans les gants.
+- Remplacez [[Feeding Frenzy I]] par [[Tecrod's Revenge]] sur les spectres.
+- [[Sacrosanctum]] avec « +2 to limit of Minions Summoned » pour les serviteurs temporaires, un [[Prism Guardian]] pour l'Esprit, et une Farrul's Rune of the Chase dans les bottes.
+- Warlord Leader sur l'amulette, un flacon de mana [[Lavianga's Spirits]], et un ou deux anneaux avec dégâts, vitesse d'attaque et d'incantation et résistances des serviteurs.
 
-**Min-max.** Onction Zarokh's Gift sur l'amulette, Sacrificial Regalia si vous trouvez les bons modificateurs, Legacy of Greymake sur un Alpha's Howl corrompu. Avec les niveaux de serviteurs en plus, utilisez un Sacred Focus Runeforged ou un Wardbound Minions de niveau 10 ou moins pour un effet permanent. Mageblood (Quicksilver, Gold, Bismuth) peut remplacer la ceinture ; remplacez Amanamu's Gaze par une Farrul's Rune of the Chase pour profiter de la vitesse de Quicksilver.
+**Fin de partie.**
+
+- Une ceinture avec le modificateur de serviteurs « Surpassing Chance to Fire an Additional Projectile » est indispensable pour les spectres Spark.
+- Remplacez [[Raging Spirits]] et [[Volcano]] par un [[Skeletal Sniper]] et [[Frost Bomb]]. À partir de 55 % de vitesse d'incantation des serviteurs, [[Vilenta's Propulsion]] dépasse [[Projectile Acceleration]].
+- Sacramental Robe, Vile Robe ou Corvus Mantle comme base d'armure, avec une Craiceann's Rune of Warding. Cadigan's Epiphany dans les gants. Un [[Prism Guardian]] corrompu (deux emplacements ou +60 Esprit) avec un Ox Idol pour 50 % de blocage.
+- [[Pale Sovereign's Demand]] avec Greater Leadership Affinity est la grosse amélioration. Il faut sept objets avec un modificateur Minion : sceptre, casque, amulette, deux anneaux, ceinture et une Corvus Mantle. Vos serviteurs gagnent alors Gigantic, Last Gasp et d'autres bonus. Ses affinités plus petites sont optionnelles.
+- À 390+ Esprit, un Amanamu's Gaze dans les bottes donne de la vitesse de déplacement ; seule l'efficacité de réservation compte alors sur les [[Bones of Ullr]].
+
+**Min-max.**
+
+- [[Dialla's Desire]] sur les Zealots à la place de [[Tecrod's Revenge]], et [[Despair]] dans [[Blasphemy]] sous forme d'aura. Prenez un Zealot de plus avant [[Heightened Curse]].
+- [[Mageblood]] (Quicksilver, Gold, Bismuth) peut remplacer la ceinture +2 serviteurs. Remplacez alors Amanamu's Gaze par une Farrul's Rune of the Chase pour profiter de la vitesse de Quicksilver.
 
 ## Priorités d'équipement
 
-+Niveau de toutes les compétences de serviteur et esprit d'abord. [[Alpha's Howl]] est le casque clé pour les cartes, avec les bottes [[Bones of Ullr]] et [[Prism Guardian]] sur le second set d'armes.
++Niveau de toutes les compétences de serviteurs sur le sceptre, le casque et l'amulette d'abord, puis l'Esprit pour tenir tous les serviteurs, puis le bouclier d'énergie. [[Bones of Ullr]], [[Bonemeld]] et [[Enfolding Dawn]] sont les uniques courants à acheter pendant la campagne. Sur les joyaux, cherchez d'abord la zone de présence, puis le bouclier d'énergie maximum, la vitesse d'attaque et d'incantation et les dégâts des serviteurs.
 
 ## FAQ
 
-**Combien d'or faut-il pour passer aux sbires ?** Vers les niveaux 41 à 43, quand vous atteignez Utzaal à la fin de l'acte 3 et pouvez lier des Vaal Guards, vous respécialisez tout l'arbre vers les sbires, ce qui coûte environ 35 000 pièces d'or. Ramassez et identifiez chaque objet rare pour le vendre, et évitez d'acheter dans les boutiques, sauf si vous trouvez un casque ou un sceptre à +1 ou +2 aux compétences de sbire. Surveillez-les, ainsi qu'une amulette à +1 aux compétences de sbire, avant le changement.
+**De quoi ai-je besoin avant de passer aux serviteurs ?** Le passage se fait au début de l'acte 5, vers les niveaux 51 à 53, quand votre première Uncut Support Gem (Level 5) permet de tailler [[Selfless Remnants]]. La réinitialisation complète coûte environ 70 000 pièces d'or : identifiez et vendez tous les rares. Gardez une Uncut Skill Gem de niveau 5 ou 6 en plus, vos Uncut Support Gems de niveau 3 et 4 en trop, et tout sceptre, casque ou amulette avec +1 ou +2 niveaux de serviteurs.
 
-**Quels spectres lier ?** À Utzaal, utilisez [[Bind Spectre]] sur le Vaal Guard qui lance des bombes (50 d'Esprit), pas sur les monstres du même nom de mêlée (50 d'Esprit) ou à distance (60 d'Esprit). Ils peuvent causer des problèmes de performances ; les [[Skeletal Reaver]] sont l'alternative si votre ordinateur peine. En cartes, remplacez-les par des Powered Zealots, ou par des Chaos Zealots qu'on croise parfois dans le Trial of Chaos, mais uniquement la version qui lance Spark et coûte 55 d'Esprit : laissez-les vous attaquer quelques fois pour voir la grosse boule de foudre bleue avant de les lier. Attendez d'avoir taillé [[Wildshards II]] et [[Pierce III]], et désenchantez la gemme Vaal Guard auprès du PNJ pour obtenir une [[Bind Spectre]] vierge, de même niveau et avec les mêmes châsses.
+**Quel Vaal Guard lier comme spectre ?** À Utzaal, à la fin de l'acte 3, trois monstres portent le nom Vaal Guard. Utilisez [[Bind Spectre]] sur celui qui lance des Explosive Grenades : il coûte 32 d'Esprit. Les deux autres sont un modèle de mêlée et un modèle à distance. Retournez le chercher au début de l'acte 5, au moment du passage aux serviteurs. Si les explosions font chuter vos performances, utilisez plutôt des [[Skeletal Reaver]]s.
 
-**Comment fonctionne le snapshot par set d'armes, et si je l'oublie ?** En cartes, le set d'armes 2 porte les nœuds de restes. Entrez dans chaque zone avec le set 2 actif, puis passez au set 1 : vous conservez les bonus de restes du set 2 et gardez facilement 10 cumuls de restes, soit 20 à 30 % de dégâts en plus. Si vous êtes entré avec le mauvais set, ressortez par un portail et revenez, ou déconnectez-vous et reconnectez-vous avec le set 2 actif ; un passage de niveau réinitialise aussi le snapshot. Prendre l'arbre de snapshot sans changer de set coûte environ la moitié de vos dégâts par rapport à l'arbre de base.
+**Comment obtenir le bon Zealot ?** Des Chaos Zealots apparaissent parfois dans le Trial of Chaos. Plusieurs monstres portent ce nom et une seule version lance Spark. Laissez-le d'abord vous attaquer quelques fois : il vous faut celui qui lance la grosse boule de foudre bleue. Il coûte 39 d'Esprit. Taillez [[Wildshards II]] et [[Pierce III]] avant de remplacer vos Vaal Guards, et utilisez votre premier Perfect Jeweller's Orb sur [[Bind Spectre]]. Le PNJ peut désenchanter la gemme Vaal Guard en un [[Bind Spectre]] vierge de même niveau et avec les mêmes emplacements. Le guide source ne recommande plus les Powered Zealots en 1.0.
 
-**Je meurs trop souvent. Que faire ?** Montez vos résistances élémentaires à 75 %, obtenez au moins 60 % de résistance au chaos, et portez des bases à bouclier d'énergie pour en obtenir le plus possible. Mind Over Matter et Heavy Buffer améliorent aussi nettement la survie.
+**Combien de serviteurs de chaque type invoquer ?** Cela dépend de votre Esprit. Gardez les deux [[Skeletal Warrior]]s gratuits du sceptre et n'en invoquez pas plus. Prenez ensuite un ou deux [[Skeletal Cleric]]s (jusqu'à trois en premières cartes) et un [[Skeletal Brute]]. [[Wolf Pack]] et [[Raging Spirits]] aident en campagne et en premières cartes. Tout l'Esprit restant va aux Zealots.
 
-**Comment obtenir plus de châsses pour mes Skeletal Warriors ?** Avec les Skeletal Warriors accordés par un Rattling Sceptre, le nombre de châsses de support suit le niveau de la compétence sur le sceptre : au niveau 20, cinq supports sont possibles. Un Perfect Jeweller's Orb sur le sceptre ajoute aussi des châsses, sauf sur un objet corrompu ou sanctifié.
+**Comment fonctionne le snapshot des sets d'armes ?** C'est optionnel. Dans les arbres « snapshot » du guide source, le set d'armes 2 porte les nœuds de Remnants. Entrez dans chaque zone avec le set 2 actif, puis passez au set 1 : vous gardez les bonus de Remnants et tenez facilement 10 charges, pour 20 à 30 % de dégâts en plus. Si vous êtes entré avec le mauvais set, sortez et revenez par un portail, ou reconnectez-vous. Un passage de niveau l'annule aussi. Ne prenez pas cet arbre sans changer de set : vous perdriez environ la moitié de vos dégâts. L'arbre de cette page n'en a pas besoin.
 
-**Comment faire plus de dégâts aux boss pinnacle ?** Retirez [[Blasphemy]] et lancez [[Despair]] vous-même, supporté par [[Heightened Curse]], [[Cursed Ground]], [[Prolonged Duration II]], [[Efficiency II]] et [[Ritualistic Curse]]. Ce changement devrait aussi libérer assez d'Esprit pour deux ou trois spectres Zealot de plus.
+**Je meurs trop souvent, que vérifier ?** Plafonnez vos résistances élémentaires à 75 %, prenez au moins 60 % de résistance au chaos et portez des bases qui donnent un maximum de bouclier d'énergie. Mind Over Matter et Heavy Buffer ajoutent beaucoup de survie. Le build peut sembler fragile jusqu'à la configuration de milieu de partie et sa [[Sacrosanctum]].
+
+**Comment obtenir plus d'emplacements de soutien pour mes Skeletal Warriors ?** Quand ils viennent d'un Rattling Sceptre, leur nombre d'emplacements suit le niveau de la compétence sur le sceptre : un [[Skeletal Warrior]] de niveau 20 permet cinq soutiens. Un Perfect Jeweller's Orb sur le sceptre ajoute des emplacements, mais il ne fonctionne pas sur les objets corrompus ou sanctifiés.
+
+**Comment faire plus de dégâts aux boss ultimes ?** Si vous jouez la version min-max avec [[Blasphemy]], retirez-la et lancez [[Despair]] vous-même, avec [[Heightened Curse]], [[Cursed Ground]], [[Prolonged Duration II]], [[Efficiency II]] et [[Ritualistic Curse]]. L'Esprit libéré doit permettre deux ou trois Zealots de plus.

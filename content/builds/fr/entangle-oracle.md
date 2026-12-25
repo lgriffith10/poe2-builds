@@ -16,6 +16,8 @@ cons:
 
 [[Entangle]] répand des lianes sous les ennemis (jusqu'à 12 cumuls) et [[Thunderstorm]] par-dessus les rend Overgrown : Accelerated Growth II les fait alors exploser et aveugle. [[Thrashing Vines]] fait pousser de plus grandes lianes qui frappent les rares et les boss, et [[Temporal Chains]] les ralentit. Entwined Realities de l'Oracle permet de prendre de puissants notables près de vos keystones, pour plus de puissance avec moins de points.
 
+La page source porte encore la mention 0.5.5 et son planificateur est antérieur à l'arbre de la 1.0. Les passifs ci-dessus sont notre propre chemin à travers les notables qui existent encore, et les soutiens supprimés par la 1.0 (Branching Fissures, Blindside, Armour Break III) sont retirés. Entwined Realities a un rayon Very Large depuis la 1.0.1 (Medium en 1.0) : vérifiez quels notables supplémentaires vous pouvez prendre autour de vos keystones.
+
 La campagne se joue en lanceur de sorts classique basé sur la vie, avec de l'armure et « Armour applies to Elemental Damage ». En endgame, vous lancez vos sorts avec votre Vie (Atalui's Bloodletting, Lifetap, Blood Transfusion dans l'arbre), ce qui permet de prendre à la fois Mind Over Matter et Eldritch Battery : votre bouclier d'énergie et votre mana encaissent les dégâts avant votre vie.
 
 ## Montée en niveau
@@ -26,7 +28,7 @@ La campagne se joue en lanceur de sorts classique basé sur la vie, avec de l'ar
 
 **En carte.** Lancez [[Entangle]] plusieurs fois sur les packs et [[Thunderstorm]] par-dessus pour déclencher la croissance.
 
-**Contre les boss.** Lancez [[Temporal Chains]] juste avant que le boss s'active, cumulez Entangle, Thunderstorm par-dessus, et [[Thrashing Vines]] pour les gros pics de dégâts.
+**Contre les boss.** Lancez [[Temporal Chains]] juste avant que le boss s'active, cumulez Entangle, Thunderstorm par-dessus, et [[Thrashing Vines]] pour les gros pics de dégâts. Depuis la 1.0, la vitesse d'incantation permet aussi aux lianes de cibler plus souvent.
 
 ## Progression en endgame
 
@@ -52,5 +54,7 @@ Atalui's Bloodletting doit être l'un de vos premiers gros achats. Lifetap va su
 ## FAQ
 
 **À quoi sert Undying Hate ?** Il transforme les keystones de son rayon en un nouveau, selon son nom. « In tribute to Tecrod » donne Sacrifice of Blood : une régénération de vie qui dépend de la vie dépensée récemment. Il modifie aussi les petits et moyens nœuds : l'emplacement près de Blackflame Covenant est idéal, car rien d'utile n'y est perdu.
+
+**Pourquoi pas Cast on Critical pour Thunderstorm ?** Il coûte beaucoup d'Esprit pour peu de bénéfice sur un build qui n'utilise que quelques touches.
 
 **Comment tenir la vie et la mana en endgame ?** Les coûts en vie, plus la mana qui encaisse des dégâts via Mind Over Matter et Eldritch Battery, rendent la récupération essentielle. Utilisez Clarity II et Vitality II, Mana Remnants avec Harmonic Remnants II et Remnant Potency I, gardez Thunderstorm à bas niveau pour un coût plus faible (tant qu'il peut encore Drench les ennemis de votre niveau), obtenez Arcane Surge avec Aspiring Genius, converti en vie par Sanguimantic Rituals, et Sacrifice of Blood avec un Undying Hate de Tecrod.

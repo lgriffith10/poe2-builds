@@ -20,6 +20,8 @@ export interface BuildSummary {
   damage: string;
   playstyle: string;
   sample: boolean;
+  /** No guide for the current version: shown as an old build, never ranked. */
+  legacy: boolean;
   /** Recommended to new players (see beginner.ts). */
   beginner: boolean;
   origin: Build["origin"];
@@ -66,6 +68,7 @@ export function summarize(b: Build): BuildSummary {
     damage: b.damage,
     playstyle: b.playstyle,
     sample: b.sample,
+    legacy: b.legacy,
     beginner: isBeginnerPick(b.slug),
     origin: b.origin,
     updated: b.updated,

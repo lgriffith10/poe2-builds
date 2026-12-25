@@ -2,12 +2,16 @@
 title: "Crafting Basics: Make Your Own Upgrades"
 summary: "Read an item like a crafter, pick the right base, then use essences, omens, desecration and fluxes to make gear upgrades without gambling your currency away."
 order: 3
-updated: 2026-11-08
+updated: 2026-12-25
 sources:
   - title: "How to Craft in Path of Exile 2 (Maxroll)"
     url: https://maxroll.gg/poe2/resources/how-to-craft-in-path-of-exile-2
   - title: "Trade in Path of Exile 2 (Maxroll)"
     url: https://maxroll.gg/poe2/resources/trade-in-path-of-exile-2
+  - title: "Conquerors of Wraeclast Overview (Maxroll)"
+    url: https://maxroll.gg/poe2/resources/conquerors-of-wraeclast-overview
+  - title: "Patch 1.0 notes (Grinding Gear Games)"
+    url: https://pathofexile2.com/community/post/683
 ---
 
 Crafting in Path of Exile 2 looks like gambling at first. It gets much more predictable once you know three things: what an item *can* roll, which base to start from, and which currencies remove the randomness.
@@ -20,7 +24,8 @@ Crafting in Path of Exile 2 looks like gambling at first. It gets much more pred
 - **Prefixes and suffixes.** Every mod is one or the other. Magic items have at most one of each, rares at most three of each. If a rare already has three prefixes, no currency can add another prefix to it.
 - **Item level** (not the level requirement) decides which tiers of a mod can roll. You only need the item level of the best tier you are aiming for, and lower item levels are much cheaper on trade.
 - **Base type** sets the defences and attribute requirements. Implicit modifiers come with the base and can make it special (some crossbows fire an extra grenade, for example).
-- **Crafted modifier.** Anything that guarantees a specific mod (an essence, for example) adds a *crafted* modifier, and an item can only hold **one**.
+- **Crafted modifier.** Anything that guarantees a specific mod (an essence, for example) adds a *crafted* modifier, and an item can only hold **one**. A *desecrated* modifier is counted apart, so an item can have one of each.
+- **Fractured modifier.** It is locked: no later craft can change or remove it.
 
 To see every mod an item can roll, its prefix or suffix type, and the item level each tier needs, use **PoE2DB**. To simulate a craft and see your odds, use **Craft of Exile**, or try our [crafting simulator](/craft): pick the modifiers you want and it ranks the next steps.
 
@@ -42,9 +47,14 @@ Most good crafts start from a **white or magic** item: it is a blank page you co
 | **Greater / Perfect orbs** | Exalted, Chaos and others with a higher minimum tier | When you can afford them, for better results per roll |
 | **Omens** | Change how the next currency works: choose prefix or suffix, add two mods instead of one, choose what a Chaos Orb removes | Finishing an item where one side (prefix or suffix) is full |
 | **Desecration** (Abyss) | Adds a hidden mod that you reveal at the Well of Souls by picking one of three options. On a full rare (6 mods) it replaces a random mod instead | Finishing an item, or saving a "near miss" |
-| **Fluxes** | Swap an item's resistance to another element | The item is perfect but has the wrong resistance |
+| **Fluxes** | Turn one random modifier into its version for another element: fire (Blazing), cold (Chilling), lightning (Crackling) or chaos (Void) | The item is perfect but has the wrong resistance |
+| **Fracturing Orb** | Locks one random modifier of a rare for good. Since 1.0 the item needs at least four modifiers that can be fractured, and desecrated ones do not count | Protecting a great modifier before riskier crafts |
 
-> **Trade tip.** Remember fluxes when buying gear: an item with the "wrong" resistance is often much cheaper, and a flux fixes it.
+> **Trade tip.** Remember fluxes when buying gear: an item with the "wrong" resistance is often much cheaper, and a flux fixes it. Since 1.0 a flux changes one random modifier and never creates two of the same type, so it works best when the wrong resistance is the only elemental modifier.
+
+### Reforging in the Conquerors of Wraeclast league
+
+Treasury chests in the league battles can hold reforging materials. Crimson Ore replaces a modifier **you choose** with a random one, and the new one is Fractured. That makes it a precise way to remove a bad modifier, but you must live with the result. Rarer endgame materials, such as the Bloodvials, replace a prefix or a suffix with a specific modifier.
 
 ## Step 3: Finish, and Only Then Corrupt
 

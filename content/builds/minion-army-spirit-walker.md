@@ -3,23 +3,25 @@ title: Minion Army Spirit Walker
 class: Huntress
 ascendancy: Spirit Walker
 author: Exile Codex
-updated: 2026-11-07
-patch: "0.5.5"
+updated: 2026-12-25
+patch: "1.0.1"
 source:
   title: "Minion Army Spirit Walker Build Guide"
   author: "helmbreaker (Maxroll)"
   url: https://maxroll.gg/poe2/build-guides/minion-army-spirit-walker-build-guide
-  updated: 2026-11-06
-summary: "Huntress minion commander combining Spirit Walker's Wild Protector with a skeleton army, becoming very tanky after Chaos Inoculation."
+  updated: 2026-12-23
+summary: "Huntress minion commander combining Spirit Walker's Wild Protector with a tamed unique boss and a few skeletons, becoming very tanky after Chaos Inoculation."
 tags: [minion, companion, energy shield, league starter]
 damage: Physical
 playstyle: Minions
 difficulty: easy
-budget: low
+budget: medium
 tiers:
-  starter: A
+  starter: S
   endgame: A
   bossing: A
+tierChanges:
+  starter: up
 pros:
   - "Very high damage"
   - "Few buttons once the army is up"
@@ -27,45 +29,39 @@ pros:
   - "Switches to minions early, in Act 2"
 cons:
   - "Not everyone enjoys minion builds"
-  - "Levels without minions in Acts 1 and 2"
-  - "Needs a specific tamed companion"
+  - "Levels without minions in Act 1 and early Act 2"
+  - "Needs specific tamed companions"
 skills:
+  - gem: "Tame Beast"
+    supports: [Rapid Attacks II, Feeding Frenzy II, Rage III, Tangmazu's Thurible, Minion Mastery]
+    note: "Supports of the main companion (Mighty Silverfist, then Zekoa). The Haste Aura beast takes the same ones with Minion Splash II"
   - gem: "Wild Protector"
-    supports: [Muster, Feeding Frenzy II, Loyalty, Minion Splash II, Rage III]
+    supports: [Feeding Frenzy II, Loyalty, Minion Splash II, Hulking Minions, Rage III]
+    note: "Permanent companion from your first ascendancy"
   - gem: "Pain Offering"
-    supports: [Elemental Army, Meat Shield II, Danse Macabre, Prolonged Duration II]
+    supports: [Danse Macabre, Prolonged Duration II, Sacrificial Offering, Meat Shield II, Magnified Area II]
+    note: "Cast it on a Skeletal Warrior: more damage and attack speed for companions"
   - gem: "Sniper's Mark"
-    supports: [Mark for Death II, Eternal Mark, Charged Mark, Cooldown Recovery II]
-  - gem: "Skeletal Warrior"
-    supports: [Last Gasp, Deathmarch, Meat Shield II, Blinding Potency]
-  - gem: "Skeletal Sniper"
-    supports: [Last Gasp, Maim, Blinding Potency, Chain III]
+    supports: [Mark for Death II, Eternal Mark, Charged Mark, Second Wind III, Cooldown Recovery II]
+    note: "Shocks the target and breaks its armour faster"
   - gem: "Despair"
-    supports: [Heightened Curse, Cursed Ground, Efficiency II, Prolonged Duration II]
+    supports: [Heightened Curse, Cursed Ground, Efficiency II, Prolonged Duration II, Magnified Area II]
+    note: "Curse; stronger with Evergrasping Ring"
+  - gem: "Skeletal Warrior"
+    supports: [Last Gasp, Deathmarch, Meat Shield II, Maim]
+    note: "Bodies in front and target for Pain Offering"
   - gem: "Skeletal Cleric"
-    supports: [Last Gasp, Meat Shield II, Rapid Casting II, Prolonged Duration II]
+    supports: [Meat Shield II, Rapid Casting II, Deathmarch, Last Gasp, Prolonged Duration II]
+    note: "Heals the army and strengthens Muster"
   - gem: "Ghost Dance"
-    supports: [Cooldown Recovery II, Upwelling I]
-  - gem: "Refutation"
-    supports: [Prolonged Duration II, Cooldown Recovery II, Rapid Casting II, Mobility]
-gemPriority:
-  skills:
-    - label: "First"
-      gems: [Twister, Explosive Grenade]
-    - label: ""
-      gems: [Flash Grenade, Frost Bomb]
-    - label: ""
-      gems: [Pain Offering, Freezing Mark, Skeletal Sniper]
-  spirit:
-    - label: "ACT I (The King in The Mist)"
-      gems: [War Banner]
-    - label: "ACT II ( Golden Tomb)"
-      gems: [Withering Presence]
-  supports:
-    - label: "Act I"
-      gems: [Multishot I, Lightning Attunement, Elemental Armament I, Rapid Attacks I, Prolonged Duration I, Last Gasp]
-    - label: "Act Ii"
-      gems: [Short Fuse I, Minion Splash I, Upwelling I, Mark for Death I, Danse Macabre, Meat Shield I, Maim, Last Gasp]
+    supports: [Cooldown Recovery II]
+    note: "Energy shield recovery"
+  - gem: "Convalescence"
+    supports: [Second Wind II, Cooldown Recovery II, Prolonged Duration II, Rapid Casting II]
+    note: "Replaces Ravenous Swarm once you take Chaos Inoculation"
+  - gem: "Wind Dancer"
+    supports: [Surprise Attack, Maim, Magnified Area II]
+    note: "Extra defence from early maps on"
 leveling:
   - name: "Campaign Crossbow"
     steps:
@@ -76,31 +72,35 @@ leveling:
       - name: "Act 1 Crossbow step 1"
         skills:
           - gem: "Crossbow Shot"
+            supports: [Multishot I]
           - gem: "Explosive Grenade"
-            supports: [Multishot I, Elemental Armament I]
-          - gem: "Frost Bomb"
+            supports: [Elemental Armament I]
+          - gem: "Permafrost Bolts"
+            supports: [Ice Bite I, Elemental Armament I]
           - gem: "Flash Grenade"
-            supports: [Multishot I, Lightning Attunement]
+            supports: [Lightning Attunement]
       - name: "Act 1 Crossbow step 2"
         skills:
           - gem: "Crossbow Shot"
-            supports: [Multishot I, Rapid Attacks I]
-          - gem: "Explosive Grenade"
-            supports: [Multishot I, Elemental Armament I]
-          - gem: "Frost Bomb"
-          - gem: "Flash Grenade"
             supports: [Multishot I, Lightning Attunement]
+          - gem: "Explosive Grenade"
+            supports: [Elemental Armament I, Magnified Area I]
+          - gem: "Permafrost Bolts"
+            supports: [Ice Bite I, Elemental Armament I]
+          - gem: "Flash Grenade"
+            supports: [Lightning Attunement, Elemental Armament I]
           - gem: "War Banner"
             supports: [Prolonged Duration I]
       - name: "Act 2 & New Support"
         skills:
           - gem: "Crossbow Shot"
-            supports: [Multishot I, Rapid Attacks I]
-          - gem: "Explosive Grenade"
-            supports: [Multishot I, Short Fuse I]
-          - gem: "Frost Bomb"
-          - gem: "Flash Grenade"
             supports: [Multishot I, Lightning Attunement]
+          - gem: "Explosive Grenade"
+            supports: [Elemental Armament I, Short Fuse I]
+          - gem: "Permafrost Bolts"
+            supports: [Ice Bite I, Elemental Armament I]
+          - gem: "Flash Grenade"
+            supports: [Lightning Attunement, Elemental Armament I]
           - gem: "War Banner"
             supports: [Prolonged Duration I]
           - gem: "Freezing Mark"
@@ -113,95 +113,28 @@ leveling:
           - gem: "Twister"
       - name: "Bossing"
         steps:
-          - gem: "Frost Bomb"
-            label: "Pre-cast"
           - gem: "War Banner"
+            label: "Pre-use"
+          - gem: "Flash Grenade"
+            label: "On cooldown"
+          - gem: "Explosive Grenade"
+            label: "On cooldown"
+          - gem: "Crossbow Shot"
+            label: "Highest single target DPS"
           - gem: "Explosive Grenade"
             label: "On cooldown"
           - gem: "Flash Grenade"
-          - gem: "Crossbow Shot"
+            label: "On cooldown"
       - name: "Clearing"
         steps:
+          - gem: "Permafrost Bolts"
+            label: "Clearing"
           - gem: "Flash Grenade"
           - gem: "Explosive Grenade"
           - gem: "Crossbow Shot"
-  - name: "Campaign Twister"
-    steps:
-      - name: "Act 1 Step 1"
-        skills:
-          - gem: "Whirling Slash"
-            supports: [Rage I, Rapid Attacks I]
-          - gem: "Twister"
-            supports: [Retreat I]
-          - gem: "Frost Bomb"
-          - gem: "Fangs of Frost"
-      - name: "Act 1 Step 2"
-        skills:
-          - gem: "Whirling Slash"
-            supports: [Rage I, Rapid Attacks I]
-          - gem: "Twister"
-            supports: [Retreat I, Prolonged Duration I]
-          - gem: "Frost Bomb"
-          - gem: "Fangs of Frost"
-            supports: [Elemental Armament I]
-          - gem: "Barrage"
-      - name: "Act 1 Step 3"
-        skills:
-          - gem: "Whirling Slash"
-            supports: [Rage I, Rapid Attacks I]
-          - gem: "Twister"
-            supports: [Retreat I, Prolonged Duration I]
-          - gem: "Frost Bomb"
-          - gem: "Fangs of Frost"
-            supports: [Elemental Armament I]
-          - gem: "Barrage"
-          - gem: "War Banner"
-            supports: [Prolonged Duration I]
-      - name: "Act 2 & New Supports"
-        skills:
-          - gem: "Whirling Slash"
-            supports: [Rage I, Rapid Attacks I]
-          - gem: "Twister"
-            supports: [Retreat I, Frost Nexus]
-          - gem: "Barrage"
-          - gem: "War Banner"
-            supports: [Prolonged Duration I]
-          - gem: "Freezing Mark"
-            supports: [Prolonged Duration I]
-          - gem: "Ice-Tipped Arrows"
-            supports: [Elemental Armament I]
-          - gem: "Skeletal Warrior"
-            supports: [Last Gasp, Lightning Attunement]
-          - gem: "Herald of Ice"
-    rotations:
-      - name: "Act 1 Bossing"
-        steps:
-          - gem: "Frost Bomb"
-          - gem: "Parry"
-          - gem: "Fangs of Frost"
-          - gem: "Whirling Slash"
-            count: 3
-            label: "3x Slash & Twister"
-          - gem: "Twister"
-      - name: "Act 2 Bossing"
-        steps:
-          - gem: "Ice-Tipped Arrows"
-          - gem: "Freezing Mark"
-          - gem: "Barrage"
-          - gem: "Whirling Slash"
-            count: 3
-            label: "3x Slash & Twister"
-          - gem: "Twister"
-      - name: "Map Clear"
-        steps:
-          - gem: "Ice-Tipped Arrows"
-          - gem: "Whirling Slash"
-            count: 3
-            label: "3x Slash & Twister"
-          - gem: "Twister"
   - name: "Campaign Minions (level 22)"
     steps:
-      - name: "Act 2 & Bear Asendancy"
+      - name: "Act 2 & Bear Ascendancy"
         skills:
           - gem: "Wild Protector"
             supports: [Minion Splash I, Lightning Attunement]
@@ -209,12 +142,12 @@ leveling:
             supports: [Last Gasp]
           - gem: "Pain Offering"
             supports: [Meat Shield I, Danse Macabre]
-          - gem: "Freezing Mark"
-            supports: [Mark for Death I]
           - gem: "Skeletal Sniper"
             supports: [Last Gasp]
-          - gem: "Withering Presence"
-            supports: [Upwelling I, Prolonged Duration I]
+          - gem: "Ravenous Swarm"
+            supports: [Brutality II, Overabundance I, Rapid Attacks I]
+          - gem: "Freezing Mark"
+            supports: [Mark for Death I]
       - name: "Act 2 Chaos DMG Notable"
         skills:
           - gem: "Wild Protector"
@@ -223,130 +156,120 @@ leveling:
             supports: [Last Gasp, Meat Shield I]
           - gem: "Pain Offering"
             supports: [Meat Shield I, Danse Macabre, Prolonged Duration I]
-          - gem: "Freezing Mark"
-            supports: [Mark for Death I, Prolonged Duration I]
           - gem: "Skeletal Sniper"
             supports: [Last Gasp, Maim]
-          - gem: "Withering Presence"
-            supports: [Upwelling I, Prolonged Duration I]
+          - gem: "Ravenous Swarm"
+            supports: [Brutality II, Overabundance I, Rapid Attacks I]
+          - gem: "Freezing Mark"
+            supports: [Mark for Death I]
           - gem: "Despair"
       - name: "Act 3 & Before Monkey"
         skills:
           - gem: "Wild Protector"
-            supports: [Minion Splash I, Feeding Frenzy I, Lightning Attunement]
+            supports: [Minion Splash I, Lightning Attunement, Feeding Frenzy I]
           - gem: "Skeletal Warrior"
             supports: [Last Gasp, Meat Shield I]
           - gem: "Pain Offering"
             supports: [Meat Shield I, Danse Macabre, Prolonged Duration I]
-          - gem: "Sniper's Mark"
-            supports: [Mark for Death I, Eternal Mark]
           - gem: "Skeletal Sniper"
             supports: [Last Gasp, Maim]
-          - gem: "Withering Presence"
-            supports: [Upwelling I, Prolonged Duration I]
+          - gem: "Ravenous Swarm"
+            supports: [Brutality II, Overabundance I, Rapid Attacks I]
+          - gem: "Freezing Mark"
+            supports: [Mark for Death I]
           - gem: "Despair"
       - name: "Act 3 & 2nd Ascendancy"
         skills:
           - gem: "Wild Protector"
-            supports: [Muster, Minion Splash I, Feeding Frenzy I]
+            supports: [Minion Splash I, Feeding Frenzy I, Brutality II]
           - gem: "Skeletal Warrior"
             supports: [Last Gasp, Meat Shield I]
           - gem: "Pain Offering"
-            supports: [Meat Shield I, Danse Macabre, Prolonged Duration I]
-          - gem: "Sniper's Mark"
-            supports: [Mark for Death I, Eternal Mark, Second Wind I]
+            supports: [Meat Shield I, Danse Macabre, Prolonged Duration II]
           - gem: "Skeletal Sniper"
             supports: [Last Gasp, Maim]
-          - gem: "Withering Presence"
-            supports: [Upwelling I, Prolonged Duration I]
-          - gem: "Wolf Pack"
-            supports: [Loyalty, Deathmarch, Muster]
+          - gem: "Ravenous Swarm"
+            supports: [Brutality II, Overabundance I, Rapid Attacks I]
+          - gem: "Freezing Mark"
+            supports: [Mark for Death I]
           - gem: "Despair"
+            supports: [Cursed Ground, Efficiency I]
+          - gem: "Wolf Pack"
+            supports: [Loyalty, Last Gasp, Deathmarch]
       - name: "Act 4 New Supports"
         skills:
           - gem: "Wild Protector"
-            supports: [Muster, Feeding Frenzy II, Minion Splash I]
+            supports: [Minion Splash I, Brutality II, Feeding Frenzy I]
           - gem: "Wolf Pack"
-            supports: [Loyalty, Muster, Pin II, Feeding Frenzy II]
+            supports: [Loyalty, Last Gasp, Feeding Frenzy I]
           - gem: "Pain Offering"
-            supports: [Meat Shield II, Danse Macabre, Prolonged Duration I]
-          - gem: "Sniper's Mark"
-            supports: [Mark for Death I, Eternal Mark, Second Wind II]
-          - gem: "Withering Presence"
-            supports: [Upwelling I, Prolonged Duration II]
+            supports: [Meat Shield II, Danse Macabre, Prolonged Duration II]
+          - gem: "Ravenous Swarm"
+            supports: [Brutality II, Rapid Attacks II, Overabundance I]
           - gem: "Skeletal Warrior"
             supports: [Last Gasp, Meat Shield II, Deathmarch]
           - gem: "Skeletal Sniper"
             supports: [Last Gasp, Maim, Chain II]
-          - gem: "Refutation"
-            supports: [Prolonged Duration II, Cooldown Recovery II]
+          - gem: "Freezing Mark"
+            supports: [Mark for Death II, Prolonged Duration I]
           - gem: "Despair"
-            supports: [Heightened Curse, Cursed Ground, Efficiency II]
-      - name: "Interludes"
+            supports: [Cursed Ground, Efficiency II, Prolonged Duration I]
+      - name: "Act 5 - 6"
         skills:
           - gem: "Wild Protector"
-            supports: [Muster, Feeding Frenzy II, Rage III, Minion Splash II]
+            supports: [Feeding Frenzy I, Minion Splash II, Rage III, Hulking Minions]
           - gem: "Wolf Pack"
-            supports: [Loyalty, Muster, Pin II, Feeding Frenzy II]
+            supports: [Loyalty, Last Gasp, Feeding Frenzy I, Rage III]
           - gem: "Pain Offering"
             supports: [Meat Shield II, Danse Macabre, Prolonged Duration II, Elemental Army]
           - gem: "Sniper's Mark"
-            supports: [Mark for Death I, Eternal Mark, Charged Mark, Second Wind II]
-          - gem: "Withering Presence"
-            supports: [Prolonged Duration II, Upwelling I]
+            supports: [Mark for Death II, Eternal Mark, Charged Mark, Second Wind II]
+          - gem: "Ravenous Swarm"
+            supports: [Brutality II, Rage III, Rapid Attacks II, Overabundance I]
           - gem: "Skeletal Warrior"
             supports: [Last Gasp, Meat Shield II, Deathmarch]
-          - gem: "Skeletal Sniper"
-            supports: [Last Gasp, Chain II, Maim]
           - gem: "Despair"
             supports: [Heightened Curse, Cursed Ground, Efficiency II]
           - gem: "Skeletal Cleric"
             supports: [Last Gasp, Meat Shield II, Rapid Casting II]
-          - gem: "Refutation"
-            supports: [Prolonged Duration II, Cooldown Recovery II, Rapid Casting II]
       - name: "Early Maps"
         skills:
           - gem: "Wild Protector"
-            supports: [Muster, Feeding Frenzy II, Loyalty, Minion Splash II, Rage III]
+            supports: [Feeding Frenzy I, Loyalty, Hulking Minions, Minion Splash II, Rage III]
           - gem: "Pain Offering"
             supports: [Elemental Army, Meat Shield II, Danse Macabre, Prolonged Duration II]
           - gem: "Sniper's Mark"
-            supports: [Mark for Death II, Eternal Mark, Charged Mark, Cooldown Recovery II]
+            supports: [Mark for Death II, Eternal Mark, Charged Mark, Second Wind III]
           - gem: "Skeletal Warrior"
-            supports: [Last Gasp, Deathmarch, Meat Shield II, Blinding Potency]
-          - gem: "Skeletal Sniper"
-            supports: [Last Gasp, Maim, Blinding Potency, Chain III]
+            supports: [Last Gasp, Deathmarch, Meat Shield II]
           - gem: "Despair"
             supports: [Heightened Curse, Cursed Ground, Efficiency II, Prolonged Duration II]
           - gem: "Skeletal Cleric"
-            supports: [Last Gasp, Meat Shield II, Rapid Casting II, Prolonged Duration II]
+            supports: [Last Gasp, Meat Shield II, Rapid Casting II, Deathmarch]
           - gem: "Ghost Dance"
-            supports: [Cooldown Recovery II, Upwelling I]
-          - gem: "Refutation"
-            supports: [Prolonged Duration II, Cooldown Recovery II, Rapid Casting II, Mobility]
+            supports: [Cooldown Recovery II]
+          - gem: "Wind Dancer"
+            supports: [Surprise Attack, Maim, Magnified Area II]
+          - gem: "Ravenous Swarm"
+            supports: [Rage III, Brutality II, Rapid Attacks II, Overabundance I]
     rotations:
       - name: "Wild Protector & Minions"
         steps:
           - gem: "Pain Offering"
             label: "Buff"
-          - gem: "Freezing Mark"
-            label: "Armour Break"
-          - gem: "Sniper's Mark"
           - gem: "Despair"
             label: "Debuff"
-          - gem: "Refutation"
-            label: "Defensive skill"
+          - gem: "Freezing Mark"
+            label: "Debuff"
 rotations:
   - name: "Wild Protector & Minions"
     steps:
       - gem: "Pain Offering"
         label: "Buff"
       - gem: "Sniper's Mark"
-        label: "Armour Break"
+        label: "Shock"
       - gem: "Despair"
         label: "Debuff"
-      - gem: "Refutation"
-        label: "Defensive skill"
 campaignChoices:
   relics: charges
   venom: stun
@@ -358,46 +281,38 @@ campaignChoices:
 gear:
   weapon:
     unique: "Tyranny's Grip"
-    runes: ["Greater Iron Rune: 18% increased Physical Damage"]
+    runes: ["2× Greater Iron Rune: 18% increased Physical Damage"]
   offhand:
     base: Rattling Sceptre
-    mods: [+Level of all Minion Skills, Increased Allies in presence Damage, Allies in Presence Attack Speed, Allies in Presence gain Added Physical Damage, Critical Damage Bonus, +Spirit]
-    runes: ["Primate Idol: Allies in your Presence deal 40% increased Damage", "Hawk Idol: Companions have 12% increased Attack Speed"]
+    mods: [+Level of all Minion Skills, Increased Allies in presence Damage, Allies in Presence gain Added Physical Damage, Allies in Presence Attack Speed, Presence Area, Critical Damage Bonus]
+    runes: ["Hawk Idol: Companions have 12% increased Attack Speed"]
   helmet:
-    base: Runeforged Kamasan Tiara
-    mods: [+Level of all Minion Skills, Elemental Resistances, Energy Shield, +Maximum Life, +Intelligence]
+    base: Kamasan Tiara
+    mods: [+Level of all Minion Skills, Energy Shield, Elemental Resistances, +Intelligence]
     runes: ["Idol of Ralakesh: 8% increased Reservation Efficiency of Minion Skills"]
   body:
     base: Sleek Jacket
     mods: [Evasion and Energy Shield, Energy Shield, Evasion Rating, +Spirit, Elemental Resistances, +Intelligence]
-    runes: ["Perfect Iron Rune: 20% increased Armour, Evasion and Energy Shield", "Craiceann's Rune of Warding: 50% reduced effect of Curses on you"]
+    runes: ["2× Greater Iron Rune: 18% increased Armour, Evasion and Energy Shield"]
   gloves:
-    base: Runeforged Vaal Gloves
-    mods: [Energy Shield, Elemental Resistances, +Maximum Life, +Attributes]
-    runes: ["Cadigan's Epiphany: Destroys all Augment Sockets on the item to create a Jewel Socket"]
+    base: Vaal Gloves
+    mods: [Energy Shield, Elemental Resistances, +Attributes]
+    runes: ["Greater Iron Rune: 18% increased Armour, Evasion and Energy Shield"]
   boots:
     base: Luxurious Slippers
-    mods: [Movement Speed, Energy Shield, Elemental Resistances, +Intelligence]
+    mods: [Movement Speed, Energy Shield, Elemental Resistances]
     runes: ["Farrul's Rune of the Chase: 5% increased Movement Speed"]
   amulet:
     base: Amber Amulet
-    mods: [+Level of all Minion Skills, +Spirit, Elemental Resistances, Energy Shield, +Maximum Life, +Attributes]
+    mods: [+Level of all Minion Skills, +Spirit, Energy Shield, Elemental Resistances, +Attributes]
   ring1:
-    base: Sapphire Ring
-    mods: [+Maximum Life, Elemental Resistances, +Attributes]
-  ring2:
     base: Topaz Ring
-    mods: [+Maximum Life, Elemental Resistances, +Attributes]
+    mods: [Increased Minion Damage, Minion Attack and Cast Speed, Critical Damage Bonus, Elemental Resistances, +Attributes]
+  ring2:
+    unique: "Evergrasping Ring"
   belt:
-    base: Fine Belt
-    mods: [Elemental Resistances, +Strength, +Maximum Life, Armour, Minion Melee Splash]
-  weapon2:
-    unique: Trenchtimbre
-    runes: ["Greater Rune of Leadership: Minions gain 10% of their Physical Damage as Extra Lightning Damage"]
-  offhand2:
-    base: Rattling Sceptre
-    mods: [+Level of all Minion Skills, Increased Allies in presence Damage, Allies in Presence gain Added Physical Damage, Allies in Presence Attack Speed]
-    runes: ["Hawk Idol: Companions have 12% increased Attack Speed"]
+    base: Heavy Belt
+    mods: [Elemental Resistances, +Strength, Armour, Minion Melee Splash, Archon of Undeath on Offering]
 gearStages:
   campaign:
     weapon:
@@ -409,18 +324,18 @@ gearStages:
       mods: [+Maximum Life, Block Chance, Elemental Resistances, Chaos Resistance]
       runes: ["Desert Rune: +14% to Fire Resistance"]
     helmet:
-      base: Runeforged Brimmed Helm
+      base: Brimmed Helm
       mods: [+Level of all Minion Skills, Elemental Resistances, +Maximum Life, Energy Shield, +Intelligence]
       runes: ["Desert Rune: +14% to Fire Resistance"]
     body:
       unique: "Enfolding Dawn"
       runes: ["Glacial Rune: +14% to Cold Resistance", "Storm Rune: +14% to Lightning Resistance"]
     gloves:
-      base: Runeforged Rope Cuffs
+      base: Rope Cuffs
       mods: [Elemental Resistances, +Maximum Life, Energy Shield, +Attributes, Chaos Resistance]
       runes: ["Storm Rune: +14% to Lightning Resistance"]
     boots:
-      base: Runeforged Steelpoint Shoes
+      base: Steelpoint Shoes
       mods: [Movement Speed, +Maximum Life, Elemental Resistances]
       runes: ["Greater Desert Rune: +18% to Fire Resistance"]
     amulet:
@@ -437,11 +352,9 @@ gearStages:
       mods: [Elemental Resistances, +Maximum Life, Chaos Resistance, +Strength]
     weapon2:
       unique: Trenchtimbre
-      runes: ["Lesser Resolve Rune: +6 to Intelligence"]
     offhand2:
       base: Rattling Sceptre
       mods: [+Level of all Minion Skills, Increased Allies in presence Damage, Allies in Presence gain Added Lightning Damage, Allies in Presence Attack Speed]
-      runes: ["Primate Idol: Allies in your Presence deal 40% increased Damage"]
   mapping:
     weapon:
       unique: "Tyranny's Grip"
@@ -451,21 +364,21 @@ gearStages:
       mods: [+Level of all Minion Skills, Increased Allies in presence Damage, Allies in Presence Attack Speed, Allies in Presence gain Added Physical Damage, Critical Damage Bonus, +Spirit]
       runes: ["Hawk Idol: Companions have 12% increased Attack Speed"]
     helmet:
-      base: Runeforged Kamasan Tiara
+      base: Kamasan Tiara
       mods: [+Level of all Minion Skills, Elemental Resistances, Energy Shield, +Maximum Life, +Intelligence]
-      runes: ["Idol of Ralakesh: 8% increased Reservation Efficiency of Minion Skills"]
+      runes: ["Greater Iron Rune: 18% increased Armour, Evasion and Energy Shield"]
     body:
       base: Sleek Jacket
       mods: [Evasion and Energy Shield, Energy Shield, Evasion Rating, +Spirit, Elemental Resistances, +Intelligence]
       runes: ["2× Greater Iron Rune: 18% increased Armour, Evasion and Energy Shield"]
     gloves:
-      base: Runeforged Vaal Gloves
+      base: Vaal Wraps
       mods: [Energy Shield, Elemental Resistances, +Maximum Life, +Attributes]
-      runes: ["Greater Iron Rune: 18% increased Armour, Evasion and Energy Shield"]
+      runes: ["Greater Desert Rune: +18% to Fire Resistance"]
     boots:
       base: Luxurious Slippers
       mods: [Movement Speed, Energy Shield, Elemental Resistances, +Intelligence]
-      runes: ["Farrul's Rune of the Chase: 5% increased Movement Speed"]
+      runes: ["Greater Glacial Rune: +18% to Cold Resistance"]
     amulet:
       base: Amber Amulet
       mods: [+Level of all Minion Skills, +Spirit, Elemental Resistances, Energy Shield, +Maximum Life, +Attributes]
@@ -478,23 +391,16 @@ gearStages:
     belt:
       base: Fine Belt
       mods: [Elemental Resistances, +Strength, +Maximum Life, Armour, Minion Melee Splash]
-    weapon2:
-      unique: Trenchtimbre
-      runes: ["Greater Rune of Leadership: Minions gain 10% of their Physical Damage as Extra Lightning Damage"]
-    offhand2:
-      base: Rattling Sceptre
-      mods: [+Level of all Minion Skills, Increased Allies in presence Damage, Allies in Presence gain Added Physical Damage, Allies in Presence Attack Speed]
-      runes: ["Hawk Idol: Companions have 12% increased Attack Speed"]
   endgame:
     weapon:
       unique: "Trenchtimbre"
-      runes: ["2× Greater Rune of Leadership: Minions gain 10% of their Physical Damage as Extra Lightning Damage"]
+      runes: ["2× Greater Rune of Leadership: Minions Gain 10% of their Physical Damage as Extra Lightning Damage"]
     offhand:
       base: Rattling Sceptre
-      mods: [+Level of all Minion Skills, Increased Allies in presence Damage, Allies in Presence gain Added Physical Damage, Allies in Presence Attack Speed, Critical Damage Bonus]
+      mods: [+Level of all Minion Skills, Increased Allies in presence Damage, Allies in Presence gain Added Physical Damage, Allies in Presence Attack Speed, Presence Area, Critical Damage Bonus]
       runes: ["Hawk Idol: Companions have 12% increased Attack Speed"]
     helmet:
-      base: Runeforged Kamasan Tiara
+      base: Kamasan Tiara
       mods: [+Level of all Minion Skills, Energy Shield, Elemental Resistances, +Intelligence]
       runes: ["Idol of Ralakesh: 8% increased Reservation Efficiency of Minion Skills"]
     body:
@@ -502,11 +408,11 @@ gearStages:
       mods: [Evasion and Energy Shield, Energy Shield, Evasion Rating, +Spirit, Deflection, Elemental Resistances]
       runes: ["Perfect Iron Rune: 20% increased Armour, Evasion and Energy Shield", "Craiceann's Rune of Warding: 50% reduced effect of Curses on you"]
     gloves:
-      base: Runeforged Vaal Gloves
+      base: Vaal Wraps
       mods: [Energy Shield, Elemental Resistances, +Attributes]
       runes: ["Cadigan's Epiphany: Destroys all Augment Sockets on the item to create a Jewel Socket"]
     boots:
-      base: Luxurious Slippers
+      base: Sekhema Sandals
       mods: [Movement Speed, Energy Shield, Elemental Resistances]
       runes: ["Farrul's Rune of the Chase: 5% increased Movement Speed"]
     amulet:
@@ -514,36 +420,37 @@ gearStages:
       mods: [+Level of all Minion Skills, +Spirit, Elemental Resistances, Energy Shield, +Attributes]
     ring1:
       base: Topaz Ring
-      mods: [Increased Minion Damage, Critical Damage Bonus, Elemental Resistances, +Attributes]
+      mods: [Increased Minion Damage, Minion Attack and Cast Speed, Critical Damage Bonus, Elemental Resistances, +Attributes]
     ring2:
-      unique: "Evergrasping Ring"
+      base: Topaz Ring
+      mods: [Fire Resistance, Increased Minion Damage, Minion Attack and Cast Speed, Critical Damage Bonus]
     belt:
       base: Heavy Belt
-      mods: [Minion Melee Splash, Elemental Resistances, +Strength, Armour, Minion Life]
+      mods: [Minion Melee Splash, Elemental Resistances, Archon of Undeath on Offering, +Strength, Armour, Minion Movement Speed]
   minmax:
     weapon:
       unique: "Trenchtimbre"
-      runes: ["3× Greater Rune of Leadership: Minions gain 10% of their Physical Damage as Extra Lightning Damage"]
+      runes: ["3× Greater Rune of Leadership: Minions Gain 10% of their Physical Damage as Extra Lightning Damage"]
     offhand:
       base: Rattling Sceptre
-      mods: [+Level of all Minion Skills, Increased Allies in presence Damage, Allies in Presence gain Added Physical Damage, Allies in Presence Attack Speed, +Spirit]
+      mods: [+Level of all Minion Skills, Increased Allies in presence Damage, Allies in Presence Attack Speed, Presence Area, +Spirit, Allies in Presence gain Added Physical Damage]
       runes: ["Primate Idol: Allies in your Presence deal 40% increased Damage", "Hawk Idol: Companions have 12% increased Attack Speed"]
     helmet:
       base: Ancestral Tiara
       mods: [+Level of all Minion Skills, Energy Shield, Elemental Resistances, +Intelligence]
-      runes: ["Idol of Ralakesh: 8% increased Reservation Efficiency of Minion Skills", "Raven-Touched Shard"]
+      runes: ["Legacy of Keeper of the Arc", "Raven-Touched Shard"]
     body:
       base: Falconer's Jacket
       mods: [Evasion and Energy Shield, Energy Shield, Deflection, Elemental Resistances, +Spirit, +Intelligence]
-      runes: ["Craiceann's Rune of Warding: 50% reduced effect of Curses on you", "2× Perfect Iron Rune: 20% increased Armour, Evasion and Energy Shield"]
+      runes: ["Craiceann's Rune of Warding: 50% reduced effect of Curses on you", "Serle's Triumph: +1 Suffix Modifier allowed", "Perfect Iron Rune: 20% increased Armour, Evasion and Energy Shield"]
     gloves:
-      base: Runeforged Vaal Gloves
+      base: Vaal Gloves
       mods: [Energy Shield, Elemental Resistances, +Attributes]
       runes: ["Cadigan's Epiphany: Destroys all Augment Sockets on the item to create a Jewel Socket"]
     boots:
-      base: Runeforged Sandsworn Sandals
-      mods: [Movement Speed, Energy Shield, +Attributes]
-      runes: ["Farrul's Rune of the Chase: 5% increased Movement Speed", "Legacy of Wanderlust"]
+      base: Daggerfoot Shoes
+      mods: [Movement Speed, Energy Shield, Elemental Resistances, +Attributes]
+      runes: ["Farrul's Rune of the Chase: 5% increased Movement Speed", "Soul Core of Topotante: 25% reduced Effect of Non-Damaging Ailments on you"]
     amulet:
       base: Distorted Amulet
       mods: [+Level of all Minion Skills, +Spirit, Energy Shield, +Attributes, Elemental Resistances]
@@ -551,40 +458,40 @@ gearStages:
       unique: "Kalandra's Touch"
     ring2:
       base: Ruby Ring
-      mods: [Increased Minion Damage, Critical Damage Bonus, Elemental Resistances]
+      mods: [Increased Minion Damage, Minion Attack and Cast Speed, Critical Damage Bonus, Minion Elemental Resistances, Elemental Resistances]
     belt:
-      base: Fine Belt
-      mods: [+Level of all Minion Skills, Minion Melee Splash, Elemental Resistances, Armour, Minion Life]
-    weapon2:
-      base: Grand Spear
-      mods: [Increased Physical Damage, Adds Physical Damage, Accuracy Rating, Increased Attack Speed]
-      runes: ["2× Greater Rune of Leadership: Minions gain 10% of their Physical Damage as Extra Lightning Damage"]
+      base: Heavy Belt
+      mods: [+Level of all Minion Skills, Minion Melee Splash, Elemental Resistances, Archon of Undeath on Offering, Armour, Minion Life]
 passives:
   attribute: str
   path:
+    - "Blur"
     - "Bond of the Cat"
     - "Bond of the Wolf"
     - "Bond of the Ape"
-    - "Blur"
     - "Bond of the Mamba"
     - "Inspiring Ally"
     - "Easy Going"
     - "Unspoken Bond"
-    - "Trusted Kinship"
     - "Long Distance Relationship"
+    - "Trusted Kinship"
     - "Sturdy Ally"
     - "Captivating Companionship"
-    - "Bond of the Owl"
-    - "Nourishing Ally"
-    - "Sic 'Em"
+    - "Emergency Aid"
     - "Enhanced Reflexes"
     - "Beastial Skin"
+    - "Escape Strategy"
+    - "Careful Consideration"
     - "Spectral Ward"
     - "First Principle of the Hollow"
     - "First Teachings of the Keeper"
     - "The Hollowkeeper"
-    - "Shimmering"
-    - "Immaterial"
+    - "Escape Velocity"
+    - "The Wild Cat"
+    - "The Soul Meridian"
+    - "Chaos Inoculation"
+    - "Shimmering Mirage"
+    - "Abasement"
   ascendancy: [Wild Protector, The Natural Order, The Mórrigan's Balance]
 farming:
   clear: 2
@@ -596,54 +503,67 @@ farming:
 ---
 ## How It Works
 
-Spirit Walker's [[Wild Protector]] and the ascendancy notables The Natural Order and The Mórrigan's Balance strengthen your companions, while a skeleton army ([[Skeletal Warrior]], [[Skeletal Sniper]], [[Skeletal Cleric]]) and a tamed companion do the fighting. [[Pain Offering]] buffs the army, [[Despair]] and [[Sniper's Mark]] weaken targets.
+Spirit Walker's [[Wild Protector]] and the notable The Natural Order put the damage in the hands of your companions. The first one carries the campaign. The second lets [[Tame Beast]] capture unique beast bosses, and The Mórrigan's Balance then gives every companion attack damage equal to 60% of your main hand weapon's damage. A few skeletons ([[Skeletal Warrior]], [[Skeletal Cleric]]) block enemies, heal and serve as targets for [[Pain Offering]]. [[Despair]] and [[Sniper's Mark]] weaken bosses.
 
 ## Leveling
 
-The first levels use [[Twister]] with [[Whirling Slash]]. As soon as you find a crossbow, switch to grenades: [[Explosive Grenade]] for wide fire damage (add [[Multishot I]] early) and Flash Grenade for weaker groups and stuns. [[Frost Bomb]] applies exposure, and [[War Banner]] is a big single-target boost once you have a spirit gem. The source guide switches to minions in Act 2.
+The first two or three levels use [[Whirling Slash]] and [[Twister]]: cast [[Twister]] while you stand inside the whirlwind. Loot a Makeshift Crossbow or buy one from Renly as soon as you can, then switch to grenades. [[Explosive Grenade]] gives wide fire damage, [[Flash Grenade]] with [[Lightning Attunement]] kills weak groups and stuns, [[Permafrost Bolts]] clear packs, and [[War Banner]] is a big boost on bosses.
+
+Around level 22, right after your first ascendancy in Act 2, respec everything into minions (about 7,000 gold). Drop the grenades, get [[Wild Protector]], [[Ravenous Swarm]], [[Pain Offering]], [[Freezing Mark]] and as many [[Skeletal Sniper]]s as your Spirit allows. In Acts 5 and 6, trade the Snipers for [[Skeletal Cleric]]s, and [[Freezing Mark]] for [[Sniper's Mark]] once you have [[Charged Mark]].
 
 ## Playstyle
 
-**Minions.** Cast [[Pain Offering]] on a [[Skeletal Warrior]] or [[Skeletal Sniper]] to boost the whole army, mark bosses with [[Sniper's Mark]] and let the minions work.
+Cast [[Pain Offering]] on a [[Skeletal Warrior]] to speed up your companions, then put [[Sniper's Mark]] and [[Despair]] on rares and bosses. The companions do the rest.
 
 ## Companions
 
-Your strongest damage dealer is a beast you capture with [[Tame Beast]]: bring a rare beast low, use the skill on it, and it becomes a "Companion" skill gem that keeps the beast's rare modifiers. Turn your own minions off before you start, or they will kill the beast before you can tame it.
+Your strongest damage dealer is a beast you capture with [[Tame Beast]]: bring it low, use the skill on it, and it becomes a "Companion" gem that keeps the beast's rare modifiers. Turn your own minions off first, or they will kill it.
 
-**Main companion.** The Natural Order (second ascendancy) lets [[Tame Beast]] capture unique beast bosses. Once you also have the Easy Going notable and the Trusted Kinship keystone, tame the **Mighty Silverfist** in the **Jungle Ruins** (Act 3). In maps, replace it with **Zekoa, the Headcrusher** (Rupture and Riverside maps), ideally with several rare modifiers, "Extra Crits" first.
+**Main companion.** With The Natural Order (second ascendancy), the Easy Going notable and the Trusted Kinship keystone, tame the **Mighty Silverfist** in the **Jungle Ruins** (Act 3). In maps, replace it with **Zekoa, the Headcrusher** (Rupture and Riverside maps).
 
-**Getting a strong Zekoa.** Put one Cruel Hegemony and two different rare tablets with "Unique Monsters have 1 additional Rare Modifier" in the Map Device with the map: Zekoa then has at least three modifiers. Read them under its life bar before you tame it. Good modifiers, best first: Extra Crits, Extra Physical Damage Aura, Enraged, Hasted, and extra Fire, Cold, Lightning or Chaos damage. Vaal City maps take four rare tablets: pair the unique monster modifier with one that guarantees a unique Vaal boss, and look for the **Croilla Sergeant**, the same boss type as the Silverfist and Zekoa.
+**Getting a strong Zekoa.** Use three or four different rare tablets with "Unique Monsters have 1 additional Rare Modifier" on the map: Zekoa then has at least three modifiers. Enraged and Extra Crits are the best, then Extra Physical Damage Aura, then Hasted and extra Fire, Cold, Lightning or Chaos damage. Vaal City maps take four rare tablets: combine that modifier with one that guarantees a unique Vaal boss, and look for the **Croilla Sergeant**, the same boss type.
 
-**Second companion.** During the campaign, [[Wolf Pack]] is the simple choice. After the campaign, go to the "Troubled Camp" in the **Infested Barrens**: one or two rare beasts spawn near the checkpoint. Use "Respawn at checkpoint" to reroll their modifiers until one has **Haste Aura** (not "Hasted"), tame it and support it with [[Loyalty]].
+**Second companion.** During the campaign, [[Wolf Pack]] is the simple choice. In early maps, go to the "Troubled Camp" in the **Infested Barrens**: one or two rare beasts spawn near the checkpoint. Use "Respawn at checkpoint" to reroll them until one has **Haste Aura** (not "Hasted"). A melee beast that moves fast is best. In the late setup, [[Wolf Pack]] comes back for clear speed: 9 or 10 wolves with [[Tecrod's Revenge]].
 
 Gemcutter's Prisms on both Companion gems lower the Spirit they reserve. The [[Wild Protector]]'s support sockets come with your level: four at level 65, the last one at level 90.
 
+## Defences
+
+Energy shield and evasion on the body armour, energy shield on the rest. [[Ghost Dance]] and [[Wind Dancer]] arrive in early maps. [[Loyalty]] on the [[Wild Protector]] and Captivating Companionship reduce the damage you take. Around level 92, with about 3,500 energy shield, take Chaos Inoculation and replace [[Ravenous Swarm]] with [[Convalescence]].
+
 ## Endgame Progression
 
-**Early maps.** Once you have The Mórrigan's Balance, your companions use your weapon's damage: get a Runemastered [[Tyranny's Grip]] with as much physical damage as you can afford (buy one, or Runemaster it twice with Verisium Ore at Dannig's bench in Kingsmarch) and put a Greater Iron Rune in it. Instill your amulet with High Alert, or with Warlord Leader if you can afford it (allies in your presence deal 40% increased damage). Fluxes (Blazing, Chilling, Crackling, Void) turn one resistance into another to balance them.
+**Early maps.** The Mórrigan's Balance needs a weapon with high physical damage: get a Runemastered [[Tyranny's Grip]] (buy one, or Runemaster it twice with Verisium Ore at Dannig's bench in Kingsmarch) and put a Greater Iron Rune in it. Instill Armed Force or Essence Infusion on the amulet. Fluxes (Blazing, Chilling, Crackling, Void) turn one resistance into another to balance them.
 
-**Mid and late game.**
-- Get a rare belt with "Minion strikes have melee splash", then replace [[Minion Splash II]] with [[Rapid Attacks II]].
-- Move to a Runeforged +2 Trenchtimbre with two Greater Runes of Leadership.
-- Once you have Refutation, Runeforge one or two armour pieces for Ward, choosing the base that loses the least energy shield.
-- Instill Blood of Rage once you have a From Nothing jewel with the Bulwark keystone and a Blood of the Warrior life flask.
-- Replace the Haste Aura companion with [[Wolf Pack]] for clear speed, and support the main companion with [[Minion Mastery]]. [[Amanamu's Tithe]] on the [[Skeletal Warrior]] is optional when it is cheap.
-- Intelligence skill gems can stay at level 18 to lower attribute requirements.
+**Mid (Chaos Inoculation).** A two-socket Runemastered [[Tyranny's Grip]] with 195 to 200% increased physical damage, one [[Evergrasping Ring]] and one ring with minion modifiers, a Falconer's or Sleek Jacket, and Warlord Leader on the amulet. With spare Spirit, support the main companion with [[Tangmazu's Thurible]].
 
-**Min-max.** Either a Spirit sceptre with a body armour carrying three defensive prefixes (the source guide's choice, more expensive), or a Spirit body armour with a sceptre rolling high elemental damage (more damage). Use a three-socket Runeforged +2 Trenchtimbre or, better and much more expensive, a very high damage Grand Spear. Blood of Rage and Gigantic Following are both required: anoint one on the amulet and get the other on a Megalomaniac. Instill the helmet with Zarokh's Gift using a Raven-Touched Shard.
+**Late.**
+
+- Get a belt with "Minions' Strikes have Melee Splash", then replace [[Minion Splash II]] with [[Rapid Attacks II]].
+- [[Pale Sovereign's Demand]] with Greater Leadership Affinity is the big upgrade. It needs seven items with a Minion modifier: sceptre, helmet, amulet, two rings, belt and Trenchtimbre. Your minions then gain Gigantic, Last Gasp and other bonuses. Its smaller affinities are optional.
+- Move to a Runeforged +2 [[Trenchtimbre]] with two Greater Runes of Leadership.
+- [[Lavianga's Spirits]], [[The Fall of the Axe]] instead of a Stone Charm, Cadigan's Epiphany in the gloves and a Craiceann's Rune of Warding in the body armour.
+- Intelligence gems can stay at level 18 to lower attribute requirements.
+
+**Min-max.**
+
+- Either a Spirit sceptre with a body armour carrying three defensive prefixes (the source guide's choice, more expensive), or a Spirit body armour with a sceptre rolling high physical damage (more damage).
+- A three-socket Runeforged +2 [[Trenchtimbre]], or a much more expensive high damage spear.
+- Blood of Rage and Warlord Berserker, one on the amulet and one on the helmet with a Raven-Touched Shard, feed Rage to the army each time you drink a [[Blood of the Warrior]] flask. [[Rage III]] can then go. Never drink it at full Rage: it does not trigger.
+- [[Uul-Netol's Embrace]] goes on [[Wolf Pack]] for mapping and on the boss companion for pinnacle fights.
 
 ## Gear Priorities
 
-Minion levels and energy shield. Recommended jewel modifiers: minion critical damage and chance, increased maximum energy shield, presence area of effect and minion damage. [[Tyranny's Grip]] is the source guide's weapon.
++Level of all Minion Skills on the sceptre, helmet and amulet comes first, then energy shield, evasion on the body armour, and resistances. Flat damage for allies on the sceptre also helps the [[Wild Protector]] a lot. On jewels, look for maximum energy shield, presence area, minion attack and cast speed, and companion or minion damage. [[Enfolding Dawn]] is the useful campaign unique, with [[Soul Mantle]] as the safer option at level 36.
 
 ## FAQ
 
-**I die more than I would like. What can I do?** Keep elemental resistances at 75% and chaos resistance at +60% or more (ignore chaos resistance once you have Chaos Inoculation), and wear the bases with the most energy shield.
+**I die too often, what should I check?** Keep elemental resistances at 75% and chaos resistance at +60% or more (ignore it once you have Chaos Inoculation), and wear the bases with the most energy shield.
 
-**Why Wild Protector as the first ascendancy rather than The Natural Order?** The Wild Protector clears much faster and is much tankier than the Crowbell or Rathbreaker bosses you could tame early: their skills slow their clear and they die easily.
+**Why Wild Protector as the first ascendancy rather than The Natural Order?** The [[Wild Protector]] clears much faster and is much tankier than the Crowbell or Rathbreaker bosses you could tame early: their skills slow their clear and they die easily.
 
 **Is the Haste Aura companion mandatory?** No. It is the better second companion but can take a while to find; during the campaign, [[Wolf Pack]] avoids that time sink.
 
-**How many minions of each type?** It depends on your Spirit. As a guide: in Act 2, 0-4 Skeletal Warriors, 1-5 Skeletal Snipers and the Wild Protector; in Acts 3-4, 0-2 Warriors, 1-4 Snipers, the Silverfist and Wolf Pack or the Haste Aura beast; in early maps, 0-2 Warriors, 1 Sniper, the Wild Protector, the tamed boss, the Haste Aura beast and 1-3 Skeletal Clerics. Mid and late setups drop the Sniper, and the min-max setup swaps the Haste Aura beast for Wolf Pack.
+**How many minions of each type?** It depends on your Spirit. In Act 2: 0-4 Skeletal Warriors, 1-5 Skeletal Snipers, [[Ravenous Swarm]] and the Wild Protector. In Acts 3-4: 0-3 Warriors, 1-3 Snipers, the swarm, the Silverfist and Wolf Pack or the Haste Aura beast. In Acts 5-6, 1-4 Clerics replace the Snipers. In maps: 0-2 Warriors, the Wild Protector, the tamed boss, the Haste Aura beast and 1-3 Clerics. The late setup swaps the Haste Aura beast for Wolf Pack.
 
 **What should I avoid with Chaos Inoculation?** Any modifier saying "Damage taken bypasses Energy Shield", such as the Heavy Buffer notable. Also never use a mana flask with "Removes 15% of Mana Recovered from Life when used".

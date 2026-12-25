@@ -15,8 +15,8 @@ demands:
   speed: 2
 loot:
   items: ["Zarokh's Revolt", "Zarokh's Refrain"]
-  uniques: ["Grand Spectrum"]
-updated: 2026-11-18
+  uniques: ["Grand Spectrum", "Against the Darkness", "Temporalis"]
+updated: 2026-12-25
 sources:
   - title: "Trial of the Sekhemas (Maxroll)"
     url: https://maxroll.gg/poe2/resources/trial-of-the-sekhemas
@@ -24,11 +24,17 @@ sources:
     url: https://maxroll.gg/poe2/resources/endgame-activities
   - title: "Currency Guide (Maxroll)"
     url: https://maxroll.gg/poe2/resources/currency-guide
+  - title: "Patch 1.0 notes (Grinding Gear Games)"
+    url: https://pathofexile2.com/community/post/683
+  - title: "Boss Loot Table Cheat Sheet (Maxroll)"
+    url: https://maxroll.gg/poe2/resources/boss-loot-table-cheat-sheet
+  - title: "League prices (poe.ninja)"
+    url: https://poe.ninja/poe2/economy
 ---
 
 ## How It Works
 
-A **Djinn Barya** (dropped by monsters from Act 2, higher level ones give more floors) opens the trial. Place Relics on the Relic Altar, then go through four floors of seven rooms with a boss at the end of each. **Honour** is the trial's own health bar: it equals your life plus energy shield, every hit removes some, and the run ends at zero. Armour reduces the Honour lost per hit, and evasion gives a chance to lose none. Afflictions make the run harder, Boons easier; Sacred Water buys Boons and Relics from merchants.
+A **Djinn Barya** (dropped by monsters from Act 2, higher level ones give more floors) opens the trial. Place Relics on the Relic Altar, then go through four floors of seven rooms with a boss at the end of each. **Honour** is the trial's own health bar: it equals your life plus energy shield, every hit removes some, and the run ends at zero. Armour reduces the Honour lost per hit, and evasion gives a chance to lose none. Since 1.0, damage to your **Ward also costs Honour**, so Ward no longer protects it. Afflictions make the run harder, Boons easier; Sacred Water buys Boons and Relics from merchants.
 
 ```flow
 caption: "How a trial run works"
@@ -40,7 +46,7 @@ steps:
   - title: "Clear the rooms"
     text: "Four floors of seven rooms, with a boss at the end of each."
   - title: "Protect your Honour"
-    text: "Honour equals life plus energy shield; every hit removes some, and zero ends the run."
+    text: "Honour equals life plus energy shield; every hit removes some, even on Ward, and zero ends the run."
   - title: "Open the chests"
     text: "Keys open the reward chests at the end of each floor."
 ```
@@ -48,13 +54,15 @@ steps:
 ## What You Get
 
 - **Keys** (bronze, silver, gold) open the reward chests at the end of each floor. Chest types, best first: Spectrum (unique [[Grand Spectrum]] jewels), Time-Lost (Time-Lost Jewels, found only here, which strengthen the passives around their socket), Royal (jewels), Arcanist's (currency), Relic, then random items and equipment.
-- **Relics** are permanent upgrades for future runs: more Honour, Honour resistance (aim for 75% in total), more keys or relics, extra rooms revealed.
-- Zarokh, the Temporal, at the end of floor four, drops unique Relics that turn the next run into a challenge (no Honour recovery, one Honour…) with an extra reward, including exclusive uniques.
+- **Relics** are permanent upgrades for future runs: more Honour, Honour resistance (aim for 75% in total, then more maximum Honour resistance), more keys or relics, extra rooms revealed.
+- Zarokh, the Temporal, at the end of floor four, drops unique Relics that turn the next run into a challenge (no Honour recovery, one Honour…) with an extra reward, including exclusive uniques such as Against the Darkness and [[Temporalis]]. Each of these Relics works once.
+- Since 1.0, Rattlecage drops an Uncut Spirit Gem the first time you kill it.
 
 ## Making Currency
 
 - Take Key rooms first; spend leftover Sacred Water on extra keys at the Keth Forge before the end.
-- Jewels are the bulk of the profit: Time-Lost and Grand Spectrum jewels sell well, so open those chests first.
+- Jewels are the bulk of the profit: Time-Lost and Grand Spectrum jewels sell well, so open those chests first. A Grand Spectrum is worth about 14 Divine Orbs. Keep one gold key until Zarokh is dead, in case a Spectrum chest shows up.
+- [[Temporalis]] is the dream drop, at about 2,700 Divine Orbs. Against the Darkness sells for about 3.
 - Relics with Honour resistance and increased relic quantity sell for a lot; keep the rest on your altar.
 - Djinn Barya sell to players who need their ascendancy points, and so do trial carries.
 

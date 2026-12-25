@@ -5,6 +5,7 @@ ascendancy: Warbringer
 author: Exile Codex
 updated: 2026-11-08
 patch: 0.5.5
+legacy: true
 source:
   title: "Forbidden Rites ladder: Warbringer using Cluster Grenade"
   author: Dein_Nachbar_Singt (poe.ninja)

@@ -1,11 +1,9 @@
 import type { Metadata } from "next";
-import { ReleaseCountdown } from "@/components/release-countdown";
 import { SeasonChallenges } from "@/components/season-challenges";
 import { PageHeader } from "@/components/ui";
 import { getDictionary } from "@/i18n";
 import { fmt } from "@/i18n/config";
 import { alternates, pageI18n, resolveLang } from "@/i18n/server";
-import { RELEASE, releaseMoment } from "@/lib/release";
 import { ADDITIONS, CHANGES, MECHANIC, SEASON } from "@/lib/season";
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/season">): Promise<Metadata> {
@@ -23,9 +21,6 @@ export default async function SeasonPage({ params }: PageProps<"/[lang]/season">
       <PageHeader title={fmt(ts.heading, { name: SEASON.name, patch: SEASON.patch })} sub={ts.intro}>
         <p className="mt-4 text-sm text-muted">
           {SEASON.end ? fmt(ts.dates, { start: date(SEASON.start), end: date(SEASON.end) }) : fmt(ts.datesOpen, { start: date(SEASON.start) })}
-        </p>
-        <p className="mt-1 font-display text-xl font-bold text-gold">
-          {ts.startsIn} <ReleaseCountdown at={releaseMoment().toISOString()} exact={!!RELEASE.launchAt} />
         </p>
         <nav className="mt-4 flex flex-wrap gap-2 text-sm">
           {(["challenges", "mechanic", "additions", "changes"] as const).map((id) => (

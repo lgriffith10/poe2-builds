@@ -5,6 +5,7 @@ ascendancy: Pathfinder
 author: Exile Codex
 updated: 2026-11-07
 patch: "0.5.5"
+legacy: true
 source:
   title: "Cold Spark Pathfinder Build Guide"
   author: "goratha (Maxroll)"
@@ -16,10 +17,6 @@ damage: Cold
 playstyle: Caster
 difficulty: medium
 budget: high
-tiers:
-  starter: C
-  endgame: A
-  bossing: A
 pros:
   - "Outstanding mobility: cast while moving and ignore slows"
   - Very fast clear with freezing Sparks
@@ -200,7 +197,7 @@ gearStages:
       runes: ["Greater Storm Rune: Gain 10% of Damage as Extra Lightning Damage"]
     offhand:
       unique: "Threaded Light"
-      runes: ["Greater Storm Rune: Adds 1 to 30 Lightning Damage"]
+      runes: ["Greater Storm Rune: +18% to Lightning Resistance"]
     helmet:
       unique: "Crown of the Victor"
       runes: ["2× Greater Storm Rune: +18% to Lightning Resistance"]

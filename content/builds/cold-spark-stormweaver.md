@@ -5,6 +5,7 @@ ascendancy: Stormweaver
 author: Exile Codex
 updated: 2026-11-18
 patch: 0.5.5
+legacy: true
 source:
   title: PoE 2 Stormweaver Build - Cold Spark - Sorceress Build | 0.5.5 Path of Exile 2
   author: Byankuu (YouTube)

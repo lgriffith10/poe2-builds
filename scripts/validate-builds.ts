@@ -1,5 +1,5 @@
 // Validates every guide in content/builds against the game data.
-// Usage: npm run builds:check
+// Usage: npm run builds:check [-- slug...]   (slugs: only those guides, without the site-wide checks)
 import fs from "node:fs";
 import path from "node:path";
 import { DEFAULT_LOCALE, LOCALES } from "@/i18n/config";
@@ -12,10 +12,13 @@ import { filterTargets } from "@/lib/loot-filter";
 import { DEFAULT_SETTINGS, FILTER_CLASSES, filterValues, standaloneFilter, TOP_CURRENCY } from "@/lib/loot-filter-core";
 import { MAX_ASCENDANCY_POINTS, MAX_PASSIVE_POINTS, MAX_WEAPON_SET_POINTS } from "@/lib/tree";
 
+const only = process.argv.slice(2);
+if (only.length) process.env.BUILDS_ONLY = only.join(","); // read when the guides are loaded, below
+
 let warnings = 0;
 const KNOWN_BASE_TYPES = new Set([...bases.map((x) => x.name), ...TOP_CURRENCY]);
 for (const b of getBuilds(DEFAULT_LOCALE, true)) {
-  const asc = b.planner.nodes.filter((id) => tree.nodes[id].a && tree.nodes[id].t !== "ascStart").length;
+  const asc = b.planner.nodes.filter((id) => tree.nodes[id].a && tree.nodes[id].t !== "ascStart" && !tree.nodes[id].free).length;
   const sets = Object.values(b.planner.weaponSets ?? {});
   const set1 = sets.filter((s) => s === 1).length;
   const set2 = sets.filter((s) => s === 2).length;
@@ -37,6 +40,18 @@ for (const b of getBuilds(DEFAULT_LOCALE, true)) {
     console.warn(`  ⚠ ${b.slug} has no farming profile: its endgame mechanics are not ranked (see src/lib/farming.ts)`);
     warnings++;
   }
+}
+if (only.length) {
+  for (const lang of LOCALES.filter((l) => l !== DEFAULT_LOCALE)) {
+    getBuilds(lang, true); // the translation must parse
+    for (const slug of only)
+      if (!fs.existsSync(path.join("content", "builds", lang, `${slug}.md`))) {
+        console.warn(`  ⚠ missing translation content/builds/${lang}/${slug}.md`);
+        warnings++;
+      }
+  }
+  console.log(warnings ? `${warnings} warning(s)` : "All good.");
+  process.exit(0);
 }
 // The build pages link each mechanic to its page (/farming/<id>): every page must parse in every locale.
 for (const lang of LOCALES) {

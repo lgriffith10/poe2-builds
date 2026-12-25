@@ -5,6 +5,7 @@ ascendancy: Spirit Walker
 author: Exile Codex
 updated: 2026-11-15
 patch: "0.5.5"
+legacy: true
 source:
   title: "Companion Spirit Walker Build Guide"
   author: "zizaran (Maxroll)"
@@ -16,8 +17,6 @@ damage: Physical
 playstyle: Companion
 difficulty: medium
 budget: low
-tiers:
-  starter: A
 pros:
   - "Very simple, hands-off playstyle"
   - "No unique required to function"

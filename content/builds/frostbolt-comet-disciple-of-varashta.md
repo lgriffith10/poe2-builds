@@ -5,6 +5,7 @@ ascendancy: Disciple of Varashta
 author: Exile Codex
 updated: 2026-11-15
 patch: "0.5.5"
+legacy: true
 source:
   title: "Frostbolt Cast on Crit Comet Disciple Of Varashta Build Guide"
   author: "zen_m (Maxroll)"
@@ -16,8 +17,6 @@ damage: Cold / Fire
 playstyle: Caster
 difficulty: medium
 budget: low
-tiers:
-  starter: A
 pros:
   - "Freezes everything"
   - "High single-target damage"
@@ -205,7 +204,7 @@ gear:
   offhand:
     base: Tasalian Focus
     mods: [+Level of all Spell Skills, Spell Critical Hit Chance, Energy Shield, Increased Cast Speed, Increased Spell Damage, +Maximum Mana]
-    runes: ["Greater Iron Rune: 18% increased Physical Damage"]
+    runes: ["Greater Iron Rune: 18% increased Armour, Evasion and Energy Shield"]
   helmet:
     base: Ancestral Tiara
     mods: [Energy Shield, Elemental Resistances, +Maximum Mana]
@@ -282,7 +281,7 @@ gearStages:
     offhand:
       base: Whorl Focus
       mods: [+Level of all Spell Skills, Increased Spell Damage, Energy Shield]
-      runes: ["Greater Iron Rune: 18% increased Physical Damage"]
+      runes: ["Greater Iron Rune: 18% increased Armour, Evasion and Energy Shield"]
     helmet:
       base: Sandsworn Tiara
       mods: [+Maximum Life, Energy Shield, Elemental Resistances]
@@ -322,7 +321,7 @@ gearStages:
     offhand:
       base: Tasalian Focus
       mods: [+Level of all Spell Skills, Spell Critical Hit Chance, Energy Shield, Increased Cast Speed, Increased Spell Damage, +Maximum Mana]
-      runes: ["Greater Iron Rune: 18% increased Physical Damage"]
+      runes: ["Greater Iron Rune: 18% increased Armour, Evasion and Energy Shield"]
     helmet:
       base: Ancestral Tiara
       mods: [Energy Shield, Elemental Resistances, +Maximum Mana]
@@ -360,7 +359,7 @@ gearStages:
     offhand:
       base: Tasalian Focus
       mods: [+Level of all Spell Skills, Spell Critical Hit Chance, Energy Shield, Increased Cast Speed, +Maximum Mana, Increased Cold Damage]
-      runes: ["Greater Iron Rune: 18% increased Physical Damage"]
+      runes: ["Greater Iron Rune: 18% increased Armour, Evasion and Energy Shield"]
     helmet:
       base: Ancestral Tiara
       mods: [Energy Shield, Mana Cost Efficiency, Elemental Resistances]

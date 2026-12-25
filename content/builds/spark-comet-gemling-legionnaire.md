@@ -5,6 +5,7 @@ ascendancy: Gemling Legionnaire
 author: Exile Codex
 updated: 2026-11-15
 patch: "0.5.5"
+legacy: true
 source:
   title: "Spark Comet Gemling Legionnaire Build Guide"
   author: "legi (Maxroll)"

@@ -3,13 +3,13 @@ title: Ice Shot Deadeye
 class: Ranger
 ascendancy: Deadeye
 author: Exile Codex
-updated: 2026-11-07
-patch: "0.5.5"
+updated: 2026-12-25
+patch: "1.0.1"
 source:
   title: Ice Shot Deadeye Build Guide
   author: aer0 (Maxroll)
   url: https://maxroll.gg/poe2/build-guides/ice-shot-deadeye-build-guide
-  updated: 2026-09-04
+  updated: 2026-12-23
 summary: Cold bow build that shatters packs with Ice Shot's shard bursts and deletes frozen bosses with a perfectly timed Snipe.
 tags: [bow, cold, crit, freeze, ranged]
 damage: Cold
@@ -28,36 +28,41 @@ cons:
   - Snipe needs precise timing to deal its full damage
   - Damage over time and ground effects hurt evasion-based defences
 skills:
-  - gem: Ice Shot
-    supports: [Cold Attunement, Ricochet II, Elemental Armament II, Ice Bite II, Stoicism II]
-    note: Main clear and single-target skill
-  - gem: Snipe
-    supports: [Window of Opportunity II, Concentrated Area, Elemental Armament II, Elemental Focus, Inexorable Critical]
-    note: Burst on frozen bosses; release at the perfect timing window
-  - gem: Tornado Shot
-    supports: [Prolonged Duration II, Durability I, Overabundance II]
-    note: Place tornadoes, then shoot through them to split projectiles
-  - gem: Barrage
-    supports: [Perpetual Charge, Cooldown Recovery II]
-    note: Empowers the next attacks; use before Snipe and on cooldown while mapping
-  - gem: Ice-Tipped Arrows
+  - gem: "Ice Shot"
+    supports: [Elemental Armament II, Ricochet II, Ice Bite II, Rapid Attacks II]
+    weaponSet: 1
+    note: "Main clear and single-target skill"
+  - gem: "Snipe"
+    supports: [Window of Opportunity II, Concentrated Area, Elemental Armament II, Elemental Focus, Rakiata's Flow]
+    weaponSet: 2
+    note: "Burst on frozen bosses; release at the perfect timing window"
+  - gem: "Ice-Tipped Arrows"
     supports: [Magnified Area II, Elemental Armament II, Short Fuse I, Longshot II]
+    weaponSet: 1
     note: Extra clear and freeze buildup
-  - gem: Freezing Salvo
-    supports: [Elemental Armament II, Cold Attunement, Freeze, Ice Bite II]
-    note: Large freeze buildup to set up Snipe
-  - gem: Herald of Ice
-    supports: [Magnified Area II, Cold Attunement]
+  - gem: "Tornado Shot"
+    supports: [Prolonged Duration II, Overabundance II, Durability I]
+    weaponSet: 1
+    note: Place tornadoes, then shoot through them to split projectiles
+  - gem: "Freezing Mark"
+    supports: [Mark of Siphoning II, Charged Mark, Prolonged Duration II, Eternal Mark]
+    note: "Freezes bosses faster and adds damage once they are frozen"
+  - gem: "Barrage"
+    supports: [Cooldown Recovery II, Rapid Casting II, Tireless, Reprieve]
+    weaponSet: 1
+    note: "Empowers the next attacks; use before Snipe and on cooldown while mapping"
+  - gem: "Wind Dancer"
+    supports: [Blinding Potency, Knockback, Pin, Pinned]
+    note: "Evasion buff; knocks back, blinds and pins melee attackers"
+  - gem: "Herald of Ice"
+    supports: [Magnified Area II, Cold Attunement, Longshot II, Elemental Armament II, Elemental Focus]
     note: Shattering explosions for clear
-  - gem: Wind Dancer
-    supports: [Blinding Potency, Pin, Knockback]
-    note: Evasion buff and melee knockback
-  - gem: Called Shots
-    supports: [Sniper's Mark, Freezing Mark, Charged Mark, Mark of Siphoning I, Charge Profusion II]
-    note: Deadeye mark package
-  - gem: Rhoa Mount
-    supports: [Loyalty, Meat Shield II, Elemental Army]
-    note: Mounted movement speed in maps
+  - gem: "Projected Mirage"
+    supports: [Ice Shot, Elemental Armament II, Rapid Attacks II, Deliberation, Cooldown Recovery II]
+    note: "Dodge roll creates a mirage that fires Ice Shot"
+  - gem: "Mirage Deadeye"
+    supports: [Ice Shot, Elemental Armament II, Rapid Attacks II, Deliberation, Cooldown Recovery II]
+    note: "Deadeye mirage that fires Ice Shot with you"
 gemPriority:
   skills:
     - label: ""
@@ -116,8 +121,6 @@ leveling:
           - gem: "Frost Bomb"
       - name: "Level 15-30"
         skills:
-          - gem: "Lightning Arrow"
-            supports: [Rapid Attacks I, Elemental Armament I]
           - gem: "Escape Shot"
             supports: [Cold Attunement, Freeze]
           - gem: "Freezing Salvo"
@@ -132,50 +135,52 @@ leveling:
             supports: [Magnified Area I, Elemental Armament I]
           - gem: "Freezing Mark"
             supports: [Prolonged Duration I]
+          - gem: "Ice Shot"
+            supports: [Elemental Armament II, Rapid Attacks I, Gambleshot]
       - name: "Level 31 to Maps"
         skills:
           - gem: "Ice Shot"
             supports: [Elemental Armament I, Cold Attunement, Gambleshot, Rapid Attacks II]
-          - gem: "Freezing Salvo"
-            supports: [Cold Attunement, Ice Bite I, Elemental Armament II, Freeze]
-          - gem: "Herald of Ice"
-            supports: [Overreach, Cold Attunement]
-          - gem: "Tornado Shot"
-            supports: [Overabundance I]
           - gem: "Snipe"
             supports: [Window of Opportunity I, Concentrated Area, Elemental Armament II]
-          - gem: "Combat Frenzy"
-            supports: [Charge Profusion I]
+          - gem: "Tornado Shot"
+            supports: [Overabundance I]
           - gem: "Ice-Tipped Arrows"
             supports: [Cold Attunement, Magnified Area I, Elemental Armament II]
+          - gem: "Freezing Mark"
+            supports: [Charged Mark, Mark of Siphoning II]
+          - gem: "Herald of Ice"
+            supports: [Cold Attunement, Magnified Area I]
           - gem: "Barrage"
-            supports: [Perpetual Charge, Cooldown Recovery II]
+            supports: [Cooldown Recovery II]
           - gem: "Wind Dancer"
-            supports: [Surprise Attack, Pin]
-          - gem: "Called Shots"
-            supports: [Freezing Mark, Mark of Siphoning I, Charged Mark]
+            supports: [Pin, Pinned]
+          - gem: "Projected Mirage"
+            supports: [Ice Shot, Elemental Armament II, Cold Attunement, Rapid Attacks II]
+          - gem: "Mirage Deadeye"
+            supports: [Ice Shot, Elemental Armament II, Cold Attunement, Rapid Attacks II]
       - name: "Early Maps"
         skills:
           - gem: "Ice Shot"
-            supports: [Cold Attunement, Ricochet II, Elemental Armament II, Ice Bite II, Stoicism II]
+            supports: [Elemental Armament II, Ricochet II, Ice Bite II, Rapid Attacks II]
           - gem: "Snipe"
-            supports: [Window of Opportunity II, Concentrated Area, Elemental Armament II, Elemental Focus, Inexorable Critical]
-          - gem: "Barrage"
-            supports: [Perpetual Charge, Cooldown Recovery II]
-          - gem: "Tornado Shot"
-            supports: [Prolonged Duration II, Durability I, Overabundance II]
-          - gem: "Wind Dancer"
-            supports: [Blinding Potency, Pin, Knockback]
-          - gem: "Herald of Ice"
-            supports: [Magnified Area II, Cold Attunement]
+            supports: [Window of Opportunity II, Concentrated Area, Elemental Armament II, Elemental Focus, Rakiata's Flow]
           - gem: "Ice-Tipped Arrows"
             supports: [Magnified Area II, Elemental Armament II, Short Fuse I, Longshot II]
-          - gem: "Rhoa Mount"
-            supports: [Loyalty, Meat Shield II, Elemental Army]
-          - gem: "Called Shots"
-            supports: [Sniper's Mark, Freezing Mark, Charged Mark, Mark of Siphoning I, Charge Profusion II]
-          - gem: "Freezing Salvo"
-            supports: [Elemental Armament II, Cold Attunement, Freeze, Ice Bite II]
+          - gem: "Tornado Shot"
+            supports: [Prolonged Duration II, Overabundance II, Durability I]
+          - gem: "Freezing Mark"
+            supports: [Mark of Siphoning II, Charged Mark, Prolonged Duration II, Eternal Mark]
+          - gem: "Barrage"
+            supports: [Cooldown Recovery II, Rapid Casting II, Tireless, Reprieve]
+          - gem: "Wind Dancer"
+            supports: [Blinding Potency, Knockback, Pin, Pinned]
+          - gem: "Herald of Ice"
+            supports: [Magnified Area II, Cold Attunement, Longshot II, Elemental Armament II, Elemental Focus]
+          - gem: "Projected Mirage"
+            supports: [Ice Shot, Elemental Armament II, Rapid Attacks II, Deliberation, Cooldown Recovery II]
+          - gem: "Mirage Deadeye"
+            supports: [Ice Shot, Elemental Armament II, Rapid Attacks II, Deliberation, Cooldown Recovery II]
     rotations:
       - name: "Bossing"
         steps:
@@ -219,16 +224,16 @@ campaignChoices:
 gear:
   weapon:
     base: Guardian Bow
-    mods: [Increased Physical Damage, Adds Physical Damage, Adds Cold Damage, Increased Attack Speed, Critical Hit Chance, Additional Arrow]
+    mods: [High Physical DPS, Increased Attack Speed, Critical Hit Chance, Additional Arrow]
     runes: ["2× Greater Iron Rune: 18% increased Physical Damage"]
   offhand:
-    unique: Cadiro's Gambit
-    note: Random special arrows; a rare quiver with +Projectile Skill levels and Critical Damage is a fine alternative.
+    base: Volant Quiver
+    mods: [Adds Cold Damage to Attacks, Adds Physical Damage to Attacks, Increased Damage with Bow Skills, Attack Critical Hit Chance, Critical Damage Bonus, +Level of all Projectile Skills]
   helmet:
     base: Freebooter Cap
-    mods: [Evasion Rating, +Maximum Life, Deflection, Critical Hit Chance]
+    mods: [Evasion Rating, Deflection, +Maximum Life, Critical Hit Chance]
   body:
-    unique: Hyrri's Ire
+    unique: "Hyrri's Ire"
   gloves:
     base: Polished Bracers
     mods: [Deflection, Evasion Rating, Adds Cold Damage to Attacks, +Maximum Life]
@@ -238,7 +243,7 @@ gear:
     mods: [Movement Speed, Evasion Rating, Deflection, +Maximum Life]
   amulet:
     base: Solar Amulet
-    mods: [+Spirit, +Level of all Projectile Skills, +Maximum Life, Increased Evasion Rating]
+    mods: [+Spirit, +Level of all Projectile Skills, +Maximum Life, Evasion Rating]
   ring1:
     base: Amethyst Ring
     mods: [+Maximum Life, Adds Cold Damage to Attacks, Elemental Resistances]
@@ -248,18 +253,14 @@ gear:
   belt:
     base: Wide Belt
     mods: [+Maximum Life, Elemental Resistances]
-  weapon2:
-    base: Obliterator Bow
-    mods: [Adds Physical Damage, Adds Cold Damage, +Level of all Projectile Skills, Critical Hit Chance, Critical Damage Bonus]
-    runes: ["2× Perfect Iron Rune: 20% increased Physical Damage"]
-  offhand2:
-    base: Volant Quiver
-    mods: [Adds Cold Damage to Attacks, Adds Physical Damage to Attacks, Attack Critical Hit Chance, Critical Damage Bonus, +Level of all Projectile Skills]
 gearStages:
   campaign:
     weapon:
       base: Snakewood Shortbow
       mods: [Increased Physical Damage, Adds Cold Damage, +Level of all Projectile Skills]
+    offhand:
+      base: Sacral Quiver
+      mods: [Adds Cold Damage to Attacks, Increased Attack Speed]
     helmet:
       base: Viper Cap
       mods: [Evasion Rating, +Maximum Life]
@@ -284,25 +285,29 @@ gearStages:
     belt:
       base: Rawhide Belt
       mods: [+Maximum Life]
-  endgame:
+  mapping:
     weapon:
       base: Guardian Bow
       mods: [High Physical DPS, Increased Attack Speed, Critical Hit Chance, Additional Arrow]
       runes: ["2× Greater Iron Rune: 18% increased Physical Damage"]
     offhand:
-      unique: "Cadiro's Gambit"
+      base: Volant Quiver
+      mods: [Adds Cold Damage to Attacks, Adds Physical Damage to Attacks, Increased Damage with Bow Skills, Attack Critical Hit Chance, Critical Damage Bonus, +Level of all Projectile Skills]
     helmet:
       base: Freebooter Cap
       mods: [Evasion Rating, Deflection, +Maximum Life, Critical Hit Chance]
+      runes: ["Iron Rune: 16% increased Armour, Evasion and Energy Shield"]
     body:
       unique: "Hyrri's Ire"
+      runes: ["Greater Desert Rune: +18% to Fire Resistance", "Greater Storm Rune: +18% to Lightning Resistance"]
     gloves:
       base: Polished Bracers
       mods: [Deflection, Evasion Rating, Adds Cold Damage to Attacks, +Maximum Life]
-      runes: ["Idol of Sirrius: 8% increased Attack Speed"]
+      runes: ["Iron Rune: 16% increased Armour, Evasion and Energy Shield"]
     boots:
       base: Drakeskin Boots
       mods: [Movement Speed, Evasion Rating, Deflection, +Maximum Life]
+      runes: ["Iron Rune: 16% increased Armour, Evasion and Energy Shield"]
     amulet:
       base: Solar Amulet
       mods: [+Spirit, +Level of all Projectile Skills, +Maximum Life, Evasion Rating]
@@ -335,7 +340,7 @@ gearStages:
       base: Drakeskin Boots
       mods: [Movement Speed, +Maximum Life, Deflection, Evasion Rating]
     amulet:
-      base: Solar Amulet
+      base: Absent Amulet
       mods: [+Maximum Life, +Spirit, Evasion Rating, +Level of all Projectile Skills]
     ring1:
       base: Breach Ring
@@ -346,40 +351,40 @@ gearStages:
     belt:
       base: Heavy Belt
       mods: [+Maximum Life, +Maximum Mana]
-    weapon2:
-      base: Obliterator Bow
-      mods: [Increased Physical Damage, Adds Physical Damage, Critical Hit Chance, Critical Damage Bonus, +Level of all Projectile Skills, Accuracy Rating]
-      runes: ["2× Perfect Iron Rune: 20% increased Physical Damage"]
-    offhand2:
-      base: Visceral Quiver
-      mods: [Adds Physical Damage to Attacks, Adds Cold Damage to Attacks, +Level of all Projectile Skills, Attack Critical Hit Chance, Critical Damage Bonus]
 passives:
   attribute: dex
   path:
-    - Honed Instincts
-    - Vile Wounds
-    - Primal Sundering
-    - Harness the Elements
-    - Escape Velocity
-    - Catalysis
-    - Maiming Strike
-    - Acceleration
-    - Coming Calamity
-    - Piercing Ice
-    - Marked for Sickness
-    - Marked for Death
-    - Blinding Strike
-    - Agile Succession
-    - Feathered Fletching
-    - Catlike Agility
-    - Blur
-    - Moment of Truth
-    - Crashing Wave
-    - Distracted Target
-    - Stand and Deliver
-    - Frenetic
-    - Deep Freeze
-  ascendancy: [Gathering Winds, Called Shots, Bullseye]
+    - "Blur"
+    - "Catlike Agility"
+    - "Escape Velocity"
+    - "Honed Instincts"
+    - "Vile Wounds"
+    - "Primal Sundering"
+    - "Catalysis"
+    - "Stand and Deliver"
+    - "Maiming Strike"
+    - "The Wild Cat"
+    - "Acceleration"
+    - "Marked for Death"
+    - "Marked for Sickness"
+    - "Coming Calamity"
+    - "Deep Freeze"
+    - "Enhanced Reflexes"
+    - "Beastial Skin"
+    - "Quick Fingers"
+    - "Storm Swell"
+    - "Hail"
+    - "Kite Runner"
+    - "Tenfold Attacks"
+    - "Killer Instinct"
+    - "Conservative Casting"
+    - "Concussive Attack"
+    - "Flow State"
+    - "Crashing Wave"
+    - "Flow Like Water"
+    - "Essence of the Mountain"
+    - "Step Like Mist"
+  ascendancy: [Gathering Winds, Mirage Deadeye, Projectile Proximity Specialisation, Endless Munitions]
 farming:
   clear: 3
   single: 2
@@ -397,16 +402,18 @@ farming:
 
 [[Ice Shot]] fires an arrow that bursts into a fan of icy shards when it hits an enemy or object, and those shards can all strike the same target. Shooting it through a tornado from [[Tornado Shot]] splits the projectiles again, multiplying the number of shards that reach the pack or the boss. The build scales physical and cold damage with critical strikes, freezes enemies quickly thanks to its cold supports, then cashes in on frozen targets with [[Snipe]].
 
-Add quality to [[Ice Shot]] as early as you can: in this version of the game, quality on the gem is a straight damage increase.
+The 1.0 ascendancy path is Gathering Winds (movement speed, attack speed and evasion), Mirage Deadeye (a copy that shoots Ice Shot), Point Blank from the Projectile Proximity Specialisation choice (more damage up close), then Endless Munitions (an extra projectile). [[Projected Mirage]] adds a second kind of copy.
+
+Add quality to [[Ice Shot]] as early as you can: 20% quality is worth 20% more damage. In 1.0 it is a tier 5 gem, so you swap to it when your first tier 5 gem drops. Until then, [[Escape Shot]], [[Freezing Salvo]], [[Stormcaller Arrow]] and Snipe do the work.
 
 ## Playstyle
 
-**Mapping.** Keep [[Barrage]] on cooldown and fire [[Ice Shot]] into packs. [[Herald of Ice]] shatters frozen enemies and chains the clear across the screen. Use [[Ice-Tipped Arrows]] when packs are dense or tanky.
+**Mapping.** Keep [[Barrage]] on cooldown and fire [[Ice Shot]] into packs. [[Herald of Ice]] shatters frozen enemies and chains the clear across the screen. Use [[Ice-Tipped Arrows]] when packs are dense or tanky. Your mirages fire Ice Shot too.
 
 **Bossing.**
 
-1. Drop a [[Tornado Shot]] just before the boss becomes active.
-2. Shoot [[Ice Shot]] through the tornado into the boss, and use [[Freezing Salvo]] to build up the freeze quickly.
+1. Drop a [[Tornado Shot]] just before the boss becomes active, and mark it with [[Freezing Mark]]. Do not recast the mark while its buff is running: that ends the buff early.
+2. Shoot [[Ice Shot]] through the tornado into the boss until it freezes. [[Ice-Tipped Arrows]] help.
 3. Once the boss is frozen, activate [[Barrage]] and release [[Snipe]] at the perfect timing (your character glows when it is ready).
 4. Repeat. Practise the Snipe timing on trash mobs first: a mistimed Snipe loses most of its damage.
 
@@ -422,11 +429,13 @@ The build relies on Evasion and Deflection rather than raw life. [[Wind Dancer]]
 - Hyrri's Ire is a strong body armour with a large evasion boost. Deflection on gear builds on your evasion.
 - A physical damage bow is the largest DPS upgrade; extra arrows help clear. When in doubt, upgrade the bow.
 
+**Spirit.** You need 20 Spirit on the amulet to run Herald of Ice, Wind Dancer and Projected Mirage together. Extra Spirit goes into supports like Vitality I. An Absent Amulet later adds Eternal Rage for free.
+
 **Two weapon sets.** In the endgame, run two bows and two quivers: Ice Shot on the main set, Snipe on the second. The clear set wants a bow with extra arrows and a Cadiro's Gambit, once the bow hits hard enough. The single-target set ignores attack speed and arrows: flat damage, critical chance and gem levels, with a rare quiver.
 
 **Jewels.** A Time-Lost Emerald next to Walker of the Wilds with a good "increased effect of Notable Passive Skills in Radius" roll, plus attack damage, critical, projectile damage, evasion or terrain chain modifiers. Sapphires with cold penetration, critical chance and damage, cold damage, or life and mana on kill.
 
-**Endgame uniques.** Headhunter for mapping, especially when farming rares in Breaches, Cadiro's Gambit for clear, Garukhan's Resolve for Snipe as soon as possible, and Rakiata's Flow as a very expensive best-in-slot against cold-resistant enemies.
+**Endgame uniques.** Headhunter for mapping, especially when farming rares in Breaches, Cadiro's Gambit for clear, and [[Rakiata's Flow]] on Snipe as the best option against cold-resistant enemies. Rakiata's Flow only works on Empowered skills, which Barrage takes care of.
 
 ## Gear Priorities
 
@@ -438,7 +447,7 @@ Your bow is by far the most important item: look for high physical damage per se
 
 **I don't have enough attributes to level all my gems.** You do not need to level every gem at every stage, especially those asking for a lot of Intelligence or Dexterity; hybrid Dexterity and Intelligence gems are always fine to upgrade. Get most of your attributes from gear and plan for them when buying or crafting, then move attribute points on the tree as your gear changes. Runes can patch a shortfall, but only temporarily.
 
-**What should I anoint?** Early in a league, when Distilled Emotions are expensive, Serrated Edges gives a lot of damage. In the endgame Climate Change is strong, and the best option is probably Zarokh's Gift, which adds a jewel socket in the centre of the tree but can be costly.
+**What should I anoint?** Heavy Frost is the strongest choice, with a lot of damage against frozen enemies. Early in a league, when Distilled Emotions are expensive, Killer Instinct gives a little damage for less. Zarokh's Gift adds a jewel socket in the centre of the tree but is very costly.
 
 **How do I fix mana while clearing?** A Sapphire jewel with 2% of mana gained on kill solves it completely.
 

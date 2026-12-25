@@ -2,14 +2,18 @@
 title: "Ascendancy Trials: Unlock All 8 Points"
 summary: "Where the Trials of Ascendancy are, the fastest order to get all eight ascendancy points, and how to survive the Trial of the Sekhemas and the Trial of Chaos."
 order: 2
-updated: 2026-11-14
+updated: 2026-12-25
 sources:
   - title: "Trials of Ascendancy (Maxroll)"
     url: https://maxroll.gg/poe2/getting-started/trials-of-ascendancy
   - title: "Comprehensive League Start Leveling Guide (Maxroll)"
     url: https://maxroll.gg/poe2/getting-started/comprehensive-league-start-leveling-guide
-  - title: "Inscribed Ultimatum and Djinn Barya (poe2wiki)"
-    url: https://www.poe2wiki.net/wiki/Ascension_Trials
+  - title: "Trial of the Sekhemas (Maxroll)"
+    url: https://maxroll.gg/poe2/resources/trial-of-the-sekhemas
+  - title: "Trial of Chaos (Maxroll)"
+    url: https://maxroll.gg/poe2/resources/trial-of-chaos
+  - title: "Patch 1.0 notes (Grinding Gear Games)"
+    url: https://pathofexile2.com/community/post/683
 ---
 
 Your ascendancy is the biggest power spike of a build: most guides on this site list their ascendancy notables in the order you should take them. You unlock the class and its points by completing Trials of Ascendancy, two points at a time.
@@ -27,7 +31,9 @@ Your ascendancy is the biggest power spike of a build: most guides on this site 
 
 The endgame keys drop in maps (and level 60+ Baryas can already drop near the end of the campaign). You can also buy them from other players.
 
-> **The key's level sets how far it goes.** A Djinn Barya has 1 floor up to level 44, 2 floors at 45-59, 3 floors at 60-74 and 4 floors at 75+. An Inscribed Ultimatum has 4 rounds up to level 59, 7 rounds at 60-74 and 10 rounds at 75+. Hover the key before you use or buy it: it shows its number of trials, and says so when completing it will not grant more Ascendancy points.
+> **The key's level sets how far it goes.** A Djinn Barya has 1 floor up to level 44, 2 floors at 45-59, 3 floors at 60-74 and 4 floors at 75+. An Inscribed Ultimatum has 4 rounds up to level 59, 7 rounds at 60-74 and 10 rounds at 75+. Hover the key before you use or buy it: it shows its number of trials.
+
+> **A third trial is still to come.** Act 4 was meant to have one, but it is not in the game as of 1.0.
 
 > **Should you ascend in Act 2?** Almost always. Waiting for a later trial means playing without your ascendancy for a long time. If your build struggles, gain a few levels and better gear first, but still do it in Act 2.
 
@@ -39,28 +45,29 @@ During the Act 2 quest that takes you through the Traitor's Passage, look for a 
 
 ### Honour: the extra health bar
 
-Inside the trial you have **Honour**, a separate bar based on your life and energy shield. Every time you take damage, you also lose Honour, and you fail the trial when it reaches zero, even if you are alive. Flasks, regeneration and leech do **not** restore it: only some rooms, boons and relics do.
+Inside the trial you have **Honour**, a separate bar based on your life and energy shield. Every time you take damage, you also lose Honour, and you fail the trial when it reaches zero, even if you are alive. Since 1.0, damage taken by your **Ward** costs Honour too. Flasks, regeneration and leech do **not** restore it: only some rooms, boons and relics do.
 
 So the trial rewards careful play over speed:
 
 - Monsters have slow, telegraphed attacks and every trap can be avoided. Take your time.
 - Check the map before picking the next room: it shows the challenge type, the reward and any affliction.
 - When your Honour is low, skip risky rooms, even if they promise good loot.
-- If you fail, you can try again as many times as you need.
+- If you fail with the campaign key, you can try again as many times as you need. A Djinn Barya that dropped is used up, win or lose.
 
 ### Relics
 
 Relics are slotted for the trial and make higher floors far easier. In order of priority:
 
 1. **Honour resistance**, up to 75%. It applies after your normal resistances: a 1,000 fire damage hit at 75% fire resistance becomes 250, and only about 63 Honour damage with 75% Honour resistance.
-2. **Maximum Honour.**
-3. Then movement speed, damage against bosses and the rest.
+2. **Maximum Honour resistance**, once you are past 75% and want to finish the fourth floor.
+3. **Maximum Honour.**
+4. Then life and defences, movement speed, damage against bosses and the rest.
 
 ## Trial of Chaos
 
 ### Finding it
 
-The entrance is in Act 3's Chimeral Wetlands, along an outer edge of the zone, up a narrow passage with stone stairs. You need a Chimeral Inscribed Ultimatum, which drops from the unique boss **Xyclucian, the Chimera**. Once you have it, you can retry the trial until you succeed.
+The entrance is in Act 3's Chimeral Wetlands, along an outer edge of the zone, up a narrow passage with stone stairs. You need a Chimeral Inscribed Ultimatum, which drops from the unique boss **Xyclucian, the Chimera**. Once you have it, you can retry the trial until you succeed. This only holds for the campaign key: an Inscribed Ultimatum that dropped is lost if you fail.
 
 ### How it works
 

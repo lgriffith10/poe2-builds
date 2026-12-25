@@ -45,7 +45,6 @@ export function SeasonChallenges() {
         </ol>
         <p className="mt-2 text-xs text-faint">{ts.rewardNote}</p>
       </div>
-      {CHALLENGES.length === 0 && <p className="rounded-xl border border-dashed border-line p-5 text-sm text-muted">{ts.noChallenges}</p>}
       <ul className="space-y-4">
         {CHALLENGES.map((c) => (
           <ChallengeCard key={c.id} c={c} obtained={obtained} toggle={toggle} />
@@ -100,7 +99,7 @@ function ChallengeCard({ c, obtained, toggle }: { c: Challenge; obtained: Set<st
           </ul>
         </div>
       )}
-      <div className="mt-3 sm:pl-9">
+      {(c.tips.length > 0 || c.links) && <div className="mt-3 sm:pl-9">
         <p className="text-xs font-semibold uppercase tracking-wide text-muted">{ts.tips}</p>
         <ul className="mt-1 list-disc space-y-1 pl-5 text-sm text-muted marker:text-gold-soft">
           {c.tips.map((tip, i) => (
@@ -116,7 +115,7 @@ function ChallengeCard({ c, obtained, toggle }: { c: Challenge; obtained: Set<st
             ))}
           </p>
         )}
-      </div>
+      </div>}
     </li>
   );
 }

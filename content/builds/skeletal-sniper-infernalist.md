@@ -5,6 +5,7 @@ ascendancy: Infernalist
 author: Exile Codex
 updated: 2026-11-07
 patch: "0.5.5"
+legacy: true
 source:
   title: "Skeletal Sniper Infernalist Build Guide"
   author: "helmbreaker (Maxroll)"
@@ -16,10 +17,6 @@ damage: Fire / Chaos
 playstyle: Minions
 difficulty: medium
 budget: low
-tiers:
-  starter: C
-  endgame: B
-  bossing: B
 pros:
   - "Big area explosions from gas arrows"
   - "Large minion army keeps you safe"
@@ -456,7 +453,7 @@ gearStages:
     offhand:
       base: Sacred Focus
       mods: [+Level of all Minion Skills, Energy Shield, Elemental Resistances, +Intelligence]
-      runes: ["Soul Core of Tacati: 25% increased Magnitude of Poison you inflict"]
+      runes: ["Soul Core of Tacati: +13% to Chaos Resistance"]
     helmet:
       base: Kamasan Tiara
       mods: [+Level of all Minion Skills, Elemental Resistances, Energy Shield, +Maximum Life, +Intelligence]
@@ -497,7 +494,7 @@ gearStages:
     offhand:
       base: Sacred Focus
       mods: [+Level of all Minion Skills, Energy Shield, Elemental Resistances, +Intelligence]
-      runes: ["Perfect Iron Rune: 20% increased Physical Damage"]
+      runes: ["Perfect Iron Rune: 20% increased Armour, Evasion and Energy Shield"]
     helmet:
       base: Ancestral Tiara
       mods: [+Level of all Minion Skills, +Maximum Life, Energy Shield, Elemental Resistances]

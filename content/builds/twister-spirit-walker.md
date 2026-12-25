@@ -5,6 +5,7 @@ ascendancy: Spirit Walker
 author: Exile Codex
 updated: 2026-11-07
 patch: "0.5.5"
+legacy: true
 source:
   title: Spirit Walker Twisters Build Guide
   author: aer0 (Maxroll)
@@ -16,8 +17,6 @@ damage: Cold
 playstyle: Ranged attack
 difficulty: medium
 budget: low
-tiers:
-  starter: A
 pros:
   - Huge screen coverage while mapping
   - Freeze and chilled ground keep enemies under control

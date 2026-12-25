@@ -5,6 +5,7 @@ ascendancy: Tactician
 author: Exile Codex
 updated: 2026-11-07
 patch: "0.5.5"
+legacy: true
 source:
   title: "Supporting Fire Tactician Build Guide"
   author: "shayd (Maxroll)"
@@ -16,8 +17,6 @@ damage: Physical / Elemental
 playstyle: Minions
 difficulty: easy
 budget: low
-tiers:
-  starter: A
 pros:
   - "Essentially a one-button build"
   - "Phenomenal clear speed"

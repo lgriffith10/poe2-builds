@@ -5,6 +5,7 @@ ascendancy: Pathfinder
 author: Exile Codex
 updated: 2026-11-08
 patch: 0.5.5
+legacy: true
 source:
   title: "Forbidden Rites ladder: Pathfinder using Ice Shot"
   author: yoohom (poe.ninja)

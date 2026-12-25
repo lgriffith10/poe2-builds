@@ -5,6 +5,7 @@ ascendancy: Lich
 author: Exile Codex
 updated: 2026-11-15
 patch: "0.5.5"
+legacy: true
 source:
   title: "Infernal Legion Lich Build Guide"
   author: "shayd (Maxroll)"
@@ -16,8 +17,6 @@ damage: Fire
 playstyle: Companion
 difficulty: medium
 budget: low
-tiers:
-  starter: B
 pros:
   - "Satisfying explosions with Rupture the Soul"
   - "Nearly zero-button playstyle"
@@ -222,7 +221,7 @@ gear:
   offhand:
     base: Tasalian Focus
     mods: [+Level of all Minion Skills, Energy Shield, +Intelligence]
-    runes: ["Perfect Iron Rune: 20% increased Physical Damage", "Ancient Rune of Witchcraft: 40% increased Area of Effect of Curses"]
+    runes: ["Perfect Iron Rune: 20% increased Armour, Evasion and Energy Shield", "Ancient Rune of Witchcraft: 40% increased Area of Effect of Curses"]
   helmet:
     base: Ancestral Tiara
     mods: [+Level of all Minion Skills, Energy Shield, Elemental Resistances]
@@ -383,7 +382,7 @@ gearStages:
     offhand:
       base: Tasalian Focus
       mods: [+Level of all Minion Skills, Energy Shield, Elemental Resistances]
-      runes: ["Perfect Iron Rune: 20% increased Physical Damage", "Ancient Rune of Witchcraft: 40% increased Area of Effect of Curses"]
+      runes: ["Perfect Iron Rune: 20% increased Armour, Evasion and Energy Shield", "Ancient Rune of Witchcraft: 40% increased Area of Effect of Curses"]
     helmet:
       base: Ancestral Tiara
       mods: [+Level of all Minion Skills, Energy Shield, +Intelligence]

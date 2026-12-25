@@ -23,7 +23,7 @@
     "meta:history": "node scripts/sync-meta-history.mjs",
     "prices:sync": "node scripts/sync-prices.mjs",
     "sources:check": "node scripts/check-sources.mjs",
-    "data:refresh": "node scripts/sync-ninja.mjs && node scripts/sync-prices.mjs && node scripts/sync-loot.mjs && node scripts/sync-meta-history.mjs && node scripts/check-sources.mjs",
+    "data:refresh": "node scripts/sync-ninja.mjs && node scripts/sync-prices.mjs && node scripts/sync-loot.mjs && node scripts/check-sources.mjs",
     "craft:data": "node scripts/craft-data.mjs",
     "currency:data": "node scripts/currency-data.mjs",
     "atlas:data": "node scripts/atlas-data.mjs",

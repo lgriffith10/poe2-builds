@@ -5,6 +5,7 @@ ascendancy: Shaman
 author: Exile Codex
 updated: 2026-11-15
 patch: "0.5.5"
+legacy: true
 source:
   title: "Demon Calamity Bear Shaman Build Guide"
   author: "Palsteron (Maxroll)"
@@ -16,8 +17,6 @@ damage: Fire / Cold
 playstyle: Melee
 difficulty: medium
 budget: low
-tiers:
-  starter: B
 pros:
   - "Walking Calamity clears on its own"
   - "Huge Rage scaling with Berserk"

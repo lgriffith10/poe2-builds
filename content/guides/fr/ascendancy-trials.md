@@ -18,7 +18,9 @@ Votre ascendance est le plus gros gain de puissance d'un build : la plupart des 
 
 Les clés d'endgame tombent dans les cartes (et les Baryas de niveau 60+ peuvent déjà tomber en fin de campagne). Vous pouvez aussi les acheter à d'autres joueurs.
 
-> **Le niveau de la clé fixe sa longueur.** Une Djinn Barya a 1 étage jusqu'au niveau 44, 2 étages de 45 à 59, 3 étages de 60 à 74 et 4 étages à partir de 75. Une Inscribed Ultimatum a 4 manches jusqu'au niveau 59, 7 manches de 60 à 74 et 10 manches à partir de 75. Survolez la clé avant de l'utiliser ou de l'acheter : elle affiche son nombre d'épreuves, et précise quand la terminer ne donnera pas de points d'ascendance supplémentaires.
+> **Le niveau de la clé fixe sa longueur.** Une Djinn Barya a 1 étage jusqu'au niveau 44, 2 étages de 45 à 59, 3 étages de 60 à 74 et 4 étages à partir de 75. Une Inscribed Ultimatum a 4 manches jusqu'au niveau 59, 7 manches de 60 à 74 et 10 manches à partir de 75. Survolez la clé avant de l'utiliser ou de l'acheter : elle affiche son nombre d'épreuves.
+
+> **Une troisième épreuve reste à venir.** L'acte 4 devait en avoir une, mais elle n'est pas dans le jeu en 1.0.
 
 > **Faut-il monter en ascendance à l'acte 2 ?** Presque toujours. Attendre une épreuve plus tardive, c'est jouer longtemps sans son ascendance. Si votre build peine, prenez quelques niveaux et un meilleur équipement d'abord, mais faites-le quand même à l'acte 2.
 
@@ -30,28 +32,29 @@ Pendant la quête de l'acte 2 qui vous fait traverser le Traitor's Passage, cher
 
 ### L'Honneur : une barre de vie supplémentaire
 
-Dans l'épreuve, vous avez une jauge d'**Honneur** (Honour), distincte et basée sur votre vie et votre bouclier d'énergie. Chaque dégât subi vous fait aussi perdre de l'Honneur, et vous échouez quand il tombe à zéro, même vivant. Les flacons, la régénération et le vol de vie ne le restaurent **pas** : seuls certaines salles, bonus et reliques le font.
+Dans l'épreuve, vous avez une jauge d'**Honneur** (Honour), distincte et basée sur votre vie et votre bouclier d'énergie. Chaque dégât subi vous fait aussi perdre de l'Honneur, et vous échouez quand il tombe à zéro, même vivant. Depuis la 1.0, les dégâts subis par votre **Ward** coûtent aussi de l'Honneur. Les flacons, la régénération et le vol de vie ne le restaurent **pas** : seuls certaines salles, bonus et reliques le font.
 
 L'épreuve récompense donc la prudence plutôt que la vitesse :
 
 - Les monstres ont des attaques lentes et bien annoncées, et chaque piège peut être évité. Prenez votre temps.
 - Consultez la carte avant de choisir la salle suivante : elle montre le type de défi, la récompense et les éventuelles afflictions.
 - Quand votre Honneur est bas, évitez les salles risquées, même si elles promettent un bon butin.
-- En cas d'échec, vous pouvez recommencer autant de fois que nécessaire.
+- En cas d'échec avec la clé de campagne, vous pouvez recommencer autant de fois que nécessaire. Une Djinn Barya trouvée en jeu est consommée, victoire ou non.
 
 ### Les reliques
 
 Les reliques s'équipent pour l'épreuve et rendent les étages supérieurs bien plus faciles. Par ordre de priorité :
 
 1. **Résistance d'Honneur**, jusqu'à 75 %. Elle s'applique après vos résistances normales : un coup de 1 000 dégâts de feu à 75 % de résistance au feu devient 250, puis environ 63 points d'Honneur seulement avec 75 % de résistance d'Honneur.
-2. **Honneur maximum.**
-3. Ensuite vitesse de déplacement, dégâts contre les boss et le reste.
+2. **Résistance d'Honneur maximale**, une fois les 75 % dépassés et si vous visez le quatrième étage.
+3. **Honneur maximum.**
+4. Ensuite vie et défenses, vitesse de déplacement, dégâts contre les boss et le reste.
 
 ## Trial of Chaos
 
 ### Le trouver
 
-L'entrée se trouve dans les Chimeral Wetlands de l'acte 3, le long d'un bord de la zone, en haut d'un étroit passage aux marches de pierre. Il faut un Chimeral Inscribed Ultimatum, lâché par le boss unique **Xyclucian, the Chimera**. Une fois obtenu, vous pouvez retenter l'épreuve jusqu'à la réussir.
+L'entrée se trouve dans les Chimeral Wetlands de l'acte 3, le long d'un bord de la zone, en haut d'un étroit passage aux marches de pierre. Il faut un Chimeral Inscribed Ultimatum, lâché par le boss unique **Xyclucian, the Chimera**. Une fois obtenu, vous pouvez retenter l'épreuve jusqu'à la réussir. Cela ne vaut que pour la clé de campagne : une Inscribed Ultimatum trouvée en jeu est perdue en cas d'échec.
 
 ### Fonctionnement
 

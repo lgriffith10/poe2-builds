@@ -5,6 +5,7 @@ ascendancy: Deadeye
 author: Exile Codex
 updated: 2026-11-15
 patch: "0.5.5"
+legacy: true
 source:
   title: "Twister Deadeye Build Guide"
   author: "legi (Maxroll)"
@@ -16,8 +17,6 @@ damage: Cold / Physical
 playstyle: Melee combo
 difficulty: medium
 budget: low
-tiers:
-  starter: A
 pros:
   - "Same skills from level 1 to the endgame"
   - "Screen-filling tornadoes and shatters"

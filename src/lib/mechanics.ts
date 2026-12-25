@@ -87,7 +87,7 @@ export interface MechanicTierEntry {
 /** Every listed build with a farming profile, ranked for one mechanic (same scores as the build pages). */
 export function mechanicTierList(id: MechanicId, lang: Locale = DEFAULT_LOCALE): MechanicTierEntry[] {
   return getBuilds(lang)
-    .filter((b) => b.farming)
+    .filter((b) => b.farming && !b.legacy)
     .map((b) => {
       const fit = rankMechanics(b.farming!, lang, b.farmingNotes).find((m) => m.id === id)!;
       return { build: summarize(b), score: fit.score, tier: mechanicTier(fit.score), reasons: fit.reasons };

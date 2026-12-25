@@ -31,15 +31,17 @@ steps:
 
 Le Tribute achète des récompenses sur la page du Ritual, composée d'uniques et d'**Omens**. Les Omens restent dans votre inventaire et modifient la prochaine utilisation d'une monnaie de craft : [[Omen of Greater Exaltation]] fait ajouter deux modificateurs au prochain Orbe Exalté, [[Omen of Dextral Annulment]] fait retirer uniquement un suffixe au prochain Orb of Annulment. C'est avec eux que se craftent les objets chers.
 
-Le Tribute se dépense de quatre façons : prendre un objet, le **différer** (payer un peu pour le réserver ; il revient moins cher dans un Ritual suivant), **relancer** la page, ou **offrir** le reste au King in the Mist. Remplir sa jauge donne An Audience with the King : trouvez le Crux of Nothingness sur l'Atlas pour l'affronter. Sa tête lance le **Rite of the Nameless** à Caer Tarth : une chaîne de cartes avec des Rituals garantis où vous choisissez une récompense par carte, monnaie comprise (des Orbes Divins, voire un [[Mageblood]] avec le bon passif d'Atlas). Chaque carte de la chaîne donne un Call of the Shadows ; cinq d'entre eux ouvrent le combat contre le boss ultime, The Bodach.
+Le Tribute se dépense de quatre façons : prendre un objet, le **différer** (payer un peu pour le réserver ; il revient moins cher dans un Ritual suivant), **relancer** la page, ou **offrir** le reste au King in the Mist. Remplir sa jauge donne An Audience with the King : trouvez le Crux of Nothingness sur l'Atlas pour l'affronter. Posez sa tête sur l'effigie de Caer Tarth pour lancer le **Rite of the Nameless** : une chaîne de cinq cartes (six avec Ongoing Chants) avec des Rituals garantis où vous choisissez une récompense par carte, monnaie comprise (des Orbes Divins, voire un [[Mageblood]] avec le bon passif d'Atlas). Chaque carte de la chaîne donne un Call of the Shadows ; cinq d'entre eux ouvrent le combat contre le boss ultime, The Bodach. Depuis la 1.0, le vaincre donne 3 points d'Atlas Ritual.
 
 ## Gagner de la monnaie
 
-- Prenez toujours les Omens qui valent cher : [[Omen of Sinistral Annulment]], [[Omen of Dextral Annulment]], [[Omen of Sinistral Erasure]], [[Omen of Dextral Erasure]], [[Omen of Whittling]] et [[Omen of Chance]].
+- Prenez toujours les Omens qui valent cher : [[Omen of Sinistral Annulment]], [[Omen of Dextral Annulment]], [[Omen of Sinistral Erasure]], [[Omen of Dextral Erasure]], [[Omen of Whittling]] et [[Omen of Chance]]. Ils se vendent de 4 à 10 Orbes Divins pièce. Maxroll ajoute l'Omen of Homogenising Exaltation à la liste.
+- L'Omen of Greater Exaltation ne vaut qu'environ 4 Orbes Exaltés : n'y mettez pas beaucoup de Tribute.
+- Les quatre Chaotic Omens (Rarity, Quantity, Monsters, Effectiveness) ne tombent plus depuis la 1.0. S'il vous en reste un, il est devenu rare : vérifiez son prix avant de l'utiliser.
 - Ignorez les objets bon marché sur les premières pages et relancez pour en voir davantage. Gardez 1 000 à 1 500 Tribute après votre dernière relance pour pouvoir différer un objet rare s'il apparaît.
 - Ne prenez que les uniques que vous utiliserez ou vendrez : le reste du Tribute vaut plus en offrandes au King.
-- An Audience with the King, la tête du King et les Call of the Shadows se vendent si vous ne voulez pas combattre.
-- Le Ritual profite du nombre de monstres dans la carte : taille des packs sur les Waystones et les Tablets, Distilled Emotions, et Delirium, dont les monstres (boss compris) sont aussi ressuscités par les autels.
+- An Audience with the King, la tête du King et les Call of the Shadows se vendent si vous ne voulez pas combattre, mais un Call ne vaut qu'environ 6 Orbes Exaltés.
+- Le Ritual profite du nombre de monstres dans la carte : taille des packs sur les Waystones et les Tablets, Liquid Emotions, et Delirium, dont les monstres (boss compris) sont aussi ressuscités par les autels.
 
 ```loot
 caption: "Le butin de Ritual, du Tribute à la monnaie"
@@ -64,7 +66,7 @@ items:
 
 ## Stratégie de farm et arbre atlas
 
-Voici l'ordre de Maxroll. Commencez par les nœuds qui rendent les monstres ressuscités plus souvent magiques ou rares et qui ajoutent un boss à certains autels. Prenez ensuite la jauge du King et les nœuds du Rite of the Nameless : Hour of the Nameless permet au Rite de proposer un [[Mageblood]]. Viennent ensuite Traveller's Woe et Spreading Darkness, qui orientent les uniques, puis les nœuds de Tribute et de relance en dernier. Maxroll laisse Royal Lenience de côté. En carte, ajoutez de la taille de pack partout où vous le pouvez (Waystones, tablettes, Distilled Emotions) et lancez Delirium en parallèle, puisque les autels ressuscitent tout ce qui est mort dans le cercle.
+Voici l'ordre de Maxroll. Commencez par les nœuds qui rendent les monstres ressuscités plus souvent magiques ou rares et qui ajoutent un boss à certains autels. Prenez ensuite la jauge du King et les nœuds du Rite of the Nameless : Hour of the Nameless permet au Rite de proposer un [[Mageblood]]. Viennent ensuite Traveller's Woe et Spreading Darkness, qui orientent les uniques, puis les nœuds de Tribute et de relance en dernier. Maxroll laisse Royal Lenience de côté. En carte, ajoutez de la taille de pack partout où vous le pouvez (Waystones, tablettes, Liquid Emotions) et lancez Delirium en parallèle, puisque les autels ressuscitent tout ce qui est mort dans le cercle.
 
 Lire l'arbre : les numéros donnent l'ordre de prise des notables au fil de vos points, et le chemin doré marque les petits nœuds à prendre en route. Survolez un nœud pour son effet exact ; les keystones (cercles en pointillés) imposent de choisir une option, donnée par la flèche dans la liste.
 
@@ -86,7 +88,7 @@ order:
     note: "Avec Spreading Darkness, les Rituals Tainted favorisent ceintures, charmes et flacons : le choix de Maxroll pour chasser Headhunter et Mageblood."
   - Spreading Darkness
   - node: Mysterious Rites
-    note: "Les Queen's Rituals : plus d'Omens et une Idole spéciale."
+    note: "8 % des Rituals deviennent ceux de la Queen : bien plus d'Omens et une Idole spéciale."
   - From the Mists
   - node: Invigorated Sacrifices
     choice: 10% increased number of Favours

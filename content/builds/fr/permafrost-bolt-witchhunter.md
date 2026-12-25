@@ -6,17 +6,29 @@ playstyle: Attaque à distance
 pros:
   - Campagne très facile
   - Mêmes compétences du niveau 1 à 100
-  - Énorme bouclier défensif grâce à la Witchhunter
+  - Énorme bouclier défensif grâce au Witchhunter
 cons:
   - Le style de jeu à l'arbalète ne plaît pas à tout le monde
   - On peut se faire submerger avec un mauvais placement
+skillNotes:
+  Permafrost Bolts: "Compétence principale : une gerbe de carreaux qui gèle et brise les packs"
+  Fragmentation Rounds: "Fait exploser les ennemis gelés ; un gel peut être consommé deux fois sur les rares et trois fois sur les uniques"
+  Explosive Grenade: "Dégâts pendant qu'un boss ne peut pas encore être regelé"
+  Herald of Ash: "Première gemme d'esprit ; l'overkill enflamme les ennemis proches"
+  Herald of Ice: "Explosions de froid pour nettoyer, sur le set d'armes 1"
+  Shard Scavenger: "Recharge l'arbalète et une grenade après Fragmentation Rounds, sur le set d'armes 2"
+  Wind Dancer: "Évasion, et repousse les ennemis qui vous touchent"
+  Freezing Mark: "Gels plus rapides sur les boss ; Charged Mark leur inflige le choc"
+  Sorcery Ward: "Bouclier basé sur votre armure et votre évasion"
 ---
 
 ## Fonctionnement
 
 [[Permafrost Bolts]] peut être utilisé dès le niveau 1 : vous jouez votre build d'endgame dès le départ. Lui et [[Fragmentation Rounds]] tirent une gerbe de carreaux, donc ils frappent le plus fort à courte portée. Fragmentation Rounds n'est vraiment efficace que sur des ennemis gelés, mais grâce à sa perforation intégrée, il suffit qu'un seul ennemi du pack soit gelé : les explosions se propagent aux autres ennemis gelés et traversent tout le groupe. [[Shard Scavenger]] recharge ensuite instantanément votre arbalète après Fragmentation Rounds.
 
-Pitiless Killer et Judge, Jury, and Executioner de la Witchhunter accélèrent les éliminations, tandis qu'Obsessive Rituals et Ceremonial Ablution ajoutent des défenses.
+Pitiless Killer et Judge, Jury, and Executioner du Witchhunter accélèrent les éliminations, tandis qu'Obsessive Rituals transforme l'armure et l'évasion en bouclier [[Sorcery Ward]] et que Ceremonial Ablution lui fait aussi arrêter les coups physiques et de chaos.
+
+Le patch 1.0.1 a réduit d'environ 10 % le coût en mana de Fragmentation Rounds. Les notes de patch n'annoncent aucun autre changement pour les compétences du build.
 
 ## Configuration du changement d'arme
 
@@ -30,7 +42,7 @@ Vous pouvez maintenant tirer les deux à la suite sans recharger.
 
 **En carte.** Au début, gelez avec Permafrost Bolts et finissez avec Fragmentation Rounds. Plus tard, Permafrost Bolts nettoie seul et vous gardez Fragmentation Rounds pour les rares.
 
-**Contre les boss.** Appliquez [[Freezing Mark]], gelez le boss avec Permafrost Bolts, puis videz Fragmentation Rounds. [[Wind Dancer]] repousse les ennemis qui vous touchent.
+**Contre les boss.** Appliquez [[Freezing Mark]], gelez le boss avec Permafrost Bolts, puis tirez Fragmentation Rounds trois fois : le gel d'un ennemi unique peut être consommé trois fois, celui d'un rare deux fois. Les boss résistent ensuite au gel pendant un court moment : lancez [[Explosive Grenade]] avant de les regeler. Vous pouvez aussi poser des grenades juste avant l'apparition du boss. [[Wind Dancer]] repousse les ennemis qui vous touchent.
 
 ## Progression en endgame
 
@@ -41,12 +53,12 @@ Vous pouvez maintenant tirer les deux à la suite sans recharger.
 
 **Uniques d'endgame.**
 - **Hyrri's Ire** est le meilleur objet et le plus important du build : il double votre évasion quand vous n'avez pas été touché depuis 4 secondes, et avec elle votre déflexion et le bouclier de Sorcery Ward. Plus votre évasion est haute, moins vous êtes touché et plus le bouclier reste actif.
-- **Yoke of Suffering** fait subir 80 % de dégâts en plus aux ennemis affectés par les quatre altérations élémentaires. Permafrost Bolt refroidit et gèle, Charged Mark électrocute les ennemis que vous gelez avec Freezing Mark, et Explosive Grenade enflamme sur cible unique. Faites l'onction Climate Change sur l'amulette pour des dégâts de feu en plus.
+- **Yoke of Suffering** fait subir 80 % de dégâts en plus aux ennemis affectés par les quatre altérations élémentaires. Permafrost Bolt refroidit et gèle, Charged Mark inflige le choc aux ennemis que vous gelez avec Freezing Mark, et Explosive Grenade enflamme sur cible unique. Faites l'onction Rhythm of Ice sur l'amulette, qui donne à vos gels une chance d'être consommés une fois de plus.
 - **Sine Aequo** améliore la durée du gel et les dégâts : les ennemis sont immobilisés quand la jauge atteint la moitié, ce qui double à peu près la durée de gel sur cible unique.
 
 ## FAQ
 
-**Comment améliorer mes défenses ?** Accumulez l'évasion. En plus d'éviter des coups, elle renforce vos autres couches : Deflect dépend de votre score d'évasion, le bouclier de [[Sorcery Ward]] dépend entièrement de votre évasion, et être moins touché permet à ce bouclier de se régénérer plus vite.
+**Comment améliorer mes défenses ?** Accumulez l'évasion. En plus d'éviter des coups, elle renforce vos autres couches : Deflect dépend de votre score d'évasion, le bouclier de [[Sorcery Ward]] dépend entièrement de votre évasion, et être moins touché permet à ce bouclier de se régénérer plus vite. Le bouclier plafonne à 5 000 dégâts, atteints avec 16 667 d'armure et d'évasion cumulées. Au-delà, investissez dans Deflection.
 
 **Sur quelles gemmes mettre de la qualité en premier ?** [[Permafrost Bolts]] d'abord, pour des projectiles supplémentaires qui accélèrent le nettoyage et gèlent les ennemis résistants, puis [[Fragmentation Rounds]], puis [[Explosive Grenade]], tous deux pour les dégâts sur cible unique.
 

@@ -28,9 +28,9 @@ const POB = "https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBui
 const TREE_VERSION = "1_0";
 
 const UNIQUE_FILES = [
-  "amulet", "axe", "belt", "body", "boots", "bow", "claw", "crossbow", "dagger", "flail", "flask",
-  "focus", "gloves", "helmet", "jewel", "mace", "quiver", "ring", "sceptre", "shield", "soulcore",
-  "spear", "staff", "sword", "talisman", "wand",
+  "amulet", "axe", "belt", "body", "boots", "bow", "buckler", "claw", "coin", "crestshield", "crossbow", "dagger",
+  "flail", "flask", "focus", "gloves", "helmet", "jewel", "mace", "quarterstaff", "quiver", "ring", "sceptre",
+  "soulcore", "spear", "staff", "sword", "talisman", "targe", "towershield", "traptool", "wand",
 ];
 
 const RAW_FILES = {
@@ -378,20 +378,22 @@ function parseUniqueBlock(block, category) {
   // The base follows the name, possibly after "Variant:" lines, or as one "{variant:n}Base" line per variant.
   const variantCount = lines.filter((l) => l.startsWith("Variant:")).length;
   const selected = Number(lines.find((l) => l.startsWith("Selected Variant:"))?.split(":")[1]) || variantCount;
+  const versionCount = Number(lines.find((l) => l.startsWith("Selected Version:"))?.split(":")[1]) || lines.filter((l) => l.startsWith("Version:")).length;
   const baseLines = new Set();
   let base;
   let lastTagged;
   for (let i = 1; i < lines.length; i++) {
     const l = lines[i];
-    if (/^(Variant|Version|Selected Variant|League|Source):/.test(l)) {
+    if (/^(Variant|Version|Selected Variant|Selected Variant Group|Selected Version|League|Source):/.test(l)) {
       if (baseLines.size) break;
       continue;
     }
-    const tagged = l.match(/^\{variant:([\d,]+)\}(.+)$/);
+    const tagged = l.match(/^\{(variant|version):([\d,]+)\}(.+)$/);
     if (tagged) {
       baseLines.add(i);
-      if (!selected || tagged[1].split(",").map(Number).includes(selected)) base ??= tagged[2].trim();
-      lastTagged = tagged[2].trim();
+      const wanted = tagged[1] === "version" ? versionCount : selected;
+      if (!wanted || tagged[2].split(",").map(Number).includes(wanted)) base ??= tagged[3].trim();
+      lastTagged = tagged[3].trim();
       continue;
     }
     if (baseLines.size) break;
@@ -416,10 +418,11 @@ function parseUniqueBlock(block, category) {
     if (m && !line.startsWith("{")) {
       const key = m[1].trim();
       if (key === "Variant") variants.push(m[2]);
-      else if (key === "Version") continue; // a typo for "Variant" in a few Path of Building entries
+      else if (key === "Version") continue; // read above, with the lines it applies to
       else if (key === "Implicits") implicitCount = Number(m[2]) || 0;
-      else if (["Source", "League", "Requires", "Requires Level", "LevelReq", "Selected Variant", "Sockets",
-        "Radius", "Limited to", "Has Alt Variant", "Selected Alt Variant", "Item Level", "Quality",
+      else if (["Source", "League", "Requires", "Requires Level", "LevelReq", "Selected Variant", "Selected Variant Group", "Selected Version", "Sockets",
+        "Radius", "Limited to", "Has Alt Variant", "Selected Alt Variant", "Has Alt Variant Two", "Selected Alt Variant Two",
+        "Has Alt Variant Three", "Selected Alt Variant Three", "Allow Duplicate Variants", "Item Level", "Quality",
         "Charm Slots", "Upgrade", "Rune Sockets", "Corrupted"].includes(key)) {
         meta[key] = m[2];
         continue;
@@ -429,17 +432,27 @@ function parseUniqueBlock(block, category) {
     mods.push(line);
   }
   const current = Number(meta["Selected Variant"]) || variants.length || 0;
+  // Multi-roll uniques pick one variant per group ("Selected Variant Group: 2=13"): show those.
+  const groups = lines.flatMap((l) => l.match(/^Selected Variant Group: \d+=(\d+)/)?.[1] ?? []).map(Number);
+  const alts = ["", " Two", " Three"].map((n) => Number(meta[`Selected Alt Variant${n}`])).filter(Boolean);
+  const picked = groups.length ? groups : current ? [current, ...alts] : [];
+  // "Version" lists the item's history, the current form last; {version:n} marks the lines of one of them.
   const kept = [];
-  for (const raw of mods) {
+  let implicits = 0;
+  for (const [k, raw] of mods.entries()) {
     let line = raw;
     let ok = true;
     for (const tag of line.match(/\{[^}]*\}/g) ?? []) {
-      const v = tag.match(/^\{variant:([\d,]+)\}$/);
-      if (v && current && !v[1].split(",").map(Number).includes(current)) ok = false;
+      const m = tag.match(/^\{(variant|version):([\d,]+)\}$/);
+      if (!m) continue;
+      const allowed = m[2].split(",").map(Number);
+      if (m[1] === "variant" ? picked.length && !picked.some((v) => allowed.includes(v)) : versionCount && !allowed.includes(versionCount)) ok = false;
     }
     if (!ok) continue;
     line = line.replace(/\{[^}]*\}/g, "").trim();
-    if (line) kept.push(line);
+    if (!line) continue;
+    kept.push(line);
+    if (k < implicitCount) implicits++;
   }
   return {
     id: slugify(name),
@@ -449,8 +462,8 @@ function parseUniqueBlock(block, category) {
     source: meta.Source?.replace(/\w+\{([^}]*)\}/g, "$1") ?? null,
     league: meta.League ?? null,
     level: meta.level ?? null,
-    implicits: kept.slice(0, implicitCount),
-    mods: kept.slice(implicitCount),
+    implicits: kept.slice(0, implicits),
+    mods: kept.slice(implicits),
   };
 }
 
@@ -484,6 +497,9 @@ async function buildUniques(repoeUniques, bases) {
       uniques.push(u);
     }
   }
+  // Uniques the game already drops but Path of Building does not list yet (hand-checked, see the file's sources).
+  const extra = JSON.parse(await fs.readFile(path.join(ROOT, "scripts", "extra-uniques.json"), "utf8").catch(() => "[]"));
+  for (const u of extra) if (!seen.has(u.name)) uniques.push(u);
   return uniques.sort((a, b) => a.name.localeCompare(b.name));
 }
 

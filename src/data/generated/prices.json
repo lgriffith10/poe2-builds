@@ -1,2364 +1,2459 @@
 {
  "source": "poe.ninja",
  "league": "Conquerors of Wraeclast",
- "fetchedAt": "2026-12-13",
+ "fetchedAt": "2026-12-25",
  "rates": {
-  "exalted": 109,
-  "chaos": 21.6
+  "exalted": 312,
+  "chaos": 24.35
  },
  "uniques": {
   "Runeseeker's Call": {
-   "div": 28.7,
-   "listings": 8
-  },
-  "The Raven's Flock": {
-   "div": 22,
-   "listings": 1
-  },
-  "Sacred Flame": {
-   "div": 18.2,
-   "listings": 2
-  },
-  "The Hammer of Faith": {
-   "div": 13.1,
-   "listings": 12
-  },
-  "Sylvan's Effigy": {
-   "div": 12,
-   "listings": 55
-  },
-  "Liminal Coil": {
-   "div": 10,
-   "listings": 7
-  },
-  "The Flame of Hope": {
-   "div": 9.16,
-   "listings": 402
-  },
-  "Voltaxic Rift": {
-   "div": 7,
-   "listings": 39
-  },
-  "Benevolence": {
-   "div": 7,
-   "listings": 68
-  },
-  "Agnar": {
-   "div": 4.95,
-   "listings": 124
-  },
-  "Lioneye's Glare": {
-   "div": 4,
-   "listings": 100
-  },
-  "Collapsing Horizon": {
-   "div": 4,
-   "listings": 4
-  },
-  "The Ordained": {
-   "div": 3.8,
-   "listings": 39
-  },
-  "Fury of the King": {
-   "div": 3,
-   "listings": 53
-  },
-  "Marohi Erqi": {
-   "div": 3,
-   "listings": 109
-  },
-  "Sadist's Mercy": {
-   "div": 2.94,
-   "listings": 20
-  },
-  "Brutus' Lead Sprinkler": {
-   "div": 2.53,
-   "listings": 104
-  },
-  "Adonia's Ego": {
-   "div": 2.41,
-   "listings": 201
-  },
-  "Twisted Empyrean": {
-   "div": 2,
-   "listings": 15
-  },
-  "Ancestral Arbalest": {
-   "div": 2,
-   "listings": 26
-  },
-  "Atziri's Contempt": {
-   "div": 1.49,
-   "listings": 56
-  },
-  "The Sands of Time": {
-   "div": 1.47,
-   "listings": 19
-  },
-  "Winter's Bite": {
-   "div": 1.39,
-   "listings": 178
-  },
-  "Oro's Sacrifice": {
-   "div": 1.39,
-   "listings": 362
-  },
-  "Greentusk": {
-   "div": 1.09,
-   "listings": 899
-  },
-  "Windripper": {
-   "div": 0.7377,
-   "listings": 120
-  },
-  "The Watcher in the Dark": {
-   "div": 0.7377,
-   "listings": 91
-  },
-  "The Last Lament": {
-   "div": 0.5941,
-   "listings": 101
-  },
-  "Guiding Palm of the Mind": {
-   "div": 0.4951,
-   "listings": 151
-  },
-  "Guiding Palm of the Eye": {
-   "div": 0.2971,
-   "listings": 125
-  },
-  "Guiding Palm of the Heart": {
-   "div": 0.2971,
-   "listings": 109
-  },
-  "Tidebreaker": {
-   "div": 0.2971,
-   "listings": 234
-  },
-  "Trenchtimbre": {
-   "div": 0.198,
-   "listings": 357
-  },
-  "Splinter of Lorrata": {
-   "div": 0.198,
-   "listings": 64
-  },
-  "Riptide": {
-   "div": 0.1485,
-   "listings": 456
-  },
-  "Spire of Ire": {
-   "div": 0.09902,
-   "listings": 221
-  },
-  "The Whispering Ice": {
-   "div": 0.09902,
-   "listings": 126
-  },
-  "Mjölner": {
-   "div": 0.09902,
-   "listings": 256
-  },
-  "Hrimnor's Hymn": {
-   "div": 0.09902,
-   "listings": 204
-  },
-  "Redemption": {
-   "div": 0.09902,
-   "listings": 270
-  },
-  "Hiltless": {
-   "div": 0.09902,
-   "listings": 2940
-  },
-  "Viper's Pledge": {
-   "div": 0.09902,
-   "listings": 489
-  },
-  "Screamcatcher": {
-   "div": 0.08002,
-   "listings": 2125
-  },
-  "Doomfletch": {
-   "div": 0.04951,
-   "listings": 84
-  },
-  "Quecholli": {
-   "div": 0.04951,
-   "listings": 241
-  },
-  "Atziri's Rule": {
-   "div": 0.04951,
-   "listings": 84
-  },
-  "Skysliver": {
-   "div": 0.04951,
-   "listings": 874
-  },
-  "Saitha's Spear": {
-   "div": 0.04951,
-   "listings": 295
-  },
-  "Amor Mandragora": {
-   "div": 0.04951,
-   "listings": 3031
-  },
-  "The Burden of Shadows": {
-   "div": 0.04951,
-   "listings": 211
-  },
-  "Matsya": {
-   "div": 0.04951,
-   "listings": 358
-  },
-  "Death's Harp": {
-   "div": 0.04951,
-   "listings": 398
-  },
-  "The Searing Touch": {
-   "div": 0.04951,
-   "listings": 153
-  },
-  "The Unborn Lich": {
-   "div": 0.04951,
-   "listings": 744
-  },
-  "Splinterheart": {
-   "div": 0.04951,
-   "listings": 2523
-  },
-  "Quill Rain": {
-   "div": 0.04951,
-   "listings": 566
-  },
-  "Brain Rattler": {
-   "div": 0.04951,
-   "listings": 294
-  },
-  "Olrovasara": {
-   "div": 0.04951,
-   "listings": 959
-  },
-  "The Flesh Poppet": {
-   "div": 0.04951,
-   "listings": 359
-  },
-  "Serle's Grit": {
-   "div": 0.04951,
-   "listings": 456
-  },
-  "Duality": {
-   "div": 0.04951,
-   "listings": 1134
-  },
-  "Elysium": {
-   "div": 0.04951,
-   "listings": 4217
-  },
-  "Ervig's Cane": {
-   "div": 0.04951,
-   "listings": 526
-  },
-  "Hand of Weeping Black": {
-   "div": 0.04951,
-   "listings": 287
-  },
-  "Ashcaller": {
-   "div": 0.04951,
-   "listings": 434
-  },
-  "Nebuloch": {
-   "div": 0.043,
-   "listings": 365
-  },
-  "Fairgraves' Curse": {
-   "div": 0.04001,
-   "listings": 3453
-  },
-  "Hysseg's Claw": {
-   "div": 0.04001,
-   "listings": 2555
-  },
-  "Tyranny's Grip": {
-   "div": 0.04001,
-   "listings": 4680
-  },
-  "Chober Chaber": {
-   "div": 0.04001,
-   "listings": 3075
-  },
-  "Seeing Stars": {
-   "div": 0.04001,
-   "listings": 319
-  },
-  "Rampart Raptor": {
-   "div": 0.04001,
-   "listings": 3821
-  },
-  "Slivertongue": {
-   "div": 0.04001,
-   "listings": 3439
-  },
-  "Ironbound": {
-   "div": 0.04001,
-   "listings": 389
-  },
-  "Seske's Spoon": {
-   "div": 0.04001,
-   "listings": 2784
-  },
-  "Shattered Moon": {
-   "div": 0.04001,
-   "listings": 508
-  },
-  "Taryn's Shiver": {
-   "div": 0.03225,
-   "listings": 319
-  },
-  "Edge of Confluence": {
-   "div": 0.03118,
-   "listings": 2522
-  },
-  "Ako's Answer": {
-   "div": 0.03118,
-   "listings": 629
-  },
-  "Surge of the Tide": {
-   "div": 0.0215,
-   "listings": 1891
-  },
-  "Shiversting": {
-   "div": 0.0215,
-   "listings": 5086
-  },
-  "Spiteful Floret": {
-   "div": 0.02042,
-   "listings": 2012
-  },
-  "Widowhail": {
-   "div": 0.01075,
-   "listings": 5760
-  },
-  "Cursecarver": {
-   "div": 0.01075,
-   "listings": 1034
-  },
-  "Dusk Vigil": {
-   "div": 0.01075,
-   "listings": 3383
-  },
-  "Lifesprig": {
-   "div": 0.01075,
-   "listings": 3772
-  },
-  "Sanguine Diviner": {
-   "div": 0.01075,
-   "listings": 1334
-  },
-  "Sire of Shards": {
-   "div": 0.01075,
-   "listings": 2602
-  },
-  "The Empty Roar": {
-   "div": 0.01075,
-   "listings": 949
-  },
-  "Double Vision": {
-   "div": 0.01075,
-   "listings": 3208
-  },
-  "Hoghunt": {
-   "div": 0.01075,
-   "listings": 1614
-  },
-  "Trephina": {
-   "div": 0.01075,
-   "listings": 1159
-  },
-  "Tangletongue": {
-   "div": 0.01075,
-   "listings": 4022
-  },
-  "The Sentry": {
-   "div": 0.01075,
-   "listings": 2095
-  },
-  "Chainsting": {
-   "div": 0.01075,
-   "listings": 1288
-  },
-  "Pillar of the Caged God": {
-   "div": 0.01075,
-   "listings": 1710
-  },
-  "Mist Whisper": {
-   "div": 0.01075,
-   "listings": 2304
-  },
-  "Font of Power": {
-   "div": 0.01075,
-   "listings": 1832
-  },
-  "The Dark Defiler": {
-   "div": 0.01075,
-   "listings": 2070
-  },
-  "Frostbreath": {
-   "div": 0.01075,
-   "listings": 1668
-  },
-  "Nazir's Judgement": {
-   "div": 0.01075,
-   "listings": 1838
-  },
-  "Shyaba": {
-   "div": 0.01075,
-   "listings": 2203
-  },
-  "Enezun's Charge": {
-   "div": 0.01075,
-   "listings": 1693
-  },
-  "Earthbound": {
-   "div": 0.01075,
-   "listings": 2145
-  },
-  "Daevata's Wind": {
-   "div": 0.01075,
-   "listings": 2026
-  },
-  "Sculpted Suffering": {
-   "div": 0.01075,
-   "listings": 1784
-  },
-  "The Wicked Quill": {
-   "div": 0.01075,
-   "listings": 2753
-  },
-  "Brynhand's Mark": {
-   "div": 0.01075,
-   "listings": 2014
-  },
-  "The Blood Thorn": {
-   "div": 0.01075,
-   "listings": 1767
-  },
-  "Redbeak": {
-   "div": 0.01075,
-   "listings": 3607
-  },
-  "Bluetongue": {
-   "div": 0.01075,
-   "listings": 3091
-  },
-  "Grasp of Undeath": {
-   "div": 0.01075,
-   "listings": 2912
-  },
-  "Death's Hand": {
-   "div": 0.01075,
-   "listings": 2913
-  },
-  "Temporalis": {
-   "div": 499,
-   "listings": 3
-  },
-  "The Fallen Formation": {
-   "div": 25.5,
-   "listings": 12
-  },
-  "Cadiro's Gambit": {
-   "div": 20,
-   "listings": 25
-  },
-  "Drillneck": {
-   "div": 17,
-   "listings": 49
-  },
-  "Pragmatism": {
-   "div": 16.2,
-   "listings": 7
-  },
-  "Skin of the Loyal": {
-   "div": 15,
-   "listings": 1
-  },
-  "Perfidy": {
-   "div": 15,
-   "listings": 1
-  },
-  "Sine Aequo": {
-   "div": 14,
-   "listings": 4
-  },
-  "The Hallowed Monarch": {
-   "div": 7.5,
-   "listings": 16
-  },
-  "Morior Invictus": {
-   "div": 7,
-   "listings": 54
-  },
-  "Loreweave": {
-   "div": 6.8,
-   "listings": 3
-  },
-  "Sunsplinter": {
-   "div": 5.5,
-   "listings": 16
-  },
-  "Alpha's Howl": {
-   "div": 5,
-   "listings": 57
-  },
-  "Hyrri's Ire": {
-   "div": 5,
-   "listings": 41
-  },
-  "Leopold's Applause": {
-   "div": 4,
-   "listings": 92
-  },
-  "The Master's Reach": {
-   "div": 4,
-   "listings": 12
-  },
-  "Constricting Command": {
-   "div": 3.04,
-   "listings": 97
-  },
-  "The Mutable Star": {
-   "div": 3,
-   "listings": 134
-  },
-  "Prism Guardian": {
-   "div": 2.62,
-   "listings": 72
-  },
-  "Essentia Sanguis": {
-   "div": 2.1,
-   "listings": 82
-  },
-  "Belly of the Beast": {
-   "div": 2.04,
-   "listings": 99
-  },
-  "Chernobog's Pillar": {
-   "div": 2,
-   "listings": 43
-  },
-  "The Vertex": {
-   "div": 2,
-   "listings": 63
-  },
-  "Forgotten Warden": {
-   "div": 1.83,
-   "listings": 103
-  },
-  "Bones of Ullr": {
-   "div": 1.68,
-   "listings": 190
-  },
-  "Hateforge": {
-   "div": 1.57,
-   "listings": 48
-  },
-  "Death Articulated": {
-   "div": 1.54,
-   "listings": 24
-  },
-  "Seven-League Step": {
-   "div": 1.52,
-   "listings": 42
-  },
-  "The Coming Calamity": {
-   "div": 1.26,
-   "listings": 247
-  },
-  "Reverie": {
-   "div": 1.26,
-   "listings": 380
-  },
-  "Blood Price": {
-   "div": 1.05,
-   "listings": 330
-  },
-  "Asphyxia's Wrath": {
-   "div": 1.04,
-   "listings": 221
-  },
-  "Assailum": {
-   "div": 1,
-   "listings": 7
-  },
-  "Hand of Wisdom and Action": {
-   "div": 1,
-   "listings": 34
-  },
-  "Tabula Rasa": {
-   "div": 0.8592,
-   "listings": 35
-  },
-  "The Bringer of Rain": {
-   "div": 0.8382,
-   "listings": 116
-  },
-  "Vestige of Darkness": {
-   "div": 0.8382,
-   "listings": 167
-  },
-  "The Wanderer": {
-   "div": 0.8278,
-   "listings": 45
-  },
-  "The Auspex": {
-   "div": 0.8068,
-   "listings": 23
-  },
-  "Treefingers": {
-   "div": 0.7335,
-   "listings": 165
-  },
-  "Kaom's Heart": {
-   "div": 0.4715,
-   "listings": 28
-  },
-  "Svalinn": {
-   "div": 0.4715,
-   "listings": 369
-  },
-  "Rathpith Globe": {
-   "div": 0.4191,
-   "listings": 85
-  },
-  "Maligaro's Virtuosity": {
-   "div": 0.3667,
-   "listings": 221
-  },
-  "Queen of the Forest": {
-   "div": 0.3143,
-   "listings": 101
-  },
-  "Goldrim": {
-   "div": 0.262,
-   "listings": 160
-  },
-  "Plaguefinger": {
-   "div": 0.262,
-   "listings": 542
-  },
-  "Cornathaum": {
-   "div": 0.262,
-   "listings": 20
-  },
-  "The Brass Dome": {
-   "div": 0.2096,
-   "listings": 396
-  },
-  "Ghostwrithe": {
-   "div": 0.2096,
-   "listings": 53
-  },
-  "Silks of Veneration": {
-   "div": 0.2096,
-   "listings": 104
-  },
-  "Irongrasp": {
-   "div": 0.2096,
-   "listings": 166
-  },
-  "Zerphi's Serape": {
-   "div": 0.2096,
-   "listings": 100
-  },
-  "Atziri's Step": {
-   "div": 0.2043,
-   "listings": 177
-  },
-  "Cospri's Will": {
-   "div": 0.1572,
-   "listings": 191
-  },
-  "Redblade Banner": {
-   "div": 0.1572,
-   "listings": 244
-  },
-  "Atziri's Splendour": {
-   "div": 0.1572,
-   "listings": 162
-  },
-  "Wake of Destruction": {
-   "div": 0.1572,
-   "listings": 1723
-  },
-  "Thrillsteel": {
-   "div": 0.1572,
-   "listings": 121
-  },
-  "Crown of Eyes": {
-   "div": 0.1572,
-   "listings": 389
-  },
-  "Kaom's Roots": {
-   "div": 0.1572,
-   "listings": 120
-  },
-  "Ab Aeterno": {
-   "div": 0.1323,
-   "listings": 17
-  },
-  "The Unleashed": {
-   "div": 0.1188,
-   "listings": 21
-  },
-  "Crown of the Victor": {
-   "div": 0.1048,
-   "listings": 146
-  },
-  "Snakebite": {
-   "div": 0.1048,
-   "listings": 225
-  },
-  "Birth of Fury": {
-   "div": 0.1048,
-   "listings": 1669
-  },
-  "Trampletoe": {
-   "div": 0.1048,
-   "listings": 403
-  },
-  "Beyond Reach": {
-   "div": 0.1048,
-   "listings": 131
-  },
-  "Decree of Flight": {
-   "div": 0.1048,
-   "listings": 545
-  },
-  "Decree of Acuity": {
-   "div": 0.1048,
-   "listings": 984
-  },
-  "Sorrowshroud": {
-   "div": 0.1048,
-   "listings": 418
-  },
-  "Aegis Aurora": {
-   "div": 0.1048,
-   "listings": 64
-  },
-  "Abyssus": {
-   "div": 0.1048,
-   "listings": 298
-  },
-  "Fidelio": {
-   "div": 0.1048,
-   "listings": 98
-  },
-  "The Surrender": {
-   "div": 0.09954,
-   "listings": 179
-  },
-  "Solus Ipse": {
-   "div": 0.08008,
-   "listings": 30
-  },
-  "The Covenant": {
-   "div": 0.05239,
-   "listings": 219
-  },
-  "Lightning Coil": {
-   "div": 0.05239,
-   "listings": 228
-  },
-  "Darkray Vectors": {
-   "div": 0.05239,
-   "listings": 275
-  },
-  "Greymake": {
-   "div": 0.05239,
-   "listings": 431
-  },
-  "The Black Insignia": {
-   "div": 0.05239,
-   "listings": 272
-  },
-  "Sacrosanctum": {
-   "div": 0.05239,
-   "listings": 244
-  },
-  "Myris Uxor": {
-   "div": 0.05239,
-   "listings": 357
-  },
-  "Mind of the Council": {
-   "div": 0.05239,
-   "listings": 123
-  },
-  "Deathblow": {
-   "div": 0.05239,
-   "listings": 212
-  },
-  "Mask of the Sanguimancer": {
-   "div": 0.05239,
-   "listings": 468
-  },
-  "Windscream": {
-   "div": 0.05239,
-   "listings": 314
-  },
-  "Mask of the Stitched Demon": {
-   "div": 0.05239,
-   "listings": 334
-  },
-  "Blackbraid": {
-   "div": 0.05239,
-   "listings": 194
-  },
-  "Couture of Crimson": {
-   "div": 0.05239,
-   "listings": 352
-  },
-  "Atziri's Disdain": {
-   "div": 0.05239,
-   "listings": 2634
-  },
-  "Blueflame Bracers": {
-   "div": 0.05239,
-   "listings": 1228
-  },
-  "Cloak of Defiance": {
-   "div": 0.05239,
-   "listings": 288
-  },
-  "Leer Cast": {
-   "div": 0.05239,
-   "listings": 1221
-  },
-  "Elevore": {
-   "div": 0.05239,
-   "listings": 212
-  },
-  "Powertread": {
-   "div": 0.05239,
-   "listings": 229
-  },
-  "Bloodbarrier": {
-   "div": 0.05239,
-   "listings": 216
-  },
-  "Scold's Bridle": {
-   "div": 0.05239,
-   "listings": 216
-  },
-  "Widow's Reign": {
-   "div": 0.05239,
-   "listings": 307
-  },
-  "Aurseize": {
-   "div": 0.05239,
-   "listings": 417
-  },
-  "Starkonja's Head": {
-   "div": 0.05239,
-   "listings": 316
-  },
-  "Bushwhack": {
-   "div": 0.05239,
-   "listings": 2734
-  },
-  "Indigon": {
-   "div": 0.05239,
-   "listings": 90
-  },
-  "Icetomb": {
-   "div": 0.05239,
-   "listings": 199
-  },
-  "Sierran Inheritance": {
-   "div": 0.05239,
-   "listings": 300
-  },
-  "Veil of the Night": {
-   "div": 0.05239,
-   "listings": 219
-  },
-  "Atziri's Acuity": {
-   "div": 0.05239,
-   "listings": 536
-  },
-  "Mahuxotl's Machination": {
-   "div": 0.05239,
-   "listings": 164
-  },
-  "Ashrend": {
-   "div": 0.05239,
-   "listings": 265
-  },
-  "Voll's Protector": {
-   "div": 0.05239,
-   "listings": 260
-  },
-  "Gravebind": {
-   "div": 0.05239,
-   "listings": 376
-  },
-  "The Lethal Draw": {
-   "div": 0.05239,
-   "listings": 321
-  },
-  "Doryani's Prototype": {
-   "div": 0.05239,
-   "listings": 376
-  },
-  "Quatl's Molt": {
-   "div": 0.05239,
-   "listings": 218
-  },
-  "Sands of Silk": {
-   "div": 0.05239,
-   "listings": 399
-  },
-  "Cloak of Flame": {
-   "div": 0.05239,
-   "listings": 392
-  },
-  "Candlemaker": {
-   "div": 0.05239,
-   "listings": 225
-  },
-  "Keeper of the Arc": {
-   "div": 0.05239,
-   "listings": 734
-  },
-  "Ghostmarch": {
-   "div": 0.05239,
-   "listings": 221
-  },
-  "Waveshaper": {
-   "div": 0.05239,
-   "listings": 2193
-  },
-  "Serpent's Lesson": {
-   "div": 0.05239,
-   "listings": 246
-  },
-  "Painter's Servant": {
-   "div": 0.05239,
-   "listings": 3368
-  },
-  "Murkshaft": {
-   "div": 0.05239,
-   "listings": 215
-  },
-  "Glimpse of Chaos": {
-   "div": 0.05239,
-   "listings": 217
-  },
-  "Thunderfist": {
-   "div": 0.05239,
-   "listings": 217
-  },
-  "Greed's Embrace": {
-   "div": 0.05239,
-   "listings": 344
-  },
-  "Atsak's Sight": {
-   "div": 0.05239,
-   "listings": 1603
-  },
-  "Heatshiver": {
-   "div": 0.05239,
-   "listings": 414
-  },
-  "Apep's Supremacy": {
-   "div": 0.05239,
-   "listings": 336
-  },
-  "Wanderlust": {
-   "div": 0.05239,
-   "listings": 633
-  },
-  "Decree of Loyalty": {
-   "div": 0.05239,
-   "listings": 503
-  },
-  "Facebreaker": {
-   "div": 0.05239,
-   "listings": 541
-  },
-  "Eyes of the Runefather": {
-   "div": 0.05239,
-   "listings": 365
-  },
-  "Nightwalker": {
-   "div": 0.05239,
-   "listings": 3700
-  },
-  "Pledge of Absolution": {
-   "div": 0.05239,
-   "listings": 93
-  },
-  "Killjoy": {
-   "div": 0.05239,
-   "listings": 458
-  },
-  "The Leviathan": {
-   "div": 0.05239,
-   "listings": 340
-  },
-  "The Honoured Dead": {
-   "div": 0.05239,
-   "listings": 249
-  },
-  "The Celestial Brace": {
-   "div": 0.05239,
+   "div": 340,
    "listings": 74
   },
-  "Spinehail": {
-   "div": 0.05239,
-   "listings": 219
-  },
-  "The Thaumic Draw": {
-   "div": 0.05239,
-   "listings": 340
-  },
-  "Effigy of Cruelty": {
-   "div": 0.03715,
-   "listings": 268
-  },
-  "Window to Paradise": {
-   "div": 0.03715,
-   "listings": 1346
-  },
-  "Saffell's Frame": {
-   "div": 0.03715,
-   "listings": 315
-  },
-  "Carrion Call": {
-   "div": 0.03715,
-   "listings": 1220
-  },
-  "Grip of Winter": {
-   "div": 0.03715,
-   "listings": 3978
-  },
-  "Edyrn's Tusks": {
-   "div": 0.03715,
-   "listings": 3044
-  },
-  "Corpsewade": {
-   "div": 0.03715,
-   "listings": 2326
-  },
-  "Radiant Grief": {
-   "div": 0.03715,
-   "listings": 2920
-  },
-  "The Knight-errant": {
-   "div": 0.03715,
-   "listings": 2461
-  },
-  "Rise of the Phoenix": {
-   "div": 0.03715,
-   "listings": 1893
-  },
-  "Calgyra's Arc": {
-   "div": 0.03715,
-   "listings": 806
-  },
-  "Nightscale": {
-   "div": 0.03715,
-   "listings": 1917
-  },
-  "Enfolding Dawn": {
-   "div": 0.03715,
-   "listings": 3978
-  },
-  "Foxshade": {
-   "div": 0.03715,
-   "listings": 2961
-  },
-  "Jarngreipr": {
-   "div": 0.03715,
-   "listings": 1545
-  },
-  "Doedre's Tenure": {
-   "div": 0.03715,
-   "listings": 5069
-  },
-  "Yriel's Fostering": {
-   "div": 0.03715,
-   "listings": 292
-  },
-  "Northpaw": {
-   "div": 0.03715,
-   "listings": 2246
-  },
-  "Lochtonial Caress": {
-   "div": 0.03715,
-   "listings": 3671
-  },
-  "Tetzlapokal's Desire": {
-   "div": 0.03715,
-   "listings": 312
-  },
-  "Corona of the Red Sun": {
-   "div": 0.03715,
-   "listings": 2217
-  },
-  "Gloomform": {
-   "div": 0.03715,
-   "listings": 3420
-  },
-  "Geofri's Sanctuary": {
-   "div": 0.03715,
-   "listings": 2248
-  },
-  "Vis Mortis": {
-   "div": 0.03715,
-   "listings": 367
-  },
-  "Beetlebite": {
-   "div": 0.03715,
-   "listings": 1808
-  },
-  "Vow of Naoma": {
-   "div": 0.03715,
-   "listings": 1708
-  },
-  "Duskblight": {
-   "div": 0.03715,
-   "listings": 2164
-  },
-  "Daresso's Defiance": {
-   "div": 0.03715,
-   "listings": 2888
-  },
-  "Dreamer's Benediction": {
-   "div": 0.03715,
-   "listings": 737
-  },
-  "Lycosidae": {
-   "div": 0.03447,
-   "listings": 1778
-  },
-  "Luminous Pace": {
-   "div": 0.03117,
-   "listings": 2967
-  },
-  "Redflare Conduit": {
-   "div": 0.02078,
-   "listings": 2140
-  },
-  "Briarpatch": {
-   "div": 0.02078,
-   "listings": 1127
-  },
-  "Valako's Vice": {
-   "div": 0.02078,
-   "listings": 2468
-  },
-  "Soul Mantle": {
-   "div": 0.02078,
-   "listings": 1940
-  },
-  "Horns of Brynden": {
-   "div": 0.02078,
-   "listings": 1505
-  },
-  "Pariah's Embrace": {
-   "div": 0.01974,
-   "listings": 2623
-  },
-  "The Prisoner's Manacles": {
-   "div": 0.01974,
-   "listings": 1463
-  },
-  "Shackles of the Wretched": {
-   "div": 0.01039,
-   "listings": 852
-  },
-  "Visage of Ayah": {
-   "div": 0.01039,
-   "listings": 1340
-  },
-  "Alkem Eira": {
-   "div": 0.01039,
-   "listings": 1027
-  },
-  "Rearguard": {
-   "div": 0.01039,
-   "listings": 1648
-  },
-  "Dreadfist": {
-   "div": 0.01039,
-   "listings": 1706
-  },
-  "Necromantle": {
-   "div": 0.01039,
-   "listings": 2537
-  },
-  "Doomgate": {
-   "div": 0.01039,
-   "listings": 1362
-  },
-  "The Infinite Pursuit": {
-   "div": 0.01039,
-   "listings": 2050
-  },
-  "Coat of Red": {
-   "div": 0.01039,
-   "listings": 1775
-  },
-  "Shankgonne": {
-   "div": 0.01039,
-   "listings": 845
-  },
-  "The Smiling Knight": {
-   "div": 0.01039,
-   "listings": 1626
-  },
-  "Feathered Fortress": {
-   "div": 0.01039,
-   "listings": 1407
-  },
-  "The Eternal Spark": {
-   "div": 0.01039,
-   "listings": 916
-  },
-  "Crown of the Pale King": {
-   "div": 0.01039,
-   "listings": 1560
-  },
-  "Gloamgown": {
-   "div": 0.01039,
-   "listings": 2172
-  },
-  "Deidbell": {
-   "div": 0.01039,
-   "listings": 1084
-  },
-  "Gamblesprint": {
-   "div": 0.01039,
-   "listings": 1463
-  },
-  "Bitterbloom": {
-   "div": 0.01039,
-   "listings": 1414
-  },
-  "Blackgleam": {
-   "div": 0.01039,
-   "listings": 2100
-  },
-  "Erian's Cobble": {
-   "div": 0.01039,
-   "listings": 2179
-  },
-  "Arvil's Wheel": {
-   "div": 0.01039,
-   "listings": 988
-  },
-  "Apron of Emiran": {
-   "div": 0.01039,
-   "listings": 1777
-  },
-  "The Hollow Mask": {
-   "div": 0.01039,
-   "listings": 1797
-  },
-  "The Black Doubt": {
-   "div": 0.01039,
-   "listings": 1520
-  },
-  "Bronzebeard": {
-   "div": 0.01039,
-   "listings": 932
-  },
-  "Demon Stitcher": {
-   "div": 0.01039,
-   "listings": 1379
-  },
-  "Kitoko's Current": {
-   "div": 0.01039,
-   "listings": 2302
-  },
-  "Crest of Ardura": {
-   "div": 0.01039,
-   "listings": 1096
-  },
-  "Prayers for Rain": {
-   "div": 0.01039,
-   "listings": 1472
-  },
-  "Dunkelhalt": {
-   "div": 0.01039,
-   "listings": 1509
-  },
-  "Bristleboar": {
-   "div": 0.01039,
-   "listings": 2117
-  },
-  "Titanrot Cataphract": {
-   "div": 0.01039,
-   "listings": 4136
-  },
-  "Wulfsbane": {
-   "div": 0.01039,
-   "listings": 895
-  },
-  "Rondel de Ezo": {
-   "div": 0.01039,
-   "listings": 1004
-  },
-  "Briskwrap": {
-   "div": 0.01039,
-   "listings": 2279
-  },
-  "Kaltenhalt": {
-   "div": 0.01039,
-   "listings": 1463
-  },
-  "The Barrow Dweller": {
-   "div": 0.01039,
-   "listings": 1662
-  },
-  "Legionstride": {
-   "div": 0.01039,
-   "listings": 2194
-  },
-  "Bramblejack": {
-   "div": 0.01039,
-   "listings": 1858
-  },
-  "Wings of Caelyn": {
-   "div": 0.01039,
-   "listings": 1495
-  },
-  "The Rat Cage": {
-   "div": 0.01039,
-   "listings": 1027
-  },
-  "Idle Hands": {
-   "div": 0.01039,
-   "listings": 2210
-  },
-  "Innsmouth": {
-   "div": 0.01039,
-   "listings": 2280
-  },
-  "The Vile Knight": {
-   "div": 0.01039,
-   "listings": 1517
-  },
-  "Oaksworn": {
-   "div": 0.01039,
-   "listings": 1805
-  },
-  "Wondertrap": {
-   "div": 0.01039,
-   "listings": 1885
-  },
-  "Ezomyte Peak": {
-   "div": 0.01039,
-   "listings": 2204
-  },
-  "The Three Dragons": {
-   "div": 0.01039,
-   "listings": 1630
-  },
-  "Silverthorne": {
-   "div": 0.01039,
-   "listings": 1597
-  },
-  "Dionadair": {
-   "div": 0.01039,
-   "listings": 1390
-  },
-  "Obern's Bastion": {
-   "div": 0.01039,
-   "listings": 1171
-  },
-  "Wandering Reliquary": {
-   "div": 0.01039,
-   "listings": 1255
-  },
-  "Dustbloom": {
-   "div": 0.01039,
-   "listings": 1378
-  },
-  "Empire's Grasp": {
-   "div": 0.01039,
-   "listings": 1116
-  },
-  "Crown of Thorns": {
-   "div": 0.01039,
-   "listings": 2390
-  },
-  "Deathrattle": {
-   "div": 0.01039,
-   "listings": 1996
-  },
-  "Ironride": {
-   "div": 0.01039,
-   "listings": 240
-  },
-  "The Devouring Diadem": {
-   "div": 0.01039,
-   "listings": 1439
-  },
-  "Nocturne": {
-   "div": 0.01039,
-   "listings": 1111
-  },
-  "Threaded Light": {
-   "div": 0.01039,
-   "listings": 2515
-  },
-  "Black Sun Crest": {
-   "div": 0.01039,
-   "listings": 3019
-  },
-  "The Sunken Vessel": {
-   "div": 0.01039,
-   "listings": 2229
-  },
-  "The Biting Gale": {
-   "div": 0.01039,
-   "listings": 1712
-  },
-  "Stalwart Ode": {
-   "div": 0.01039,
-   "listings": 1399
-  },
-  "Torchoak Step": {
-   "div": 0.01039,
-   "listings": 3425
-  },
-  "Caged Mammoth": {
-   "div": 0.01039,
-   "listings": 1655
-  },
-  "Headhunter": {
-   "div": 190,
-   "listings": 22
-  },
-  "Mageblood": {
-   "div": 178.9,
-   "listings": 40
-  },
-  "Bursting Decay": {
-   "div": 14.2,
-   "listings": 13
-  },
-  "Yoke of Suffering": {
-   "div": 14,
-   "listings": 99
-  },
-  "Kalandra's Touch": {
-   "div": 14,
-   "listings": 25
-  },
-  "The Taming": {
-   "div": 13,
-   "listings": 44
-  },
-  "Safrin's Resolve": {
-   "div": 12.3,
-   "listings": 2
-  },
-  "Strugglescream": {
-   "div": 10,
-   "listings": 6
-  },
-  "Xoph's Blood": {
-   "div": 8.6,
-   "listings": 27
-  },
-  "Zaida's Longevity": {
-   "div": 6,
-   "listings": 4
-  },
-  "The Pandemonius": {
-   "div": 5,
-   "listings": 56
-  },
-  "Berek's Pass": {
-   "div": 5,
-   "listings": 59
-  },
-  "Defiance of Destiny": {
-   "div": 3.76,
-   "listings": 135
-  },
-  "Berek's Grip": {
-   "div": 2.96,
-   "listings": 118
-  },
-  "Berek's Respite": {
-   "div": 2.25,
-   "listings": 119
-  },
-  "Coward's Legacy": {
-   "div": 1.93,
-   "listings": 280
-  },
-  "Immaculate Adherence": {
-   "div": 1.2,
-   "listings": 23
-  },
-  "Original Sin": {
-   "div": 0.8938,
-   "listings": 182
-  },
-  "Ryslatha's Coil": {
-   "div": 0.8467,
-   "listings": 517
-  },
-  "Astramentis": {
-   "div": 0.7056,
-   "listings": 181
-  },
-  "Blackflame": {
-   "div": 0.6586,
-   "listings": 432
-  },
-  "Ingenuity": {
-   "div": 0.6586,
-   "listings": 412
-  },
-  "Choir of the Storm": {
-   "div": 0.6021,
-   "listings": 111
-  },
-  "Shavronne's Satchel": {
-   "div": 0.4704,
-   "listings": 312
-  },
-  "Dream Fragments": {
-   "div": 0.4704,
-   "listings": 225
-  },
-  "Molten Tenet": {
-   "div": 0.3293,
-   "listings": 335
-  },
-  "Fireflower": {
-   "div": 0.2305,
-   "listings": 281
-  },
-  "Hinekora's Sight": {
-   "div": 0.1411,
-   "listings": 912
-  },
-  "Carnage Heart": {
-   "div": 0.09408,
+  "Belmund's Bane": {
+   "div": 4.9,
+   "listings": 2220
+  },
+  "Makoto": {
+   "div": 4,
    "listings": 390
   },
-  "Eventide Petals": {
-   "div": 0.09408,
-   "listings": 372
+  "Twisted Empyrean": {
+   "div": 3,
+   "listings": 288
   },
-  "Ventor's Gamble": {
-   "div": 0.04895,
-   "listings": 4038
+  "Agnar": {
+   "div": 3,
+   "listings": 2265
   },
-  "Waistgate": {
-   "div": 0.04895,
-   "listings": 792
+  "Benevolence": {
+   "div": 2,
+   "listings": 5416
   },
-  "Blackheart": {
-   "div": 0.04895,
-   "listings": 4630
+  "Brutus' Lead Sprinkler": {
+   "div": 0.5305,
+   "listings": 4142
   },
-  "Icefang Orbit": {
-   "div": 0.04895,
-   "listings": 2880
+  "Sable Edge": {
+   "div": 0.4897,
+   "listings": 4604
   },
-  "Venopuncture": {
-   "div": 0.04895,
-   "listings": 2947
+  "Guiding Palm of the Heart": {
+   "div": 0.3842,
+   "listings": 1283
   },
-  "Surefooted Sigil": {
-   "div": 0.04895,
-   "listings": 2891
+  "Guiding Palm of the Mind": {
+   "div": 0.3778,
+   "listings": 1296
   },
-  "Stone of Lazhwar": {
-   "div": 0.04895,
-   "listings": 2389
+  "Guiding Palm of the Eye": {
+   "div": 0.3685,
+   "listings": 1199
   },
-  "Glowswarm": {
-   "div": 0.04895,
-   "listings": 4583
+  "Sacred Flame": {
+   "div": 0.3265,
+   "listings": 1322
   },
-  "Seed of Cataclysm": {
-   "div": 0.04895,
-   "listings": 668
+  "The Hammer of Faith": {
+   "div": 0.3265,
+   "listings": 2633
   },
-  "Keelhaul": {
-   "div": 0.04895,
-   "listings": 2815
+  "Doomfletch": {
+   "div": 0.2816,
+   "listings": 708
   },
-  "Evergrasping Ring": {
-   "div": 0.04895,
-   "listings": 3516
+  "Periphery": {
+   "div": 0.2449,
+   "listings": 2824
   },
-  "Goregirdle": {
-   "div": 0.04895,
-   "listings": 286
+  "Zalatl's Ire": {
+   "div": 0.204,
+   "listings": 2636
   },
-  "Meginord's Girdle": {
-   "div": 0.04895,
-   "listings": 2902
+  "Mjölner": {
+   "div": 0.1632,
+   "listings": 1742
   },
-  "Cracklecreep": {
-   "div": 0.04895,
-   "listings": 4899
+  "The Searing Touch": {
+   "div": 0.1224,
+   "listings": 6346
   },
-  "Polcirkeln": {
-   "div": 0.04895,
-   "listings": 5848
+  "Winter's Bite": {
+   "div": 0.1224,
+   "listings": 4914
   },
-  "Birthright Buckle": {
-   "div": 0.04895,
-   "listings": 4279
+  "Fury of the King": {
+   "div": 0.08162,
+   "listings": 3504
   },
-  "Midnight Braid": {
-   "div": 0.04895,
-   "listings": 5315
+  "Redemption": {
+   "div": 0.08162,
+   "listings": 4074
   },
-  "Dreadroar": {
-   "div": 0.04895,
-   "listings": 542
+  "Collapsing Horizon": {
+   "div": 0.08162,
+   "listings": 969
   },
-  "Grip of Kulemak": {
-   "div": 0.04704,
-   "listings": 2360
+  "Atziri's Contempt": {
+   "div": 0.04081,
+   "listings": 6183
   },
-  "The Anvil": {
-   "div": 0.04704,
-   "listings": 451
+  "Adonia's Ego": {
+   "div": 0.04081,
+   "listings": 2747
   },
-  "Idol of Uldurn": {
-   "div": 0.04704,
-   "listings": 397
+  "Marohi Erqi": {
+   "div": 0.04081,
+   "listings": 2156
   },
-  "Bijouborne": {
-   "div": 0.04704,
-   "listings": 367
+  "Sylvan's Effigy": {
+   "div": 0.04081,
+   "listings": 8465
   },
-  "Thief's Torment": {
-   "div": 0.04704,
-   "listings": 627
+  "The Ordained": {
+   "div": 0.04081,
+   "listings": 2233
   },
-  "Vigilant View": {
-   "div": 0.04704,
-   "listings": 514
+  "The Raven's Flock": {
+   "div": 0.04081,
+   "listings": 1428
   },
-  "Darkness Enthroned": {
-   "div": 0.04704,
-   "listings": 1385
+  "The Sands of Time": {
+   "div": 0.04081,
+   "listings": 465
   },
-  "Serpent's Egg": {
-   "div": 0.04704,
-   "listings": 581
+  "Windripper": {
+   "div": 0.04081,
+   "listings": 5107
   },
-  "Andvarius": {
-   "div": 0.04704,
-   "listings": 662
+  "Ashcaller": {
+   "div": 0.04081,
+   "listings": 5455
   },
-  "Perandus Seal": {
-   "div": 0.04704,
-   "listings": 452
+  "Oro's Sacrifice": {
+   "div": 0.04081,
+   "listings": 7550
   },
-  "Zerphi's Genesis": {
-   "div": 0.04704,
-   "listings": 250
+  "The Whispering Ice": {
+   "div": 0.03993,
+   "listings": 2392
   },
-  "Prized Pain": {
-   "div": 0.04704,
-   "listings": 427
+  "Splinter of Lorrata": {
+   "div": 0.03204,
+   "listings": 351
   },
-  "Doedre's Damning": {
-   "div": 0.04704,
-   "listings": 247
+  "Penance": {
+   "div": 0.03204,
+   "listings": 1751
   },
-  "Snakepit": {
-   "div": 0.04704,
-   "listings": 776
+  "Liminal Coil": {
+   "div": 0.0314,
+   "listings": 1555
   },
-  "Fixation of Yix": {
-   "div": 0.04704,
-   "listings": 800
+  "Duality": {
+   "div": 0.02884,
+   "listings": 4999
   },
-  "Call of the Brotherhood": {
-   "div": 0.04704,
-   "listings": 3178
+  "The Flame of Hope": {
+   "div": 0.02884,
+   "listings": 10000
   },
-  "Levinstone": {
-   "div": 0.04704,
-   "listings": 495
+  "Quill Rain": {
+   "div": 0.02852,
+   "listings": 1034
   },
-  "Byrnabas": {
-   "div": 0.04704,
-   "listings": 256
-  },
-  "Veilpiercer": {
-   "div": 0.04704,
-   "listings": 82
-  },
-  "Vile Communion": {
-   "div": 0.04704,
-   "listings": 481
-  },
-  "Nighthowl": {
-   "div": 0.04704,
-   "listings": 490
-  },
-  "Solerai's Radiance": {
-   "div": 0.04704,
-   "listings": 399
-  },
-  "Fellflight": {
-   "div": 0.04704,
-   "listings": 668
-  },
-  "Beacon of Azis": {
-   "div": 0.03171,
-   "listings": 4292
-  },
-  "Death Rush": {
-   "div": 0.02114,
-   "listings": 3389
-  },
-  "The Burrower": {
-   "div": 0.02114,
-   "listings": 2479
-  },
-  "Blistering Bond": {
-   "div": 0.02008,
-   "listings": 2836
-  },
-  "Revered Resin": {
-   "div": 0.01057,
-   "listings": 2451
-  },
-  "Ming's Heart": {
-   "div": 0.01057,
-   "listings": 5494
-  },
-  "The Everlasting Gaze": {
-   "div": 0.01057,
-   "listings": 4747
-  },
-  "Ungil's Harmony": {
-   "div": 0.01057,
-   "listings": 2101
-  },
-  "Igniferis": {
-   "div": 0.01057,
-   "listings": 4224
-  },
-  "Eye of Chayula": {
-   "div": 0.01057,
-   "listings": 334
-  },
-  "Ligurium Talisman": {
-   "div": 0.01057,
-   "listings": 2826
-  },
-  "Soul Tether": {
-   "div": 0.01057,
-   "listings": 2120
-  },
-  "Rondel of Fragility": {
-   "div": 0.01057,
-   "listings": 3294
-  },
-  "Heartbound Loop": {
-   "div": 0.01057,
-   "listings": 2084
-  },
-  "Gifts from Above": {
-   "div": 0.01057,
-   "listings": 2506
-  },
-  "Whisper of the Brotherhood": {
-   "div": 0.01057,
+  "Voltaxic Rift": {
+   "div": 0.02563,
    "listings": 2535
   },
-  "Cat O' Nine Tails": {
-   "div": 0.01057,
+  "Trenchtimbre": {
+   "div": 0.02563,
+   "listings": 2563
+  },
+  "Viper's Pledge": {
+   "div": 0.0189,
+   "listings": 5312
+  },
+  "Hrimnor's Hymn": {
+   "div": 0.01602,
+   "listings": 2832
+  },
+  "Sadist's Mercy": {
+   "div": 0.01602,
+   "listings": 7626
+  },
+  "The Watcher in the Dark": {
+   "div": 0.01602,
+   "listings": 5269
+  },
+  "Saitha's Spear": {
+   "div": 0.01282,
+   "listings": 2452
+  },
+  "Greentusk": {
+   "div": 0.01282,
+   "listings": 9964
+  },
+  "Ancestral Arbalest": {
+   "div": 0.01282,
+   "listings": 1201
+  },
+  "Hand of Weeping Black": {
+   "div": 0.01282,
    "listings": 733
   },
+  "Lioneye's Glare": {
+   "div": 0.00961,
+   "listings": 2207
+  },
+  "The Last Lament": {
+   "div": 0.00961,
+   "listings": 2797
+  },
+  "Spire of Ire": {
+   "div": 0.00961,
+   "listings": 1545
+  },
+  "Skysliver": {
+   "div": 0.00961,
+   "listings": 2805
+  },
+  "Pillar of the Caged God": {
+   "div": 0.00961,
+   "listings": 2159
+  },
+  "Tidebreaker": {
+   "div": 0.00961,
+   "listings": 4689
+  },
+  "The Unborn Lich": {
+   "div": 0.00961,
+   "listings": 10000
+  },
+  "Redbeak": {
+   "div": 0.00641,
+   "listings": 4494
+  },
+  "Riptide": {
+   "div": 0.00641,
+   "listings": 6810
+  },
+  "Goldshaper": {
+   "div": 0.00641,
+   "listings": 2928
+  },
+  "Quecholli": {
+   "div": 0.0032,
+   "listings": 1021
+  },
+  "Atziri's Rule": {
+   "div": 0.0032,
+   "listings": 2597
+  },
+  "Matsya": {
+   "div": 0.0032,
+   "listings": 1257
+  },
+  "Death's Harp": {
+   "div": 0.0032,
+   "listings": 1539
+  },
+  "Nebuloch": {
+   "div": 0.0032,
+   "listings": 1740
+  },
+  "Taryn's Shiver": {
+   "div": 0.0032,
+   "listings": 953
+  },
+  "Brain Rattler": {
+   "div": 0.0032,
+   "listings": 769
+  },
+  "Rampart Raptor": {
+   "div": 0.0032,
+   "listings": 6674
+  },
+  "Olrovasara": {
+   "div": 0.0032,
+   "listings": 4119
+  },
+  "The Flesh Poppet": {
+   "div": 0.0032,
+   "listings": 2114
+  },
+  "Serle's Grit": {
+   "div": 0.0032,
+   "listings": 3352
+  },
+  "Ironbound": {
+   "div": 0.0032,
+   "listings": 1255
+  },
+  "Bluetongue": {
+   "div": 0.0032,
+   "listings": 6599
+  },
+  "Seske's Spoon": {
+   "div": 0.0032,
+   "listings": 3076
+  },
+  "Hiltless": {
+   "div": 0.0032,
+   "listings": 9304
+  },
+  "Elysium": {
+   "div": 0.0032,
+   "listings": 10000
+  },
+  "Screamcatcher": {
+   "div": 0.0032,
+   "listings": 10000
+  },
+  "Ervig's Cane": {
+   "div": 0.0032,
+   "listings": 2690
+  },
+  "Ako's Answer": {
+   "div": 0.0032,
+   "listings": 1616
+  },
+  "Shattered Moon": {
+   "div": 0.0032,
+   "listings": 2071
+  },
+  "Amor Mandragora": {
+   "div": 0.00318,
+   "listings": 8085
+  },
+  "Widowhail": {
+   "div": 0.00298,
+   "listings": 10000
+  },
+  "Cursecarver": {
+   "div": 0.00298,
+   "listings": 8578
+  },
+  "Fairgraves' Curse": {
+   "div": 0.00298,
+   "listings": 9372
+  },
+  "Dusk Vigil": {
+   "div": 0.00298,
+   "listings": 10000
+  },
+  "Lifesprig": {
+   "div": 0.00298,
+   "listings": 10000
+  },
+  "Sire of Shards": {
+   "div": 0.00298,
+   "listings": 6418
+  },
+  "The Burden of Shadows": {
+   "div": 0.00298,
+   "listings": 1298
+  },
+  "The Empty Roar": {
+   "div": 0.00298,
+   "listings": 4378
+  },
+  "Hysseg's Claw": {
+   "div": 0.00298,
+   "listings": 9364
+  },
+  "Tangletongue": {
+   "div": 0.00298,
+   "listings": 7592
+  },
+  "The Sentry": {
+   "div": 0.00298,
+   "listings": 7386
+  },
+  "Chainsting": {
+   "div": 0.00298,
+   "listings": 4018
+  },
+  "Tyranny's Grip": {
+   "div": 0.00298,
+   "listings": 10000
+  },
+  "Chober Chaber": {
+   "div": 0.00298,
+   "listings": 8079
+  },
+  "Seeing Stars": {
+   "div": 0.00298,
+   "listings": 2238
+  },
+  "Font of Power": {
+   "div": 0.00298,
+   "listings": 5333
+  },
+  "The Dark Defiler": {
+   "div": 0.00298,
+   "listings": 6564
+  },
+  "Splinterheart": {
+   "div": 0.00298,
+   "listings": 9478
+  },
+  "Shyaba": {
+   "div": 0.00298,
+   "listings": 3629
+  },
+  "Earthbound": {
+   "div": 0.00298,
+   "listings": 7690
+  },
+  "Sculpted Suffering": {
+   "div": 0.00298,
+   "listings": 4320
+  },
+  "Slivertongue": {
+   "div": 0.00298,
+   "listings": 10000
+  },
+  "Surge of the Tide": {
+   "div": 0.00298,
+   "listings": 6448
+  },
+  "Spiteful Floret": {
+   "div": 0.00298,
+   "listings": 5298
+  },
+  "Shiversting": {
+   "div": 0.00298,
+   "listings": 10000
+  },
+  "Edge of Confluence": {
+   "div": 0.00298,
+   "listings": 7394
+  },
+  "Grasp of Undeath": {
+   "div": 0.00298,
+   "listings": 7507
+  },
+  "Death's Hand": {
+   "div": 0.00298,
+   "listings": 7724
+  },
+  "Gatecrasher": {
+   "div": 0.00298,
+   "listings": 7982
+  },
+  "Double Vision": {
+   "div": 0.00277,
+   "listings": 9108
+  },
+  "Sanguine Diviner": {
+   "div": 0.00263,
+   "listings": 5845
+  },
+  "Hoghunt": {
+   "div": 0.00088,
+   "listings": 7941
+  },
+  "Trephina": {
+   "div": 0.00088,
+   "listings": 4311
+  },
+  "Mist Whisper": {
+   "div": 0.00088,
+   "listings": 9759
+  },
+  "Frostbreath": {
+   "div": 0.00088,
+   "listings": 4785
+  },
+  "Nazir's Judgement": {
+   "div": 0.00088,
+   "listings": 5072
+  },
+  "Enezun's Charge": {
+   "div": 0.00088,
+   "listings": 6027
+  },
+  "Daevata's Wind": {
+   "div": 0.00088,
+   "listings": 5610
+  },
+  "The Wicked Quill": {
+   "div": 0.00088,
+   "listings": 8794
+  },
+  "Brynhand's Mark": {
+   "div": 0.00088,
+   "listings": 8766
+  },
+  "The Blood Thorn": {
+   "div": 0.00088,
+   "listings": 7486
+  },
+  "Temporalis": {
+   "div": 2680,
+   "listings": 39
+  },
+  "The Master's Reach": {
+   "div": 40,
+   "listings": 147
+  },
+  "The Fallen Formation": {
+   "div": 27.9,
+   "listings": 723
+  },
+  "The Vertex": {
+   "div": 11.64,
+   "listings": 408
+  },
+  "Pragmatism": {
+   "div": 8,
+   "listings": 2098
+  },
+  "The Wanderer": {
+   "div": 7.86,
+   "listings": 819
+  },
+  "Morior Invictus": {
+   "div": 3.85,
+   "listings": 3575
+  },
+  "Hateforge": {
+   "div": 3,
+   "listings": 296
+  },
+  "Sandstorm Visage": {
+   "div": 2.98,
+   "listings": 66
+  },
+  "Death Articulated": {
+   "div": 2,
+   "listings": 123
+  },
+  "The Hallowed Monarch": {
+   "div": 1.58,
+   "listings": 1370
+  },
+  "Sine Aequo": {
+   "div": 1.21,
+   "listings": 1373
+  },
+  "Seven-League Step": {
+   "div": 1,
+   "listings": 482
+  },
+  "Rathpith Globe": {
+   "div": 0.9143,
+   "listings": 599
+  },
+  "Loreweave": {
+   "div": 0.8098,
+   "listings": 3331
+  },
+  "Kaom's Heart": {
+   "div": 0.6052,
+   "listings": 282
+  },
+  "Irongrasp": {
+   "div": 0.5264,
+   "listings": 1121
+  },
+  "Svalinn": {
+   "div": 0.4049,
+   "listings": 3348
+  },
+  "Tabula Rasa": {
+   "div": 0.3239,
+   "listings": 311
+  },
+  "The Bringer of Rain": {
+   "div": 0.3153,
+   "listings": 1847
+  },
+  "Sunsplinter": {
+   "div": 0.2834,
+   "listings": 1945
+  },
+  "Greymake": {
+   "div": 0.2803,
+   "listings": 2522
+  },
+  "Prism Guardian": {
+   "div": 0.2794,
+   "listings": 4313
+  },
+  "Crown of Eyes": {
+   "div": 0.2494,
+   "listings": 2166
+  },
+  "Cadiro's Gambit": {
+   "div": 0.2024,
+   "listings": 1069
+  },
+  "Alpha's Howl": {
+   "div": 0.2024,
+   "listings": 3214
+  },
+  "Chernobog's Pillar": {
+   "div": 0.162,
+   "listings": 6608
+  },
+  "Thrillsteel": {
+   "div": 0.1247,
+   "listings": 768
+  },
+  "The Lethal Draw": {
+   "div": 0.08312,
+   "listings": 1439
+  },
+  "Hand of Wisdom and Action": {
+   "div": 0.08312,
+   "listings": 659
+  },
+  "Reverie": {
+   "div": 0.08312,
+   "listings": 2898
+  },
+  "Trampletoe": {
+   "div": 0.08145,
+   "listings": 1362
+  },
+  "Leopold's Applause": {
+   "div": 0.08098,
+   "listings": 2328
+  },
+  "Maligaro's Virtuosity": {
+   "div": 0.08098,
+   "listings": 1498
+  },
+  "Skin of the Loyal": {
+   "div": 0.08098,
+   "listings": 385
+  },
+  "Treefingers": {
+   "div": 0.08098,
+   "listings": 4303
+  },
+  "Horror's Flight": {
+   "div": 0.08098,
+   "listings": 2419
+  },
+  "Aegis Aurora": {
+   "div": 0.08098,
+   "listings": 1846
+  },
+  "Zerphi's Serape": {
+   "div": 0.08084,
+   "listings": 2579
+  },
+  "Cloak of Flame": {
+   "div": 0.04156,
+   "listings": 2962
+  },
+  "Constricting Command": {
+   "div": 0.04156,
+   "listings": 5325
+  },
+  "Facebreaker": {
+   "div": 0.04156,
+   "listings": 2012
+  },
+  "Thunderstep": {
+   "div": 0.04156,
+   "listings": 7489
+  },
+  "Windscream": {
+   "div": 0.04049,
+   "listings": 5182
+  },
+  "Goldrim": {
+   "div": 0.04049,
+   "listings": 3645
+  },
+  "Blackbraid": {
+   "div": 0.04049,
+   "listings": 4633
+  },
+  "Essentia Sanguis": {
+   "div": 0.04049,
+   "listings": 3752
+  },
+  "Plaguefinger": {
+   "div": 0.04049,
+   "listings": 4270
+  },
+  "Cornathaum": {
+   "div": 0.04049,
+   "listings": 920
+  },
+  "Elevore": {
+   "div": 0.04049,
+   "listings": 1435
+  },
+  "Crown of the Victor": {
+   "div": 0.04049,
+   "listings": 1632
+  },
+  "Perfidy": {
+   "div": 0.04049,
+   "listings": 4433
+  },
+  "Atziri's Acuity": {
+   "div": 0.04049,
+   "listings": 2412
+  },
+  "Decree of Flight": {
+   "div": 0.04049,
+   "listings": 4016
+  },
+  "Decree of Acuity": {
+   "div": 0.04049,
+   "listings": 5203
+  },
+  "Nightfall": {
+   "div": 0.04049,
+   "listings": 1765
+  },
+  "Pledge of Absolution": {
+   "div": 0.04049,
+   "listings": 872
+  },
+  "Hyrri's Ire": {
+   "div": 0.04049,
+   "listings": 3718
+  },
+  "Abyssus": {
+   "div": 0.04049,
+   "listings": 3201
+  },
+  "Ab Aeterno": {
+   "div": 0.04026,
+   "listings": 355
+  },
+  "Atziri's Splendour": {
+   "div": 0.03321,
+   "listings": 6244
+  },
+  "Bones of Ullr": {
+   "div": 0.03185,
+   "listings": 10000
+  },
+  "The Honoured Dead": {
+   "div": 0.03153,
+   "listings": 6099
+  },
+  "Asphyxia's Wrath": {
+   "div": 0.02866,
+   "listings": 3223
+  },
+  "Atziri's Step": {
+   "div": 0.02866,
+   "listings": 7828
+  },
+  "Blood Price": {
+   "div": 0.02866,
+   "listings": 9115
+  },
+  "Candlemaker": {
+   "div": 0.0259,
+   "listings": 8964
+  },
+  "Cospri's Will": {
+   "div": 0.02548,
+   "listings": 3315
+  },
+  "Redblade Banner": {
+   "div": 0.02548,
+   "listings": 4648
+  },
+  "Sierran Inheritance": {
+   "div": 0.01879,
+   "listings": 786
+  },
+  "Kaom's Roots": {
+   "div": 0.01879,
+   "listings": 1512
+  },
+  "Ghostwrithe": {
+   "div": 0.0166,
+   "listings": 1791
+  },
+  "The Covenant": {
+   "div": 0.01592,
+   "listings": 889
+  },
+  "The Brass Dome": {
+   "div": 0.01592,
+   "listings": 6222
+  },
+  "Mind of the Council": {
+   "div": 0.01592,
+   "listings": 1149
+  },
+  "Solus Ipse": {
+   "div": 0.01592,
+   "listings": 507
+  },
+  "Queen of the Forest": {
+   "div": 0.01328,
+   "listings": 1830
+  },
+  "Snakebite": {
+   "div": 0.01328,
+   "listings": 4021
+  },
+  "Vestige of Darkness": {
+   "div": 0.01328,
+   "listings": 6361
+  },
+  "Silks of Veneration": {
+   "div": 0.01274,
+   "listings": 2462
+  },
+  "Doryani's Prototype": {
+   "div": 0.00996,
+   "listings": 1206
+  },
+  "Wake of Destruction": {
+   "div": 0.00996,
+   "listings": 7954
+  },
+  "The Surrender": {
+   "div": 0.00996,
+   "listings": 1412
+  },
+  "Heatshiver": {
+   "div": 0.00996,
+   "listings": 1790
+  },
+  "Fidelio": {
+   "div": 0.00996,
+   "listings": 1374
+  },
+  "Thunderfist": {
+   "div": 0.00963,
+   "listings": 3251
+  },
+  "Assailum": {
+   "div": 0.00956,
+   "listings": 1805
+  },
+  "Myris Uxor": {
+   "div": 0.00956,
+   "listings": 2046
+  },
+  "Deathblow": {
+   "div": 0.00956,
+   "listings": 3129
+  },
+  "Belly of the Beast": {
+   "div": 0.00956,
+   "listings": 5703
+  },
+  "Blueflame Bracers": {
+   "div": 0.00956,
+   "listings": 5999
+  },
+  "Arvil's Wheel": {
+   "div": 0.00956,
+   "listings": 8636
+  },
+  "The Coming Calamity": {
+   "div": 0.00956,
+   "listings": 7939
+  },
+  "Crest of Ardura": {
+   "div": 0.00956,
+   "listings": 6586
+  },
+  "Veil of the Night": {
+   "div": 0.00956,
+   "listings": 256
+  },
+  "The Celestial Brace": {
+   "div": 0.00956,
+   "listings": 897
+  },
+  "Spinehail": {
+   "div": 0.00924,
+   "listings": 1568
+  },
+  "Keeper of the Arc": {
+   "div": 0.00664,
+   "listings": 1941
+  },
+  "Murkshaft": {
+   "div": 0.00664,
+   "listings": 4068
+  },
+  "Wanderlust": {
+   "div": 0.00664,
+   "listings": 3840
+  },
+  "Horns of Brynden": {
+   "div": 0.00664,
+   "listings": 2230
+  },
+  "Darkray Vectors": {
+   "div": 0.00637,
+   "listings": 1759
+  },
+  "Sacrosanctum": {
+   "div": 0.00637,
+   "listings": 4473
+  },
+  "Cloak of Defiance": {
+   "div": 0.00637,
+   "listings": 5049
+  },
+  "Powertread": {
+   "div": 0.00637,
+   "listings": 2608
+  },
+  "Scold's Bridle": {
+   "div": 0.00637,
+   "listings": 3179
+  },
+  "Aurseize": {
+   "div": 0.00637,
+   "listings": 1380
+  },
+  "Drillneck": {
+   "div": 0.00637,
+   "listings": 8150
+  },
+  "Gravebind": {
+   "div": 0.00637,
+   "listings": 1095
+  },
+  "The Auspex": {
+   "div": 0.00637,
+   "listings": 1632
+  },
+  "Forgotten Warden": {
+   "div": 0.00637,
+   "listings": 10000
+  },
+  "The Unleashed": {
+   "div": 0.00637,
+   "listings": 520
+  },
+  "Sorrowshroud": {
+   "div": 0.00637,
+   "listings": 4583
+  },
+  "Wings of Caelyn": {
+   "div": 0.00332,
+   "listings": 2000
+  },
+  "Quatl's Molt": {
+   "div": 0.00332,
+   "listings": 2325
+  },
+  "Sands of Silk": {
+   "div": 0.00332,
+   "listings": 2643
+  },
+  "Yriel's Fostering": {
+   "div": 0.00332,
+   "listings": 2321
+  },
+  "Northpaw": {
+   "div": 0.00332,
+   "listings": 3027
+  },
+  "Ghostmarch": {
+   "div": 0.00332,
+   "listings": 1216
+  },
+  "Glimpse of Chaos": {
+   "div": 0.00332,
+   "listings": 2395
+  },
+  "Deathrattle": {
+   "div": 0.00332,
+   "listings": 3716
+  },
+  "Greed's Embrace": {
+   "div": 0.00332,
+   "listings": 1809
+  },
+  "Beyond Reach": {
+   "div": 0.00332,
+   "listings": 1377
+  },
+  "Apep's Supremacy": {
+   "div": 0.00332,
+   "listings": 1101
+  },
+  "Tetzlapokal's Desire": {
+   "div": 0.00332,
+   "listings": 1299
+  },
+  "Eyes of the Runefather": {
+   "div": 0.00332,
+   "listings": 1689
+  },
+  "Vis Mortis": {
+   "div": 0.00332,
+   "listings": 1176
+  },
+  "Beetlebite": {
+   "div": 0.00332,
+   "listings": 7705
+  },
+  "Dreamer's Benediction": {
+   "div": 0.00332,
+   "listings": 6473
+  },
+  "The Thaumic Draw": {
+   "div": 0.00332,
+   "listings": 5821
+  },
+  "Lightning Coil": {
+   "div": 0.00318,
+   "listings": 3104
+  },
+  "Effigy of Cruelty": {
+   "div": 0.00318,
+   "listings": 1189
+  },
+  "Dreadfist": {
+   "div": 0.00318,
+   "listings": 6183
+  },
+  "The Mutable Star": {
+   "div": 0.00318,
+   "listings": 3051
+  },
+  "The Black Insignia": {
+   "div": 0.00318,
+   "listings": 1503
+  },
+  "Saffell's Frame": {
+   "div": 0.00318,
+   "listings": 992
+  },
+  "Mask of the Sanguimancer": {
+   "div": 0.00318,
+   "listings": 2090
+  },
+  "Mask of the Stitched Demon": {
+   "div": 0.00318,
+   "listings": 1104
+  },
+  "Couture of Crimson": {
+   "div": 0.00318,
+   "listings": 1928
+  },
+  "Apron of Emiran": {
+   "div": 0.00318,
+   "listings": 3876
+  },
+  "Leer Cast": {
+   "div": 0.00318,
+   "listings": 5409
+  },
+  "Bloodbarrier": {
+   "div": 0.00318,
+   "listings": 818
+  },
+  "Radiant Grief": {
+   "div": 0.00318,
+   "listings": 10000
+  },
+  "Starkonja's Head": {
+   "div": 0.00318,
+   "listings": 3310
+  },
+  "Indigon": {
+   "div": 0.00318,
+   "listings": 896
+  },
+  "Icetomb": {
+   "div": 0.00318,
+   "listings": 919
+  },
+  "Mahuxotl's Machination": {
+   "div": 0.00318,
+   "listings": 1542
+  },
+  "Rise of the Phoenix": {
+   "div": 0.00318,
+   "listings": 3361
+  },
+  "Ashrend": {
+   "div": 0.00318,
+   "listings": 1198
+  },
+  "Enfolding Dawn": {
+   "div": 0.00318,
+   "listings": 8354
+  },
+  "Voll's Protector": {
+   "div": 0.00318,
+   "listings": 1444
+  },
+  "Foxshade": {
+   "div": 0.00318,
+   "listings": 6489
+  },
+  "Jarngreipr": {
+   "div": 0.00318,
+   "listings": 4367
+  },
+  "Legionstride": {
+   "div": 0.00318,
+   "listings": 2993
+  },
+  "Decree of Loyalty": {
+   "div": 0.00318,
+   "listings": 3865
+  },
+  "The Leviathan": {
+   "div": 0.00318,
+   "listings": 2132
+  },
+  "Soul Mantle": {
+   "div": 0.00298,
+   "listings": 4945
+  },
+  "The Rat Cage": {
+   "div": 0.00298,
+   "listings": 4667
+  },
+  "Idle Hands": {
+   "div": 0.00298,
+   "listings": 6464
+  },
+  "Innsmouth": {
+   "div": 0.00298,
+   "listings": 7828
+  },
+  "The Vile Knight": {
+   "div": 0.00298,
+   "listings": 4854
+  },
+  "Wondertrap": {
+   "div": 0.00298,
+   "listings": 5480
+  },
+  "Ezomyte Peak": {
+   "div": 0.00298,
+   "listings": 8608
+  },
+  "The Three Dragons": {
+   "div": 0.00298,
+   "listings": 5321
+  },
+  "Obern's Bastion": {
+   "div": 0.00298,
+   "listings": 7420
+  },
+  "Wandering Reliquary": {
+   "div": 0.00298,
+   "listings": 5556
+  },
+  "Doedre's Tenure": {
+   "div": 0.00298,
+   "listings": 10000
+  },
+  "Birth of Fury": {
+   "div": 0.00298,
+   "listings": 9989
+  },
+  "Luminous Pace": {
+   "div": 0.00298,
+   "listings": 8256
+  },
+  "Lochtonial Caress": {
+   "div": 0.00298,
+   "listings": 9716
+  },
+  "Waveshaper": {
+   "div": 0.00298,
+   "listings": 9998
+  },
+  "Empire's Grasp": {
+   "div": 0.00298,
+   "listings": 4855
+  },
+  "Serpent's Lesson": {
+   "div": 0.00298,
+   "listings": 569
+  },
+  "Painter's Servant": {
+   "div": 0.00298,
+   "listings": 7474
+  },
+  "Atsak's Sight": {
+   "div": 0.00298,
+   "listings": 7854
+  },
+  "Ironride": {
+   "div": 0.00298,
+   "listings": 753
+  },
+  "Corona of the Red Sun": {
+   "div": 0.00298,
+   "listings": 9900
+  },
+  "Gloomform": {
+   "div": 0.00298,
+   "listings": 10000
+  },
+  "The Devouring Diadem": {
+   "div": 0.00298,
+   "listings": 5714
+  },
+  "Threaded Light": {
+   "div": 0.00298,
+   "listings": 4786
+  },
+  "Black Sun Crest": {
+   "div": 0.00298,
+   "listings": 10000
+  },
+  "Vow of Naoma": {
+   "div": 0.00298,
+   "listings": 5345
+  },
+  "Caged Mammoth": {
+   "div": 0.00298,
+   "listings": 6595
+  },
+  "Crown of Thorns": {
+   "div": 0.00285,
+   "listings": 9898
+  },
+  "Shackles of the Wretched": {
+   "div": 0.00281,
+   "listings": 4113
+  },
+  "Redflare Conduit": {
+   "div": 0.00281,
+   "listings": 4711
+  },
+  "Window to Paradise": {
+   "div": 0.00281,
+   "listings": 3944
+  },
+  "Visage of Ayah": {
+   "div": 0.00281,
+   "listings": 6091
+  },
+  "Alkem Eira": {
+   "div": 0.00281,
+   "listings": 4114
+  },
+  "Rearguard": {
+   "div": 0.00281,
+   "listings": 6393
+  },
+  "The Infinite Pursuit": {
+   "div": 0.00281,
+   "listings": 6518
+  },
+  "Pariah's Embrace": {
+   "div": 0.00281,
+   "listings": 8482
+  },
+  "The Smiling Knight": {
+   "div": 0.00281,
+   "listings": 5050
+  },
+  "Crown of the Pale King": {
+   "div": 0.00281,
+   "listings": 4539
+  },
+  "Gamblesprint": {
+   "div": 0.00281,
+   "listings": 5143
+  },
+  "Carrion Call": {
+   "div": 0.00281,
+   "listings": 6100
+  },
+  "Bitterbloom": {
+   "div": 0.00281,
+   "listings": 5443
+  },
+  "Blackgleam": {
+   "div": 0.00281,
+   "listings": 5883
+  },
+  "Grip of Winter": {
+   "div": 0.00281,
+   "listings": 10000
+  },
+  "Atziri's Disdain": {
+   "div": 0.00281,
+   "listings": 9777
+  },
+  "Erian's Cobble": {
+   "div": 0.00281,
+   "listings": 9794
+  },
+  "The Hollow Mask": {
+   "div": 0.00281,
+   "listings": 4399
+  },
+  "Edyrn's Tusks": {
+   "div": 0.00281,
+   "listings": 9874
+  },
+  "Corpsewade": {
+   "div": 0.00281,
+   "listings": 6504
+  },
+  "Kitoko's Current": {
+   "div": 0.00281,
+   "listings": 5780
+  },
+  "Prayers for Rain": {
+   "div": 0.00281,
+   "listings": 5377
+  },
+  "Widow's Reign": {
+   "div": 0.00281,
+   "listings": 1681
+  },
+  "Briarpatch": {
+   "div": 0.00281,
+   "listings": 4964
+  },
+  "Dunkelhalt": {
+   "div": 0.00281,
+   "listings": 6331
+  },
+  "Bristleboar": {
+   "div": 0.00281,
+   "listings": 7317
+  },
+  "Bushwhack": {
+   "div": 0.00281,
+   "listings": 10000
+  },
+  "The Knight-errant": {
+   "div": 0.00281,
+   "listings": 5084
+  },
+  "Titanrot Cataphract": {
+   "div": 0.00281,
+   "listings": 9780
+  },
+  "Calgyra's Arc": {
+   "div": 0.00281,
+   "listings": 3638
+  },
+  "Wulfsbane": {
+   "div": 0.00281,
+   "listings": 3790
+  },
+  "Nightscale": {
+   "div": 0.00281,
+   "listings": 9046
+  },
+  "Valako's Vice": {
+   "div": 0.00281,
+   "listings": 7338
+  },
+  "Lycosidae": {
+   "div": 0.00281,
+   "listings": 3806
+  },
+  "The Barrow Dweller": {
+   "div": 0.00281,
+   "listings": 7478
+  },
+  "The Prisoner's Manacles": {
+   "div": 0.00281,
+   "listings": 5581
+  },
+  "Geofri's Sanctuary": {
+   "div": 0.00281,
+   "listings": 9199
+  },
+  "Nightwalker": {
+   "div": 0.00281,
+   "listings": 10000
+  },
+  "The Biting Gale": {
+   "div": 0.00281,
+   "listings": 6042
+  },
+  "Duskblight": {
+   "div": 0.00281,
+   "listings": 10000
+  },
+  "Killjoy": {
+   "div": 0.00281,
+   "listings": 1915
+  },
+  "Daresso's Defiance": {
+   "div": 0.00281,
+   "listings": 9987
+  },
+  "Stalwart Ode": {
+   "div": 0.00281,
+   "listings": 4307
+  },
+  "Torchoak Step": {
+   "div": 0.00281,
+   "listings": 10000
+  },
+  "The Eternal Spark": {
+   "div": 0.00261,
+   "listings": 3977
+  },
+  "The Black Doubt": {
+   "div": 0.00261,
+   "listings": 5536
+  },
+  "Demon Stitcher": {
+   "div": 0.00258,
+   "listings": 5540
+  },
+  "Gloamgown": {
+   "div": 0.00174,
+   "listings": 5570
+  },
+  "Bronzebeard": {
+   "div": 0.00174,
+   "listings": 4215
+  },
+  "Bramblejack": {
+   "div": 0.00167,
+   "listings": 7182
+  },
+  "Dionadair": {
+   "div": 0.00167,
+   "listings": 6095
+  },
+  "Necromantle": {
+   "div": 0.00087,
+   "listings": 10000
+  },
+  "Doomgate": {
+   "div": 0.00087,
+   "listings": 7255
+  },
+  "Coat of Red": {
+   "div": 0.00087,
+   "listings": 7504
+  },
+  "Shankgonne": {
+   "div": 0.00087,
+   "listings": 5506
+  },
+  "Feathered Fortress": {
+   "div": 0.00087,
+   "listings": 6081
+  },
+  "Deidbell": {
+   "div": 0.00087,
+   "listings": 4917
+  },
+  "Rondel de Ezo": {
+   "div": 0.00087,
+   "listings": 3732
+  },
+  "Briskwrap": {
+   "div": 0.00087,
+   "listings": 9858
+  },
+  "Kaltenhalt": {
+   "div": 0.00087,
+   "listings": 6624
+  },
+  "The Sunken Vessel": {
+   "div": 0.00087,
+   "listings": 9867
+  },
+  "Oaksworn": {
+   "div": 0.00084,
+   "listings": 7659
+  },
+  "Silverthorne": {
+   "div": 0.00084,
+   "listings": 6094
+  },
+  "Dustbloom": {
+   "div": 0.00084,
+   "listings": 7543
+  },
+  "Nocturne": {
+   "div": 0.00084,
+   "listings": 4196
+  },
+  "Mageblood": {
+   "div": 439,
+   "listings": 3215
+  },
+  "The Gnashing Sash": {
+   "div": 311,
+   "listings": 13
+  },
+  "Headhunter": {
+   "div": 284,
+   "listings": 344
+  },
+  "Kalandra's Touch": {
+   "div": 55,
+   "listings": 202
+  },
+  "Bursting Decay": {
+   "div": 6,
+   "listings": 40
+  },
+  "Eshtera's Path": {
+   "div": 5,
+   "listings": 101
+  },
+  "Safrin's Resolve": {
+   "div": 4.71,
+   "listings": 58
+  },
+  "The Taming": {
+   "div": 2.44,
+   "listings": 926
+  },
+  "Zaida's Longevity": {
+   "div": 1.63,
+   "listings": 113
+  },
+  "Astramentis": {
+   "div": 1.58,
+   "listings": 1800
+  },
+  "Original Sin": {
+   "div": 0.4876,
+   "listings": 693
+  },
+  "Berek's Grip": {
+   "div": 0.2438,
+   "listings": 4159
+  },
+  "Defiance of Destiny": {
+   "div": 0.2032,
+   "listings": 6831
+  },
+  "Dream Fragments": {
+   "div": 0.2032,
+   "listings": 1117
+  },
+  "Xoph's Blood": {
+   "div": 0.1625,
+   "listings": 6076
+  },
+  "Blackflame": {
+   "div": 0.1625,
+   "listings": 7239
+  },
+  "Fireflower": {
+   "div": 0.1625,
+   "listings": 3329
+  },
+  "Byrnabas": {
+   "div": 0.1219,
+   "listings": 4767
+  },
+  "Hinekora's Will": {
+   "div": 0.1219,
+   "listings": 414
+  },
+  "Yoke of Suffering": {
+   "div": 0.08126,
+   "listings": 10000
+  },
+  "Andvarius": {
+   "div": 0.08126,
+   "listings": 2446
+  },
+  "Berek's Pass": {
+   "div": 0.08126,
+   "listings": 3740
+  },
+  "Berek's Respite": {
+   "div": 0.08126,
+   "listings": 3571
+  },
+  "Coward's Legacy": {
+   "div": 0.08013,
+   "listings": 5918
+  },
+  "Ventor's Gamble": {
+   "div": 0.0772,
+   "listings": 10000
+  },
+  "Grip of Kulemak": {
+   "div": 0.04063,
+   "listings": 10000
+  },
+  "Surefooted Sigil": {
+   "div": 0.04063,
+   "listings": 2782
+  },
+  "Strugglescream": {
+   "div": 0.04063,
+   "listings": 367
+  },
+  "Immaculate Adherence": {
+   "div": 0.04063,
+   "listings": 886
+  },
+  "Solerai's Radiance": {
+   "div": 0.04063,
+   "listings": 9920
+  },
+  "The Pandemonius": {
+   "div": 0.03178,
+   "listings": 3040
+  },
+  "Eventide Petals": {
+   "div": 0.03178,
+   "listings": 5378
+  },
+  "Hinekora's Sight": {
+   "div": 0.02542,
+   "listings": 7555
+  },
+  "Shavronne's Satchel": {
+   "div": 0.01875,
+   "listings": 6941
+  },
+  "Carnage Heart": {
+   "div": 0.01589,
+   "listings": 2885
+  },
+  "Ryslatha's Coil": {
+   "div": 0.01589,
+   "listings": 9896
+  },
+  "Snakepit": {
+   "div": 0.01589,
+   "listings": 3502
+  },
+  "Molten Tenet": {
+   "div": 0.01589,
+   "listings": 10000
+  },
+  "Fellflight": {
+   "div": 0.01589,
+   "listings": 4263
+  },
+  "Blackheart": {
+   "div": 0.01271,
+   "listings": 8606
+  },
+  "Doedre's Damning": {
+   "div": 0.01271,
+   "listings": 2318
+  },
+  "Ingenuity": {
+   "div": 0.01271,
+   "listings": 10000
+  },
+  "Serpent's Egg": {
+   "div": 0.00953,
+   "listings": 4244
+  },
+  "Prized Pain": {
+   "div": 0.00953,
+   "listings": 2593
+  },
+  "Belmund's Bandolier": {
+   "div": 0.00953,
+   "listings": 4327
+  },
+  "Reins of the Lord": {
+   "div": 0.00953,
+   "listings": 5674
+  },
+  "Thief's Torment": {
+   "div": 0.00922,
+   "listings": 2249
+  },
+  "Choir of the Storm": {
+   "div": 0.00922,
+   "listings": 2081
+  },
+  "Darkness Enthroned": {
+   "div": 0.00636,
+   "listings": 10000
+  },
+  "Goregirdle": {
+   "div": 0.00636,
+   "listings": 2698
+  },
+  "Levinstone": {
+   "div": 0.00636,
+   "listings": 2162
+  },
+  "Veilpiercer": {
+   "div": 0.00636,
+   "listings": 2565
+  },
+  "Nighthowl": {
+   "div": 0.00604,
+   "listings": 3417
+  },
+  "Ming's Heart": {
+   "div": 0.00318,
+   "listings": 8177
+  },
+  "The Everlasting Gaze": {
+   "div": 0.00318,
+   "listings": 10000
+  },
+  "Idol of Uldurn": {
+   "div": 0.00318,
+   "listings": 2701
+  },
+  "Igniferis": {
+   "div": 0.00318,
+   "listings": 8770
+  },
+  "Bijouborne": {
+   "div": 0.00318,
+   "listings": 5573
+  },
+  "Death Rush": {
+   "div": 0.00318,
+   "listings": 5401
+  },
+  "Vigilant View": {
+   "div": 0.00318,
+   "listings": 1649
+  },
+  "Eye of Chayula": {
+   "div": 0.00318,
+   "listings": 1149
+  },
+  "Perandus Seal": {
+   "div": 0.00318,
+   "listings": 1541
+  },
+  "Waistgate": {
+   "div": 0.00318,
+   "listings": 7815
+  },
+  "Zerphi's Genesis": {
+   "div": 0.00318,
+   "listings": 2963
+  },
+  "Icefang Orbit": {
+   "div": 0.00318,
+   "listings": 5196
+  },
+  "Venopuncture": {
+   "div": 0.00318,
+   "listings": 5562
+  },
+  "Glowswarm": {
+   "div": 0.00318,
+   "listings": 9161
+  },
+  "Seed of Cataclysm": {
+   "div": 0.00318,
+   "listings": 2331
+  },
+  "Keelhaul": {
+   "div": 0.00318,
+   "listings": 10000
+  },
+  "Evergrasping Ring": {
+   "div": 0.00318,
+   "listings": 8893
+  },
+  "Heartbound Loop": {
+   "div": 0.00318,
+   "listings": 4995
+  },
+  "Gifts from Above": {
+   "div": 0.00318,
+   "listings": 6203
+  },
+  "Meginord's Girdle": {
+   "div": 0.00318,
+   "listings": 10000
+  },
+  "Cracklecreep": {
+   "div": 0.00318,
+   "listings": 9936
+  },
+  "Polcirkeln": {
+   "div": 0.00318,
+   "listings": 10000
+  },
+  "Whisper of the Brotherhood": {
+   "div": 0.00318,
+   "listings": 5018
+  },
+  "Beacon of Azis": {
+   "div": 0.00318,
+   "listings": 8707
+  },
+  "Fixation of Yix": {
+   "div": 0.00318,
+   "listings": 10000
+  },
+  "Call of the Brotherhood": {
+   "div": 0.00318,
+   "listings": 8297
+  },
+  "Dreadroar": {
+   "div": 0.00318,
+   "listings": 4215
+  },
+  "Vile Communion": {
+   "div": 0.00318,
+   "listings": 883
+  },
+  "Revered Resin": {
+   "div": 0.0029,
+   "listings": 9943
+  },
+  "Ungil's Harmony": {
+   "div": 0.0029,
+   "listings": 8018
+  },
+  "The Anvil": {
+   "div": 0.0029,
+   "listings": 1724
+  },
+  "Ligurium Talisman": {
+   "div": 0.0029,
+   "listings": 8327
+  },
+  "Stone of Lazhwar": {
+   "div": 0.0029,
+   "listings": 7775
+  },
+  "Soul Tether": {
+   "div": 0.0029,
+   "listings": 6633
+  },
+  "Rondel of Fragility": {
+   "div": 0.0029,
+   "listings": 7723
+  },
+  "Blistering Bond": {
+   "div": 0.0029,
+   "listings": 4112
+  },
+  "The Burrower": {
+   "div": 0.0029,
+   "listings": 3753
+  },
+  "Birthright Buckle": {
+   "div": 0.0029,
+   "listings": 10000
+  },
+  "Cat O' Nine Tails": {
+   "div": 0.0029,
+   "listings": 3265
+  },
+  "Midnight Braid": {
+   "div": 0.0029,
+   "listings": 9886
+  },
   "Umbilicus Immortalis": {
-   "div": 0.01057,
-   "listings": 2277
+   "div": 0.0029,
+   "listings": 6648
   },
   "Bonemeld": {
-   "div": 0.01057,
-   "listings": 3878
+   "div": 0.0029,
+   "listings": 9929
   },
   "Siegebreaker": {
-   "div": 0.01057,
-   "listings": 3682
+   "div": 0.0029,
+   "listings": 10000
   },
-  "Melting Maelstrom": {
-   "div": 50,
-   "listings": 1
+  "Cradle of Blood": {
+   "div": 1.95,
+   "listings": 3283
   },
   "Lavianga's Spirits": {
-   "div": 4,
-   "listings": 69
-  },
-  "Olroth's Resolve": {
-   "div": 0.09408,
-   "listings": 127
-  },
-  "Opportunity": {
-   "div": 0.04895,
-   "listings": 709
+   "div": 1,
+   "listings": 1099
   },
   "Uhtred's Chalice": {
-   "div": 0.04704,
-   "listings": 670
+   "div": 0.2397,
+   "listings": 3549
+  },
+  "Melting Maelstrom": {
+   "div": 0.08126,
+   "listings": 1077
+  },
+  "Olroth's Resolve": {
+   "div": 0.04063,
+   "listings": 900
+  },
+  "Opportunity": {
+   "div": 0.02542,
+   "listings": 6366
   },
   "Blood of the Warrior": {
-   "div": 0.01057,
-   "listings": 2380
+   "div": 0.01589,
+   "listings": 6628
   },
   "Rite of Passage": {
-   "div": 15,
-   "listings": 86
+   "div": 160,
+   "listings": 365
   },
   "The Fall of the Axe": {
-   "div": 4.33,
-   "listings": 11
-  },
-  "Nascent Hope": {
-   "div": 0.5174,
-   "listings": 72
+   "div": 2.3,
+   "listings": 1151
   },
   "For Utopia": {
-   "div": 0.4704,
-   "listings": 42
+   "div": 0.608,
+   "listings": 333
   },
-  "Ngamahu's Chosen": {
-   "div": 0.0979,
-   "listings": 1333
+  "Nascent Hope": {
+   "div": 0.1216,
+   "listings": 2510
   },
   "Forsaken Bangle": {
-   "div": 0.09408,
-   "listings": 133
+   "div": 0.04053,
+   "listings": 2486
   },
   "Beira's Anguish": {
-   "div": 0.09408,
-   "listings": 839
-  },
-  "Arakaali's Gift": {
-   "div": 0.04895,
-   "listings": 2414
-  },
-  "Valako's Roar": {
-   "div": 0.04895,
-   "listings": 2979
+   "div": 0.02542,
+   "listings": 8112
   },
   "The Black Cat": {
-   "div": 0.04704,
-   "listings": 159
+   "div": 0.01588,
+   "listings": 1771
   },
   "Sanguis Heroum": {
-   "div": 0.04704,
-   "listings": 1039
+   "div": 0.00953,
+   "listings": 4973
+  },
+  "Ngamahu's Chosen": {
+   "div": 0.00635,
+   "listings": 3839
+  },
+  "Arakaali's Gift": {
+   "div": 0.00318,
+   "listings": 7054
+  },
+  "Valako's Roar": {
+   "div": 0.00318,
+   "listings": 8751
   },
   "Breath of the Mountains": {
-   "div": 0.01057,
-   "listings": 2243
-  },
-  "Controlled Metamorphosis": {
-   "div": 16,
-   "listings": 11
+   "div": 0.00284,
+   "listings": 7361
   },
   "Grand Spectrum": {
-   "div": 1,
-   "listings": 41
+   "div": 14,
+   "listings": 76
+  },
+  "Pale Sovereign's Demand": {
+   "div": 27,
+   "listings": 10000
   },
   "Against the Darkness": {
-   "div": 2,
-   "listings": 122
+   "div": 3.24,
+   "listings": 3164
+  },
+  "Controlled Metamorphosis": {
+   "div": 1.41,
+   "listings": 1457
   },
   "Heart of the Well": {
-   "div": 1.41,
-   "listings": 477
+   "div": 1,
+   "listings": 10000
   },
   "Undying Hate": {
-   "div": 0.9408,
-   "listings": 134
+   "div": 1,
+   "listings": 5001
   },
   "Heroic Tragedy": {
-   "div": 0.2822,
-   "listings": 187
+   "div": 0.5264,
+   "listings": 8038
   }
  },
  "currency": {
-  "Orb of Alchemy": 0.0101,
-  "Exalted Orb": 0.00917,
-  "Ancient Infuser": 0.0121,
-  "Chaos Orb": 0.0463,
-  "Orb of Annulment": 0.109,
-  "Architect's Orb": 0.129,
+  "Orb of Alchemy": 0.00356,
+  "Exalted Orb": 0.0032,
+  "Ancient Infuser": 0.0927,
+  "Chaos Orb": 0.0411,
   "Divine Orb": 1,
-  "Artificer's Orb": 0.00862,
-  "Artificer's Shard": 0.00257,
-  "Orb of Augmentation": 0.000432,
-  "Glassblower's Bauble": 0.00957,
-  "Orb of Chance": 0.052,
-  "Chance Shard": 0.00405,
-  "Core Destabiliser": 0.0515,
-  "Crystallised Corruption": 0.179,
-  "Arcanist's Etcher": 0.00251,
-  "Fracturing Orb": 1.86,
-  "Greater Regal Orb": 0.014,
-  "Kopec's Orb of Sacrifice": 0.163,
-  "Lesser Jeweller's Orb": 0.00159,
-  "Perfect Chaos Orb": 0.483,
-  "Perfect Exalted Orb": 0.529,
-  "Perfect Jeweller's Orb": 1.18,
-  "Perfect Regal Orb": 0.0876,
-  "Regal Orb": 0.00231,
-  "Armourer's Scrap": 0.0109,
-  "Vaal Arcanist's Infuser": 0.00917,
-  "Vaal Armourer's Infuser": 0.106,
-  "Vaal Blacksmith's Infuser": 0.4,
-  "Vaal Cultivation Orb": 0.52,
-  "Cryptic Key": 0.0606,
-  "Hinekora's Lock": 94.6,
-  "Vaal Siphoner": 0.00367,
-  "Gemcutter's Prism": 0.0352,
-  "Greater Chaos Orb": 0.12,
-  "Greater Exalted Orb": 0.112,
-  "Greater Jeweller's Orb": 0.0863,
-  "Greater Orb of Augmentation": 0.00289,
-  "Greater Orb of Transmutation": 0.00813,
-  "Kamasa's Orb of Sacrifice": 0.299,
-  "Mirror of Kalandra": 314,
-  "Orb of Extraction": 0.499,
-  "Perfect Orb of Augmentation": 0.0878,
-  "Perfect Orb of Transmutation": 0.0655,
-  "Transmutation Shard": 0.00183,
-  "Orb of Transmutation": 0.000467,
-  "Vaal Catalysing Infuser": 0.364,
-  "Vaal Orb": 0.00403,
-  "Blacksmith's Whetstone": 0.00747,
-  "Scroll of Wisdom": 0.0000533,
-  "Yaomac's Orb of Sacrifice": 0.0335,
-  "Yugul's Orb of Sacrifice": 0.0362,
-  "Essence of Battle": 0.00509,
-  "Essence of Electricity": 0.013,
-  "Essence of Enhancement": 0.0158,
-  "Essence of Flames": 0.0101,
-  "Essence of Insulation": 0.0299,
-  "Essence of Ruin": 0.0267,
-  "Essence of Sorcery": 0.014,
-  "Essence of the Breach": 0.183,
-  "Essence of the Infinite": 0.0114,
-  "Greater Essence of Alacrity": 0.00777,
-  "Greater Essence of Command": 0.014,
-  "Greater Essence of Enhancement": 0.0114,
-  "Greater Essence of Flames": 0.00807,
-  "Greater Essence of Grounding": 0.0403,
-  "Greater Essence of Ice": 0.00759,
-  "Greater Essence of Insulation": 0.0437,
-  "Greater Essence of Opulence": 0.0853,
-  "Greater Essence of Ruin": 0.0568,
-  "Greater Essence of Sorcery": 0.00716,
-  "Greater Essence of the Body": 0.00731,
-  "Lesser Essence of Command": 0.0104,
-  "Lesser Essence of Ice": 0.00845,
-  "Perfect Essence of Abrasion": 0.0353,
-  "Perfect Essence of Battle": 0.431,
-  "Perfect Essence of Command": 0.0195,
-  "Perfect Essence of Electricity": 0.0181,
-  "Perfect Essence of Enhancement": 0.0314,
-  "Perfect Essence of Haste": 0.0193,
-  "Perfect Essence of Opulence": 0.0149,
-  "Perfect Essence of Ruin": 0.017,
-  "Perfect Essence of Thawing": 0.0094,
-  "Perfect Essence of the Body": 0.00917,
-  "Perfect Essence of the Infinite": 0.00734,
-  "Essence of Abrasion": 0.145,
-  "Essence of Alacrity": 0.00917,
-  "Essence of Command": 0.021,
-  "Essence of Grounding": 0.0261,
-  "Essence of Haste": 0.0207,
-  "Essence of Horror": 0.0967,
-  "Essence of Hysteria": 1.06,
-  "Essence of Ice": 0.0113,
-  "Essence of Insanity": 0.0696,
-  "Essence of Opulence": 0.0373,
-  "Essence of Seeking": 0.0112,
-  "Essence of Thawing": 0.0285,
-  "Essence of the Abyss": 0.022,
-  "Essence of the Body": 0.0416,
-  "Essence of the Mind": 0.00815,
-  "Essence of Delirium": 0.0395,
-  "Lesser Essence of Alacrity": 0.00802,
-  "Lesser Essence of Opulence": 0.0183,
-  "Lesser Essence of the Mind": 0.00321,
-  "Perfect Essence of Alacrity": 0.0129,
-  "Greater Essence of Abrasion": 0.0296,
-  "Greater Essence of Battle": 0.00436,
-  "Greater Essence of Electricity": 0.0072,
-  "Greater Essence of Haste": 0.0231,
-  "Greater Essence of Seeking": 0.00717,
-  "Greater Essence of Thawing": 0.0421,
-  "Greater Essence of the Infinite": 0.00897,
-  "Greater Essence of the Mind": 0.00253,
-  "Lesser Essence of Abrasion": 0.0474,
-  "Lesser Essence of Battle": 0.00917,
-  "Lesser Essence of Electricity": 0.00844,
-  "Lesser Essence of Enhancement": 0.00701,
-  "Lesser Essence of Flames": 0.00876,
-  "Lesser Essence of Grounding": 0.0109,
-  "Lesser Essence of Haste": 0.0243,
-  "Lesser Essence of Insulation": 0.00836,
-  "Lesser Essence of Ruin": 0.0147,
-  "Lesser Essence of Seeking": 0.00917,
-  "Lesser Essence of Sorcery": 0.00813,
-  "Lesser Essence of Thawing": 0.0128,
-  "Lesser Essence of the Body": 0.00917,
-  "Lesser Essence of the Infinite": 0.00917,
-  "Perfect Essence of Flames": 0.0182,
-  "Perfect Essence of Grounding": 0.00957,
-  "Perfect Essence of Ice": 0.0212,
-  "Perfect Essence of Insulation": 0.00957,
-  "Perfect Essence of Seeking": 0.012,
-  "Perfect Essence of Sorcery": 0.0303,
-  "Perfect Essence of the Mind": 0.029,
-  "Omen of Abyssal Echoes": 1.64,
-  "Omen of Dextral Annulment": 1.55,
-  "Omen of Dextral Crystallisation": 0.727,
-  "Omen of Dextral Erasure": 2.04,
-  "Omen of Gambling": 0.00931,
-  "Omen of Greater Exaltation": 0.0893,
-  "Omen of Light": 3.48,
-  "Omen of Refreshment": 0.00641,
-  "Omen of Sinistral Annulment": 1.66,
-  "Omen of Sinistral Crystallisation": 0.256,
-  "Omen of Sinistral Exaltation": 0.0501,
-  "Omen of Sinistral Necromancy": 0.376,
-  "Omen of the Liege": 0.038,
-  "Omen of Chance": 18.2,
-  "Omen of Chaotic Quantity": 0.314,
-  "Medved's Saga": 0.0536,
-  "Olroth's Saga": 0.0748,
-  "Omen of Amelioration": 0.075,
-  "Omen of Bartering": 0.0501,
-  "Omen of Catalysing Exaltation": 0.121,
-  "Omen of Chaotic Effectiveness": 0.0926,
-  "Omen of Chaotic Monsters": 0.0252,
-  "Omen of Chaotic Rarity": 0.0929,
-  "Omen of Dextral Exaltation": 0.112,
-  "Omen of Dextral Necromancy": 0.173,
-  "Omen of Putrefaction": 0.317,
-  "Omen of Resurgence": 0.0187,
-  "Omen of Sanctification": 0.539,
-  "Omen of Sinistral Erasure": 2.08,
-  "Omen of the Ancients": 0.0539,
-  "Omen of the Blackblooded": 0.0286,
-  "Omen of the Blessed": 0.172,
-  "Omen of the Sovereign": 0.0165,
-  "Omen of Whittling": 2.39,
-  "Uhtred's Saga": 0.111,
-  "Vorana's Saga": 0.0719,
-  "Altered Collarbone": 1.07,
-  "Amanamu's Gaze": 3.81,
-  "Ancient Collarbone": 0.522,
-  "Ancient Jawbone": 1.21,
-  "Ancient Rib": 0.72,
-  "Gnawed Jawbone": 0.0363,
-  "Kurgal's Gaze": 5.2,
-  "Preserved Cranium": 0.146,
-  "Preserved Jawbone": 0.0427,
-  "Tecrod's Gaze": 2.62,
-  "Gnawed Collarbone": 0.0326,
-  "Gnawed Rib": 0.0197,
-  "Preserved Collarbone": 0.218,
-  "Preserved Rib": 0.16,
-  "Ulaman's Gaze": 6.38,
-  "Adaptive Catalyst": 0.0216,
-  "Breach Splinter": 0.00104,
-  "Breachstone": 0.694,
-  "Carapace Catalyst": 0.0159,
-  "Esh's Catalyst": 0.0547,
-  "Flesh Catalyst": 0.0269,
-  "Necrotic Catalyst": 0.0461,
-  "Reaver Catalyst": 0.148,
-  "Refined Necrotic Catalyst": 0.108,
-  "Sibilant Catalyst": 0.084,
-  "Uul-Netol's Catalyst": 0.0292,
-  "Xoph's Catalyst": 0.0618,
-  "Chayula's Catalyst": 0.058,
-  "Refined Tul's Catalyst": 0.15,
-  "Neural Catalyst": 0.0161,
-  "Refined Adaptive Catalyst": 0.0504,
-  "Refined Carapace Catalyst": 0.0183,
-  "Refined Chayula's Catalyst": 0.0865,
-  "Refined Esh's Catalyst": 0.142,
-  "Refined Flesh Catalyst": 0.0187,
-  "Refined Neural Catalyst": 0.0341,
-  "Refined Reaver Catalyst": 0.0725,
-  "Refined Sibilant Catalyst": 0.156,
-  "Refined Uul-Netol's Catalyst": 0.00917,
-  "Refined Xoph's Catalyst": 0.137,
-  "Skittering Catalyst": 0.0171,
-  "Tul's Catalyst": 0.0651,
-  "Ancient Concentrated Liquid Isolation": 1.47,
-  "Ancient Concentrated Liquid Suffering": 0.222,
-  "Ancient Diluted Liquid Greed": 0.092,
-  "Ancient Diluted Liquid Ire": 0.0256,
-  "Ancient Liquid Disgust": 0.087,
-  "Ancient Liquid Envy": 0.026,
-  "Ancient Liquid Paranoia": 0.203,
-  "Ancient Potent Liquid Contempt": 0.729,
-  "Ancient Potent Liquid Ferocity": 0.189,
-  "Ancient Concentrated Liquid Fear": 0.327,
-  "Ancient Diluted Liquid Guilt": 0.0469,
-  "Ancient Liquid Despair": 0.241,
-  "Ancient Potent Liquid Melancholy": 0.161,
-  "Concentrated Liquid Isolation": 4.34,
-  "Concentrated Liquid Suffering": 2.11,
-  "Diluted Liquid Ire": 0.0188,
-  "Liquid Despair": 0.341,
-  "Liquid Envy": 0.0407,
-  "Liquid Paranoia": 0.111,
-  "Potent Liquid Ferocity": 0.669,
-  "Concentrated Liquid Fear": 1.18,
-  "Diluted Liquid Greed": 0.0655,
-  "Diluted Liquid Guilt": 0.0263,
-  "Liquid Disgust": 0.151,
-  "Potent Liquid Contempt": 0.762,
-  "Potent Liquid Melancholy": 0.219,
-  "Adept Rune": 0.0155,
-  "Aldur's Legacy": 13.5,
-  "Ancient Rune of Animosity": 0.00917,
-  "Ancient Rune of Blades": 0.011,
-  "Ancient Rune of Control": 0.00917,
-  "Ancient Rune of Decay": 0.00917,
-  "Ancient Rune of Detonation": 0.0169,
-  "Ancient Rune of Discovery": 0.00917,
-  "Ancient Rune of Dueling": 0.0251,
-  "Ancient Rune of Mechanism": 0.0173,
-  "Ancient Rune of Prowess": 0.00802,
-  "Ancient Rune of Retaliation": 0.0208,
-  "Ancient Rune of Shattering": 0.051,
-  "Ancient Rune of Splinters": 0.0309,
-  "Ancient Rune of the Horde": 0.0408,
-  "Ancient Rune of the Titan": 0.0208,
-  "Astrid's Creativity": 0.516,
-  "Betrayal of Aldur": 0.0504,
-  "Body Rune": 0.0102,
-  "Breath of Aldur": 0.0212,
-  "Cadigan's Epiphany": 0.0737,
-  "Ancient Rune of Extraction": 0.0111,
-  "Ancient Rune of Witchcraft": 0.00847,
-  "Countess Seske's Rune of Archery": 0.246,
-  "Courtesan Mannan's Rune of Cruelty": 0.0559,
-  "Craiceann's Rune of Recovery": 0.0264,
-  "Craiceann's Rune of Warding": 0.0343,
-  "Emergent Possibility": 0.374,
-  "Farrul's Rune of the Chase": 0.121,
-  "Farrul's Rune of the Hunt": 0.0343,
-  "Fenumus' Rune of Agony": 0.0413,
-  "Fenumus' Rune of Draining": 0.0647,
-  "Fenumus' Rune of Spinning": 0.0467,
-  "Glacial Rune": 0.0166,
-  "Greater Adept Rune": 0.0177,
-  "Greater Desert Rune": 0.0197,
-  "Greater Inspiration Rune": 0.00828,
-  "Greater Resolve Rune": 0.0203,
-  "Greater Robust Rune": 0.018,
-  "Greater Rune of Leadership": 2.69,
-  "Greater Rune of Nobility": 0.179,
-  "Greater Stone Rune": 0.00407,
-  "Greater Vision Rune": 0.0873,
-  "Inspiration Rune": 0.00642,
-  "Iron Rune": 0.0739,
-  "Kolr's Hunt": 0.14,
-  "Lesser Desert Rune": 0.00559,
-  "Lesser Resolve Rune": 0.015,
-  "Masterwork Rune": 0.101,
-  "Medved's Tending": 0.0428,
-  "Perfect Adept Rune": 0.926,
-  "Perfect Body Rune": 0.578,
-  "Perfect Desert Rune": 0.62,
-  "Perfect Glacial Rune": 0.605,
-  "Perfect Mind Rune": 0.573,
-  "Perfect Storm Rune": 0.564,
-  "Perfect Vision Rune": 0.605,
-  "Resolve Rune": 0.0197,
-  "Robust Rune": 0.0184,
-  "Rune of Liberation": 0.0431,
-  "Rune of Consistency": 0.0243,
-  "Rune of Foundations": 0.0474,
-  "Rune of the Blossom": 0.0333,
-  "Saqawal's Rune of Erosion": 0.0332,
-  "Saqawal's Rune of the Sky": 0.0673,
-  "Serle's Triumph": 0.156,
-  "Storm Rune": 0.023,
-  "Thane Girt's Rune of Wildness": 0.00917,
-  "Thane Grannell's Rune of Mastery": 0.0453,
-  "Thane Leld's Rune of Spring": 0.0192,
-  "The Greatwolf's Rune of Willpower": 0.0553,
-  "Thrud's Might": 0.0222,
-  "Uhtred's Sidereus": 0.0298,
-  "Vorana's Carnage": 0.0263,
-  "Warding Rune of Armature": 0.0262,
-  "Warding Rune of Courage": 0.00917,
-  "Warding Rune of Equinox": 0.0481,
-  "Warding Rune of Heart": 0.0356,
-  "Warding Rune of Hollowing": 0.00892,
-  "Warding Rune of Reinforcement": 0.023,
-  "Ward Rune": 0.0219,
-  "Desert Rune": 0.012,
-  "Emergent Instinct": 0.115,
-  "Emergent Protection": 0.283,
-  "Emergent Vigour": 1.78,
-  "Lesser Rebirth Rune": 0.00504,
-  "Lesser Ward Rune": 0.0344,
-  "Perfect Inspiration Rune": 0.541,
-  "Rune of Confrontation": 0.00917,
-  "Warding Rune of Obsession": 0.00917,
-  "Farrul's Rune of Grace": 0.00917,
-  "Greater Body Rune": 0.0123,
-  "Greater Charging Rune": 0.0162,
-  "Greater Glacial Rune": 0.0209,
-  "Greater Iron Rune": 0.103,
-  "Greater Mind Rune": 0.00514,
-  "Greater Rebirth Rune": 0.0101,
-  "Greater Rune of Alacrity": 2.11,
-  "Greater Rune of Tithing": 0.276,
-  "Greater Storm Rune": 0.0251,
-  "Greater Ward Rune": 0.0189,
-  "Hedgewitch Assandra's Rune of Wisdom": 0.173,
-  "Ire of Aldur": 0.0164,
-  "Katla's Gloom": 0.0614,
-  "Lady Hestra's Rune of Winter": 0.0121,
-  "Lesser Adept Rune": 0.0134,
-  "Lesser Body Rune": 0.00792,
-  "Lesser Glacial Rune": 0.00592,
-  "Lesser Inspiration Rune": 0.00306,
-  "Lesser Iron Rune": 0.0369,
-  "Lesser Mind Rune": 0.004,
-  "Lesser Robust Rune": 0.012,
-  "Lesser Storm Rune": 0.00853,
-  "Mind Rune": 0.00742,
-  "Passion of Aldur": 0.0394,
-  "Perfect Iron Rune": 0.494,
-  "Rebirth Rune": 0.00737,
-  "Rune of Accumulation": 0.0261,
-  "Rune of Culmination": 0.00917,
-  "Rune of Reach": 0.0447,
-  "Rune of Renown": 0.0584,
-  "Rune of the Hunt": 0.0165,
-  "Rune of the Prism": 0.0223,
-  "Rune of Vital Flame": 0.00852,
-  "Rune of Vitality": 0.0213,
-  "Saqawal's Rune of Memory": 0.0384,
-  "Stone Rune": 0.00458,
-  "Thane Myrk's Rune of Summer": 0.019,
-  "The Greatwolf's Rune of Claws": 0.0777,
-  "Vision Rune": 0.0417,
-  "Warding Rune of Annihilation": 0.00917,
-  "Warding Rune of Bodyguards": 0.0131,
-  "Warding Rune of Disintegration": 0.0369,
-  "Warding Rune of Glancing": 0.00917,
-  "Warding Rune of Nourishment": 0.0352,
-  "Warding Rune of Protection": 0.00764,
-  "Warding Rune of Salvaging": 0.0389,
-  "Warding Rune of Symbiosis": 0.00917,
-  "Atmohua's Soul Core of Retreat": 0.0806,
-  "Atziri's Soul Core of Alacrity": 0.0608,
-  "Atziri's Soul Core of Vitality": 0.0447,
-  "Atziri's Soul Core of Devotion": 0.0563,
-  "Atziri's Soul Core of Inoculation": 0.0507,
-  "Cholotl's Soul Core of War": 0.01,
-  "Citaqualotl's Soul Core of Foulness": 0.0528,
-  "Guatelitzi's Soul Core of Endurance": 0.063,
-  "Jiquani's Soul Core of Abundance": 0.21,
-  "Jiquani's Soul Core of Automation": 0.0246,
-  "Jiquani's Soul Core of Malediction": 2.88,
-  "Jiquani's Soul Core of Munitions": 0.0587,
-  "Jiquani's Soul Core of Quaking": 0.282,
-  "Jiquani's Soul Core of Rallying": 0.0439,
-  "Quipolatl's Soul Core of Flow": 0.0699,
-  "Soul Core of Azcapa": 0.62,
-  "Soul Core of Citaqualotl": 0.0409,
-  "Soul Core of Jiquani": 0.0578,
-  "Soul Core of Opiloti": 0.0115,
-  "Soul Core of Puhuarte": 0.0889,
-  "Soul Core of Tacati": 0.0664,
-  "Soul Core of Ticaba": 0.0201,
-  "Soul Core of Topotante": 0.0115,
-  "Soul Core of Zantipi": 0.045,
-  "Topotante's Soul Core of Dampening": 0.35,
-  "Xipocado's Soul Core of Dominion": 0.067,
-  "Xopec's Soul Core of Power": 0.12,
-  "Guatelitzi's Thesis": 3,
-  "Estazunti's Soul Core of Convalescence": 0.0977,
-  "Hayoxi's Soul Core of Heatproofing": 0.224,
-  "Jiquani's Soul Core of Radiance": 0.399,
-  "Jiquani's Soul Core of Rippling": 1.12,
-  "Jiquani's Soul Core of Severing": 0.196,
-  "Jiquani's Soul Core of Snares": 0.123,
-  "Jiquani's Soul Core of Squalls": 0.0753,
-  "Jiquani's Soul Core of Targeting": 0.0355,
-  "Jiquani's Soul Core of Thundering": 0.0561,
-  "Opiloti's Soul Core of Assault": 0.308,
-  "Quipolatl's Thesis": 3.5,
-  "Raven-Touched Shard": 20,
-  "Soul Core of Atmohua": 0.0585,
-  "Soul Core of Cholotl": 0.0497,
-  "Soul Core of Quipolatl": 0.145,
-  "Soul Core of Tzamoto": 0.0159,
-  "Soul Core of Xopec": 0.0119,
-  "Soul Core of Zalatl": 0.029,
-  "Tacati's Soul Core of Affliction": 0.0861,
-  "Tzamoto's Soul Core of Ferocity": 0.478,
-  "Uromoti's Soul Core of Attenuation": 0.0289,
-  "Zalatl's Soul Core of Insulation": 0.229,
-  "Carved Cunning": 2.5,
-  "Carved Majesty": 6.22,
-  "Carved Mischief": 0.0972,
-  "Carved Tenacity": 0.229,
-  "Cat Idol": 0.0112,
-  "Bear Idol": 0.0252,
-  "Boar Idol": 0.0119,
-  "Idol of Alira": 0.0259,
-  "Idol of Eeshta": 0.532,
-  "Idol of Egrin": 0.265,
-  "Idol of Greust": 0.0852,
-  "Idol of Maxarius": 0.2,
-  "Idol of Oak": 0.0741,
-  "Idol of Ralakesh": 1.2,
-  "Idol of the Martyr": 0.153,
-  "Idol of the Sycophant": 0.0571,
-  "Idol of Yeena": 0.052,
-  "Owl Idol": 0.0109,
-  "Primate Idol": 0.246,
-  "Stag Idol": 0.0118,
-  "Stoat Idol": 0.0383,
-  "Wolf Idol": 0.0136,
-  "Hawk Idol": 0.089,
-  "Idol of Grold": 0.0488,
-  "Idol of Kraityn": 0.18,
-  "Idol of Silk": 0.017,
-  "Idol of Sirrius": 0.717,
-  "Idol of the Pharisee": 0.0507,
-  "Idol of Thruldana": 0.241,
-  "Ox Idol": 0.0499,
-  "Panther Idol": 0.0466,
-  "Rabbit Idol": 1.32,
-  "Snake Idol": 0.0394
+  "Orb of Annulment": 0.38,
+  "Architect's Orb": 0.961,
+  "Artificer's Orb": 0.00341,
+  "Artificer's Shard": 0.00216,
+  "Orb of Augmentation": 0.000791,
+  "Glassblower's Bauble": 0.00792,
+  "Orb of Chance": 0.0497,
+  "Chance Shard": 0.0041,
+  "Core Destabiliser": 0.604,
+  "Crystallised Corruption": 0.408,
+  "Arcanist's Etcher": 0.00466,
+  "Fracturing Orb": 2.67,
+  "Greater Regal Orb": 0.00723,
+  "Hinekora's Lock": 423,
+  "Kopec's Orb of Sacrifice": 0.0902,
+  "Lesser Jeweller's Orb": 0.000269,
+  "Perfect Chaos Orb": 2.32,
+  "Perfect Exalted Orb": 2.15,
+  "Perfect Jeweller's Orb": 0.428,
+  "Perfect Regal Orb": 0.0572,
+  "Regal Orb": 0.00287,
+  "Armourer's Scrap": 0.00613,
+  "Vaal Arcanist's Infuser": 0.00201,
+  "Vaal Armourer's Infuser": 0.0711,
+  "Vaal Blacksmith's Infuser": 0.752,
+  "Vaal Cultivation Orb": 0.73,
+  "Vaal Siphoner": 0.000585,
+  "Cryptic Key": 0.295,
+  "Gemcutter's Prism": 0.00903,
+  "Greater Chaos Orb": 0.119,
+  "Greater Exalted Orb": 0.0194,
+  "Greater Jeweller's Orb": 0.00468,
+  "Greater Orb of Augmentation": 0.00102,
+  "Greater Orb of Transmutation": 0.000858,
+  "Kamasa's Orb of Sacrifice": 0.488,
+  "Mirror of Kalandra": 1970,
+  "Orb of Extraction": 1.96,
+  "Perfect Orb of Augmentation": 0.181,
+  "Perfect Orb of Transmutation": 0.0543,
+  "Regal Shard": 0.0008,
+  "Transmutation Shard": 0.00448,
+  "Orb of Transmutation": 0.000857,
+  "Vaal Catalysing Infuser": 1.37,
+  "Vaal Orb": 0.0148,
+  "Blacksmith's Whetstone": 0.0058,
+  "Scroll of Wisdom": 0.0000281,
+  "Yaomac's Orb of Sacrifice": 0.0148,
+  "Yugul's Orb of Sacrifice": 0.0113,
+  "Bloodbound Essence": 1.22,
+  "Essence of Battle": 0.00267,
+  "Essence of Delirium": 0.0828,
+  "Essence of Electricity": 0.00307,
+  "Essence of Enhancement": 0.0171,
+  "Essence of Flames": 0.0053,
+  "Essence of Insulation": 0.00688,
+  "Essence of Ruin": 0.0152,
+  "Essence of Sorcery": 0.0134,
+  "Essence of the Breach": 0.169,
+  "Essence of the Infinite": 0.0116,
+  "Greater Essence of Alacrity": 0.00238,
+  "Greater Essence of Command": 0.00627,
+  "Greater Essence of Enhancement": 0.00159,
+  "Greater Essence of Flames": 0.00188,
+  "Greater Essence of Grounding": 0.00521,
+  "Greater Essence of Ice": 0.0018,
+  "Greater Essence of Insulation": 0.00535,
+  "Greater Essence of Opulence": 0.0944,
+  "Greater Essence of Ruin": 0.014,
+  "Greater Essence of Sorcery": 0.00152,
+  "Greater Essence of the Body": 0.00164,
+  "Lesser Essence of Command": 0.00983,
+  "Lesser Essence of Ice": 0.00274,
+  "Lesser Essence of Ruin": 0.0411,
+  "Perfect Essence of Abrasion": 0.0101,
+  "Perfect Essence of Alacrity": 0.00397,
+  "Perfect Essence of Battle": 0.105,
+  "Perfect Essence of Command": 0.0232,
+  "Perfect Essence of Electricity": 0.0107,
+  "Perfect Essence of Enhancement": 0.0633,
+  "Perfect Essence of Haste": 0.0552,
+  "Perfect Essence of Opulence": 0.0463,
+  "Perfect Essence of Ruin": 0.00307,
+  "Perfect Essence of Thawing": 0.00182,
+  "Perfect Essence of the Body": 0.002,
+  "Perfect Essence of the Infinite": 0.0126,
+  "Essence of Abrasion": 0.0853,
+  "Essence of Alacrity": 0.00331,
+  "Essence of Command": 0.0169,
+  "Essence of Grounding": 0.00804,
+  "Essence of Haste": 0.0231,
+  "Essence of Horror": 0.848,
+  "Essence of Hysteria": 0.623,
+  "Essence of Ice": 0.00485,
+  "Essence of Insanity": 0.167,
+  "Essence of Opulence": 0.128,
+  "Essence of Seeking": 0.0135,
+  "Essence of Thawing": 0.00842,
+  "Essence of the Abyss": 0.0243,
+  "Essence of the Body": 0.0298,
+  "Essence of the Mind": 0.00145,
+  "Essence of the Sanguar": 0.275,
+  "Lesser Essence of Alacrity": 0.00384,
+  "Lesser Essence of Opulence": 0.0236,
+  "Lesser Essence of the Mind": 0.00107,
+  "Greater Essence of Abrasion": 0.00778,
+  "Greater Essence of Battle": 0.000437,
+  "Greater Essence of Electricity": 0.00208,
+  "Greater Essence of Haste": 0.0257,
+  "Greater Essence of Seeking": 0.0123,
+  "Greater Essence of Thawing": 0.0046,
+  "Greater Essence of the Infinite": 0.00259,
+  "Greater Essence of the Mind": 0.000485,
+  "Lesser Essence of Abrasion": 0.0342,
+  "Lesser Essence of Electricity": 0.00656,
+  "Lesser Essence of Enhancement": 0.00191,
+  "Lesser Essence of Flames": 0.00192,
+  "Lesser Essence of Grounding": 0.00376,
+  "Lesser Essence of Haste": 0.00466,
+  "Lesser Essence of Insulation": 0.00167,
+  "Lesser Essence of Seeking": 0.0142,
+  "Lesser Essence of Sorcery": 0.007,
+  "Lesser Essence of Thawing": 0.00568,
+  "Lesser Essence of the Body": 0.00639,
+  "Lesser Essence of the Infinite": 0.0169,
+  "Perfect Essence of Flames": 0.00727,
+  "Perfect Essence of Grounding": 0.0226,
+  "Perfect Essence of Ice": 0.00662,
+  "Perfect Essence of Insulation": 0.00286,
+  "Perfect Essence of Seeking": 0.0077,
+  "Perfect Essence of Sorcery": 0.00396,
+  "Perfect Essence of the Mind": 0.0113,
+  "Omen of Abyssal Echoes": 2.34,
+  "Omen of Chance": 10.5,
+  "Omen of Dextral Annulment": 4.64,
+  "Omen of Dextral Crystallisation": 0.232,
+  "Omen of Dextral Erasure": 4.67,
+  "Omen of Gambling": 0.00211,
+  "Omen of Greater Exaltation": 0.0134,
+  "Omen of Light": 13.9,
+  "Omen of Refreshment": 0.00115,
+  "Omen of Reinforcements": 2.45,
+  "Omen of Sinistral Annulment": 5.51,
+  "Omen of Sinistral Crystallisation": 0.199,
+  "Omen of Sinistral Exaltation": 0.0378,
+  "Omen of Sinistral Necromancy": 0.478,
+  "Omen of the Hunt": 13.9,
+  "Omen of the Liege": 0.00186,
+  "Omen of Secret Compartments": 11.5,
+  "Omen of Answered Prayers": 0.0384,
+  "Medved's Saga": 0.258,
+  "Olroth's Saga": 0.296,
+  "Omen of Amelioration": 0.112,
+  "Omen of Bartering": 0.0262,
+  "Omen of Catalysing Exaltation": 0.0734,
+  "Omen of Chaotic Effectiveness": 38.7,
+  "Omen of Chaotic Monsters": 24,
+  "Omen of Chaotic Rarity": 38,
+  "Omen of Dextral Exaltation": 0.0286,
+  "Omen of Dextral Necromancy": 0.191,
+  "Omen of Putrefaction": 0.0365,
+  "Omen of Resurgence": 0.0137,
+  "Omen of Sanctification": 0.619,
+  "Omen of Sinistral Erasure": 5.48,
+  "Omen of the Ancients": 0.0208,
+  "Omen of the Blackblooded": 0.0327,
+  "Omen of the Blessed": 0.165,
+  "Omen of the Sovereign": 0.00104,
+  "Omen of Whittling": 3.95,
+  "Uhtred's Saga": 0.485,
+  "Vorana's Saga": 0.0734,
+  "Altered Collarbone": 0.5,
+  "Amanamu's Gaze": 8.38,
+  "Ancient Collarbone": 2.47,
+  "Ancient Jawbone": 6.31,
+  "Ancient Rib": 2.15,
+  "Gnawed Jawbone": 0.0231,
+  "Kurgal's Gaze": 0.815,
+  "Preserved Cranium": 0.189,
+  "Preserved Jawbone": 0.0106,
+  "Tecrod's Gaze": 26.9,
+  "Gnawed Collarbone": 0.0311,
+  "Gnawed Rib": 0.0169,
+  "Preserved Collarbone": 0.242,
+  "Preserved Rib": 0.0231,
+  "Ulaman's Gaze": 12.8,
+  "Adaptive Catalyst": 0.0422,
+  "Breach Splinter": 0.00318,
+  "Breachstone": 1.06,
+  "Carapace Catalyst": 0.0133,
+  "Esh's Catalyst": 0.0406,
+  "Flesh Catalyst": 0.0357,
+  "Necrotic Catalyst": 0.035,
+  "Reaver Catalyst": 0.283,
+  "Refined Carapace Catalyst": 0.0561,
+  "Refined Chayula's Catalyst": 0.132,
+  "Refined Necrotic Catalyst": 0.971,
+  "Refined Skittering Catalyst": 0.047,
+  "Refined Tul's Catalyst": 0.145,
+  "Sibilant Catalyst": 0.14,
+  "Uul-Netol's Catalyst": 0.0159,
+  "Xoph's Catalyst": 0.0825,
+  "Chayula's Catalyst": 0.0383,
+  "Neural Catalyst": 0.0157,
+  "Refined Adaptive Catalyst": 0.00955,
+  "Refined Esh's Catalyst": 0.131,
+  "Refined Flesh Catalyst": 0.0148,
+  "Refined Neural Catalyst": 0.0162,
+  "Refined Reaver Catalyst": 0.203,
+  "Refined Sibilant Catalyst": 0.0938,
+  "Refined Uul-Netol's Catalyst": 0.0199,
+  "Refined Xoph's Catalyst": 0.149,
+  "Skittering Catalyst": 0.0206,
+  "Tul's Catalyst": 0.0412,
+  "Ancient Concentrated Liquid Isolation": 0.21,
+  "Ancient Concentrated Liquid Suffering": 0.13,
+  "Ancient Diluted Liquid Greed": 0.0032,
+  "Ancient Diluted Liquid Ire": 0.00181,
+  "Ancient Liquid Disgust": 0.00789,
+  "Ancient Liquid Envy": 0.00539,
+  "Ancient Liquid Paranoia": 0.0124,
+  "Ancient Potent Liquid Contempt": 0.45,
+  "Ancient Potent Liquid Ferocity": 0.0538,
+  "Ancient Concentrated Liquid Fear": 0.0463,
+  "Ancient Diluted Liquid Guilt": 0.00314,
+  "Ancient Liquid Despair": 0.0388,
+  "Ancient Potent Liquid Melancholy": 0.0314,
+  "Concentrated Liquid Isolation": 6.71,
+  "Concentrated Liquid Suffering": 2.06,
+  "Diluted Liquid Ire": 0.00223,
+  "Liquid Despair": 0.223,
+  "Liquid Envy": 0.0231,
+  "Liquid Paranoia": 0.0278,
+  "Potent Liquid Ferocity": 1.73,
+  "Concentrated Liquid Fear": 0.694,
+  "Diluted Liquid Greed": 0.00739,
+  "Diluted Liquid Guilt": 0.00329,
+  "Liquid Disgust": 0.0706,
+  "Potent Liquid Contempt": 0.146,
+  "Potent Liquid Melancholy": 0.0368,
+  "Adept Rune": 0.0182,
+  "Aldur's Legacy": 162,
+  "Ancient Rune of Animosity": 0.0032,
+  "Ancient Rune of Blades": 0.00714,
+  "Ancient Rune of Control": 0.00133,
+  "Ancient Rune of Decay": 0.00262,
+  "Ancient Rune of Detonation": 0.0411,
+  "Ancient Rune of Discovery": 0.00979,
+  "Ancient Rune of Dueling": 0.0167,
+  "Ancient Rune of Mechanism": 0.0116,
+  "Ancient Rune of Prowess": 0.0016,
+  "Ancient Rune of Retaliation": 0.0226,
+  "Ancient Rune of Shattering": 0.0125,
+  "Ancient Rune of Splinters": 0.00967,
+  "Ancient Rune of the Horde": 0.0126,
+  "Ancient Rune of the Titan": 0.0106,
+  "Astrid's Creativity": 1.59,
+  "Betrayal of Aldur": 0.0685,
+  "Body Rune": 0.038,
+  "Breath of Aldur": 0.0161,
+  "Cadigan's Epiphany": 0.427,
+  "Ancient Rune of Extraction": 0.0127,
+  "Ancient Rune of Witchcraft": 0.0204,
+  "Countess Seske's Rune of Archery": 0.0736,
+  "Courtesan Mannan's Rune of Cruelty": 0.0306,
+  "Craiceann's Rune of Recovery": 0.00668,
+  "Craiceann's Rune of Warding": 0.0594,
+  "Emergent Possibility": 6.71,
+  "Farrul's Rune of the Chase": 0.16,
+  "Farrul's Rune of the Hunt": 0.0319,
+  "Fenumus' Rune of Agony": 0.0361,
+  "Fenumus' Rune of Draining": 0.0185,
+  "Fenumus' Rune of Spinning": 0.0206,
+  "Glacial Rune": 0.0132,
+  "Greater Adept Rune": 0.00517,
+  "Greater Desert Rune": 0.00264,
+  "Greater Inspiration Rune": 0.00111,
+  "Greater Resolve Rune": 0.00467,
+  "Greater Robust Rune": 0.0184,
+  "Greater Rune of Leadership": 0.697,
+  "Greater Rune of Nobility": 0.259,
+  "Greater Stone Rune": 0.000546,
+  "Inspiration Rune": 0.0101,
+  "Iron Rune": 0.0648,
+  "Kolr's Hunt": 0.363,
+  "Lesser Desert Rune": 0.00391,
+  "Lesser Rebirth Rune": 0.0042,
+  "Lesser Resolve Rune": 0.0182,
+  "Lesser Ward Rune": 0.0226,
+  "Masterwork Rune": 0.483,
+  "Medved's Tending": 0.0998,
+  "Perfect Adept Rune": 1.56,
+  "Perfect Body Rune": 1.4,
+  "Perfect Charging Rune": 1.6,
+  "Perfect Desert Rune": 1.55,
+  "Perfect Glacial Rune": 1.34,
+  "Perfect Inspiration Rune": 1.35,
+  "Perfect Mind Rune": 1.38,
+  "Perfect Stone Rune": 1.47,
+  "Perfect Storm Rune": 1.35,
+  "Resolve Rune": 0.0107,
+  "Robust Rune": 0.0141,
+  "Rune of Liberation": 0.0454,
+  "Rune of Consistency": 0.00883,
+  "Rune of Foundations": 0.163,
+  "Rune of the Blossom": 0.0211,
+  "Saqawal's Rune of Erosion": 0.025,
+  "Saqawal's Rune of the Sky": 0.0652,
+  "Serle's Triumph": 0.56,
+  "Storm Rune": 0.0106,
+  "Thane Girt's Rune of Wildness": 0.0116,
+  "Thane Grannell's Rune of Mastery": 0.0138,
+  "Thane Leld's Rune of Spring": 0.00485,
+  "The Greatwolf's Rune of Willpower": 0.0245,
+  "Thrud's Might": 0.0228,
+  "Uhtred's Sidereus": 0.403,
+  "Vorana's Carnage": 0.32,
+  "Warding Rune of Armature": 0.00654,
+  "Warding Rune of Courage": 0.00224,
+  "Warding Rune of Equinox": 0.00613,
+  "Warding Rune of Heart": 0.0227,
+  "Warding Rune of Hollowing": 0.0032,
+  "Warding Rune of Obsession": 0.0032,
+  "Warding Rune of Reinforcement": 0.0146,
+  "Warding Rune of Stability": 0.0032,
+  "Ward Rune": 0.0239,
+  "Charging Rune": 0.0032,
+  "Desert Rune": 0.00709,
+  "Emergent Instinct": 0.0536,
+  "Emergent Protection": 11.7,
+  "Emergent Vigour": 17,
+  "Rune of Confrontation": 0.00256,
+  "Farrul's Rune of Grace": 0.00518,
+  "Greater Body Rune": 0.0109,
+  "Greater Charging Rune": 0.0106,
+  "Greater Glacial Rune": 0.00258,
+  "Greater Iron Rune": 0.00863,
+  "Greater Mind Rune": 0.00165,
+  "Greater Rebirth Rune": 0.00364,
+  "Greater Rune of Alacrity": 3.42,
+  "Greater Rune of Tithing": 0.115,
+  "Greater Storm Rune": 0.00335,
+  "Greater Ward Rune": 0.0203,
+  "Hedgewitch Assandra's Rune of Wisdom": 0.108,
+  "Ire of Aldur": 0.00571,
+  "Katla's Gloom": 0.379,
+  "Lady Hestra's Rune of Winter": 0.00645,
+  "Lesser Adept Rune": 0.0252,
+  "Lesser Body Rune": 0.0285,
+  "Lesser Glacial Rune": 0.00882,
+  "Lesser Inspiration Rune": 0.00354,
+  "Lesser Iron Rune": 0.0217,
+  "Lesser Mind Rune": 0.00244,
+  "Lesser Robust Rune": 0.0192,
+  "Lesser Stone Rune": 0.00119,
+  "Lesser Storm Rune": 0.00795,
+  "Mind Rune": 0.00238,
+  "Passion of Aldur": 0.0249,
+  "Perfect Iron Rune": 1.43,
+  "Perfect Rebirth Rune": 1.52,
+  "Perfect Resolve Rune": 1.61,
+  "Perfect Robust Rune": 1.46,
+  "Perfect Ward Rune": 1.78,
+  "Rebirth Rune": 0.0181,
+  "Rune of Accumulation": 0.0233,
+  "Rune of Culmination": 0.0174,
+  "Rune of Reach": 0.0513,
+  "Rune of Renown": 0.143,
+  "Rune of the Hunt": 0.0449,
+  "Rune of the Prism": 0.0139,
+  "Rune of Vital Flame": 0.00246,
+  "Rune of Vitality": 0.0239,
+  "Saqawal's Rune of Memory": 0.0226,
+  "Stone Rune": 0.00137,
+  "Thane Myrk's Rune of Summer": 0.00478,
+  "The Greatwolf's Rune of Claws": 0.0207,
+  "Warding Rune of Annihilation": 0.00547,
+  "Warding Rune of Bodyguards": 0.00729,
+  "Warding Rune of Desperation": 0.0024,
+  "Warding Rune of Disintegration": 0.029,
+  "Warding Rune of Glancing": 0.0136,
+  "Warding Rune of Nourishment": 0.0142,
+  "Warding Rune of Protection": 0.0032,
+  "Warding Rune of Salvaging": 0.00374,
+  "Warding Rune of Symbiosis": 0.00274,
+  "Atmohua's Soul Core of Retreat": 0.0749,
+  "Atziri's Soul Core of Alacrity": 0.192,
+  "Atziri's Soul Core of Vitality": 0.589,
+  "Atziri's Soul Core of Devotion": 0.335,
+  "Atziri's Soul Core of Inoculation": 0.101,
+  "Cholotl's Soul Core of War": 0.0163,
+  "Citaqualotl's Soul Core of Foulness": 0.0349,
+  "Citaqualotl's Thesis": 0.552,
+  "Guatelitzi's Soul Core of Endurance": 0.0827,
+  "Guatelitzi's Thesis": 60.1,
+  "Jiquani's Soul Core of Abundance": 0.121,
+  "Jiquani's Soul Core of Automation": 0.0421,
+  "Jiquani's Soul Core of Malediction": 1.66,
+  "Jiquani's Soul Core of Munitions": 0.0382,
+  "Jiquani's Soul Core of Quaking": 7.42,
+  "Jiquani's Soul Core of Rallying": 0.0703,
+  "Quipolatl's Soul Core of Flow": 0.611,
+  "Soul Core of Azcapa": 1.73,
+  "Soul Core of Citaqualotl": 0.169,
+  "Soul Core of Jiquani": 0.754,
+  "Soul Core of Opiloti": 0.0663,
+  "Soul Core of Puhuarte": 0.0756,
+  "Soul Core of Tacati": 0.267,
+  "Soul Core of Ticaba": 0.0859,
+  "Soul Core of Topotante": 0.0686,
+  "Soul Core of Zantipi": 0.111,
+  "Topotante's Soul Core of Dampening": 0.0289,
+  "Xipocado's Soul Core of Dominion": 0.0157,
+  "Xopec's Soul Core of Power": 0.211,
+  "Estazunti's Soul Core of Convalescence": 0.0321,
+  "Hayoxi's Soul Core of Heatproofing": 0.0819,
+  "Jiquani's Soul Core of Radiance": 1.06,
+  "Jiquani's Soul Core of Rippling": 0.0795,
+  "Jiquani's Soul Core of Severing": 13,
+  "Jiquani's Soul Core of Snares": 0.063,
+  "Jiquani's Soul Core of Squalls": 0.161,
+  "Jiquani's Soul Core of Targeting": 0.0234,
+  "Jiquani's Soul Core of Thundering": 0.0431,
+  "Jiquani's Thesis": 75.1,
+  "Opiloti's Soul Core of Assault": 5.49,
+  "Quipolatl's Thesis": 7.12,
+  "Raven-Touched Shard": 159,
+  "Soul Core of Atmohua": 0.073,
+  "Soul Core of Cholotl": 0.0777,
+  "Soul Core of Quipolatl": 0.34,
+  "Soul Core of Tzamoto": 0.0667,
+  "Soul Core of Vizoma": 0.0604,
+  "Soul Core of Xopec": 0.0569,
+  "Soul Core of Zalatl": 0.0777,
+  "Tacati's Soul Core of Affliction": 0.0386,
+  "Tzamoto's Soul Core of Ferocity": 2.96,
+  "Uromoti's Soul Core of Attenuation": 0.0167,
+  "Zalatl's Soul Core of Insulation": 0.0348,
+  "Bat Idol": 22.2,
+  "Carved Cunning": 0.758,
+  "Carved Majesty": 16,
+  "Carved Mischief": 0.145,
+  "Carved Tenacity": 2.07,
+  "Cat Idol": 0.00477,
+  "Bear Idol": 0.0254,
+  "Boar Idol": 0.018,
+  "Idol of Alira": 0.0274,
+  "Idol of Eeshta": 0.208,
+  "Idol of Egrin": 0.0832,
+  "Idol of Eramir": 0.0292,
+  "Idol of Greust": 0.798,
+  "Idol of Maxarius": 0.189,
+  "Idol of Oak": 0.0147,
+  "Idol of Ralakesh": 4.35,
+  "Idol of the Martyr": 0.0378,
+  "Idol of the Sycophant": 0.0648,
+  "Idol of Yeena": 0.00948,
+  "Owl Idol": 0.0149,
+  "Primate Idol": 0.26,
+  "Stag Idol": 0.00581,
+  "Stoat Idol": 0.00517,
+  "Wolf Idol": 0.00568,
+  "Fox Idol": 0.169,
+  "Hawk Idol": 0.0492,
+  "Idol of Grold": 0.0262,
+  "Idol of Kraityn": 0.0384,
+  "Idol of Silk": 0.012,
+  "Idol of Sirrius": 1.25,
+  "Idol of the Pharisee": 0.0124,
+  "Idol of Thruldana": 0.0458,
+  "Ox Idol": 0.0253,
+  "Panther Idol": 0.0271,
+  "Rabbit Idol": 0.306,
+  "Snake Idol": 0.0138
  }
 }

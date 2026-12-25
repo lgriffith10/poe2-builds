@@ -72,10 +72,10 @@
   "Ornate Buckler": [
    "Parry"
   ],
-  "Runeforged Ornate Buckler": [
+  "Spikeward Buckler": [
    "Parry"
   ],
-  "Spikeward Buckler": [
+  "Runeforged Ornate Buckler": [
    "Parry"
   ],
   "Runeforged Spikeward Buckler": [
@@ -84,25 +84,25 @@
   "Array Buckler": [
    "Parry"
   ],
-  "Runeforged Array Buckler": [
+  "Jingling Buckler": [
    "Parry"
   ],
-  "Jingling Buckler": [
+  "Runeforged Array Buckler": [
    "Parry"
   ],
   "Runeforged Jingling Buckler": [
    "Parry"
   ],
-  "Bladeguard Buckler": [
-   "Parry"
-  ],
-  "Runeforged Bladeguard Buckler": [
-   "Parry"
-  ],
   "Aegis Buckler": [
    "Parry"
   ],
+  "Bladeguard Buckler": [
+   "Parry"
+  ],
   "Runeforged Aegis Buckler": [
+   "Parry"
+  ],
+  "Runeforged Bladeguard Buckler": [
    "Parry"
   ],
   "Gutspike Buckler": [
@@ -122,6 +122,81 @@
   ],
   "Runeforged Desert Buckler": [
    "Parry"
+  ],
+  "Shortsword": [
+   "Off Hand Parry"
+  ],
+  "Broadsword": [
+   "Off Hand Parry"
+  ],
+  "Sanctuary Sword": [
+   "Off Hand Parry"
+  ],
+  "Scimitar": [
+   "Off Hand Parry"
+  ],
+  "Charred Shortsword": [
+   "Off Hand Parry"
+  ],
+  "Sickle Sword": [
+   "Off Hand Parry"
+  ],
+  "Slaughter Blade": [
+   "Off Hand Parry"
+  ],
+  "Treasured Blade": [
+   "Off Hand Parry"
+  ],
+  "Cutlass": [
+   "Off Hand Parry"
+  ],
+  "Runic Shortsword": [
+   "Off Hand Parry"
+  ],
+  "Runeforged Shortsword": [
+   "Off Hand Parry"
+  ],
+  "Runeforged Sanctuary Sword": [
+   "Off Hand Parry"
+  ],
+  "Kopis": [
+   "Off Hand Parry"
+  ],
+  "Commander Sword": [
+   "Off Hand Parry"
+  ],
+  "Falchion": [
+   "Off Hand Parry"
+  ],
+  "Gothic Sword": [
+   "Off Hand Parry"
+  ],
+  "Dark Blade": [
+   "Off Hand Parry"
+  ],
+  "Mortuary Sword": [
+   "Off Hand Parry"
+  ],
+  "Sabre": [
+   "Off Hand Parry"
+  ],
+  "Kalguuran Shortsword": [
+   "Off Hand Parry"
+  ],
+  "Machete": [
+   "Off Hand Parry"
+  ],
+  "Vampiric Sword": [
+   "Off Hand Parry"
+  ],
+  "Messer": [
+   "Off Hand Parry"
+  ],
+  "Imperial Sword": [
+   "Off Hand Parry"
+  ],
+  "Molten Shortsword": [
+   "Off Hand Parry"
   ],
   "Rattling Sceptre": [
    "Skeletal Warrior"
@@ -158,8 +233,8 @@
   "Aromatic Sceptre": [
    "Skeletal Warrior"
   ],
-  "Pious Sceptre": [
-   "Skeletal Warrior"
+  "Chronal Sceptre": [
+   "Transience"
   ],
   "Hallowed Sceptre": [
    "Skeletal Warrior"
@@ -168,7 +243,7 @@
    "Raise Shield"
   ],
   "Hardwood Targe": [
-   "Raise Shield"
+   "Parry"
   ],
   "Blazon Crest Shield": [
    "Raise Shield"
@@ -177,7 +252,7 @@
    "Raise Shield"
   ],
   "Runeforged Hardwood Targe": [
-   "Raise Shield"
+   "Parry"
   ],
   "Runeforged Blazon Crest Shield": [
    "Raise Shield"
@@ -195,10 +270,10 @@
    "Raise Shield"
   ],
   "Pelage Targe": [
-   "Raise Shield"
+   "Parry"
   ],
   "Runeforged Pelage Targe": [
-   "Raise Shield"
+   "Parry"
   ],
   "Braced Tower Shield": [
    "Raise Shield"
@@ -210,7 +285,7 @@
    "Raise Shield"
   ],
   "Studded Targe": [
-   "Raise Shield"
+   "Parry"
   ],
   "Emblem Crest Shield": [
    "Raise Shield"
@@ -219,7 +294,7 @@
    "Raise Shield"
   ],
   "Runeforged Studded Targe": [
-   "Raise Shield"
+   "Parry"
   ],
   "Runeforged Emblem Crest Shield": [
    "Raise Shield"
@@ -231,10 +306,10 @@
    "Raise Shield"
   ],
   "Crescent Targe": [
-   "Raise Shield"
+   "Parry"
   ],
   "Runeforged Crescent Targe": [
-   "Raise Shield"
+   "Parry"
   ],
   "Rampart Tower Shield": [
    "Raise Shield"
@@ -252,7 +327,7 @@
    "Raise Shield"
   ],
   "Chiseled Targe": [
-   "Raise Shield"
+   "Parry"
   ],
   "Sectarian Crest Shield": [
    "Raise Shield"
@@ -261,7 +336,7 @@
    "Raise Shield"
   ],
   "Runeforged Chiseled Targe": [
-   "Raise Shield"
+   "Parry"
   ],
   "Runeforged Sectarian Crest Shield": [
    "Raise Shield"
@@ -279,13 +354,16 @@
    "Raise Shield"
   ],
   "Feathered Targe": [
-   "Raise Shield"
+   "Parry"
   ],
   "Runeforged Feathered Targe": [
-   "Raise Shield"
+   "Parry"
   ],
   "Crucible Tower Shield": [
    "Raise Shield"
+  ],
+  "Stratified Targe": [
+   "Parry"
   ],
   "Wayward Crest Shield": [
    "Raise Shield"
@@ -294,7 +372,7 @@
    "Raise Shield"
   ],
   "Ironwood Targe": [
-   "Raise Shield"
+   "Parry"
   ],
   "Painted Crest Shield": [
    "Raise Shield"
@@ -305,17 +383,14 @@
   "Runeforged Wayward Crest Shield": [
    "Raise Shield"
   ],
-  "Stratified Targe": [
-   "Raise Shield"
-  ],
   "Runeforged Stratified Targe": [
-   "Raise Shield"
+   "Parry"
   ],
   "Metalworked Tower Shield": [
    "Raise Shield"
   ],
   "Fur-lined Targe": [
-   "Raise Shield"
+   "Parry"
   ],
   "Engraved Crest Shield": [
    "Raise Shield"
@@ -333,64 +408,64 @@
    "Raise Shield"
   ],
   "Carved Targe": [
-   "Raise Shield"
+   "Parry"
   ],
   "Cultist Tower Shield": [
    "Raise Shield"
   ],
   "Mercenary Targe": [
-   "Raise Shield"
+   "Parry"
   ],
   "Descry Crest Shield": [
    "Raise Shield"
   ],
   "Runeforged Carved Targe": [
-   "Raise Shield"
+   "Parry"
   ],
   "Phalanx Tower Shield": [
    "Raise Shield"
   ],
   "Mosaic Targe": [
-   "Raise Shield"
+   "Parry"
   ],
   "Stoic Crest Shield": [
-   "Raise Shield"
-  ],
-  "Runeforged Phalanx Tower Shield": [
-   "Raise Shield"
-  ],
-  "Runeforged Mosaic Targe": [
-   "Raise Shield"
-  ],
-  "Runeforged Stoic Crest Shield": [
    "Raise Shield"
   ],
   "Bulwark Tower Shield": [
    "Raise Shield"
   ],
   "Polished Targe": [
-   "Raise Shield"
+   "Parry"
   ],
   "Dekharan Crest Shield": [
+   "Raise Shield"
+  ],
+  "Runeforged Phalanx Tower Shield": [
+   "Raise Shield"
+  ],
+  "Runeforged Mosaic Targe": [
+   "Parry"
+  ],
+  "Runeforged Stoic Crest Shield": [
    "Raise Shield"
   ],
   "Runeforged Bulwark Tower Shield": [
    "Raise Shield"
   ],
   "Runeforged Polished Targe": [
-   "Raise Shield"
+   "Parry"
   ],
   "Runeforged Dekharan Crest Shield": [
    "Raise Shield"
   ],
   "Aureate Targe": [
-   "Raise Shield"
+   "Parry"
   ],
   "Empyreal Crest Shield": [
    "Raise Shield"
   ],
   "Runeforged Aureate Targe": [
-   "Raise Shield"
+   "Parry"
   ],
   "Runeforged Empyreal Crest Shield": [
    "Raise Shield"
@@ -405,7 +480,7 @@
    "Raise Shield"
   ],
   "Stone Targe": [
-   "Raise Shield"
+   "Parry"
   ],
   "Quartered Crest Shield": [
    "Raise Shield"
@@ -414,61 +489,61 @@
    "Raise Shield"
   ],
   "Runeforged Stone Targe": [
-   "Raise Shield"
+   "Parry"
   ],
   "Runeforged Quartered Crest Shield": [
-   "Raise Shield"
-  ],
-  "Goldworked Tower Shield": [
-   "Raise Shield"
-  ],
-  "Runeforged Goldworked Tower Shield": [
-   "Raise Shield"
-  ],
-  "Avian Targe": [
-   "Raise Shield"
-  ],
-  "Glowering Crest Shield": [
-   "Raise Shield"
-  ],
-  "Runeforged Avian Targe": [
-   "Raise Shield"
-  ],
-  "Runeforged Glowering Crest Shield": [
    "Raise Shield"
   ],
   "Blacksteel Tower Shield": [
    "Raise Shield"
   ],
   "Grand Targe": [
-   "Raise Shield"
+   "Parry"
   ],
   "Deified Crest Shield": [
    "Raise Shield"
   ],
-  "Royal Tower Shield": [
-   "Raise Shield"
-  ],
-  "Mammoth Targe": [
-   "Raise Shield"
-  ],
-  "Intricate Crest Shield": [
+  "Goldworked Tower Shield": [
    "Raise Shield"
   ],
   "Runeforged Blacksteel Tower Shield": [
    "Raise Shield"
   ],
   "Runeforged Grand Targe": [
-   "Raise Shield"
+   "Parry"
   ],
   "Runeforged Deified Crest Shield": [
+   "Raise Shield"
+  ],
+  "Runeforged Goldworked Tower Shield": [
+   "Raise Shield"
+  ],
+  "Avian Targe": [
+   "Parry"
+  ],
+  "Glowering Crest Shield": [
+   "Raise Shield"
+  ],
+  "Runeforged Avian Targe": [
+   "Parry"
+  ],
+  "Runeforged Glowering Crest Shield": [
+   "Raise Shield"
+  ],
+  "Royal Tower Shield": [
+   "Raise Shield"
+  ],
+  "Mammoth Targe": [
+   "Parry"
+  ],
+  "Intricate Crest Shield": [
    "Raise Shield"
   ],
   "Runeforged Royal Tower Shield": [
    "Raise Shield"
   ],
   "Runeforged Mammoth Targe": [
-   "Raise Shield"
+   "Parry"
   ],
   "Runeforged Intricate Crest Shield": [
    "Raise Shield"
@@ -477,7 +552,7 @@
    "Raise Shield"
   ],
   "Baroque Targe": [
-   "Raise Shield"
+   "Parry"
   ],
   "Sekheman Crest Shield": [
    "Raise Shield"
@@ -486,7 +561,7 @@
    "Raise Shield"
   ],
   "Runeforged Baroque Targe": [
-   "Raise Shield"
+   "Parry"
   ],
   "Runeforged Sekheman Crest Shield": [
    "Raise Shield"
@@ -495,7 +570,7 @@
    "Raise Shield"
   ],
   "Soaring Targe": [
-   "Raise Shield"
+   "Parry"
   ],
   "Vaal Crest Shield": [
    "Raise Shield"
@@ -504,7 +579,7 @@
    "Raise Shield"
   ],
   "Runeforged Soaring Targe": [
-   "Raise Shield"
+   "Parry"
   ],
   "Runeforged Vaal Crest Shield": [
    "Raise Shield"
@@ -513,7 +588,7 @@
    "Raise Shield"
   ],
   "Golden Targe": [
-   "Raise Shield"
+   "Parry"
   ],
   "Blacksteel Crest Shield": [
    "Raise Shield"
@@ -522,7 +597,7 @@
    "Raise Shield"
   ],
   "Runeforged Golden Targe": [
-   "Raise Shield"
+   "Parry"
   ],
   "Runeforged Blacksteel Crest Shield": [
    "Raise Shield"
@@ -581,13 +656,10 @@
   "Swift Spear": [
    "Spear Throw"
   ],
-  "Sword Spear": [
+  "Bladed Spear": [
    "Spear Throw"
   ],
   "Branched Spear": [
-   "Spear Throw"
-  ],
-  "Striking Spear": [
    "Spear Throw"
   ],
   "Runemastered Ironhead Spear": [
@@ -599,13 +671,16 @@
   "Runeforged Barbed Spear": [
    "Spear Throw"
   ],
+  "Striking Spear": [
+   "Spear Throw"
+  ],
   "Jagged Spear": [
    "Spear Throw"
   ],
-  "Massive Spear": [
+  "Helix Spear": [
    "Spear Throw"
   ],
-  "Helix Spear": [
+  "Massive Spear": [
    "Spear Throw"
   ],
   "Orichalcum Spear": [
@@ -618,6 +693,9 @@
    "Spear Throw"
   ],
   "Guardian Spear": [
+   "Spear Throw"
+  ],
+  "Temple Spear": [
    "Spear Throw"
   ],
   "Stalking Spear": [
@@ -644,8 +722,8 @@
   "Voltaic Staff": [
    "Lightning Bolt"
   ],
-  "Spriggan Staff": [
-   "Firebolt"
+  "Druidic Staff": [
+   "Crushing Earth"
   ],
   "Pyrophyte Staff": [
    "Solar Orb"
@@ -677,6 +755,76 @@
   "Ravenous Staff": [
    "Feast of Flesh"
   ],
+  "Basket Trap": [
+   "Shrapnel Trap"
+  ],
+  "Clay Trap": [
+   "Shrapnel Trap"
+  ],
+  "Clamping Trap": [
+   "Shrapnel Trap"
+  ],
+  "Urn Trap": [
+   "Release Toxins",
+   "Shrapnel Trap"
+  ],
+  "Brazier Trap": [
+   "Shrapnel Trap"
+  ],
+  "Bladed Trap": [
+   "Shrapnel Trap"
+  ],
+  "Spike Trap": [
+   "Shrapnel Trap"
+  ],
+  "Conduit Trap": [
+   "Conduit",
+   "Shrapnel Trap"
+  ],
+  "Snare Trap": [
+   "Shrapnel Trap"
+  ],
+  "Lead Trap": [
+   "Shrapnel Trap"
+  ],
+  "Medallion Trap": [
+   "Shrapnel Trap"
+  ],
+  "Clockwork Trap": [
+   "Shrapnel Trap"
+  ],
+  "Refined Trap": [
+   "Shrapnel Trap"
+  ],
+  "Jaw Trap": [
+   "Shrapnel Trap"
+  ],
+  "Amphora Trap": [
+   "Release Toxins",
+   "Shrapnel Trap"
+  ],
+  "Lethal Trap": [
+   "Shrapnel Trap"
+  ],
+  "Arsonist's Trap": [
+   "Shrapnel Trap"
+  ],
+  "Hook Trap": [
+   "Shrapnel Trap"
+  ],
+  "Heavy Trap": [
+   "Shrapnel Trap"
+  ],
+  "Voltaic Trap": [
+   "Conduit",
+   "Shrapnel Trap"
+  ],
+  "Masterwork Trap": [
+   "Shrapnel Trap"
+  ],
+  "Mechanised Trap": [
+   "Shrapnel Trap"
+  ],
   "Withered Wand": [
    "Chaos Bolt"
   ],
@@ -702,7 +850,10 @@
    "Exsanguinate"
   ],
   "Frigid Wand": [
-   "Chaos Bolt"
+   "Shard of Winter"
+  ],
+  "Searing Wand": [
+   "Burning Effigy"
   ],
   "Torture Wand": [
    "Chaos Bolt"
@@ -722,11 +873,30 @@
    "Power Siphon",
    "Pinnacle of Power"
   ],
+  "Aegis Aurora": [
+   "Raise Shield"
+  ],
+  "Agnar": [
+   "Fangs of Agnar"
+  ],
   "Alkem Eira": [
    "Raise Shield"
   ],
+  "Alpha's Howl": [
+   "Werewolf Pack"
+  ],
+  "Apron of Emiran": [
+   "Guillotine"
+  ],
   "Arvil's Wheel": [
-   "Raise Shield"
+   "Parry"
+  ],
+  "Ashcaller": [
+   "Burning Effigy",
+   "Spirits of Ngamahu"
+  ],
+  "Ashrend": [
+   "Oaksworn Flame"
   ],
   "Atziri's Acuity": [
    "Herald of the Royal Queen"
@@ -738,17 +908,42 @@
   "Atziri's Rule": [
    "Mirror of Refraction"
   ],
+  "Beetlebite": [
+   "Beetle Swarm"
+  ],
+  "Belmund's Bane": [
+   "Batwing Brume"
+  ],
+  "Benevolence": [
+   "Parry",
+   "Tear Through Reality"
+  ],
   "Bijouborne": [
    "Cast on Charm Use"
   ],
+  "Birth of Fury": [
+   "Flamewalker"
+  ],
   "Bloodbarrier": [
+   "Parry"
+  ],
+  "Blueflame Bracers": [
+   "Frostflame"
+  ],
+  "Bluetongue": [
    "Parry"
   ],
   "Brutus' Lead Sprinkler": [
    "Molten Shower"
   ],
+  "Byrnabas": [
+   "Storm Caster"
+  ],
   "Calgyra's Arc": [
    "Parry"
+  ],
+  "Candlemaker": [
+   "Candlemaker's Incinerate"
   ],
   "Chainsting": [
    "Spear Throw"
@@ -774,6 +969,9 @@
   "Daevata's Wind": [
    "Spear Throw"
   ],
+  "Death's Hand": [
+   "Heart of Ice"
+  ],
   "Dionadair": [
    "Raise Shield"
   ],
@@ -783,6 +981,12 @@
   "Double Vision": [
    "Gemini Surge"
   ],
+  "Dreadroar": [
+   "Maul"
+  ],
+  "Dreamer's Benediction": [
+   "Chayula's Grasp"
+  ],
   "Dunkelhalt": [
    "Parry"
   ],
@@ -790,24 +994,41 @@
    "Firebolt",
    "Ember Fusillade"
   ],
+  "Duskblight": [
+   "Impurity"
+  ],
   "Earthbound": [
    "Lightning Bolt",
    "Spark"
   ],
+  "Elysium": [
+   "Parry",
+   "Siege of Sands"
+  ],
   "Enezun's Charge": [
    "Volatile Dead"
+  ],
+  "Ervig's Cane": [
+   "Crushing Earth",
+   "Fungal Terrain"
   ],
   "Eventide Petals": [
    "Midnight Zenith"
   ],
   "Eyes of the Runefather": [
-   "Raise Shield"
+   "Parry"
   ],
   "Fairgraves' Curse": [
    "Phantasmal Arrow"
   ],
   "Feathered Fortress": [
-   "Raise Shield"
+   "Parry"
+  ],
+  "Fellflight": [
+   "Rend"
+  ],
+  "Fidelio": [
+   "Curtain Call"
   ],
   "Font of Power": [
    "Malice"
@@ -817,6 +1038,19 @@
   ],
   "Fury of the King": [
    "Molten Crash"
+  ],
+  "Gatecrasher": [
+   "Kinetic Overload"
+  ],
+  "Gloomform": [
+   "Shadow Illusion"
+  ],
+  "Grasp of Undeath": [
+   "Mana Drain",
+   "Raise Husk"
+  ],
+  "Greentusk": [
+   "Parry"
   ],
   "Guiding Palm": [
    "Purity of Lightning"
@@ -830,7 +1064,10 @@
   "Guiding Palm of the Mind": [
    "Purity of Lightning"
   ],
-  "Hinekora's Sight": [
+  "Hand of Weeping Black": [
+   "Skeletal Warrior Minion"
+  ],
+  "Hinekora's Will": [
    "Future-Past"
   ],
   "Horror's Flight": [
@@ -839,14 +1076,32 @@
   "Hysseg's Claw": [
    "Cackling Companions"
   ],
+  "Icetomb": [
+   "Arctic Tomb"
+  ],
+  "Idle Hands": [
+   "Idle Hands"
+  ],
+  "Igniferis": [
+   "Warmth"
+  ],
   "Kaltenhalt": [
    "Parry"
+  ],
+  "Kaom's Roots": [
+   "Mountain's Wake"
+  ],
+  "Keelhaul": [
+   "Geyser"
   ],
   "Lifesprig": [
    "Mana Drain"
   ],
   "Lightning Coil": [
    "Valako's Charge"
+  ],
+  "Ligurium Talisman": [
+   "Self Sacrifice"
   ],
   "Liminal Coil": [
    "Coiling Bolts"
@@ -857,8 +1112,11 @@
   "Mahuxotl's Machination": [
    "Raise Shield"
   ],
+  "Makoto": [
+   "Perfect Draw"
+  ],
   "Merit of Service": [
-   "Raise Shield"
+   "Parry"
   ],
   "Mjölner": [
    "Thundergod's Wrath"
@@ -867,7 +1125,17 @@
    "Bursting Fen Toad"
   ],
   "Nightfall": [
-   "Raise Shield"
+   "Raise Shield",
+   "Soaring Midnight"
+  ],
+  "Nighthowl": [
+   "Shred"
+  ],
+  "Nightscale": [
+   "Siren's Scales"
+  ],
+  "Nightwalker": [
+   "Shadowstep"
   ],
   "Nocturne": [
    "Parry"
@@ -875,14 +1143,35 @@
   "Oaksworn": [
    "Raise Shield"
   ],
+  "Obern's Bastion": [
+   "Bastion of Light"
+  ],
+  "Oro's Sacrifice": [
+   "Infernal Step"
+  ],
   "Palm of the Dreamer": [
    "Impurity"
+  ],
+  "Penance": [
+   "Load Graven Stakes"
   ],
   "Periphery": [
    "Azmerian Swarms"
   ],
+  "Powertread": [
+   "Power Leylines"
+  ],
   "Prism Guardian": [
    "Raise Shield"
+  ],
+  "Quatl's Molt": [
+   "Serpent Bearer"
+  ],
+  "Radiant Grief": [
+   "Radiance"
+  ],
+  "Redbeak": [
+   "Parry"
   ],
   "Redblade Banner": [
    "Raise Shield"
@@ -890,14 +1179,24 @@
   "Reverie": [
    "Rite of Restoration"
   ],
+  "Riptide": [
+   "Spear Throw",
+   "Tasalio's Charge"
+  ],
   "Rise of the Phoenix": [
    "Raise Shield"
   ],
   "Rondel de Ezo": [
    "Parry"
   ],
+  "Rondel of Fragility": [
+   "Empower Medallion"
+  ],
   "Runeseeker's Call": [
    "The Stars Answer"
+  ],
+  "Sable Edge": [
+   "Feasting Blade"
   ],
   "Sacred Flame": [
    "Purity of Fire"
@@ -912,16 +1211,30 @@
    "Spear Throw"
   ],
   "Sands of Silk": [
-   "Blink"
+   "Sand Blink"
   ],
   "Sanguine Diviner": [
    "Bone Blast"
+  ],
+  "Screamcatcher": [
+   "Unleash",
+   "Eternal Screams"
   ],
   "Serle's Grit": [
    "Runic Tempering"
   ],
   "Shankgonne": [
    "Black Powder Blitz"
+  ],
+  "Shattered Moon": [
+   "Arohongui's Bloodmoon",
+   "Bloodmoon Crystals"
+  ],
+  "Shiversting": [
+   "Arctic Cyclone"
+  ],
+  "Siegebreaker": [
+   "Bunkerbuster"
   ],
   "Silverthorne": [
    "Parry"
@@ -932,6 +1245,9 @@
   "Skysliver": [
    "Spear Throw"
   ],
+  "Solerai's Radiance": [
+   "Blazing Glare"
+  ],
   "Spire of Ire": [
    "Spear Throw",
    "Chaotic Surge"
@@ -941,6 +1257,9 @@
   ],
   "Splinter of Lorrata": [
    "Spear Throw"
+  ],
+  "Stalwart Ode": [
+   "Parry"
   ],
   "Sunsplinter": [
    "Parry"
@@ -976,18 +1295,43 @@
   "The Dark Defiler": [
    "Skeletal Warrior Minion"
   ],
+  "The Everlasting Gaze": [
+   "Blessing of Lunaris"
+  ],
+  "The Fallen Formation": [
+   "Enduring Legacy"
+  ],
+  "The Flame of Hope": [
+   "Blazing Vortex"
+  ],
+  "The Hallowed Monarch": [
+   "Holyflame Link"
+  ],
   "The Hollow Mask": [
    "Wildwood's Gifts"
   ],
+  "The Infinite Pursuit": [
+   "Bonespear Field"
+  ],
   "The Last Lament": [
    "Compose Requiem"
+  ],
+  "The Master's Reach": [
+   "Untether"
   ],
   "The Ordained": [
    "Spear Throw",
    "Righteous Descent"
   ],
+  "The Pandemonius": [
+   "Heart of Ice"
+  ],
   "The Raven's Flock": [
-   "Spiraling Conspiracy"
+   "Spiralling Conspiracy"
+  ],
+  "The Sands of Time": [
+   "Transience",
+   "Suspend in Time"
   ],
   "The Searing Touch": [
    "Solar Orb"
@@ -995,11 +1339,20 @@
   "The Surrender": [
    "Raise Shield"
   ],
+  "The Thaumic Draw": [
+   "Archmage",
+   "Mana Tempest"
+  ],
   "The Unborn Lich": [
-   "Feast of Flesh"
+   "Feast of Flesh",
+   "His Foul Emergence"
   ],
   "The Wailing Wall": [
    "Raise Shield"
+  ],
+  "The Watcher in the Dark": [
+   "Abyssal Pact",
+   "Lightless Stalker"
   ],
   "The Whispering Ice": [
    "Heart of Ice",
@@ -1011,20 +1364,44 @@
   "Thunderfist": [
    "Crackling Palm"
   ],
+  "Thunderstep": [
+   "Thunderous Impact"
+  ],
+  "Tidebreaker": [
+   "Anchor Drop"
+  ],
+  "Titanrot Cataphract": [
+   "Stone Ward"
+  ],
   "Twisted Empyrean": [
    "Starborn Onslaught"
   ],
   "Tyranny's Grip": [
    "Spear Throw"
   ],
+  "Viper's Pledge": [
+   "Blood Sacrifice"
+  ],
+  "Vow of Naoma": [
+   "Dancing Mirages"
+  ],
   "Window to Paradise": [
    "Raise Shield"
   ],
+  "Windripper": [
+   "Perfect Squall"
+  ],
   "Wulfsbane": [
    "Raise Shield"
+  ],
+  "Zalatl's Ire": [
+   "Stormhunt"
   ]
  },
  "ascendancy": {
+  "Perfect Crime": [
+   "Scapegoat"
+  ],
   "Hollow Form Technique": [
    "Hollow Form"
   ],
@@ -1043,6 +1420,9 @@
   "Jade Heritage": [
    "Encase in Jade"
   ],
+  "Glorious Entrance": [
+   "Liberator's Chariot"
+  ],
   "Elemental Surge": [
    "Elemental Surge"
   ],
@@ -1052,6 +1432,9 @@
   "Navira's Fracturing": [
    "Navira's Fracturing"
   ],
+  "Into the Shadows": [
+   "Into The Shadows"
+  ],
   "Essence of Virtue": [
    "Virtuous Barrier"
   ],
@@ -1060,6 +1443,9 @@
   ],
   "Tempest Caller": [
    "Elemental Storm"
+  ],
+  "Vassal of K'Tash": [
+   "Demon Magus"
   ],
   "Barya of Kelari": [
    "Kelari, the Tainted Sands"
@@ -1073,8 +1459,17 @@
   "Loyal Hellhound": [
    "Summon Infernal Hound"
   ],
+  "Order of the Keepers": [
+   "Keeper of the Flame"
+  ],
   "Hollow Focus Technique": [
    "Hollow Focus"
+  ],
+  "First Blood": [
+   "Bloodstalker"
+  ],
+  "Marked for Death": [
+   "Assassin's Mark"
   ],
   "Heat of the Forge": [
    "Fire Spell on Hit"
@@ -1085,11 +1480,14 @@
   "Demonic Possession": [
    "Demon Form"
   ],
-  "Kelari's Judgment": [
-   "Kelari's Judgment"
+  "Kelari's Judgement": [
+   "Kelari's Judgement"
   ],
   "Ruzhan's Reckoning": [
    "Ruzhan's Reckoning"
+  ],
+  "Blood Barbs": [
+   "Exsanguinate"
   ],
   "Footprints in the Sand": [
    "Temporal Rift"
@@ -1109,8 +1507,14 @@
   "Barya of Ruzhan": [
    "Ruzhan, the Blazing Sword"
   ],
+  "Pyromantic Pact": [
+   "Pyromantic Pact"
+  ],
   "Archon of Chayula": [
    "Archon of Chayula"
+  ],
+  "Herald of the Dreamer": [
+   "Herald of Chayula"
   ],
   "Kelari's Malediction": [
    "Kelari's Malediction"
@@ -1121,14 +1525,23 @@
   "Fateful Vision": [
    "Align Fate"
   ],
+  "Target: The Lord's Labyrinth": [
+   "Dart Traps"
+  ],
   "Obsessive Rituals": [
    "Sorcery Ward"
   ],
   "Devotion to the King": [
    "Queen's Procession"
   ],
+  "Honourbound": [
+   "Honourbound Blade"
+  ],
   "Answered Call": [
    "Ancestral Spirits"
+  ],
+  "Shared Teachings": [
+   "Dreamer's Path"
   ],
   "Vivid Stampede": [
    "Vivid Stampede"
@@ -1151,8 +1564,14 @@
   "Waking Dream": [
    "Into the Breach"
   ],
+  "Esteemed Mentor": [
+   "Summon Squire"
+  ],
   "...and Scatter Them to the Winds": [
    "Elemental Expression"
+  ],
+  "Sanguine Tides": [
+   "Blood Reservoir"
   ],
   "Ultimate Command": [
    "Time Freeze"
@@ -1169,8 +1588,11 @@
   "...and I Shall Rage": [
    "Unbound Avatar"
   ],
-  "Ruzhan's Trap": [
-   "Ruzhan's Trap"
+  "Ruzhan's Gambit": [
+   "Ruzhan's Gambit"
+  ],
+  "Dominion of Blood": [
+   "Dominate"
   ]
  }
 }

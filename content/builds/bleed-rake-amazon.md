@@ -3,46 +3,43 @@ title: Bleed Rake Amazon
 class: Huntress
 ascendancy: Amazon
 author: Exile Codex
-updated: 2026-11-07
+updated: 2026-12-25
 patch: "0.5.5"
+legacy: true
 source:
   title: "Bleed Rake Amazon Build Guide"
   author: "goratha (Maxroll)"
   url: https://maxroll.gg/poe2/build-guides/bleed-rake-amazon-build-guide
-  updated: 2026-09-02
+  updated: 2026-12-11
 summary: "Mobile spear Amazon that dashes in with Rake to stack bleeds, then finishes bosses with a huge Blood Hunt hit."
 tags: [melee, spear, bleed, physical, mobile]
 damage: Physical
 playstyle: Melee
 difficulty: medium
 budget: medium
-tiers:
-  starter: D
-  endgame: B
-  bossing: A
 pros:
   - Very mobile, dash-heavy playstyle
   - Blood Hunt deletes bosses after enough bleed
-  - Herald of Blood and plague make packs explode
+  - Herald of Blood makes packs explode
 cons:
   - Low defences compared to other builds
   - Clear relies on Spearfield and takes practice
   - Weaker start than most builds on the list
 skills:
   - gem: "Herald of Blood"
-    supports: [Poison III, Bursting Plague, Deadly Poison II, Overreach, Blinding Potency]
-    note: "Blood explosions; with Bursting Plague, poisoned enemies explode too"
+    supports: [Blinding Potency]
+    note: "Blood explosions when bleeding enemies die"
   - gem: "Rake"
     supports: [Momentum, Heft, Deep Cuts II, Close Combat II, Pure Brutality]
     note: "Dash that deals more bleed the farther you travel"
   - gem: "Blood Hunt"
-    supports: [Frantic Rapid Attacks, Magnified Area I, Life Leech III, Armour Break III]
+    supports: [Frantic Rapid Attacks, Magnified Area I, Life Leech III]
     note: "Finisher scaled by the bleed damage the target has taken"
   - gem: "Bloodhound's Mark"
-    supports: [Mark for Death I, Stun I, Close Combat II]
+    supports: [Mark for Death I, Compound Fracture, Stun I, Close Combat II]
     note: "Bleeding builds up heavy stun on the marked target"
   - gem: "Spearfield"
-    supports: [Incision, Pure Brutality, Rage III, Heft, Rearm II]
+    supports: [Pure Brutality, Rage III, Heft, Rearm II]
     note: "Main clear skill; also the best damage on big bosses"
   - gem: "Disengage"
     supports: [Rapid Attacks II, Cooldown Recovery I, Holy Descent, Shocking Leap, Culling Strike I]
@@ -74,15 +71,14 @@ leveling:
           - gem: "Spear Stab"
             supports: [Rapid Attacks I, Pursuit I]
           - gem: "Herald of Blood"
-            supports: [Poison I, Bursting Plague]
           - gem: "Rake"
             supports: [Rapid Attacks I, Brutality I, Momentum]
           - gem: "Blood Hunt"
             supports: [Rapid Attacks I, Magnified Area I]
           - gem: "Bloodhound's Mark"
-            supports: [Mark for Death I]
+            supports: [Mark for Death I, Compound Fracture]
           - gem: "Spearfield"
-            supports: [Rapid Attacks I, Rage I, Incision]
+            supports: [Rapid Attacks I, Rage I]
           - gem: "Disengage"
             supports: [Rapid Attacks I, Brutality I]
           - gem: "Wind Dancer"
@@ -92,15 +88,15 @@ leveling:
       - name: "Early Maps"
         skills:
           - gem: "Herald of Blood"
-            supports: [Poison III, Bursting Plague, Bleed III, Magnified Area II]
+            supports: [Magnified Area II]
           - gem: "Rake"
             supports: [Momentum, Pure Brutality, Deep Cuts II, Heft]
           - gem: "Blood Hunt"
             supports: [Rapid Attacks II, Magnified Area I]
           - gem: "Bloodhound's Mark"
-            supports: [Mark for Death I, Stun I, Close Combat II]
+            supports: [Mark for Death I, Compound Fracture, Stun I, Close Combat II]
           - gem: "Spearfield"
-            supports: [Incision, Rage III, Knockback, Pure Brutality, Heft]
+            supports: [Rage III, Knockback, Pure Brutality, Heft]
           - gem: "Disengage"
             supports: [Rapid Attacks I, Cooldown Recovery I, Holy Descent]
           - gem: "Wind Dancer"
@@ -166,7 +162,7 @@ gearStages:
       mods: [+Dexterity, +Maximum Life, Elemental Resistances]
       runes: ["Desert Rune: +14% to Fire Resistance"]
     helmet:
-      unique: "Horns of Bynden"
+      unique: "Horns of Brynden"
       runes: ["Lesser Glacial Rune: +10% to Cold Resistance"]
     body:
       base: Corsair Vest
@@ -189,7 +185,7 @@ gearStages:
       mods: [Fire Resistance, +Maximum Life, +Strength]
     belt:
       base: Rawhide Belt
-      mods: [+Strength, Cold Resistance]
+      mods: [+Strength, Cold Resistance, Flask Charges Gained]
   mapping:
     weapon:
       base: Spiked Spear
@@ -264,6 +260,8 @@ gearStages:
 passives:
   attribute: str
   path:
+    - "Primal Instinct"
+    - "Eagle Eye"
     - "Escape Velocity"
     - "Acceleration"
     - "Focused Thrust"
@@ -273,6 +271,7 @@ passives:
     - "Tainted Strike"
     - "Perfectly Placed Knife"
     - "Versatile Arms"
+    - "Thrill of the Hunt"
     - "Enhanced Reflexes"
     - "Beastial Skin"
     - "Maiming Strike"
@@ -282,6 +281,8 @@ passives:
     - "Wasting"
     - "Avoiding Deflection"
     - "Enduring Deflection"
+    - "Practised Hunter"
+    - "Barbed Head"
   ascendancy: [Critical Strike, Penetrate, Predatory Instinct, In for the Kill]
 farming:
   clear: 2
@@ -293,11 +294,15 @@ farming:
 ---
 ## How It Works
 
+**Not yet updated for 1.0.** The source guide was last revised for patch 0.5.5, and so were its gems, gear and tree. We removed the supports that no longer exist (Bleed, Poison, Incision, Overreach, Armour Break III). Expect the rest to change.
+
+Patch 1.0 changed bleeding a lot. Its base magnitude went from 15% to 30% of the hit's physical damage per second, and it lasts 8 seconds on monsters instead of 5. In exchange, Rake lost its 100% more bleeding magnitude, but its quality now gives up to 40% more damage based on distance. Herald of Blood now raises bleeding magnitude too.
+
 [[Rake]] dashes toward enemies and inflicts more bleeding the farther you dash. [[Disengage]] takes you back out while hitting in a cone, ready for the next Rake. Once a target has taken enough bleed damage, [[Blood Hunt]] finishes it with a hit that scales with that bleed.
 
-[[Spearfield]] clears from range and, on big bosses, its overlapping hits become the best damage of the build. [[Herald of Blood]] makes bleeding enemies burst; linking it with Poison and Bursting Plague adds poison explosions on top. [[Bloodhound's Mark]] turns bleeding into heavy stun on its target.
+[[Spearfield]] clears from range and, on big bosses, its overlapping hits become the best damage of the build. [[Herald of Blood]] makes bleeding enemies burst. [[Bloodhound's Mark]] turns bleeding into heavy stun on its target.
 
-The Amazon's Critical Strike, Penetrate, Predatory Instinct and In for the Kill complete the setup: Blood Hunt is meant to land during Predatory Instinct.
+The Amazon's Critical Strike, Penetrate, Predatory Instinct and In for the Kill complete the setup: Blood Hunt is meant to land during Predatory Instinct. Penetrate only works with accuracy on the spear, so use Greater Vision Runes rather than Greater Iron Runes.
 
 ## Playstyle
 
@@ -307,7 +312,7 @@ The Amazon's Critical Strike, Penetrate, Predatory Instinct and In for the Kill 
 
 ## Gear Priorities
 
-The spear needs physical damage, attack speed and accuracy. Life and resistances everywhere else, with movement speed on boots. Horns of Bynden helps during the campaign, and the endgame setup adds a Ryslatha's Coil belt.
+The spear needs physical damage, attack speed and accuracy. Life and resistances everywhere else, with movement speed on boots. Horns of Brynden helps during the campaign, and the endgame setup adds a Ryslatha's Coil belt.
 
 ## FAQ
 
