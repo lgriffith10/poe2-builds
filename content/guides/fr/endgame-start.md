@@ -29,7 +29,7 @@ Chaque nœud demande une **Waystone** pour s'ouvrir. Elles tombent des monstres 
 
 ## Les Tablets
 
-Les **Tablets** se placent dans le map device à côté de la Waystone et ajoutent du contenu à cette carte : une Breach, un Ritual, une Abyss, etc. Elles ne vont plus dans les Towers. Chaque Tablet a 10 utilisations, et le nombre que vous pouvez placer dépend des modificateurs de la carte. Elles fonctionnent en boucle : plus vous utilisez un type, plus vous en trouvez. Elles se fabriquent aussi, avec jusqu'à 4 modificateurs, et leurs effets se cumulent.
+Les **Tablets** se placent dans le map device à côté de la Waystone et ajoutent du contenu à cette carte : une Breach, un Ritual, une Abyss, etc. Elles ne vont plus dans les Towers. Chaque Tablet a 10 utilisations, et le nombre que vous pouvez placer dépend des modificateurs de la carte. Utiliser les Tablets d'une mécanique réduit vos chances d'en retrouver : posez des Irradiated Tablets pour refaire votre stock. Elles se fabriquent aussi, avec jusqu'à 4 modificateurs, et leurs effets se cumulent.
 
 ## La Precursor Fortress (à faire en premier)
 

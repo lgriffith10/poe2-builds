@@ -5,7 +5,7 @@
 // Positions follow the game: group centre plus orbit radius at the node's orbit slot.
 //
 // PoE2DB adds what RePoE lacks: when a node unlocks ("Requires completing..."), the options of the keystones, and the
-// game's own art (icons, frames, sub-tree medallions), written to public/data/atlas-art.
+// game's own art (icons, frames, sub-tree medallions, Atlas Masters), written to public/data/atlas-art.
 //
 // Usage: node scripts/atlas-data.mjs   (delete .cache/raw/Atlas.json and .cache/raw/atlas-db to fetch fresh copies)
 
@@ -109,6 +109,13 @@ for (const [kind, frame] of [["keystone", "AtlasPassiveSkillScreenKeystoneFrame"
   await art(`${SCREEN}${frame}Normal`, `${kind}.webp`);
   await art(`${SCREEN}${frame}Active`, `${kind}-on.webp`);
 }
+
+// Atlas Masters (src/lib/masters.ts): the character and the twelve ability tiles, named as in the game files.
+await fs.mkdir(path.join(ART, "masters"), { recursive: true });
+await each(["Jado", "Hilda", "Doryani"], async (name) => {
+  await art(`Art/2DItems/Hideout/${name}`, `masters/${name}.webp`);
+  for (let i = 1; i <= 12; i++) await art(`Art/2DArt/SkillIcons/passives/AtlasMasters/${name}Keystone${i}`, `masters/${name}Keystone${i}.webp`);
+});
 
 // --- Trees -----------------------------------------------------------------------------------------------------------
 

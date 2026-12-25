@@ -3,8 +3,10 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { CSSProperties, ReactNode } from "react";
 import { BuildTabs } from "@/components/build-tabs";
+import { MechanicMaster } from "@/components/mechanic-master";
 import { MechanicTierBoard } from "@/components/mechanic-tier-board";
 import { LootPrice, LootTierBoard } from "@/components/loot-tier-board";
+import { TabletCombos } from "@/components/tablet-combos";
 import { TipScope } from "@/components/ref-tooltips";
 import { DemandMeters } from "@/components/demand-meters";
 import { articleLd, breadcrumbLd, JsonLd } from "@/components/json-ld";
@@ -14,6 +16,7 @@ import { atlasShape } from "@/lib/atlas-tree";
 import { MECHANICS, MECHANIC_INFO, mechanicHref } from "@/lib/farming";
 import { getMechanics, isMechanic, mechanicLoot, mechanicTierList } from "@/lib/mechanics";
 import { SITE_NAME } from "@/lib/site";
+import { hasTablets } from "@/lib/tablets";
 
 export function generateStaticParams() {
   return MECHANICS.map((id) => ({ mechanic: MECHANIC_INFO[id].slug }));
@@ -52,6 +55,7 @@ export default async function MechanicPage({ params }: PageProps<"/[lang]/farmin
     { id: "how", text: tr.tabs.how },
     { id: "loot", text: tr.tabs.loot },
     { id: "strategy", text: atlas ? tr.tabs.strategyAtlas : tr.tabs.strategy },
+    ...(hasTablets(mechanic) ? [{ id: "tablets", text: tr.tabs.tablets }, { id: "master", text: tr.tabs.master }] : []),
     { id: "builds", text: tr.tabs.builds },
   ];
   const facts = [
@@ -165,6 +169,17 @@ export default async function MechanicPage({ params }: PageProps<"/[lang]/farmin
               </Link>
             )}
           </Panel>
+
+          {hasTablets(mechanic) && (
+            <>
+              <Panel id="tablets">
+                <TabletCombos id={mechanic} lang={lang} />
+              </Panel>
+              <Panel id="master">
+                <MechanicMaster id={mechanic} lang={lang} />
+              </Panel>
+            </>
+          )}
 
           <Panel id="builds">
             <div className="grid gap-x-16 gap-y-8 lg:grid-cols-2">

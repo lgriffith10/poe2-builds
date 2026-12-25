@@ -48,7 +48,7 @@ Each map node needs a **Waystone** to open. They drop from monsters and endgame 
 
 ## Tablets
 
-**Tablets** go in the map device next to your Waystone and add content to that map: a Breach, a Ritual, an Abyss and so on. They no longer go into Towers. Each Tablet has 10 uses, and how many you can place depends on the map's modifiers. They work as a loop: the more you use one type, the more of that type you find. Tablets can be crafted too, with up to 4 modifiers, and their effects stack.
+**Tablets** go in the map device next to your Waystone and add content to that map: a Breach, a Ritual, an Abyss and so on. They no longer go into Towers. Each Tablet has 10 uses, and how many you can place depends on the map's modifiers. Using one mechanic's Tablets lowers your chance of finding more of them, so run Irradiated Tablets when you need to restock. Tablets can be crafted too, with up to 4 modifiers, and their effects stack.
 
 ## The Precursor Fortress (do this first)
 
